@@ -1,258 +1,258 @@
-== Sat Nov 28 18:05:58 UTC 2026 run=46166855590 sha=42c11e2621f83bc5d19951e1b00a3f7f598b992c
+== Sat Nov 28 18:08:00 UTC 2026 run=46166855590 sha=42c11e2621f83bc5d19951e1b00a3f7f598b992c
                total        used        free      shared  buff/cache   available
-Mem:           15988        6527         221          27        9239        9087
-Swap:          28671         202       28469
-/dev/root       146G  141G  5.1G  97% /
+Mem:           15988        5494         205          27       10288       10115
+Swap:          28671        1063       27608
+/dev/root       146G  142G  3.9G  98% /
 == oom/kill messages
 == last 250 lines of build.log
-[ 45% 13461/29694] target Prebuilt: libsysutils (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libsysutils_intermediates/libsysutils.so) (priority: 15)
-[ 45% 13462/29694] target Prebuilt: android.security.maintenance-ndk (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/android.security.maintenance-ndk_intermediates/android.security.maintenance-ndk.so) (priority: 15)
-[ 45% 13463/29694] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib64/android.hardware.security.keymint-V4-ndk.so (priority: 15)
-[ 45% 13464/29694] target Prebuilt: android.hardware.security.secureclock-V1-ndk (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/android.hardware.security.secureclock-V1-ndk_intermediates/android.hardware.security.secureclock-V1-ndk.so) (priority: 15)
-[ 45% 13465/29694] target Prebuilt: libkeymint_support (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libkeymint_support_intermediates/libkeymint_support.so) (priority: 15)
-[ 45% 13466/29694] target Prebuilt: libhardware (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libhardware_intermediates/libhardware.so) (priority: 15)
-[ 45% 13467/29694] target Prebuilt: libkeystore-attestation-application-id (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libkeystore-attestation-application-id_intermediates/libkeystore-attestation-application-id.so) (priority: 15)
-[ 45% 13468/29694] target Prebuilt: android.hardware.confirmationui@1.0 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/android.hardware.confirmationui@1.0_intermediates/android.hardware.confirmationui@1.0.so) (priority: 15)
-[ 45% 13469/29694] target Prebuilt: android.hardware.keymaster@4.0 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/android.hardware.keymaster@4.0_intermediates/android.hardware.keymaster@4.0.so) (priority: 15)
-[ 45% 13470/29694] target Prebuilt: android.hardware.keymaster@3.0 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/android.hardware.keymaster@3.0_intermediates/android.hardware.keymaster@3.0.so) (priority: 15)
-[ 45% 13471/29694] target Prebuilt: libkeymaster4_1support (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libkeymaster4_1support_intermediates/libkeymaster4_1support.so) (priority: 15)
-[ 45% 13472/29694] target Prebuilt: android.hardware.keymaster@4.1 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/android.hardware.keymaster@4.1_intermediates/android.hardware.keymaster@4.1.so) (priority: 15)
-[ 45% 13473/29694] target Prebuilt: libkeymaster4support (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libkeymaster4support_intermediates/libkeymaster4support.so) (priority: 15)
-[ 45% 13474/29694] target Prebuilt: lib_android_keymaster_keymint_utils (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/lib_android_keymaster_keymint_utils_intermediates/lib_android_keymaster_keymint_utils.so) (priority: 15)
-[ 45% 13475/29694] target Prebuilt: libkeymaster_messages (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libkeymaster_messages_intermediates/libkeymaster_messages.so) (priority: 15)
-[ 45% 13476/29694] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib64/libsoft_attestation_cert.so (priority: 15)
-[ 45% 13477/29694] target Prebuilt: libkeymaster_portable (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libkeymaster_portable_intermediates/libkeymaster_portable.so) (priority: 15)
-[ 45% 13478/29694] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/system/lib64/libcppcose_rkp.so (priority: 15)
-[ 45% 13479/29694] target Prebuilt: android.security.apc-ndk (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/android.security.apc-ndk_intermediates/android.security.apc-ndk.so) (priority: 15)
-[ 45% 13480/29694] target Prebuilt: libchrome (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libchrome_intermediates/libchrome.so) (priority: 15)
-[ 45% 13481/29694] target Prebuilt: libprotobuf-cpp-lite (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libprotobuf-cpp-lite_intermediates/libprotobuf-cpp-lite.so) (priority: 15)
-[ 45% 13482/29694] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/recovery/root/system/lib64/libcutils.so (priority: 15)
-[ 45% 13483/29694] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/recovery/root/system/lib64/libvndksupport.so (priority: 15)
-[ 45% 13484/29694] target Prebuilt: libdl_android.recovery (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libdl_android.recovery_intermediates/libdl_android.recovery.so) (priority: 15)
-[ 45% 13485/29694] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/recovery/root/system/lib64/libcrypto.so (priority: 15)
-[ 45% 13486/29694] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/lib64/libext2_uuid.so (priority: 15)
-[ 45% 13487/29694] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/lib64/libsparse.so (priority: 15)
-[ 45% 13488/29694] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/recovery/root/system/lib64/libext2_quota.so (priority: 15)
-[ 45% 13489/29694] target Prebuilt: libext2fs.recovery (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libext2fs.recovery_intermediates/libext2fs.recovery.so) (priority: 15)
-[ 45% 13490/29694] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/lib64/libext2_com_err.so (priority: 15)
-[ 45% 13491/29694] target Prebuilt: libext2_blkid.recovery (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libext2_blkid.recovery_intermediates/libext2_blkid.recovery.so) (priority: 15)
-[ 45% 13492/29694] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/recovery/root/system/lib64/libpcre2.so (priority: 15)
-[ 45% 13493/29694] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/recovery/root/system/lib64/libpackagelistparser.so (priority: 15)
-[ 45% 13494/29694] target Prebuilt: libbinder_ndk_32 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj_arm/SHARED_LIBRARIES/libbinder_ndk_intermediates/libbinder_ndk.so) (priority: 15)
-[ 45% 13495/29694] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/system/lib/libbinder.so (priority: 15)
-[ 45% 13496/29694] target Prebuilt: libhidlbase_32 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj_arm/SHARED_LIBRARIES/libhidlbase_intermediates/libhidlbase.so) (priority: 15)
-[ 45% 13497/29694] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib/android.hardware.security.secureclock-V1-ndk.so (priority: 15)
-[ 45% 13498/29694] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib/android.hardware.keymaster@3.0.so (priority: 15)
-[ 45% 13499/29694] target Prebuilt: android.hardware.gatekeeper-V1-ndk (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/android.hardware.gatekeeper-V1-ndk_intermediates/android.hardware.gatekeeper-V1-ndk.so) (priority: 15)
-[ 45% 13500/29694] target Prebuilt: android.hardware.gatekeeper@1.0 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/android.hardware.gatekeeper@1.0_intermediates/android.hardware.gatekeeper@1.0.so) (priority: 15)
-[ 45% 13501/29694] target Prebuilt: android.hardware.weaver-V2-ndk (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/android.hardware.weaver-V2-ndk_intermediates/android.hardware.weaver-V2-ndk.so) (priority: 15)
-[ 45% 13502/29694] target Prebuilt: android.hardware.weaver@1.0 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/android.hardware.weaver@1.0_intermediates/android.hardware.weaver@1.0.so) (priority: 15)
-[ 45% 13503/29694] target Prebuilt: android.security.authorization-ndk (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/android.security.authorization-ndk_intermediates/android.security.authorization-ndk.so) (priority: 15)
-[ 45% 13504/29694] target Prebuilt: android.system.keystore2-V4-ndk (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/android.system.keystore2-V4-ndk_intermediates/android.system.keystore2-V4-ndk.so) (priority: 15)
-[ 45% 13505/29694] target Prebuilt: libbootloader_message (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libbootloader_message_intermediates/libbootloader_message.so) (priority: 15)
-[ 45% 13506/29694] target Prebuilt: libfs_mgr (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libfs_mgr_intermediates/libfs_mgr.so) (priority: 15)
-[ 45% 13507/29694] target Prebuilt: libasyncio (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libasyncio_intermediates/libasyncio.so) (priority: 15)
-[ 45% 13508/29694] target Strip: libutil-linux (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libutil-linux_intermediates/libutil-linux.so) (priority: 15)
-[ 45% 13509/29694] target SharedLib: libutil-linux_32 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj_arm/SHARED_LIBRARIES/libutil-linux_intermediates/LINKED/libutil-linux.so) (priority: 15)
-[ 45% 13510/29694] //system/sepolicy:vendor_sepolicy.cil Versioning mapping file vendor_sepolicy.cil [common] (priority: 16)
-[ 45% 13511/29694] target SharedLib: libbmlutils_32 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj_arm/SHARED_LIBRARIES/libbmlutils_intermediates/LINKED/libbmlutils.so) (priority: 15)
-[ 45% 13512/29694] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/system/lib/libcppbor.so (priority: 15)
-[ 45% 13513/29694] target Prebuilt: libcppcose_rkp_32 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj_arm/SHARED_LIBRARIES/libcppcose_rkp_intermediates/libcppcose_rkp.so) (priority: 15)
-[ 45% 13514/29694] target  C: libexfat_twrp <= bootable/recovery/exfat/libexfat/cluster.c (priority: 15)
-[ 45% 13515/29694] target  C: libexfat_twrp <= bootable/recovery/exfat/libexfat/io.c (priority: 15)
-[ 45% 13516/29694] target  C: libexfat_twrp <= bootable/recovery/exfat/libexfat/log.c (priority: 15)
-[ 45% 13517/29694] target  C: libexfat_twrp <= bootable/recovery/exfat/libexfat/mount.c (priority: 15)
-[ 45% 13518/29694] target  C: libexfat_twrp <= bootable/recovery/exfat/libexfat/node.c (priority: 15)
-[ 45% 13519/29694] target  C: libexfat_twrp <= bootable/recovery/exfat/libexfat/repair.c (priority: 15)
-[ 45% 13520/29694] target  C: libexfat_twrp <= bootable/recovery/exfat/libexfat/lookup.c (priority: 15)
-[ 45% 13521/29694] target  C: libexfat_twrp <= bootable/recovery/exfat/libexfat/time.c (priority: 15)
-[ 45% 13522/29694] target  C: libexfat_twrp <= bootable/recovery/exfat/libexfat/utf.c (priority: 15)
-[ 45% 13523/29694] target  C: libexfat_twrp <= bootable/recovery/exfat/libexfat/utils.c (priority: 15)
-[ 45% 13524/29694] Copy: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/liblog_intermediates/liblog.so.toc (priority: 15)
-[ 45% 13525/29694] target SharedLib: libmtdutils_32 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj_arm/SHARED_LIBRARIES/libmtdutils_intermediates/LINKED/libmtdutils.so) (priority: 15)
-[ 45% 13526/29694] target SharedLib: libmmcutils_32 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj_arm/SHARED_LIBRARIES/libmmcutils_intermediates/LINKED/libmmcutils.so) (priority: 15)
-[ 45% 13527/29694] target Prebuilt: libfscrypt (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libfscrypt_intermediates/libfscrypt.so) (priority: 15)
-[ 45% 13528/29694] target Prebuilt: libgatekeeper_aidl (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libgatekeeper_aidl_intermediates/libgatekeeper_aidl.so) (priority: 15)
-[ 45% 13529/29694] target Prebuilt: libhwbinder (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libhwbinder_intermediates/libhwbinder.so) (priority: 15)
-[ 45% 13530/29694] target Prebuilt: libkeyutils (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libkeyutils_intermediates/libkeyutils.so) (priority: 15)
-[ 45% 13531/29694] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib/libkeymaster_portable.so (priority: 15)
-[ 45% 13532/29694] Copy: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libz_intermediates/libz.so.toc (priority: 15)
-[ 45% 13533/29694] target Prebuilt: libkeystoreinfo (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libkeystoreinfo_intermediates/libkeystoreinfo.so) (priority: 15)
-[ 45% 13534/29694] target  C++: libtwadbbu <= bootable/recovery/adbbu/libtwadbbu.cpp (priority: 15)
-bootable/recovery/adbbu/libtwadbbu.cpp:43:6: warning: variable 'bytes' set but not used [-Wunused-but-set-variable]
-   43 |         int bytes;
+      |         (                                )
+external/bash/variables.c:2012:11: note: use '==' to turn this assignment into an equality comparison
+ 2012 |     if (v = hash_lookup (name, vc->table))
+      |           ^
+      |           ==
+external/bash/variables.c:3958:13: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+ 3958 |     if (elt = hash_remove (name, v->table, 0))
+      |         ~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+external/bash/variables.c:3958:13: note: place parentheses around the assignment to silence this warning
+ 3958 |     if (elt = hash_remove (name, v->table, 0))
+      |             ^                                
+      |         (                                    )
+external/bash/variables.c:3958:13: note: use '==' to turn this assignment into an equality comparison
+ 3958 |     if (elt = hash_remove (name, v->table, 0))
       |             ^
-1 warning generated.
-[ 45% 13535/29694] target  C++: libtwadbbu <= bootable/recovery/adbbu/twrpback.cpp (priority: 15)
-bootable/recovery/adbbu/twrpback.cpp:513:7: warning: variable 'compressed' set but not used [-Wunused-but-set-variable]
-  513 |         bool compressed, tweofrcvd, extraData;
+      |             ==
+external/bash/variables.c:3987:13: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+ 3987 |     if (elt = hash_remove (name, v->table, 0))
+      |         ~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+external/bash/variables.c:3987:13: note: place parentheses around the assignment to silence this warning
+ 3987 |     if (elt = hash_remove (name, v->table, 0))
+      |             ^                                
+      |         (                                    )
+external/bash/variables.c:3987:13: note: use '==' to turn this assignment into an equality comparison
+ 3987 |     if (elt = hash_remove (name, v->table, 0))
+      |             ^
+      |             ==
+external/bash/variables.c:4896:35: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+ 4896 |   for (i = 0, list_index = 0; var = vars[i]; i++)
+      |                               ~~~~^~~~~~~~~
+external/bash/variables.c:4896:35: note: place parentheses around the assignment to silence this warning
+ 4896 |   for (i = 0, list_index = 0; var = vars[i]; i++)
+      |                                   ^        
+      |                               (            )
+external/bash/variables.c:4896:35: note: use '==' to turn this assignment into an equality comparison
+ 4896 |   for (i = 0, list_index = 0; var = vars[i]; i++)
+      |                                   ^
+      |                                   ==
+external/bash/variables.c:5420:11: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+ 5420 |   if (ret = vcxt->down)
+      |       ~~~~^~~~~~~~~~~~
+external/bash/variables.c:5420:11: note: place parentheses around the assignment to silence this warning
+ 5420 |   if (ret = vcxt->down)
+      |           ^           
+      |       (               )
+external/bash/variables.c:5420:11: note: use '==' to turn this assignment into an equality comparison
+ 5420 |   if (ret = vcxt->down)
+      |           ^
+      |           ==
+external/bash/variables.c:6179:14: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+ 6179 |   while (val = extract_colon_unit (temp, &tptr))
+      |          ~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+external/bash/variables.c:6179:14: note: place parentheses around the assignment to silence this warning
+ 6179 |   while (val = extract_colon_unit (temp, &tptr))
+      |              ^                                 
+      |          (                                     )
+external/bash/variables.c:6179:14: note: use '==' to turn this assignment into an equality comparison
+ 6179 |   while (val = extract_colon_unit (temp, &tptr))
       |              ^
-bootable/recovery/adbbu/twrpback.cpp:513:30: warning: variable 'extraData' set but not used [-Wunused-but-set-variable]
-  513 |         bool compressed, tweofrcvd, extraData;
-      |                                     ^
-2 warnings generated.
-[ 45% 13536/29694] build /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libtwrpdigest_intermediates/libtwrpdigest.so.toc (priority: 15)
-[ 45% 13537/29694] target Prebuilt: libusbhost (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libusbhost_intermediates/libusbhost.so) (priority: 15)
-[ 45% 13538/29694] target SharedLib: libtwrpdigest_32 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj_arm/SHARED_LIBRARIES/libtwrpdigest_intermediates/LINKED/libtwrpdigest.so) (priority: 15)
-[ 45% 13539/29694] create /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/frameworks/hardware/interfaces/stats/aidl/android.frameworks.stats-V1-ndk-source/gen/timestamp (priority: 15)
-[ 45% 13540/29694] host Prebuilt: check_prop_prefix (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/obj/EXECUTABLES/check_prop_prefix_intermediates/check_prop_prefix) (priority: 15)
-[ 45% 13541/29694] Verify frameworks/hardware/interfaces/stats/aidl/aidl_api/android.frameworks.stats/1 files have not been modified (priority: 15)
-[ 45% 13542/29694] AIDL CHECK API: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/frameworks/hardware/interfaces/stats/aidl/android.frameworks.stats_interface/dump against frameworks/hardware/interfaces/stats/aidl/aidl_api/android.frameworks.stats/current (priority: 15)
-[ 45% 13543/29694] Verify frameworks/hardware/interfaces/stats/aidl/aidl_api/android.frameworks.stats/2 files have not been modified (priority: 15)
-[ 45% 13544/29694] AIDL CHECK API: frameworks/hardware/interfaces/stats/aidl/aidl_api/android.frameworks.stats/2 against frameworks/hardware/interfaces/stats/aidl/aidl_api/android.frameworks.stats/1 (priority: 15)
-[ 45% 13545/29694] AIDL CHECK API: frameworks/hardware/interfaces/stats/aidl/aidl_api/android.frameworks.stats/current against frameworks/hardware/interfaces/stats/aidl/aidl_api/android.frameworks.stats/2 (priority: 15)
-[ 45% 13546/29694] //hardware/interfaces/confirmationui/aidl:android.hardware.confirmationui-V1-ndk clang++ android/hardware/confirmationui/IConfirmationResultCallback.cpp [arm] (priority: 15)
-[ 45% 13547/29694] //hardware/interfaces/confirmationui/aidl:android.hardware.confirmationui-V1-ndk clang++ android/hardware/confirmationui/TestModeCommands.cpp [arm] (priority: 15)
-[ 45% 13548/29694] //hardware/interfaces/confirmationui/aidl:android.hardware.confirmationui-V1-ndk clang++ android/hardware/confirmationui/IConfirmationUI.cpp [arm] (priority: 15)
-[ 45% 13549/29694] //hardware/interfaces/confirmationui/aidl:android.hardware.confirmationui-V1-ndk clang++ android/hardware/confirmationui/UIOption.cpp [arm] (priority: 15)
-[ 45% 13550/29694] //hardware/interfaces/gatekeeper/aidl:android.hardware.gatekeeper-V1-ndk generate toc android.hardware.gatekeeper-V1-ndk.so (priority: 15)
-[ 45% 13551/29694] //hardware/interfaces/confirmationui/1.0:android.hardware.confirmationui@1.0 link android.hardware.confirmationui@1.0.so [arm] (priority: 15)
-[ 45% 13552/29694] //hardware/interfaces/gatekeeper/aidl:android.hardware.gatekeeper-V1-ndk link android.hardware.gatekeeper-V1-ndk.so [arm] (priority: 15)
-[ 45% 13553/29694] //hardware/interfaces/gatekeeper/1.0:android.hardware.gatekeeper@1.0 generate toc android.hardware.gatekeeper@1.0.so (priority: 15)
-[ 45% 13554/29694] //hardware/interfaces/gatekeeper/1.0:android.hardware.gatekeeper@1.0 link android.hardware.gatekeeper@1.0.so [arm] (priority: 15)
-[ 45% 13555/29694] //hardware/interfaces/health/aidl:android.hardware.health-V4-ndk strip android.hardware.health-V4-ndk.so (priority: 15)
-[ 45% 13556/29694] //hardware/interfaces/health/aidl:android.hardware.health-V4-ndk clang++ android/hardware/health/BatteryCapacityLevel.cpp [arm] (priority: 15)
-[ 45% 13557/29694] //hardware/interfaces/health/aidl:android.hardware.health-V4-ndk clang++ android/hardware/health/BatteryChargingPolicy.cpp [arm] (priority: 15)
-[ 45% 13558/29694] //hardware/interfaces/health/aidl:android.hardware.health-V4-ndk clang++ android/hardware/health/BatteryChargingState.cpp [arm] (priority: 15)
-[ 45% 13559/29694] //hardware/interfaces/health/aidl:android.hardware.health-V4-ndk clang++ android/hardware/health/BatteryHealth.cpp [arm] (priority: 15)
-[ 45% 13560/29694] //hardware/interfaces/health/aidl:android.hardware.health-V4-ndk clang++ android/hardware/health/BatteryPartStatus.cpp [arm] (priority: 15)
-[ 45% 13561/29694] //hardware/interfaces/health/aidl:android.hardware.health-V4-ndk clang++ android/hardware/health/BatteryStatus.cpp [arm] (priority: 15)
-[ 45% 13562/29694] //hardware/interfaces/health/aidl:android.hardware.health-V4-ndk clang++ android/hardware/health/BatteryHealthData.cpp [arm] (priority: 15)
-[ 45% 13563/29694] //hardware/interfaces/health/aidl:android.hardware.health-V4-ndk clang++ android/hardware/health/HealthInfo.cpp [arm] (priority: 15)
-[ 45% 13564/29694] //hardware/interfaces/health/aidl:android.hardware.health-V4-ndk clang++ android/hardware/health/HingeInfo.cpp [arm] (priority: 15)
-[ 45% 13565/29694] //hardware/interfaces/health/aidl:android.hardware.health-V4-ndk clang++ android/hardware/health/DiskStats.cpp [arm] (priority: 15)
-[ 45% 13566/29694] //hardware/interfaces/health/aidl:android.hardware.health-V4-ndk clang++ android/hardware/health/IHealth.cpp [arm] (priority: 15)
-[ 45% 13567/29694] //hardware/interfaces/health/aidl:android.hardware.health-V4-ndk clang++ android/hardware/health/IHealthInfoCallback.cpp [arm] (priority: 15)
-[ 45% 13568/29694] //hardware/interfaces/health/aidl:android.hardware.health-V4-ndk clang++ android/hardware/health/BatteryCapacityLevel.cpp (priority: 15)
-[ 45% 13569/29694] //hardware/interfaces/health/aidl:android.hardware.health-V4-ndk clang++ android/hardware/health/StorageInfo.cpp [arm] (priority: 15)
-[ 45% 13570/29694] //hardware/interfaces/health/aidl:android.hardware.health-V4-ndk clang++ android/hardware/health/BatteryChargingPolicy.cpp (priority: 15)
-[ 45% 13571/29694] //hardware/interfaces/health/aidl:android.hardware.health-V4-ndk clang++ android/hardware/health/BatteryChargingState.cpp (priority: 15)
-[ 45% 13572/29694] //hardware/interfaces/health/aidl:android.hardware.health-V4-ndk clang++ android/hardware/health/BatteryHealth.cpp (priority: 15)
-[ 45% 13573/29694] //hardware/interfaces/health/aidl:android.hardware.health-V4-ndk clang++ android/hardware/health/BatteryPartStatus.cpp (priority: 15)
-[ 45% 13574/29694] //hardware/interfaces/health/aidl:android.hardware.health-V4-ndk clang++ android/hardware/health/BatteryStatus.cpp (priority: 15)
-[ 45% 13575/29694] //hardware/interfaces/health/aidl:android.hardware.health-V4-ndk clang++ android/hardware/health/BatteryHealthData.cpp (priority: 15)
-[ 45% 13576/29694] //hardware/interfaces/health/aidl:android.hardware.health-V4-ndk clang++ android/hardware/health/DiskStats.cpp (priority: 15)
-[ 45% 13577/29694] //hardware/interfaces/health/aidl:android.hardware.health-V4-ndk clang++ android/hardware/health/HealthInfo.cpp (priority: 15)
-[ 45% 13578/29694] //hardware/interfaces/health/aidl:android.hardware.health-V4-ndk clang++ android/hardware/health/HingeInfo.cpp (priority: 15)
-[ 45% 13579/29694] //hardware/interfaces/health/aidl:android.hardware.health-V4-ndk clang++ android/hardware/health/IHealth.cpp (priority: 15)
-[ 45% 13580/29694] //hardware/interfaces/health/aidl:android.hardware.health-V4-ndk clang++ android/hardware/health/IHealthInfoCallback.cpp (priority: 15)
-[ 45% 13581/29694] //hardware/interfaces/health/aidl:android.hardware.health-V4-ndk clang++ android/hardware/health/StorageInfo.cpp (priority: 15)
-[ 45% 13582/29694] //hardware/interfaces/health/storage/aidl:android.hardware.health.storage-V1-ndk clang++ android/hardware/health/storage/IGarbageCollectCallback.cpp (priority: 15)
-[ 45% 13583/29694] //hardware/interfaces/health/storage/aidl:android.hardware.health.storage-V1-ndk clang++ android/hardware/health/storage/IStorage.cpp (priority: 15)
-[ 45% 13584/29694] //hardware/interfaces/health/storage/aidl:android.hardware.health.storage-V1-ndk clang++ android/hardware/health/storage/Result.cpp (priority: 15)
-[ 45% 13585/29694] //hardware/interfaces/health/storage/1.0:android.hardware.health.storage@1.0 clang++ android/hardware/health/storage/1.0/StorageAll.cpp (priority: 15)
-[ 45% 13586/29694] //hardware/interfaces/health/storage/1.0:android.hardware.health.storage@1.0 clang++ android/hardware/health/storage/1.0/GarbageCollectCallbackAll.cpp (priority: 15)
-[ 45% 13587/29694] //hardware/interfaces/health/storage/1.0:android.hardware.health.storage@1.0 clang++ android/hardware/health/storage/1.0/types.cpp (priority: 15)
-[ 45% 13588/29694] //hardware/interfaces/health/2.0:android.hardware.health@2.0 generate toc android.hardware.health@2.0.so [arm] (priority: 15)
-[ 45% 13589/29694] //hardware/interfaces/health/2.0:android.hardware.health@2.0 generate toc android.hardware.health@2.0.so (priority: 15)
-[ 45% 13590/29694] //hardware/interfaces/health/2.0:android.hardware.health@2.0 strip android.hardware.health@2.0.so (priority: 15)
-[ 45% 13591/29694] //hardware/interfaces/health/2.1:android.hardware.health@2.1 strip android.hardware.health@2.1.so (priority: 15)
-[ 45% 13592/29694] //hardware/interfaces/health/2.1:android.hardware.health@2.1 clang++ android/hardware/health/2.1/HealthInfoCallbackAll.cpp [arm] (priority: 15)
-[ 45% 13593/29694] //hardware/interfaces/health/2.1:android.hardware.health@2.1 clang++ android/hardware/health/2.1/types.cpp [arm] (priority: 15)
-[ 45% 13594/29694] //hardware/interfaces/health/2.1:android.hardware.health@2.1 clang++ android/hardware/health/2.1/HealthAll.cpp [arm] (priority: 15)
-[ 45% 13595/29694] //hardware/interfaces/health/2.1:android.hardware.health@2.1 clang++ android/hardware/health/2.1/HealthInfoCallbackAll.cpp (priority: 15)
-[ 45% 13596/29694] //hardware/interfaces/health/2.1:android.hardware.health@2.1 clang++ android/hardware/health/2.1/HealthAll.cpp (priority: 15)
-[ 45% 13597/29694] create /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/vibrator/aidl/android.hardware.vibrator-V1-cpp-source/gen/timestamp (priority: 15)
-[ 45% 13598/29694] create /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/vibrator/aidl/android.hardware.vibrator-V1-ndk-source/gen/timestamp (priority: 15)
-[ 45% 13599/29694] create /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/vibrator/aidl/android.hardware.vibrator-V2-cpp-source/gen/timestamp (priority: 15)
-[ 45% 13600/29694] create /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/vibrator/aidl/android.hardware.vibrator-V2-ndk-source/gen/timestamp (priority: 15)
-[ 45% 13601/29694] //hardware/interfaces/health/2.1:android.hardware.health@2.1 clang++ android/hardware/health/2.1/types.cpp (priority: 15)
-[ 45% 13602/29694] //hardware/interfaces/vibrator/1.0:android.hardware.vibrator@1.0 generate toc android.hardware.vibrator@1.0.so (priority: 15)
-[ 45% 13603/29694] //hardware/interfaces/vibrator/1.0:android.hardware.vibrator@1.0 generate toc android.hardware.vibrator@1.0.so [arm] (priority: 15)
-[ 45% 13604/29694] //hardware/interfaces/vibrator/1.1:android.hardware.vibrator@1.1 clang++ android/hardware/vibrator/1.1/types.cpp (priority: 15)
-[ 45% 13605/29694] //hardware/interfaces/vibrator/1.1:android.hardware.vibrator@1.1 clang++ android/hardware/vibrator/1.1/VibratorAll.cpp (priority: 15)
-[ 45% 13606/29694] //hardware/interfaces/vibrator/1.1:android.hardware.vibrator@1.1 clang++ android/hardware/vibrator/1.1/types.cpp [arm] (priority: 15)
-[ 45% 13607/29694] //hardware/interfaces/vibrator/1.1:android.hardware.vibrator@1.1 clang++ android/hardware/vibrator/1.1/VibratorAll.cpp [arm] (priority: 15)
-[ 45% 13608/29694] //hardware/interfaces/weaver/aidl:android.hardware.weaver-V2-ndk generate toc android.hardware.weaver-V2-ndk.so (priority: 15)
-[ 45% 13609/29694] //hardware/interfaces/weaver/aidl:android.hardware.weaver-V2-ndk link android.hardware.weaver-V2-ndk.so [arm] (priority: 15)
-[ 45% 13610/29694] //hardware/interfaces/weaver/1.0:android.hardware.weaver@1.0 generate toc android.hardware.weaver@1.0.so (priority: 15)
-[ 45% 13611/29694] //system/libhidl/transport/token/1.0:android.hidl.token@1.0 clang++ android/hidl/token/1.0/TokenManagerAll.cpp (priority: 15)
-[ 45% 13612/29694] //hardware/interfaces/weaver/1.0:android.hardware.weaver@1.0 link android.hardware.weaver@1.0.so [arm] (priority: 15)
-[ 45% 13613/29694] //system/security/keystore2/aidl:android.security.apc-ndk generate toc android.security.apc-ndk.so (priority: 15)
-[ 45% 13614/29694] //system/security/keystore2/aidl:android.security.apc-ndk link android.security.apc-ndk.so [arm] (priority: 15)
-[ 45% 13615/29694] //system/security/keystore2/aidl:android.security.authorization-ndk generate toc android.security.authorization-ndk.so (priority: 15)
-[ 45% 13616/29694] //system/security/keystore2/aidl:android.security.compat-ndk generate toc android.security.compat-ndk.so [arm] (priority: 15)
-[ 45% 13617/29694] //system/security/keystore2/aidl:android.security.authorization-ndk link android.security.authorization-ndk.so [arm] (priority: 15)
-[ 45% 13618/29694] //system/security/keystore2/aidl:android.security.maintenance-ndk generate toc android.security.maintenance-ndk.so (priority: 15)
-[ 45% 13619/29694] //system/security/keystore2/aidl:android.security.maintenance-ndk link android.security.maintenance-ndk.so [arm] (priority: 15)
-[ 45% 13620/29694] create /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/hardware/interfaces/keystore2/aidl/android.system.keystore2-V3-ndk-source/gen/timestamp (priority: 15)
-[ 45% 13621/29694] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V4-ndk generate toc android.system.keystore2-V4-ndk.so (priority: 15)
-[ 45% 13622/29694] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V4-ndk link android.system.keystore2-V4-ndk.so [arm] (priority: 15)
-[ 45% 13623/29694] //system/hardware/interfaces/suspend/aidl:android.system.suspend-V1-ndk generate toc android.system.suspend-V1-ndk.so (priority: 15)
-[ 45% 13624/29694] //system/hardware/interfaces/suspend/aidl:android.system.suspend-V1-ndk clang++ android/system/suspend/ISystemSuspend.cpp [arm] (priority: 15)
-[ 45% 13625/29694] //system/hardware/interfaces/suspend/aidl:android.system.suspend-V1-ndk clang++ android/system/suspend/IWakeLock.cpp [arm] (priority: 15)
-[ 45% 13626/29694] //system/hardware/interfaces/suspend/aidl:android.system.suspend-V1-ndk clang++ android/system/suspend/WakeLockType.cpp [arm] (priority: 15)
-[ 45% 13627/29694] //system/apex/apexd:apex-info-list raw cpp.sbox.textproto (priority: 15)
-[ 45% 13628/29694] //system/libvintf:assemble_vintf clang++ assemble_vintf_main.cpp [linux_glibc] (priority: 15)
-[ 45% 13629/29694] //external/one-true-awk:awk-maketab clang maketab.c [linux_glibc] (priority: 15)
-[ 45% 13630/29694]  (priority: 15)
-[ 45% 13631/29694] //frameworks/base/libs/androidfw:backup_flags_cc_lib clang++ com_android_server_backup.cc (priority: 15)
-[ 45% 13632/29694] //frameworks/base/libs/androidfw:backup_flags_cc_lib cc_aconfig_library [arm] (priority: 15)
-[ 45% 13633/29694] //external/bc:bc-version.h raw genrule.sbox.textproto (priority: 15)
-[ 45% 13634/29694] //build/make/tools:check_elf_file Precompile the python sources of check_elf_file [linux_glibc] (priority: 15)
-[ 45% 13635/29694] //system/sepolicy/tools:checkfc clang checkfc.c [linux_glibc] (priority: 15)
-[ 45% 13636/29694] //bionic/libc:crt_pad_segment clang arch-common/bionic/crt_pad_segment.S [apex31] (priority: 15)
-[ 45% 13637/29694] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/bionic/libc/crt_pad_segment/android_vendor_arm_armv8-a/crt_pad_segment.o (priority: 15)
-[ 45% 13638/29694] //bionic/libc:crtbegin_dynamic link crtbegin_dynamic.o (priority: 15)
-[ 45% 13639/29694] //bionic/libc:crtbegin_dynamic remove addrsig crtbegin_dynamic.o (priority: 15)
-[ 45% 13640/29694] //bionic/libc:crtbegin_dynamic clang arch-common/bionic/crtbegin.c (priority: 15)
-[ 45% 13641/29694] //bionic/libc:crtbegin_so link crtbegin_so.o [apex31] (priority: 15)
-[ 45% 13642/29694] //bionic/libc:crtbegin_so remove addrsig crtbegin_so.o [arm] (priority: 15)
-[ 45% 13643/29694] //bionic/libc:crtbrand clang arch-common/bionic/crtbrand.S (priority: 15)
-[ 45% 13644/29694] //bionic/libc:crtend_android clang arch-common/bionic/crtend.S (priority: 15)
-[ 45% 13645/29694] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/bionic/libc/crtend_android/android_recovery_arm64_armv8-a/crtend_android.o (priority: 15)
-[ 45% 13646/29694] //bionic/libc:crtend_so clang arch-common/bionic/crtend_so.S [apex31] (priority: 15)
-[ 45% 13647/29694] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/bionic/libc/crtend_so/android_vendor_arm_armv8-a/crtend_so.o (priority: 15)
-[ 45% 13648/29694] //external/e2fsprogs/contrib/android:e2fsdroid.recovery clang e2fsdroid.c (priority: 15)
-[ 45% 13649/29694] //system/security/keystore2/aidl:android.security.legacykeystore-rust rustc android_security_legacykeystore.rs (priority: 15)
-[ 45% 13650/29694] //external/e2fsprogs/contrib/android:e2fsdroid.recovery clang block_range.c (priority: 15)
-[ 45% 13651/29694] //external/e2fsprogs/contrib/android:e2fsdroid.recovery clang fsmap.c (priority: 15)
-[ 45% 13652/29694] //external/e2fsprogs/contrib/android:e2fsdroid.recovery clang block_list.c (priority: 15)
-[ 45% 13653/29694] //external/e2fsprogs/contrib/android:e2fsdroid.recovery clang base_fs.c (priority: 15)
-[ 45% 13654/29694] //external/e2fsprogs/contrib/android:e2fsdroid.recovery clang basefs_allocator.c (priority: 15)
-[ 45% 13655/29694] //external/e2fsprogs/contrib/android:e2fsdroid.recovery clang perms.c (priority: 15)
-[ 45% 13656/29694] //system/sepolicy:file_contexts.device.tmp raw genrule.sbox.textproto [common] (priority: 15)
-[ 45% 13657/29694] //external/fmtlib:fmtlib static link fmtlib.a [arm] (priority: 15)
-[ 45% 13658/29694] //external/fmtlib:fmtlib clang++ src/format.cc [apex31] (priority: 15)
-[ 45% 13659/29694] create /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/gsid/gsi_aidl_interface-cpp-source/gen/timestamp (priority: 15)
-[ 46% 13660/29694] //system/core/init:host_init_verifier clang++ check_builtins.cpp [linux_glibc] (priority: 15)
-[ 46% 13661/29694] //system/core/init:host_init_verifier clang++ host_import_parser.cpp [linux_glibc] (priority: 15)
-[ 46% 13662/29694] //system/core/init:host_init_verifier clang++ host_init_verifier.cpp [linux_glibc] (priority: 15)
-system/core/init/host_init_verifier.cpp:108:19: warning: ISO C++ requires field designators to be specified in declaration order; field 'pw_dir' will be initialized after field 'pw_uid' [-Wreorder-init-list]
-  108 |         .pw_uid = 0,
-      |         ~~~~~~~~~~^
-system/core/init/host_init_verifier.cpp:107:19: note: previous initialization for field 'pw_dir' is here
-  107 |         .pw_dir = static_dir,
-      |                   ^~~~~~~~~~
-1 warning generated.
-[ 46% 13663/29694] //system/core/init:host_init_verifier clang++ interface_utils.cpp [linux_glibc] (priority: 15)
-[ 46% 13664/29694] //system/core/init:host_init_verifier clang++ action.cpp [linux_glibc] (priority: 15)
-[ 46% 13665/29694] //system/core/init:host_init_verifier clang++ action_manager.cpp [linux_glibc] (priority: 15)
-[ 46% 13666/29694] //system/core/init:host_init_verifier clang++ action_parser.cpp [linux_glibc] (priority: 15)
-[ 46% 13667/29694] //system/core/init:host_init_verifier clang++ capabilities.cpp [linux_glibc] (priority: 15)
-[ 46% 13668/29694] //system/core/init:host_init_verifier clang++ epoll.cpp [linux_glibc] (priority: 15)
-[ 46% 13669/29694] //system/core/init:host_init_verifier clang++ import_parser.cpp [linux_glibc] (priority: 15)
-[ 46% 13670/29694] //system/core/init:host_init_verifier clang++ interprocess_fifo.cpp [linux_glibc] (priority: 15)
-[ 46% 13671/29694] //system/core/init:host_init_verifier clang++ keychords.cpp [linux_glibc] (priority: 15)
-[ 46% 13672/29694] //system/core/init:host_init_verifier clang++ parser.cpp [linux_glibc] (priority: 15)
-[ 46% 13673/29694] //system/core/init:host_init_verifier clang++ property_type.cpp [linux_glibc] (priority: 15)
-[ 46% 13674/29694] //system/core/init:host_init_verifier clang++ rlimit_parser.cpp [linux_glibc] (priority: 15)
-[ 46% 13675/29694] //system/core/init:host_init_verifier clang++ service.cpp [linux_glibc] (priority: 15)
-system/core/init/service.cpp:490:14: warning: 'setProcessGroupSwappiness' is deprecated: Unsupported in memcg v2 [-Wdeprecated-declarations]
-  490 |         if (!setProcessGroupSwappiness(uid(), pid_, swappiness_)) {
-      |              ^
-system/core/libprocessgroup/include/processgroup/processgroup.h:82:3: note: 'setProcessGroupSwappiness' has been explicitly marked deprecated here
-   82 | [[deprecated("Unsupported in memcg v2")]]
-      |   ^
-1 warning generated.
-[ 46% 13676/29694] //system/core/init:host_init_verifier clang++ service_list.cpp [linux_glibc] (priority: 15)
-[ 46% 13677/29694] //frameworks/libs/modules-utils/java:framework-annotations-lib javac [linux_glibc common] (priority: 15)
-[ 46% 13678/29694] //system/core/init:host_init_verifier clang++ service_parser.cpp [linux_glibc] (priority: 15)
-[ 46% 13679/29694] //system/core/init:host_init_verifier clang++ service_utils.cpp [linux_glibc] (priority: 15)
-[ 46% 13680/29694] //system/core/init:host_init_verifier clang++ proto/system/core/init/subcontext.pb.cc [linux_glibc] (priority: 15)
-[ 46% 13681/29694] //system/core/init:host_init_verifier clang++ tokenizer.cpp [linux_glibc] (priority: 15)
-[ 46% 13682/29694] //system/core/init:host_init_verifier clang++ subcontext.cpp [linux_glibc] (priority: 15)
-[ 46% 13683/29694] //system/core/init:host_init_verifier clang++ util.cpp [linux_glibc] (priority: 15)
-[ 46% 13684/29694] //system/security/keystore:keystore_cli_v2 protoc keystore_client.proto (priority: 15)
-[ 46% 13685/29694] //build/make/tools/aconfig/aconfig_storage_read_api:libaconfig_storage_read_api_cc generate toc libaconfig_storage_read_api_cc.so (priority: 15)
+      |              ==
+external/bash/variables.c:6228:9: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+ 6228 |   if (v = find_variable (name))
+      |       ~~^~~~~~~~~~~~~~~~~~~~~~
+external/bash/variables.c:6228:9: note: place parentheses around the assignment to silence this warning
+ 6228 |   if (v = find_variable (name))
+      |         ^                     
+      |       (                       )
+external/bash/variables.c:6228:9: note: use '==' to turn this assignment into an equality comparison
+ 6228 |   if (v = find_variable (name))
+      |         ^
+      |         ==
+9 warnings generated.
+[ 63% 18986/29694] //external/bash:bash clang version.c (priority: 12)
+[ 63% 18987/29694] //external/bash:bash clang xmalloc.c (priority: 12)
+[ 63% 18988/29694] //external/bc:bc clang src/args.c (priority: 12)
+[ 63% 18989/29694] //external/bc:bc clang src/bc.c (priority: 12)
+[ 63% 18990/29694] //external/bc:bc clang src/bc_lex.c (priority: 12)
+[ 63% 18991/29694] //external/bc:bc clang src/bc_parse.c (priority: 12)
+[ 63% 18992/29694] //external/bc:bc clang src/data.c (priority: 12)
+[ 63% 18993/29694] //external/bash:bash clang y.tab.c (priority: 12)
+/usr/local/src/chet/src/bash/src/parse.y:2924:28: warning: passing 'const char *' to parameter of type 'char *' discards qualifiers [-Wincompatible-pointer-types-discards-qualifiers]
+ 2924 |       report_syntax_error (_("maximum here-document count exceeded"));
+      |                            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+external/bash/bashintl.h:36:18: note: expanded from macro '_'
+   36 | #define _(msgid)        gettext(msgid)
+      |                         ^~~~~~~~~~~~~~
+external/bash/include/gettext.h:46:25: note: expanded from macro 'gettext'
+   46 | # define gettext(Msgid) ((const char *) (Msgid))
+      |                         ^~~~~~~~~~~~~~~~~~~~~~~~
+/usr/local/src/chet/src/bash/src/parse.y:210:47: note: passing argument to parameter here
+  210 | static void report_syntax_error PARAMS((char *));
+      |                                               ^
+/usr/local/src/chet/src/bash/src/parse.y:4550:17: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+ 4550 |       if (etext = error_token_from_token (cond_token))
+      |           ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/local/src/chet/src/bash/src/parse.y:4550:17: note: place parentheses around the assignment to silence this warning
+ 4550 |       if (etext = error_token_from_token (cond_token))
+      |                 ^                                    
+      |           (                                          )
+/usr/local/src/chet/src/bash/src/parse.y:4550:17: note: use '==' to turn this assignment into an equality comparison
+ 4550 |       if (etext = error_token_from_token (cond_token))
+      |                 ^
+      |                 ==
+/usr/local/src/chet/src/bash/src/parse.y:4632:14: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+ 4632 |           if (etext = error_token_from_token (cond_token))
+      |               ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/local/src/chet/src/bash/src/parse.y:4632:14: note: place parentheses around the assignment to silence this warning
+ 4632 |           if (etext = error_token_from_token (cond_token))
+      |                     ^                                    
+      |               (                                          )
+/usr/local/src/chet/src/bash/src/parse.y:4632:14: note: use '==' to turn this assignment into an equality comparison
+ 4632 |           if (etext = error_token_from_token (cond_token))
+      |                     ^
+      |                     ==
+/usr/local/src/chet/src/bash/src/parse.y:4664:14: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+ 4664 |           if (etext = error_token_from_token (tok))
+      |               ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/local/src/chet/src/bash/src/parse.y:4664:14: note: place parentheses around the assignment to silence this warning
+ 4664 |           if (etext = error_token_from_token (tok))
+      |                     ^                             
+      |               (                                   )
+/usr/local/src/chet/src/bash/src/parse.y:4664:14: note: use '==' to turn this assignment into an equality comparison
+ 4664 |           if (etext = error_token_from_token (tok))
+      |                     ^
+      |                     ==
+/usr/local/src/chet/src/bash/src/parse.y:4715:14: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+ 4715 |           if (etext = error_token_from_token (tok))
+      |               ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/local/src/chet/src/bash/src/parse.y:4715:14: note: place parentheses around the assignment to silence this warning
+ 4715 |           if (etext = error_token_from_token (tok))
+      |                     ^                             
+      |               (                                   )
+/usr/local/src/chet/src/bash/src/parse.y:4715:14: note: use '==' to turn this assignment into an equality comparison
+ 4715 |           if (etext = error_token_from_token (tok))
+      |                     ^
+      |                     ==
+/usr/local/src/chet/src/bash/src/parse.y:4742:14: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+ 4742 |           if (etext = error_token_from_token (tok))
+      |               ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/local/src/chet/src/bash/src/parse.y:4742:14: note: place parentheses around the assignment to silence this warning
+ 4742 |           if (etext = error_token_from_token (tok))
+      |                     ^                             
+      |               (                                   )
+/usr/local/src/chet/src/bash/src/parse.y:4742:14: note: use '==' to turn this assignment into an equality comparison
+ 4742 |           if (etext = error_token_from_token (tok))
+      |                     ^
+      |                     ==
+/usr/local/src/chet/src/bash/src/parse.y:4760:22: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+ 4760 |       else if (etext = error_token_from_token (tok))
+      |                ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/local/src/chet/src/bash/src/parse.y:4760:22: note: place parentheses around the assignment to silence this warning
+ 4760 |       else if (etext = error_token_from_token (tok))
+      |                      ^                             
+      |                (                                   )
+/usr/local/src/chet/src/bash/src/parse.y:4760:22: note: use '==' to turn this assignment into an equality comparison
+ 4760 |       else if (etext = error_token_from_token (tok))
+      |                      ^
+      |                      ==
+/usr/local/src/chet/src/bash/src/parse.y:5690:12: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+ 5690 |   while (c = *string++)
+      |          ~~^~~~~~~~~~~
+/usr/local/src/chet/src/bash/src/parse.y:5690:12: note: place parentheses around the assignment to silence this warning
+ 5690 |   while (c = *string++)
+      |            ^          
+      |          (            )
+/usr/local/src/chet/src/bash/src/parse.y:5690:12: note: use '==' to turn this assignment into an equality comparison
+ 5690 |   while (c = *string++)
+      |            ^
+      |            ==
+/usr/local/src/chet/src/bash/src/parse.y:6106:9: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+ 6106 |   if (t = find_token_in_alist (tok, word_token_alist, 0))
+      |       ~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/local/src/chet/src/bash/src/parse.y:6106:9: note: place parentheses around the assignment to silence this warning
+ 6106 |   if (t = find_token_in_alist (tok, word_token_alist, 0))
+      |         ^                                               
+      |       (                                                 )
+/usr/local/src/chet/src/bash/src/parse.y:6106:9: note: use '==' to turn this assignment into an equality comparison
+ 6106 |   if (t = find_token_in_alist (tok, word_token_alist, 0))
+      |         ^
+      |         ==
+/usr/local/src/chet/src/bash/src/parse.y:6109:9: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+ 6109 |   if (t = find_token_in_alist (tok, other_token_alist, 0))
+      |       ~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/local/src/chet/src/bash/src/parse.y:6109:9: note: place parentheses around the assignment to silence this warning
+ 6109 |   if (t = find_token_in_alist (tok, other_token_alist, 0))
+      |         ^                                                
+      |       (                                                  )
+/usr/local/src/chet/src/bash/src/parse.y:6109:9: note: use '==' to turn this assignment into an equality comparison
+ 6109 |   if (t = find_token_in_alist (tok, other_token_alist, 0))
+      |         ^
+      |         ==
+/usr/local/src/chet/src/bash/src/parse.y:6261:8: warning: assigning to 'char *' from 'const char *' discards qualifiers [-Wincompatible-pointer-types-discards-qualifiers]
+ 6261 |           msg = EOF_Reached ? _("syntax error: unexpected end of file") : _("syntax error");
+      |               ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/local/src/chet/src/bash/src/parse.y:6385:10: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+ 6385 |   if (ea = expanding_alias ())
+      |       ~~~^~~~~~~~~~~~~~~~~~~~
+/usr/local/src/chet/src/bash/src/parse.y:6385:10: note: place parentheses around the assignment to silence this warning
+ 6385 |   if (ea = expanding_alias ())
+      |          ^                   
+      |       (                      )
+/usr/local/src/chet/src/bash/src/parse.y:6385:10: note: use '==' to turn this assignment into an equality comparison
+ 6385 |   if (ea = expanding_alias ())
+      |          ^
+      |          ==
+12 warnings generated.
+[ 63% 18994/29694] //external/bc:bc clang src/dc.c (priority: 12)
+[ 63% 18995/29694] //external/bc:bc clang src/dc_lex.c (priority: 12)
+[ 63% 18996/29694] //external/bc:bc clang src/dc_parse.c (priority: 12)
+[ 63% 18997/29694] //external/bc:bc clang src/file.c (priority: 12)
+[ 63% 18998/29694] //external/bc:bc clang src/history.c (priority: 12)
+[ 63% 18999/29694] //external/bc:bc clang src/lang.c (priority: 12)
+[ 63% 19000/29694] //external/bc:bc clang src/lex.c (priority: 12)
+[ 63% 19001/29694] //external/bc:bc clang src/library.c (priority: 12)
+[ 63% 19002/29694] //external/bc:bc clang src/main.c (priority: 12)
+[ 63% 19003/29694] //external/bc:bc clang src/num.c (priority: 12)
+[ 63% 19004/29694] //external/bc:bc clang src/opt.c (priority: 12)
+[ 64% 19005/29694] //external/bc:bc clang src/parse.c (priority: 12)
+[ 64% 19006/29694] //external/bc:bc clang src/program.c (priority: 12)
+[ 64% 19007/29694] //external/bc:bc clang src/rand.c (priority: 12)
+[ 64% 19008/29694] //external/bc:bc clang src/read.c (priority: 12)
+[ 64% 19009/29694] //external/bc:bc clang src/vector.c (priority: 12)
+[ 64% 19010/29694] //external/bc:bc clang src/vm.c (priority: 12)
+[ 64% 19011/29694] //external/bc:bc clang gen/bc_help.c (priority: 12)
+[ 64% 19012/29694] //external/bc:bc clang gen/lib.c (priority: 12)
+[ 64% 19013/29694] //external/boringssl:bcm_object remove addrsig bcm_object.o [apex31] (priority: 12)
+[ 64% 19014/29694] //system/core/healthd:charger clang++ charger.cpp (priority: 12)
+[ 64% 19015/29694] //system/core/healthd:charger clang++ charger_utils.cpp (priority: 12)
+[ 64% 19016/29694] //bionic/libc:crtbegin_static remove addrsig crtbegin_static.o (priority: 12)
+[ 64% 19017/29694] //bionic/libc:crtbegin_static remove addrsig crtbegin_static.o (priority: 12)
+[ 64% 19018/29694] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/bionic/libc/crtend_android/android_ramdisk_arm64_armv8-a/crtend_android.o (priority: 12)
+[ 64% 19019/29694] //build/make/tools:check_radio_versions embedded python archive [linux_glibc] (priority: 12)
+[ 64% 19020/29694] //external/e2fsprogs/e2fsck:e2fsck clang e2fsck.c (priority: 12)
+[ 64% 19021/29694] //external/e2fsprogs/misc:e2freefrag strip e2freefrag (priority: 12)
+[ 64% 19022/29694] //external/e2fsprogs/e2fsck:e2fsck clang super.c (priority: 12)
+[ 64% 19023/29694] //external/e2fsprogs/e2fsck:e2fsck clang pass1.c (priority: 12)
+[ 64% 19024/29694] //external/e2fsprogs/e2fsck:e2fsck clang pass1b.c (priority: 12)
+[ 64% 19025/29694] //external/e2fsprogs/e2fsck:e2fsck clang pass2.c (priority: 12)
+[ 64% 19026/29694] //external/e2fsprogs/e2fsck:e2fsck clang pass3.c (priority: 12)
+[ 64% 19027/29694] //external/e2fsprogs/e2fsck:e2fsck clang pass4.c (priority: 12)
+[ 64% 19028/29694] //external/e2fsprogs/e2fsck:e2fsck clang pass5.c (priority: 12)
+[ 64% 19029/29694] //external/e2fsprogs/e2fsck:e2fsck clang logfile.c (priority: 12)
+[ 64% 19030/29694] //external/e2fsprogs/e2fsck:e2fsck clang journal.c (priority: 12)
+[ 64% 19031/29694] //external/e2fsprogs/e2fsck:e2fsck clang recovery.c (priority: 12)
+[ 64% 19032/29694] //external/e2fsprogs/e2fsck:e2fsck clang revoke.c (priority: 12)
+[ 64% 19033/29694] //external/e2fsprogs/e2fsck:e2fsck clang badblocks.c (priority: 12)
+[ 64% 19034/29694] //external/e2fsprogs/e2fsck:e2fsck clang util.c (priority: 12)
+[ 64% 19035/29694] //external/e2fsprogs/e2fsck:e2fsck clang unix.c (priority: 12)
+[ 64% 19036/29694] //external/e2fsprogs/e2fsck:e2fsck clang dirinfo.c (priority: 12)
+[ 64% 19037/29694] //external/e2fsprogs/e2fsck:e2fsck clang dx_dirinfo.c (priority: 12)
 == out/error.log
