@@ -57,8 +57,10 @@ on fs
     start aera_dbglog
 
 # --- Trustonic TEE + OPPO cryptoeng stack (from the android-12.1 tree).
-# All binaries live in the ramdisk under /system (the recovery root is
-# self-contained; nothing is read from the readonly stock vendor).
+# Binaries live in the ramdisk under /system and /vendor (the recovery root
+# is self-contained; the fstab-mounted stock /vendor shadows the ramdisk
+# copy only after the recovery binary mounts it, which is fine — the
+# services below start from the ramdisk's own /vendor paths).
 # The trustlets (-r) list matches the 12.1 mobicore invocation exactly.
 
 service mobicore /vendor/bin/mcDriverDaemon --P1 /mnt/vendor/persist/mcRegistry \
@@ -94,7 +96,7 @@ service keymaster-3-0 /system/bin/android.hardware.keymaster@3.0-service.truston
     disabled
     seclabel u:r:recovery:s0
 
-service gatekeeper-1-0 /system/bin/hw/android.hardware.gatekeeper@1.0-service
+service gatekeeper-1-0 /vendor/bin/hw/android.hardware.gatekeeper@1.0-service
     user root
     group root
     disabled
@@ -102,7 +104,10 @@ service gatekeeper-1-0 /system/bin/hw/android.hardware.gatekeeper@1.0-service
 
 # Start the TEE stack once binder/hw services are up. hwservicemanager sets
 # hwservicemanager.ready=true when running; keystore2 (class early_hal) then
-# binds the HIDL keymaster 3.0 service through km_compat.
+# binds the HIDL keymaster 3.0 service through km_compat. mobicore must be up
+# first — the trustonic keymaster blob cannot register its HIDL interface
+# until the TEE driver daemon is running (e823e47 booted keymaster-3-0 with
+# no mcDriverDaemon and keystore2 retried the interface forever).
 on property:hwservicemanager.ready=true
     start mobicore
     start keymaster-3-0
