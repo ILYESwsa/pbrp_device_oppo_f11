@@ -40,6 +40,15 @@ if [ "$1" = "$FDEVICE" ] || [ "$AERA_BUILD_DEVICE" = "$FDEVICE" ]; then
     # Read by the vendor packaging script (AERA_A16.sh) from the ENVIRONMENT with a
     # strict `= 1` check — a BoardConfig make variable never reaches it. Same as marie.
     export AERA_EXCLUDE_NANO_EDITOR=1
+    # Ramdisk budget: the gzipped ramdisk must stay under 32 MiB (loaded at
+    # 0x55000000, LK sits at 0x57000000). AERA copies its 1.35 MB /sbin/bash
+    # prebuilt by default, but nothing needs it: /sbin/sh stays busybox
+    # (AERA_USE_BASH_SHELL is never set) and no script in the ramdisk has a
+    # bash shebang. Measured on the 8dd6111 build's cpio: 33,555,152 ->
+    # 32,836,310 B packed with bash + bashrc dropped (701 KiB under budget).
+    # The kernel only supports gzip initramfs (CONFIG_RD_GZIP in the prebuilt
+    # Image.gz-dtb IKCONFIG), so content must shrink, not the compressor.
+    export AERA_REMOVE_BASH=1
     export AERA_SETTINGS_ROOT_DIRECTORY=/data/recovery
     export AERA_MISCELLANEOUS_ROOT_DIRECTORY=/sdcard
     # OPPO F11 (CPH1911)
