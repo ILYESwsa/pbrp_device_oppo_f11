@@ -1,258 +1,258 @@
-== Thu Dec  3 22:43:09 UTC 2026 run=47203387360 sha=f3082027d79be89178c401e3523f9ef648aa2d58
+== Thu Dec  3 22:45:11 UTC 2026 run=47203387360 sha=f3082027d79be89178c401e3523f9ef648aa2d58
                total        used        free      shared  buff/cache   available
-Mem:           15988        5954        1162          34        8872        9641
+Mem:           15988        6079         596          34        9312        9516
 Swap:          28671         782       27889
-/dev/root       146G  142G  3.4G  98% /
+/dev/root       146G  143G  3.0G  98% /
 == oom/kill messages
 == last 250 lines of build.log
-[ 47% 14196/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/tracing_service_capabilities.pbzero.cc (priority: 15)
-[ 47% 14197/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/tracing_service_state.pbzero.cc (priority: 15)
-[ 47% 14198/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/track_event_descriptor.pbzero.cc (priority: 15)
-[ 47% 14199/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/android/android_game_intervention_list_config.gen.cc (priority: 15)
-[ 47% 14200/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/android/android_input_event_config.gen.cc (priority: 15)
-[ 47% 14201/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/android/android_polled_state_config.gen.cc (priority: 15)
-[ 47% 14202/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/android/android_log_config.gen.cc (priority: 15)
-[ 47% 14203/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/android/android_sdk_sysprop_guard_config.gen.cc (priority: 15)
-[ 47% 14204/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/android/android_system_property_config.gen.cc (priority: 15)
-[ 47% 14205/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/android/app_wakelock_config.gen.cc (priority: 15)
-[ 47% 14206/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/android/kernel_wakelocks_config.gen.cc (priority: 15)
-[ 47% 14207/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/android/network_trace_config.gen.cc (priority: 15)
-[ 47% 14208/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/android/packages_list_config.gen.cc (priority: 15)
-[ 47% 14209/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/android/pixel_modem_config.gen.cc (priority: 15)
-[ 47% 14210/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/android/protolog_config.gen.cc (priority: 15)
-[ 47% 14211/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/android/surfaceflinger_layers_config.gen.cc (priority: 15)
-[ 47% 14212/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/android/surfaceflinger_transactions_config.gen.cc (priority: 15)
-[ 47% 14213/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/android/android_game_intervention_list_config.pbzero.cc (priority: 15)
-[ 47% 14214/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/android/android_input_event_config.pbzero.cc (priority: 15)
-[ 47% 14215/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/android/android_log_config.pbzero.cc (priority: 15)
-[ 47% 14216/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/android/android_polled_state_config.pbzero.cc (priority: 15)
-[ 47% 14217/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/android/android_sdk_sysprop_guard_config.pbzero.cc (priority: 15)
-[ 47% 14218/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/android/android_system_property_config.pbzero.cc (priority: 15)
-[ 47% 14219/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/android/app_wakelock_config.pbzero.cc (priority: 15)
-[ 47% 14220/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/android/kernel_wakelocks_config.pbzero.cc (priority: 15)
-[ 47% 14221/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/android/network_trace_config.pbzero.cc (priority: 15)
-[ 47% 14222/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/android/packages_list_config.pbzero.cc (priority: 15)
-[ 47% 14223/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/android/pixel_modem_config.pbzero.cc (priority: 15)
-[ 47% 14224/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/android/protolog_config.pbzero.cc (priority: 15)
-[ 47% 14225/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/android/surfaceflinger_layers_config.pbzero.cc (priority: 15)
-[ 47% 14226/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/android/surfaceflinger_transactions_config.pbzero.cc (priority: 15)
-[ 47% 14227/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/android/windowmanager_config.pbzero.cc (priority: 15)
-[ 47% 14228/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/android/windowmanager_config.gen.cc (priority: 15)
-[ 47% 14229/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/chrome/chrome_config.gen.cc (priority: 15)
-[ 47% 14230/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/chrome/histogram_samples.gen.cc (priority: 15)
-[ 47% 14231/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/chrome/system_metrics.gen.cc (priority: 15)
-[ 47% 14232/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/chrome/scenario_config.gen.cc (priority: 15)
-[ 47% 14233/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/chrome/v8_config.gen.cc (priority: 15)
-[ 47% 14234/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/data_source_config.gen.cc (priority: 15)
-[ 47% 14235/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/etw/etw_config.gen.cc (priority: 15)
-[ 47% 14236/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/interceptor_config.gen.cc (priority: 15)
-[ 47% 14237/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/stress_test_config.gen.cc (priority: 15)
-[ 47% 14238/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/test_config.gen.cc (priority: 15)
-[ 47% 14239/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/ftrace/ftrace_config.gen.cc (priority: 15)
-[ 47% 14240/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/ftrace/ftrace_config.pbzero.cc (priority: 15)
-[ 47% 14241/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/trace_config.gen.cc (priority: 15)
-[ 47% 14242/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/gpu/gpu_counter_config.gen.cc (priority: 15)
-[ 47% 14243/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/gpu/gpu_renderstages_config.gen.cc (priority: 15)
-[ 47% 14244/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/gpu/gpu_counter_config.pbzero.cc (priority: 15)
-[ 47% 14245/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/gpu/gpu_renderstages_config.pbzero.cc (priority: 15)
-[ 47% 14246/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/gpu/vulkan_memory_config.pbzero.cc (priority: 15)
-[ 47% 14247/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/gpu/vulkan_memory_config.gen.cc (priority: 15)
-[ 47% 14248/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/inode_file/inode_file_config.pbzero.cc (priority: 15)
-[ 47% 14249/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/inode_file/inode_file_config.gen.cc (priority: 15)
-[ 47% 14250/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/interceptors/console_config.gen.cc (priority: 15)
-[ 47% 14251/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/interceptors/console_config.pbzero.cc (priority: 15)
-[ 47% 14252/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/power/android_power_config.pbzero.cc (priority: 15)
-[ 47% 14253/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/power/android_power_config.gen.cc (priority: 15)
-[ 48% 14254/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/process_stats/process_stats_config.gen.cc (priority: 15)
-[ 48% 14255/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/process_stats/process_stats_config.pbzero.cc (priority: 15)
-[ 48% 14256/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/profiling/heapprofd_config.gen.cc (priority: 15)
-[ 48% 14257/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/profiling/java_hprof_config.gen.cc (priority: 15)
-[ 48% 14258/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/profiling/heapprofd_config.pbzero.cc (priority: 15)
-[ 48% 14259/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/profiling/java_hprof_config.pbzero.cc (priority: 15)
-[ 48% 14260/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/profiling/perf_event_config.pbzero.cc (priority: 15)
-[ 48% 14261/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/statsd/atom_ids.gen.cc (priority: 15)
-[ 48% 14262/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/profiling/perf_event_config.gen.cc (priority: 15)
-[ 48% 14263/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/statsd/atom_ids.pbzero.cc (priority: 15)
-[ 48% 14264/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/statsd/statsd_tracing_config.pbzero.cc (priority: 15)
-[ 48% 14265/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/statsd/statsd_tracing_config.gen.cc (priority: 15)
-[ 48% 14266/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/sys_stats/sys_stats_config.pbzero.cc (priority: 15)
-[ 48% 14267/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/sys_stats/sys_stats_config.gen.cc (priority: 15)
-[ 48% 14268/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/system_info/system_info.pbzero.cc (priority: 15)
-[ 48% 14269/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/system_info/system_info.gen.cc (priority: 15)
-[ 48% 14270/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/track_event/track_event_config.pbzero.cc (priority: 15)
-[ 48% 14271/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/chrome/chrome_config.pbzero.cc (priority: 15)
-[ 48% 14272/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/chrome/histogram_samples.pbzero.cc (priority: 15)
-[ 48% 14273/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/chrome/scenario_config.pbzero.cc (priority: 15)
-[ 48% 14274/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/chrome/system_metrics.pbzero.cc (priority: 15)
-[ 48% 14275/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/chrome/v8_config.pbzero.cc (priority: 15)
-[ 48% 14276/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/data_source_config.pbzero.cc (priority: 15)
-[ 48% 14277/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/etw/etw_config.pbzero.cc (priority: 15)
-[ 48% 14278/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/interceptor_config.pbzero.cc (priority: 15)
-[ 48% 14279/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/stress_test_config.pbzero.cc (priority: 15)
-[ 48% 14280/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/test_config.pbzero.cc (priority: 15)
-[ 48% 14281/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/track_event/track_event_config.gen.cc (priority: 15)
-[ 48% 14282/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/config/trace_config.pbzero.cc (priority: 15)
-[ 48% 14283/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/ipc/producer_port.gen.cc (priority: 15)
-[ 48% 14284/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/ipc/consumer_port.gen.cc (priority: 15)
-[ 48% 14285/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/ipc/relay_port.gen.cc (priority: 15)
-[ 48% 14286/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/ipc/consumer_port.ipc.cc (priority: 15)
-[ 48% 14287/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/ipc/producer_port.ipc.cc (priority: 15)
-[ 48% 14288/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/ipc/relay_port.ipc.cc (priority: 15)
-[ 48% 14289/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/android/graphics/point.pbzero.cc (priority: 15)
-[ 48% 14290/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/android/graphics/rect.pbzero.cc (priority: 15)
-[ 48% 14291/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/android/winscope_extensions.pbzero.cc (priority: 15)
-[ 48% 14292/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/android/protolog.pbzero.cc (priority: 15)
-[ 48% 14293/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/android/shell_transition.pbzero.cc (priority: 15)
-[ 48% 14294/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/android/surfaceflinger_common.pbzero.cc (priority: 15)
-[ 48% 14295/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/android/surfaceflinger_layers.pbzero.cc (priority: 15)
-[ 48% 14296/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/android/surfaceflinger_transactions.pbzero.cc (priority: 15)
-[ 48% 14297/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/android/android_game_intervention_list.pbzero.cc (priority: 15)
-[ 48% 14298/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/android/android_log.pbzero.cc (priority: 15)
-[ 48% 14299/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/android/android_system_property.pbzero.cc (priority: 15)
-[ 48% 14300/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/android/app_wakelock_data.pbzero.cc (priority: 15)
-[ 48% 14301/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/android/bluetooth_trace.pbzero.cc (priority: 15)
-[ 48% 14302/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/android/camera_event.pbzero.cc (priority: 15)
-[ 48% 14303/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/android/frame_timeline_event.pbzero.cc (priority: 15)
-[ 48% 14304/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/android/gpu_mem_event.pbzero.cc (priority: 15)
-[ 48% 14305/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/android/graphics_frame_event.pbzero.cc (priority: 15)
-[ 48% 14306/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/android/initial_display_state.pbzero.cc (priority: 15)
-[ 48% 14307/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/android/kernel_wakelock_data.pbzero.cc (priority: 15)
-[ 48% 14308/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/android/network_trace.pbzero.cc (priority: 15)
-[ 48% 14309/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/android/packages_list.pbzero.cc (priority: 15)
-[ 48% 14310/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/android/pixel_modem_events.pbzero.cc (priority: 15)
-[ 48% 14311/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/chrome/chrome_benchmark_metadata.pbzero.cc (priority: 15)
-[ 48% 14312/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/chrome/chrome_metadata.pbzero.cc (priority: 15)
-[ 48% 14313/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/chrome/chrome_trace_event.pbzero.cc (priority: 15)
-[ 48% 14314/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/chrome/chrome_trigger.pbzero.cc (priority: 15)
-[ 48% 14315/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/chrome/v8.pbzero.cc (priority: 15)
-[ 48% 14316/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/etw/etw.pbzero.cc (priority: 15)
-[ 48% 14317/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/etw/etw_event.pbzero.cc (priority: 15)
-[ 48% 14318/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/etw/etw_event_bundle.pbzero.cc (priority: 15)
-[ 48% 14319/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/filesystem/inode_file_map.pbzero.cc (priority: 15)
-[ 48% 14320/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/android_fs.pbzero.cc (priority: 15)
-[ 48% 14321/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/ipc/wire_protocol.gen.cc (priority: 15)
-[ 48% 14322/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/bcl_exynos.pbzero.cc (priority: 15)
-[ 48% 14323/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/binder.pbzero.cc (priority: 15)
-[ 48% 14324/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/cgroup.pbzero.cc (priority: 15)
-[ 48% 14325/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/block.pbzero.cc (priority: 15)
-[ 48% 14326/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/cma.pbzero.cc (priority: 15)
-[ 48% 14327/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/clk.pbzero.cc (priority: 15)
-[ 48% 14328/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/cpm_trace.pbzero.cc (priority: 15)
-[ 48% 14329/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/compaction.pbzero.cc (priority: 15)
-[ 48% 14330/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/cpuhp.pbzero.cc (priority: 15)
-[ 48% 14331/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/cros_ec.pbzero.cc (priority: 15)
-[ 48% 14332/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/devfreq.pbzero.cc (priority: 15)
-[ 48% 14333/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/dcvsh.pbzero.cc (priority: 15)
-[ 48% 14334/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/dma_fence.pbzero.cc (priority: 15)
-[ 48% 14335/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/dmabuf_heap.pbzero.cc (priority: 15)
-[ 48% 14336/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/dpu.pbzero.cc (priority: 15)
-[ 48% 14337/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/drm.pbzero.cc (priority: 15)
-[ 48% 14338/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/ext4.pbzero.cc (priority: 15)
-[ 48% 14339/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/f2fs.pbzero.cc (priority: 15)
-[ 48% 14340/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/fastrpc.pbzero.cc (priority: 15)
-[ 48% 14341/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/fence.pbzero.cc (priority: 15)
-[ 48% 14342/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/filemap.pbzero.cc (priority: 15)
-[ 48% 14343/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/fs.pbzero.cc (priority: 15)
-[ 48% 14344/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/ftrace.pbzero.cc (priority: 15)
-[ 48% 14345/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/ftrace_event.pbzero.cc (priority: 15)
-[ 48% 14346/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/ftrace_event_bundle.pbzero.cc (priority: 15)
-[ 48% 14347/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/ftrace_stats.pbzero.cc (priority: 15)
-[ 48% 14348/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/g2d.pbzero.cc (priority: 15)
-[ 48% 14349/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/generic.pbzero.cc (priority: 15)
-[ 48% 14350/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/google_irm_trace.pbzero.cc (priority: 15)
-[ 48% 14351/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/google_icc_trace.pbzero.cc (priority: 15)
-[ 48% 14352/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/gpu_mem.pbzero.cc (priority: 15)
-[ 48% 14353/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/gpu_scheduler.pbzero.cc (priority: 15)
-[ 48% 14354/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/hyp.pbzero.cc (priority: 15)
-[ 48% 14355/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/i2c.pbzero.cc (priority: 15)
-[ 48% 14356/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/ipi.pbzero.cc (priority: 15)
-[ 48% 14357/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/ion.pbzero.cc (priority: 15)
-[ 48% 14358/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/irq.pbzero.cc (priority: 15)
-[ 48% 14359/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/kgsl.pbzero.cc (priority: 15)
-[ 48% 14360/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/kmem.pbzero.cc (priority: 15)
-[ 48% 14361/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/kvm.pbzero.cc (priority: 15)
-[ 48% 14362/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/lowmemorykiller.pbzero.cc (priority: 15)
-[ 48% 14363/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/lwis.pbzero.cc (priority: 15)
-[ 48% 14364/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/mali.pbzero.cc (priority: 15)
-[ 48% 14365/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/mdss.pbzero.cc (priority: 15)
-[ 48% 14366/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/mm_event.pbzero.cc (priority: 15)
-[ 48% 14367/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/net.pbzero.cc (priority: 15)
-[ 48% 14368/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/oom.pbzero.cc (priority: 15)
-[ 48% 14369/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/panel.pbzero.cc (priority: 15)
-[ 48% 14370/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/perf_trace_counters.pbzero.cc (priority: 15)
-[ 48% 14371/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/pixel_mm.pbzero.cc (priority: 15)
-[ 48% 14372/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/printk.pbzero.cc (priority: 15)
-[ 48% 14373/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/power.pbzero.cc (priority: 15)
-[ 48% 14374/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/raw_syscalls.pbzero.cc (priority: 15)
-[ 48% 14375/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/regulator.pbzero.cc (priority: 15)
-[ 48% 14376/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/rpm.pbzero.cc (priority: 15)
-[ 48% 14377/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/samsung.pbzero.cc (priority: 15)
-[ 48% 14378/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/sched.pbzero.cc (priority: 15)
-[ 48% 14379/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/scm.pbzero.cc (priority: 15)
-[ 48% 14380/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/signal.pbzero.cc (priority: 15)
-[ 48% 14381/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/sde.pbzero.cc (priority: 15)
-[ 48% 14382/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/skb.pbzero.cc (priority: 15)
-[ 48% 14383/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/sock.pbzero.cc (priority: 15)
-[ 48% 14384/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/sync.pbzero.cc (priority: 15)
-[ 48% 14385/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/synthetic.pbzero.cc (priority: 15)
-[ 48% 14386/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/systrace.pbzero.cc (priority: 15)
-[ 48% 14387/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/task.pbzero.cc (priority: 15)
-[ 48% 14388/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/tcp.pbzero.cc (priority: 15)
-[ 48% 14389/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/test_bundle_wrapper.pbzero.cc (priority: 15)
-[ 48% 14390/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/thermal_exynos.pbzero.cc (priority: 15)
-[ 48% 14391/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/thermal.pbzero.cc (priority: 15)
-[ 48% 14392/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/ufs.pbzero.cc (priority: 15)
-[ 48% 14393/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/trusty.pbzero.cc (priority: 15)
-[ 48% 14394/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/virtio_gpu.pbzero.cc (priority: 15)
-[ 48% 14395/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/v4l2.pbzero.cc (priority: 15)
-[ 48% 14396/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/vmscan.pbzero.cc (priority: 15)
-[ 48% 14397/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/virtio_video.pbzero.cc (priority: 15)
-[ 48% 14398/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ftrace/workqueue.pbzero.cc (priority: 15)
-[ 48% 14399/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/gpu/gpu_counter_event.pbzero.cc (priority: 15)
-[ 48% 14400/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/gpu/gpu_log.pbzero.cc (priority: 15)
-[ 48% 14401/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/gpu/gpu_render_stage_event.pbzero.cc (priority: 15)
-[ 48% 14402/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/gpu/vulkan_api_event.pbzero.cc (priority: 15)
-[ 48% 14403/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/gpu/vulkan_memory_event.pbzero.cc (priority: 15)
-[ 48% 14404/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/interned_data/interned_data.pbzero.cc (priority: 15)
-[ 48% 14405/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/clock_snapshot.pbzero.cc (priority: 15)
-[ 48% 14406/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/system_info.pbzero.cc (priority: 15)
-[ 48% 14407/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/trace_uuid.pbzero.cc (priority: 15)
-[ 48% 14408/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/trigger.pbzero.cc (priority: 15)
-[ 48% 14409/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/extension_descriptor.pbzero.cc (priority: 15)
-[ 48% 14410/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/memory_graph.pbzero.cc (priority: 15)
-[ 48% 14411/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/remote_clock_sync.pbzero.cc (priority: 15)
-[ 48% 14412/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/test_event.pbzero.cc (priority: 15)
-[ 48% 14413/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/test_extensions.pbzero.cc (priority: 15)
-[ 48% 14414/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/trace.pbzero.cc (priority: 15)
-[ 48% 14415/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/trace_packet.pbzero.cc (priority: 15)
-[ 48% 14416/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/trace_packet_defaults.pbzero.cc (priority: 15)
-[ 48% 14417/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ui_state.pbzero.cc (priority: 15)
-[ 48% 14418/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/perfetto/perfetto_metatrace.pbzero.cc (priority: 15)
-[ 48% 14419/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/perfetto/tracing_service_event.pbzero.cc (priority: 15)
-[ 48% 14420/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/power/android_energy_estimation_breakdown.pbzero.cc (priority: 15)
-[ 48% 14421/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/power/battery_counters.pbzero.cc (priority: 15)
-[ 48% 14422/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/power/android_entity_state_residency.pbzero.cc (priority: 15)
-[ 48% 14423/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/profiling/deobfuscation.pbzero.cc (priority: 15)
-[ 48% 14424/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/power/power_rails.pbzero.cc (priority: 15)
-[ 48% 14425/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/profiling/profile_common.pbzero.cc (priority: 15)
-[ 48% 14426/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/profiling/heap_graph.pbzero.cc (priority: 15)
-[ 48% 14427/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/profiling/profile_packet.pbzero.cc (priority: 15)
-[ 48% 14428/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/profiling/smaps.pbzero.cc (priority: 15)
-[ 48% 14429/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ps/process_stats.pbzero.cc (priority: 15)
-[ 48% 14430/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/ps/process_tree.pbzero.cc (priority: 15)
-[ 48% 14431/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/statsd/statsd_atom.pbzero.cc (priority: 15)
-[ 48% 14432/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/sys_stats/sys_stats.pbzero.cc (priority: 15)
-[ 48% 14433/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/system_info/cpu_info.pbzero.cc (priority: 15)
-[ 48% 14434/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_application_state_info.gen.cc (priority: 15)
-[ 48% 14435/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_active_processes.gen.cc (priority: 15)
-[ 48% 14436/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_content_settings_event_info.gen.cc (priority: 15)
-[ 48% 14437/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_compositor_scheduler_state.gen.cc (priority: 15)
-[ 48% 14438/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_histogram_sample.gen.cc (priority: 15)
-[ 48% 14439/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_frame_reporter.gen.cc (priority: 15)
-[ 48% 14440/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_keyed_service.gen.cc (priority: 15)
-[ 48% 14441/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_latency_info.gen.cc (priority: 15)
-[ 48% 14442/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_legacy_ipc.gen.cc (priority: 15)
-[ 48% 14443/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_message_pump.gen.cc (priority: 15)
-[ 48% 14444/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_mojo_event_info.gen.cc (priority: 15)
-[ 48% 14445/29694] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_process_descriptor.gen.cc (priority: 15)
+[ 51% 15231/29694] //external/icu/icu4j:icu4j-icutzdata combine local prebuilt implementation jars [linux_glibc common] (priority: 14)
+[ 51% 15232/29694]  (priority: 14)
+[ 51% 15233/29694] //system/core/init:init_second_stage.recovery raw librustlibs.rs (priority: 14)
+[ 51% 15234/29694] //external/icu/icu4j:icu4j-icudata combine local prebuilt implementation jars [linux_glibc common] (priority: 14)
+[ 51% 15235/29694] //system/apex/proto:lib_apex_manifest_proto_lite protoc apex_manifest.proto (priority: 14)
+[ 51% 15236/29694] //external/jcommander:jcommander javac [linux_glibc common] (priority: 14)
+[ 51% 15237/29694] //system/apex/proto:lib_apex_manifest_proto_lite protoc apex_manifest.proto [linux_glibc] (priority: 14)
+[ 51% 15238/29694] //build/soong/linkerconfig/proto:lib_linker_config_proto_lite protoc linker_config.proto [linux_glibc] (priority: 14)
+[ 51% 15239/29694] //build/make/tools/aconfig/aconfig_storage_read_api:libaconfig_storage_read_api_cc link libaconfig_storage_read_api_cc.so [arm] (priority: 14)
+[ 51% 15240/29694] //system/apex/proto:lib_apex_manifest_proto_lite clang++ proto/system/apex/proto/apex_manifest.pb.cc (priority: 14)
+[ 51% 15241/29694] //packages/modules/adb/crypto:libadb_crypto clang++ key.cpp (priority: 14)
+[ 51% 15242/29694] //packages/modules/adb/crypto:libadb_crypto clang++ rsa_2048_key.cpp (priority: 14)
+[ 51% 15243/29694] //packages/modules/adb/proto:libadb_protos generate toc libadb_protos.so (priority: 14)
+[ 51% 15244/29694] //packages/modules/adb:libadb_sysdeps generate toc libadb_sysdeps.so (priority: 14)
+[ 51% 15245/29694] //packages/modules/adb/crypto:libadb_crypto clang++ x509_generator.cpp (priority: 14)
+[ 51% 15246/29694] //packages/modules/adb/tls:libadb_tls_connection clang++ adb_ca_list.cpp (priority: 14)
+[ 51% 15247/29694] //packages/modules/adb/tls:libadb_tls_connection clang++ tls_connection.cpp (priority: 14)
+[ 51% 15248/29694] //packages/modules/adb/libs/adbconnection:libadbconnection_server clang++ adbconnection_server.cpp (priority: 14)
+[ 51% 15249/29694] //frameworks/native/libs/adbd_auth:libadbd_auth link libadbd_auth.so (priority: 14)
+[ 51% 15250/29694] //packages/modules/adb/libs/libadbd_fs:libadbd_fs link libadbd_fs.so (priority: 14)
+[ 51% 15251/29694] //packages/modules/adb/libs/adbconnection:libadbconnection_server clang++ common.cpp (priority: 14)
+[ 51% 15252/29694] //frameworks/base/libs/androidfw:libandroidfw clang++ ApkParsing.cpp (priority: 14)
+[ 51% 15253/29694] //frameworks/base/libs/androidfw:libandroidfw clang++ ApkAssets.cpp (priority: 14)
+[ 51% 15254/29694] //frameworks/base/libs/androidfw:libandroidfw clang++ Asset.cpp (priority: 14)
+[ 51% 15255/29694] //frameworks/base/libs/androidfw:libandroidfw clang++ AssetDir.cpp (priority: 14)
+[ 51% 15256/29694] //frameworks/base/libs/androidfw:libandroidfw clang++ AssetManager.cpp (priority: 14)
+[ 51% 15257/29694] //frameworks/base/libs/androidfw:libandroidfw clang++ AssetsProvider.cpp (priority: 14)
+[ 51% 15258/29694] //frameworks/base/libs/androidfw:libandroidfw clang++ AssetManager2.cpp (priority: 14)
+In file included from frameworks/base/libs/androidfw/AssetManager2.cpp:19:
+In file included from frameworks/base/libs/androidfw/include/androidfw/AssetManager2.h:36:
+In file included from frameworks/native/include/ftl/small_vector.h:20:
+frameworks/native/include/ftl/static_vector.h:371:8: warning: 'aligned_storage_t' is deprecated [-Wdeprecated-declarations]
+  371 |   std::aligned_storage_t<sizeof(value_type), alignof(value_type)> data_[N];
+      |        ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__type_traits/aligned_storage.h:102:25: note: 'aligned_storage_t' has been explicitly marked deprecated here
+  102 | using aligned_storage_t _LIBCPP_DEPRECATED_IN_CXX23 = typename aligned_storage<_Len, _Align>::type;
+      |                         ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:727:41: note: expanded from macro '_LIBCPP_DEPRECATED_IN_CXX23'
+  727 | #    define _LIBCPP_DEPRECATED_IN_CXX23 _LIBCPP_DEPRECATED
+      |                                         ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:688:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  688 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+In file included from frameworks/base/libs/androidfw/AssetManager2.cpp:19:
+In file included from frameworks/base/libs/androidfw/include/androidfw/AssetManager2.h:36:
+In file included from frameworks/native/include/ftl/small_vector.h:20:
+frameworks/native/include/ftl/static_vector.h:371:8: warning: 'aligned_storage_t' is deprecated [-Wdeprecated-declarations]
+  371 |   std::aligned_storage_t<sizeof(value_type), alignof(value_type)> data_[N];
+      |        ^
+frameworks/native/include/ftl/static_vector.h:371:8: note: in instantiation of template type alias 'aligned_storage_t' requested here
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__type_traits/is_constructible.h:33:38: note: in instantiation of template class 'android::ftl::StaticVector<android::ResTable_config, 1>' requested here
+   33 |     : public integral_constant<bool, __is_constructible(_Tp, __add_lvalue_reference_t<const _Tp>)> {};
+      |                                      ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__type_traits/is_constructible.h:37:49: note: in instantiation of template class 'std::is_copy_constructible<android::ftl::StaticVector<android::ResTable_config, 1>>' requested here
+   37 | inline constexpr bool is_copy_constructible_v = is_copy_constructible<_Tp>::value;
+      |                                                 ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/variant:1168:41: note: in instantiation of variable template specialization 'std::is_copy_constructible_v<android::ftl::StaticVector<android::ResTable_config, 1>>' requested here
+ 1168 |     : private __sfinae_ctor_base< __all<is_copy_constructible_v<_Types>...>::value,
+      |                                         ^
+frameworks/native/include/ftl/small_vector.h:285:33: note: in instantiation of template class 'std::variant<android::ftl::StaticVector<android::ResTable_config, 1>, android::ftl::SmallVector<android::ResTable_config, 0>>' requested here
+  285 |   std::variant<Static, Dynamic> vector_;
+      |                                 ^
+frameworks/base/libs/androidfw/include/androidfw/AssetManager2.h:492:40: note: in instantiation of template class 'android::ftl::SmallVector<android::ResTable_config, 1>' requested here
+  492 |   ftl::SmallVector<ResTable_config, 1> configurations_;
+      |                                        ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__type_traits/aligned_storage.h:102:25: note: 'aligned_storage_t' has been explicitly marked deprecated here
+  102 | using aligned_storage_t _LIBCPP_DEPRECATED_IN_CXX23 = typename aligned_storage<_Len, _Align>::type;
+      |                         ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:727:41: note: expanded from macro '_LIBCPP_DEPRECATED_IN_CXX23'
+  727 | #    define _LIBCPP_DEPRECATED_IN_CXX23 _LIBCPP_DEPRECATED
+      |                                         ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:688:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  688 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+2 warnings generated.
+[ 51% 15259/29694] //frameworks/base/libs/androidfw:libandroidfw clang++ AttributeResolution.cpp (priority: 14)
+In file included from frameworks/base/libs/androidfw/AttributeResolution.cpp:17:
+In file included from frameworks/base/libs/androidfw/include/androidfw/AttributeResolution.h:20:
+In file included from frameworks/base/libs/androidfw/include/androidfw/AssetManager2.h:36:
+In file included from frameworks/native/include/ftl/small_vector.h:20:
+frameworks/native/include/ftl/static_vector.h:371:8: warning: 'aligned_storage_t' is deprecated [-Wdeprecated-declarations]
+  371 |   std::aligned_storage_t<sizeof(value_type), alignof(value_type)> data_[N];
+      |        ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__type_traits/aligned_storage.h:102:25: note: 'aligned_storage_t' has been explicitly marked deprecated here
+  102 | using aligned_storage_t _LIBCPP_DEPRECATED_IN_CXX23 = typename aligned_storage<_Len, _Align>::type;
+      |                         ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:727:41: note: expanded from macro '_LIBCPP_DEPRECATED_IN_CXX23'
+  727 | #    define _LIBCPP_DEPRECATED_IN_CXX23 _LIBCPP_DEPRECATED
+      |                                         ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:688:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  688 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+In file included from frameworks/base/libs/androidfw/AttributeResolution.cpp:17:
+In file included from frameworks/base/libs/androidfw/include/androidfw/AttributeResolution.h:20:
+In file included from frameworks/base/libs/androidfw/include/androidfw/AssetManager2.h:36:
+In file included from frameworks/native/include/ftl/small_vector.h:20:
+frameworks/native/include/ftl/static_vector.h:371:8: warning: 'aligned_storage_t' is deprecated [-Wdeprecated-declarations]
+  371 |   std::aligned_storage_t<sizeof(value_type), alignof(value_type)> data_[N];
+      |        ^
+frameworks/native/include/ftl/static_vector.h:371:8: note: in instantiation of template type alias 'aligned_storage_t' requested here
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__type_traits/is_constructible.h:33:38: note: in instantiation of template class 'android::ftl::StaticVector<android::ResTable_config, 1>' requested here
+   33 |     : public integral_constant<bool, __is_constructible(_Tp, __add_lvalue_reference_t<const _Tp>)> {};
+      |                                      ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__type_traits/is_constructible.h:37:49: note: in instantiation of template class 'std::is_copy_constructible<android::ftl::StaticVector<android::ResTable_config, 1>>' requested here
+   37 | inline constexpr bool is_copy_constructible_v = is_copy_constructible<_Tp>::value;
+      |                                                 ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/variant:1168:41: note: in instantiation of variable template specialization 'std::is_copy_constructible_v<android::ftl::StaticVector<android::ResTable_config, 1>>' requested here
+ 1168 |     : private __sfinae_ctor_base< __all<is_copy_constructible_v<_Types>...>::value,
+      |                                         ^
+frameworks/native/include/ftl/small_vector.h:285:33: note: in instantiation of template class 'std::variant<android::ftl::StaticVector<android::ResTable_config, 1>, android::ftl::SmallVector<android::ResTable_config, 0>>' requested here
+  285 |   std::variant<Static, Dynamic> vector_;
+      |                                 ^
+frameworks/base/libs/androidfw/include/androidfw/AssetManager2.h:492:40: note: in instantiation of template class 'android::ftl::SmallVector<android::ResTable_config, 1>' requested here
+  492 |   ftl::SmallVector<ResTable_config, 1> configurations_;
+      |                                        ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__type_traits/aligned_storage.h:102:25: note: 'aligned_storage_t' has been explicitly marked deprecated here
+  102 | using aligned_storage_t _LIBCPP_DEPRECATED_IN_CXX23 = typename aligned_storage<_Len, _Align>::type;
+      |                         ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:727:41: note: expanded from macro '_LIBCPP_DEPRECATED_IN_CXX23'
+  727 | #    define _LIBCPP_DEPRECATED_IN_CXX23 _LIBCPP_DEPRECATED
+      |                                         ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:688:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  688 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+2 warnings generated.
+[ 51% 15260/29694] //frameworks/base/libs/androidfw:libandroidfw clang++ BigBuffer.cpp (priority: 14)
+[ 51% 15261/29694] //frameworks/base/libs/androidfw:libandroidfw clang++ BigBufferStream.cpp (priority: 14)
+[ 51% 15262/29694] //frameworks/base/libs/androidfw:libandroidfw clang++ ChunkIterator.cpp (priority: 14)
+[ 51% 15263/29694] //frameworks/base/libs/androidfw:libandroidfw clang++ ConfigDescription.cpp (priority: 14)
+[ 51% 15264/29694] //frameworks/base/libs/androidfw:libandroidfw clang++ FileStream.cpp (priority: 14)
+[ 51% 15265/29694] //frameworks/base/libs/androidfw:libandroidfw clang++ Idmap.cpp (priority: 14)
+[ 51% 15266/29694] //frameworks/base/libs/androidfw:libandroidfw clang++ Locale.cpp (priority: 14)
+[ 51% 15267/29694] //frameworks/base/libs/androidfw:libandroidfw clang++ LocaleData.cpp (priority: 14)
+[ 51% 15268/29694] //frameworks/base/libs/androidfw:libandroidfw clang++ LoadedArsc.cpp (priority: 14)
+In file included from frameworks/base/libs/androidfw/LoadedArsc.cpp:38:
+In file included from frameworks/base/libs/androidfw/include/androidfw/ResourceUtils.h:20:
+In file included from frameworks/base/libs/androidfw/include/androidfw/AssetManager2.h:36:
+In file included from frameworks/native/include/ftl/small_vector.h:20:
+frameworks/native/include/ftl/static_vector.h:371:8: warning: 'aligned_storage_t' is deprecated [-Wdeprecated-declarations]
+  371 |   std::aligned_storage_t<sizeof(value_type), alignof(value_type)> data_[N];
+      |        ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__type_traits/aligned_storage.h:102:25: note: 'aligned_storage_t' has been explicitly marked deprecated here
+  102 | using aligned_storage_t _LIBCPP_DEPRECATED_IN_CXX23 = typename aligned_storage<_Len, _Align>::type;
+      |                         ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:727:41: note: expanded from macro '_LIBCPP_DEPRECATED_IN_CXX23'
+  727 | #    define _LIBCPP_DEPRECATED_IN_CXX23 _LIBCPP_DEPRECATED
+      |                                         ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:688:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  688 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+In file included from frameworks/base/libs/androidfw/LoadedArsc.cpp:38:
+In file included from frameworks/base/libs/androidfw/include/androidfw/ResourceUtils.h:20:
+In file included from frameworks/base/libs/androidfw/include/androidfw/AssetManager2.h:36:
+In file included from frameworks/native/include/ftl/small_vector.h:20:
+frameworks/native/include/ftl/static_vector.h:371:8: warning: 'aligned_storage_t' is deprecated [-Wdeprecated-declarations]
+  371 |   std::aligned_storage_t<sizeof(value_type), alignof(value_type)> data_[N];
+      |        ^
+frameworks/native/include/ftl/static_vector.h:371:8: note: in instantiation of template type alias 'aligned_storage_t' requested here
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__type_traits/is_constructible.h:33:38: note: in instantiation of template class 'android::ftl::StaticVector<android::ResTable_config, 1>' requested here
+   33 |     : public integral_constant<bool, __is_constructible(_Tp, __add_lvalue_reference_t<const _Tp>)> {};
+      |                                      ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__type_traits/is_constructible.h:37:49: note: in instantiation of template class 'std::is_copy_constructible<android::ftl::StaticVector<android::ResTable_config, 1>>' requested here
+   37 | inline constexpr bool is_copy_constructible_v = is_copy_constructible<_Tp>::value;
+      |                                                 ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/variant:1168:41: note: in instantiation of variable template specialization 'std::is_copy_constructible_v<android::ftl::StaticVector<android::ResTable_config, 1>>' requested here
+ 1168 |     : private __sfinae_ctor_base< __all<is_copy_constructible_v<_Types>...>::value,
+      |                                         ^
+frameworks/native/include/ftl/small_vector.h:285:33: note: in instantiation of template class 'std::variant<android::ftl::StaticVector<android::ResTable_config, 1>, android::ftl::SmallVector<android::ResTable_config, 0>>' requested here
+  285 |   std::variant<Static, Dynamic> vector_;
+      |                                 ^
+frameworks/base/libs/androidfw/include/androidfw/AssetManager2.h:492:40: note: in instantiation of template class 'android::ftl::SmallVector<android::ResTable_config, 1>' requested here
+  492 |   ftl::SmallVector<ResTable_config, 1> configurations_;
+      |                                        ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__type_traits/aligned_storage.h:102:25: note: 'aligned_storage_t' has been explicitly marked deprecated here
+  102 | using aligned_storage_t _LIBCPP_DEPRECATED_IN_CXX23 = typename aligned_storage<_Len, _Align>::type;
+      |                         ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:727:41: note: expanded from macro '_LIBCPP_DEPRECATED_IN_CXX23'
+  727 | #    define _LIBCPP_DEPRECATED_IN_CXX23 _LIBCPP_DEPRECATED
+      |                                         ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:688:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  688 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+2 warnings generated.
+[ 51% 15269/29694] //frameworks/base/libs/androidfw:libandroidfw clang++ LocaleDataLookup.cpp (priority: 14)
+[ 51% 15270/29694] //frameworks/base/libs/androidfw:libandroidfw clang++ misc.cpp (priority: 14)
+[ 51% 15271/29694] //frameworks/base/libs/androidfw:libandroidfw clang++ ObbFile.cpp (priority: 14)
+[ 51% 15272/29694] //frameworks/base/libs/androidfw:libandroidfw clang++ NinePatch.cpp (priority: 14)
+[ 51% 15273/29694] //frameworks/base/libs/androidfw:libandroidfw clang++ PosixUtils.cpp (priority: 14)
+[ 51% 15274/29694] //frameworks/base/libs/androidfw:libandroidfw clang++ PngChunkFilter.cpp (priority: 14)
+[ 51% 15275/29694] //frameworks/base/libs/androidfw:libandroidfw clang++ Png.cpp (priority: 14)
+[ 51% 15276/29694] //frameworks/base/libs/androidfw:libandroidfw clang++ PngCrunch.cpp (priority: 14)
+[ 51% 15277/29694] //frameworks/base/libs/androidfw:libandroidfw clang++ ResourceTimer.cpp (priority: 14)
+[ 51% 15278/29694] //frameworks/base/libs/androidfw:libandroidfw clang++ ResourceUtils.cpp (priority: 14)
+In file included from frameworks/base/libs/androidfw/ResourceUtils.cpp:17:
+In file included from frameworks/base/libs/androidfw/include/androidfw/ResourceUtils.h:20:
+In file included from frameworks/base/libs/androidfw/include/androidfw/AssetManager2.h:36:
+In file included from frameworks/native/include/ftl/small_vector.h:20:
+frameworks/native/include/ftl/static_vector.h:371:8: warning: 'aligned_storage_t' is deprecated [-Wdeprecated-declarations]
+  371 |   std::aligned_storage_t<sizeof(value_type), alignof(value_type)> data_[N];
+      |        ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__type_traits/aligned_storage.h:102:25: note: 'aligned_storage_t' has been explicitly marked deprecated here
+  102 | using aligned_storage_t _LIBCPP_DEPRECATED_IN_CXX23 = typename aligned_storage<_Len, _Align>::type;
+      |                         ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:727:41: note: expanded from macro '_LIBCPP_DEPRECATED_IN_CXX23'
+  727 | #    define _LIBCPP_DEPRECATED_IN_CXX23 _LIBCPP_DEPRECATED
+      |                                         ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:688:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  688 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+In file included from frameworks/base/libs/androidfw/ResourceUtils.cpp:17:
+In file included from frameworks/base/libs/androidfw/include/androidfw/ResourceUtils.h:20:
+In file included from frameworks/base/libs/androidfw/include/androidfw/AssetManager2.h:36:
+In file included from frameworks/native/include/ftl/small_vector.h:20:
+frameworks/native/include/ftl/static_vector.h:371:8: warning: 'aligned_storage_t' is deprecated [-Wdeprecated-declarations]
+  371 |   std::aligned_storage_t<sizeof(value_type), alignof(value_type)> data_[N];
+      |        ^
+frameworks/native/include/ftl/static_vector.h:371:8: note: in instantiation of template type alias 'aligned_storage_t' requested here
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__type_traits/is_constructible.h:33:38: note: in instantiation of template class 'android::ftl::StaticVector<android::ResTable_config, 1>' requested here
+   33 |     : public integral_constant<bool, __is_constructible(_Tp, __add_lvalue_reference_t<const _Tp>)> {};
+      |                                      ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__type_traits/is_constructible.h:37:49: note: in instantiation of template class 'std::is_copy_constructible<android::ftl::StaticVector<android::ResTable_config, 1>>' requested here
+   37 | inline constexpr bool is_copy_constructible_v = is_copy_constructible<_Tp>::value;
+      |                                                 ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/variant:1168:41: note: in instantiation of variable template specialization 'std::is_copy_constructible_v<android::ftl::StaticVector<android::ResTable_config, 1>>' requested here
+ 1168 |     : private __sfinae_ctor_base< __all<is_copy_constructible_v<_Types>...>::value,
+      |                                         ^
+frameworks/native/include/ftl/small_vector.h:285:33: note: in instantiation of template class 'std::variant<android::ftl::StaticVector<android::ResTable_config, 1>, android::ftl::SmallVector<android::ResTable_config, 0>>' requested here
+  285 |   std::variant<Static, Dynamic> vector_;
+      |                                 ^
+frameworks/base/libs/androidfw/include/androidfw/AssetManager2.h:492:40: note: in instantiation of template class 'android::ftl::SmallVector<android::ResTable_config, 1>' requested here
+  492 |   ftl::SmallVector<ResTable_config, 1> configurations_;
+      |                                        ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__type_traits/aligned_storage.h:102:25: note: 'aligned_storage_t' has been explicitly marked deprecated here
+  102 | using aligned_storage_t _LIBCPP_DEPRECATED_IN_CXX23 = typename aligned_storage<_Len, _Align>::type;
+      |                         ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:727:41: note: expanded from macro '_LIBCPP_DEPRECATED_IN_CXX23'
+  727 | #    define _LIBCPP_DEPRECATED_IN_CXX23 _LIBCPP_DEPRECATED
+      |                                         ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:688:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  688 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+2 warnings generated.
+[ 51% 15279/29694] //frameworks/base/libs/androidfw:libandroidfw clang++ StreamingZipInflater.cpp (priority: 14)
+[ 51% 15280/29694] //frameworks/base/libs/androidfw:libandroidfw clang++ ResourceTypes.cpp (priority: 14)
+[ 51% 15281/29694] //frameworks/base/libs/androidfw:libandroidfw clang++ TypeWrappers.cpp (priority: 14)
+[ 51% 15282/29694] //frameworks/base/libs/androidfw:libandroidfw clang++ StringPool.cpp (priority: 14)
+[ 51% 15283/29694] //frameworks/base/libs/androidfw:libandroidfw clang++ Util.cpp (priority: 14)
+[ 51% 15284/29694] //frameworks/base/libs/androidfw:libandroidfw clang++ ZipFileRO.cpp (priority: 14)
+[ 51% 15285/29694] //frameworks/base/libs/androidfw:libandroidfw clang++ BackupData.cpp (priority: 14)
+[ 51% 15286/29694] //frameworks/base/libs/androidfw:libandroidfw clang++ ZipUtils.cpp (priority: 14)
 == out/error.log
