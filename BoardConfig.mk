@@ -74,15 +74,25 @@ BOARD_USES_RECOVERY_AS_BOOT := false
 # libandroidfw.so needs libincfs.so - the a2a0b2a image shipped only
 # libboot_control_client.so, so the dynamic linker still refused to start
 # recovery (verified by walking the DT_NEEDED closure of the built image).
+#
+# The 54b4890 image hit the same trap through the crypto stack:
+# AERA_INCLUDE_CRYPTO relinks recovery (+544 KB of keystore2/keymaster/gatekeeper
+# HIDL deps) and adds libsysutils.so to its DT_NEEDED (libtar.so needs it too),
+# but ships neither. The linker then killed recovery at every start - the dmesg
+# from the flashed build shows init restarting 'recovery' every ~5 s (32 times)
+# while the panel stayed on the LK logo. libsysutils was the only unresolved
+# library in the full 153-ELF DT_NEEDED closure of that image.
 TARGET_RECOVERY_DEVICE_MODULES += \
     libboot_control_client \
     android.hardware.boot-V1-ndk \
-    libincfs
+    libincfs \
+    libsysutils
 
 TW_RECOVERY_ADDITIONAL_RELINK_LIBRARY_FILES += \
     $(TARGET_OUT_SHARED_LIBRARIES)/libboot_control_client.so \
     $(TARGET_OUT_SHARED_LIBRARIES)/android.hardware.boot-V1-ndk.so \
-    $(TARGET_OUT_SHARED_LIBRARIES)/libincfs.so
+    $(TARGET_OUT_SHARED_LIBRARIES)/libincfs.so \
+    $(TARGET_OUT_SHARED_LIBRARIES)/libsysutils.so
 
 # The stock ROM is system-as-root, but unlike android-12.1 (which set
 # BOARD_BUILD_SYSTEM_ROOT_IMAGE := true), this must NOT be set here: Android 16
