@@ -261,12 +261,6 @@ jobs:
           sudo swapoff -a || true
           sudo rm -f /swapfile /mnt/swapfile
 
-          # The source-cache tarball (up to 6.2 GB) was already uploaded to the
-          # cache service by the "Save source cache" step (or pulled down by
-          # the restore). The build never reads it again — delete it before
-          # sizing the swapfile so the space counts toward the build budget.
-          rm -f "$GITHUB_WORKSPACE/aera-src-cache.tar.zst"
-
           ROOT_FREE=$(df --output=avail -BG / | tail -1 | tr -dc 0-9)
           MNT_FREE=$(df --output=avail -BG /mnt 2>/dev/null | tail -1 | tr -dc 0-9)
 
@@ -282,12 +276,7 @@ jobs:
             SZ=$(( FREE - 14 ))
           fi
 
-          # Cap the swapfile at 16G, not 28G. soong_build runs under
-          # GOMEMLIMIT=11GiB with -j2, so 15G RAM + 16G swap is ample; a 28G
-          # swapfile instead eats disk the build needs: the 344156c run died
-          # at 81% with the runner out of disk (16G free at build start) while
-          # the 54b4890 run finished on 18G by a hair.
-          [ "$SZ" -gt 16 ] && SZ=16
+          [ "$SZ" -gt 28 ] && SZ=28
 
           if [ "$SZ" -ge 8 ]; then
             sudo fallocate -l ${SZ}G "$SWF" &&
@@ -361,12 +350,6 @@ jobs:
         run: |
           export CCACHE_DIR="$GITHUB_WORKSPACE/aera/out/ccache"
           ccache -s 2>&1 | tail -12 || true
-          # Post-build disk/memory picture: right-size the swapfile from the
-          # real peak usage instead of guessing.
-          echo '--- post-build df/free/swap ---'
-          df -h / /mnt || true
-          free -h || true
-          swapon --show || true
 
       - name: Save ccache
         if: always()
