@@ -1,9 +1,12 @@
-== Thu Dec  3 20:40:15 UTC 2026 run=47187828151 sha=46abaa4e821eeb06617b8292ebf654aba070997e
+== Thu Dec  3 20:43:07 UTC 2026 run=47187828151 sha=46abaa4e821eeb06617b8292ebf654aba070997e
                total        used        free      shared  buff/cache   available
-Mem:           15987       15549         165          12         272         117
-Swap:          16383       16383           0
+Mem:           15987       14086        1693           5         207        1617
+Swap:          16383       15665         718
 /dev/root       146G  114G   32G  79% /
 == oom/kill messages
+[ 4020.292999] sudo invoked oom-killer: gfp_mask=0x140cca(GFP_HIGHUSER_MOVABLE|__GFP_COMP), order=0, oom_score_adj=500
+[ 4020.293375] oom-kill:constraint=CONSTRAINT_NONE,nodemask=(null),cpuset=hosted-compute-agent.service,mems_allowed=0,global_oom,task_memcg=/system.slice/hosted-compute-agent.service,task=soong_build,pid=15537,uid=1001
+[ 4020.293539] Out of memory: Killed process 15537 (soong_build) total-vm:33304348kB, anon-rss:15533384kB, file-rss:0kB, shmem-rss:0kB, UID:1001 pgtables:62956kB oom_score_adj:500
 == last 250 lines of build.log
 20:11:52 ************************************************************
 20:11:52 You are building on a machine with 15.6GB of RAM
