@@ -275,6 +275,26 @@ jobs:
 
           bash "$GITHUB_WORKSPACE/aera/device/oppo/CPH1911/.github/ci-push-log.sh"
 
+      - name: Free build disk (drop uploaded snapshot and .repo)
+        # The 2026-12-04 run died at 95% with a 100% full disk (192 MB free)
+        # while RAM was fine and swap was 99% unused — this is a disk problem
+        # only. The source snapshot is already uploaded to the Actions cache by
+        # "Save source cache", and .repo is only needed while syncing (the next
+        # run re-seeds it from the uploaded snapshot). The build itself never
+        # reads either. The swapfile is deliberately left untouched.
+        shell: bash
+        run: |
+          TAR="$GITHUB_WORKSPACE/aera-src-cache.tar.zst"
+          if [ -f "$TAR" ]; then
+            echo "uploaded source snapshot still on disk: $(du -h "$TAR" | cut -f1) — deleting local copy"
+            rm -f "$TAR"
+          fi
+          if [ -d "$GITHUB_WORKSPACE/aera/.repo" ]; then
+            echo ".repo (git object stores, re-seeded next run from cache): $(du -sh "$GITHUB_WORKSPACE/aera/.repo" | cut -f1)"
+            rm -rf "$GITHUB_WORKSPACE/aera/.repo"
+          fi
+          df -h /
+
       - name: Add disk swap for soong_build
         shell: bash
         run: |
