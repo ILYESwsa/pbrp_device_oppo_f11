@@ -1,7 +1,7 @@
-== Fri Dec  4 09:24:02 UTC 2026 run=47303207862 sha=ba68047aba642710a2bba997db091ef6338f8ae4
+== Fri Dec  4 09:26:04 UTC 2026 run=47303207862 sha=ba68047aba642710a2bba997db091ef6338f8ae4
                total        used        free      shared  buff/cache   available
-Mem:           15988       11397        1810          47        2780        3958
-Swap:          28671           0       28671
+Mem:           15988       15085         266          11         637         485
+Swap:          28671        8545       20126
 /dev/root       146G  104G   42G  72% /
 == oom/kill messages
 == last 250 lines of build.log
