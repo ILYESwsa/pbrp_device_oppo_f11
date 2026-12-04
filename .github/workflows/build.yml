@@ -36,6 +36,24 @@ jobs:
             /usr/share/miniconda /opt/microsoft /opt/az /usr/lib/google-cloud-sdk /usr/lib/jvm /usr/lib/firefox \
             /usr/local/aws-cli /usr/local/aws-sam-cli /usr/local/julia* /usr/local/n /opt/google /usr/local/graalvm
           sudo docker image prune -af || true
+          # Docker is never used by this build: prune with the daemon up,
+          # then stop the daemons and drop their data or rm reclaims nothing.
+          sudo docker system prune -af --volumes 2>/dev/null || true
+          sudo systemctl stop docker.service docker.socket containerd 2>/dev/null || true
+          sudo rm -rf /var/lib/docker /var/lib/containerd
+
+          # Snap packages (LXD etc.): their squashfs images are loop-mounted,
+          # so unmount first or deleting the files frees no space.
+          sudo systemctl stop snapd snapd.socket snapd.seeded.service 2>/dev/null || true
+          for m in $(awk '/ squashfs /{print $2}' /proc/mounts | sort -r); do
+            sudo umount -f "$m" 2>/dev/null || sudo umount -l "$m" 2>/dev/null || true
+          done
+          sudo rm -rf /var/lib/snapd /var/cache/snapd /snap
+
+          # Docs, man pages and translations are dead weight in a headless
+          # build; apt lists come back with apt-get update in the next step.
+          sudo rm -rf /usr/share/doc /usr/share/man /usr/share/locale /var/lib/apt/lists/*
+          sudo journalctl --rotate --vacuum-time=1s 2>/dev/null || true
           sudo apt-get clean
           sudo swapoff -a || true
           sudo rm -f /swapfile /mnt/swapfile
@@ -57,6 +75,8 @@ jobs:
           fi
 
           echo "source tree on: $BIG ($BIGFREE GB free)"
+          # What still eats the disk, in case another round of cleanup is needed.
+          sudo du -xh --max-depth=1 / 2>/dev/null | sort -rh | head -12
           df -h
 
       - name: Install build dependencies
