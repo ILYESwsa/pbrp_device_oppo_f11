@@ -41,9 +41,12 @@ on post-fs
     symlink /dev/block/by-name/preloader_a /dev/block/by-name/preloader_ufs_a
     symlink /dev/block/by-name/preloader_b /dev/block/by-name/preloader_ufs_b
 
-on boot
-    chown system system /proc/touchpanel/tp_fw_update
-    write /proc/touchpanel/tp_fw_update 1
+# Do NOT write 1 to /proc/touchpanel/tp_fw_update: the prebuilt kernel panics
+# in syna_tcm_fw_update (fw_free_buf translation fault, expdb KE dump of
+# 2026-12-04) ~46 s after being triggered and exception-reboots the phone,
+# bootlooping the recovery. The touch IC firmware is loaded from
+# /vendor/firmware/tp/ at probe; the manual update path is never needed in
+# recovery and stays broken in this kernel. (The write of 0 at on fs stays.)
 
 # --- bring-up debug logger (keeps logs on /cache across a bootloop)
 service aera_dbglog /system/bin/sh /system/bin/aera_dbglog.sh
