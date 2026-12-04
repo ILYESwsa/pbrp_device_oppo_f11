@@ -1,258 +1,258 @@
-== Fri Dec  4 11:11:33 UTC 2026 run=47303207862 sha=ba68047aba642710a2bba997db091ef6338f8ae4
+== Fri Dec  4 11:13:34 UTC 2026 run=47303207862 sha=ba68047aba642710a2bba997db091ef6338f8ae4
                total        used        free      shared  buff/cache   available
-Mem:           15988        6359         497          32        9131        9250
-Swap:          28671         168       28503
+Mem:           15988        6398         476          33        9113        9210
+Swap:          28671         167       28504
 /dev/root       146G  117G   29G  81% /
 == oom/kill messages
 == last 250 lines of build.log
-[ 60% 17942/29694] //external/zstd:libzstd clang lib/decompress/zstd_decompress_block.c (priority: 13)
-[ 60% 17943/29694] //external/zstd:libzstd clang lib/deprecated/zbuff_decompress.c (priority: 13)
-[ 60% 17944/29694] //external/zstd:libzstd clang lib/deprecated/zbuff_compress.c (priority: 13)
-[ 60% 17945/29694] //external/zstd:libzstd clang lib/dictBuilder/divsufsort.c (priority: 13)
-[ 60% 17946/29694] //external/zstd:libzstd clang lib/dictBuilder/cover.c (priority: 13)
-[ 60% 17947/29694] //external/zstd:libzstd clang lib/dictBuilder/fastcover.c (priority: 13)
-[ 60% 17948/29694] //external/zstd:libzstd clang lib/dictBuilder/zdict.c (priority: 13)
-[ 60% 17949/29694] //external/zstd:libzstd clang lib/legacy/zstd_v01.c (priority: 13)
-[ 60% 17950/29694] //external/zstd:libzstd clang lib/legacy/zstd_v02.c (priority: 13)
-[ 60% 17951/29694] //external/zstd:libzstd clang lib/legacy/zstd_v03.c (priority: 13)
-[ 60% 17952/29694] //external/zstd:libzstd clang lib/legacy/zstd_v04.c (priority: 13)
-[ 60% 17953/29694] //external/zstd:libzstd clang lib/legacy/zstd_v05.c (priority: 13)
-[ 60% 17954/29694] //external/zstd:libzstd clang lib/legacy/zstd_v06.c (priority: 13)
-[ 60% 17955/29694] //bionic/linker:linker.recovery raw librustlibs.rs (priority: 13)
-[ 60% 17956/29694] //external/zstd:libzstd clang lib/legacy/zstd_v07.c (priority: 13)
-[ 60% 17957/29694] //external/llvm-libc:llvmlibc clang++ src/stdlib/bsearch.cpp (priority: 13)
-[ 60% 17958/29694] //external/llvm-libc:llvmlibc clang++ src/string/strlcat.cpp (priority: 13)
-[ 60% 17959/29694] //external/llvm-libc:llvmlibc clang++ src/string/strlcpy.cpp (priority: 13)
-[ 60% 17960/29694] //build/soong/scripts:merge_json embedded python archive [linux_glibc] (priority: 13)
-[ 60% 17961/29694] //external/e2fsprogs/misc:mke2fs clang mke2fs.c (priority: 13)
-[ 60% 17962/29694] //external/e2fsprogs/misc:mke2fs clang util.c (priority: 13)
-[ 60% 17963/29694] //external/e2fsprogs/misc:mke2fs clang mk_hugefiles.c (priority: 13)
-[ 60% 17964/29694] //external/e2fsprogs/misc:mke2fs clang default_profile.c (priority: 13)
-[ 60% 17965/29694] //external/e2fsprogs/misc:mke2fs.recovery strip mke2fs (priority: 13)
-[ 60% 17966/29694] //external/f2fs-tools:make_f2fs.recovery link make_f2fs (priority: 13)
-[ 60% 17967/29694] //system/sepolicy/contexts:odm_property_contexts checking namespace of odm_property_contexts [common] (priority: 13)
-[ 60% 17968/29694] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/build/make/tools/fs_config/passwd_odm/android_arm64_armv8-a/passwd (priority: 13)
-[ 60% 17969/29694] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/build/make/tools/fs_config/passwd_product/android_arm64_armv8-a/passwd (priority: 13)
-[ 60% 17970/29694] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/build/make/tools/fs_config/passwd_system/android_arm64_armv8-a/passwd (priority: 13)
-[ 60% 17971/29694] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/build/make/tools/fs_config/passwd_system_ext/android_arm64_armv8-a/passwd (priority: 13)
-[ 60% 17972/29694] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/build/make/tools/fs_config/passwd_vendor/android_arm64_armv8-a/passwd (priority: 13)
-[ 60% 17973/29694] //system/sepolicy/contexts:plat_property_contexts building contexts: plat_property_contexts [common] (priority: 13)
-[ 60% 17974/29694] //build/make/tools:post_process_props Precompile the python sources of post_process_props [linux_glibc] (priority: 13)
-[ 60% 17975/29694] //external/one-true-awk:proctab.c generate proctab.c (priority: 13)
-[ 60% 17976/29694] //system/sepolicy/contexts:product_property_contexts building contexts: product_property_contexts [common] (priority: 13)
-[ 60% 17977/29694] //system/core/reboot:reboot.recovery link reboot (priority: 13)
-[ 60% 17978/29694] //external/selinux/libselinux:sefcontext_compile clang src/android/android.c [linux_glibc] (priority: 13)
-[ 60% 17979/29694] //external/selinux/libselinux:sefcontext_compile clang src/android/android_seapp.c [linux_glibc] (priority: 13)
-[ 60% 17980/29694] //external/selinux/libselinux:sefcontext_compile clang src/avc.c [linux_glibc] (priority: 13)
-[ 60% 17981/29694] //external/selinux/libselinux:sefcontext_compile clang src/avc_internal.c [linux_glibc] (priority: 13)
-[ 60% 17982/29694] //external/selinux/libselinux:sefcontext_compile clang src/avc_sidtab.c [linux_glibc] (priority: 13)
-[ 60% 17983/29694] //external/selinux/libselinux:sefcontext_compile clang src/booleans.c [linux_glibc] (priority: 13)
-[ 60% 17984/29694] //external/selinux/libselinux:sefcontext_compile clang src/callbacks.c [linux_glibc] (priority: 13)
-[ 60% 17985/29694] //external/selinux/libselinux:sefcontext_compile clang src/canonicalize_context.c [linux_glibc] (priority: 13)
-[ 60% 17986/29694] //external/selinux/libselinux:sefcontext_compile clang src/checkAccess.c [linux_glibc] (priority: 13)
-[ 60% 17987/29694] //external/selinux/libselinux:sefcontext_compile clang src/check_context.c [linux_glibc] (priority: 13)
-[ 60% 17988/29694] //external/selinux/libselinux:sefcontext_compile clang src/compute_av.c [linux_glibc] (priority: 13)
-[ 60% 17989/29694] //external/selinux/libselinux:sefcontext_compile clang src/compute_create.c [linux_glibc] (priority: 13)
-[ 60% 17990/29694] //external/selinux/libselinux:sefcontext_compile clang src/compute_member.c [linux_glibc] (priority: 13)
-[ 60% 17991/29694] //external/selinux/libselinux:sefcontext_compile clang src/context.c [linux_glibc] (priority: 13)
-[ 60% 17992/29694] //external/selinux/libselinux:sefcontext_compile clang src/deny_unknown.c [linux_glibc] (priority: 13)
-[ 60% 17993/29694] //external/selinux/libselinux:sefcontext_compile clang src/disable.c [linux_glibc] (priority: 13)
-[ 60% 17994/29694] //external/selinux/libselinux:sefcontext_compile clang src/enabled.c [linux_glibc] (priority: 13)
-[ 60% 17995/29694] //external/selinux/libselinux:sefcontext_compile clang src/fgetfilecon.c [linux_glibc] (priority: 13)
-[ 60% 17996/29694] //external/selinux/libselinux:sefcontext_compile clang src/freecon.c [linux_glibc] (priority: 13)
-[ 60% 17997/29694] //external/selinux/libselinux:sefcontext_compile clang src/fsetfilecon.c [linux_glibc] (priority: 13)
-[ 60% 17998/29694] //external/selinux/libselinux:sefcontext_compile clang src/get_initial_context.c [linux_glibc] (priority: 13)
-[ 60% 17999/29694] //build/make/tools/releasetools:ota_metadata_proto_cc clang++ proto/ota_metadata.pb.cc [arm] (priority: 13)
-[ 60% 18000/29694] //external/selinux/libselinux:sefcontext_compile clang src/getenforce.c [linux_glibc] (priority: 13)
-[ 60% 18001/29694] //external/selinux/libselinux:sefcontext_compile clang src/getfilecon.c [linux_glibc] (priority: 13)
-[ 60% 18002/29694] //external/selinux/libselinux:sefcontext_compile clang src/getpeercon.c [linux_glibc] (priority: 13)
-[ 60% 18003/29694] //external/selinux/libselinux:sefcontext_compile clang src/hashtab.c [linux_glibc] (priority: 13)
-[ 60% 18004/29694] //external/selinux/libselinux:sefcontext_compile clang src/init.c [linux_glibc] (priority: 13)
-[ 60% 18005/29694] //external/selinux/libselinux:sefcontext_compile clang src/label.c [linux_glibc] (priority: 13)
-[ 60% 18006/29694] //external/selinux/libselinux:sefcontext_compile clang src/label_backends_android.c [linux_glibc] (priority: 13)
-[ 60% 18007/29694] //external/selinux/libselinux:sefcontext_compile clang src/label_support.c [linux_glibc] (priority: 13)
-[ 60% 18008/29694] //external/selinux/libselinux:sefcontext_compile clang src/lgetfilecon.c [linux_glibc] (priority: 13)
-[ 60% 18009/29694] //external/selinux/libselinux:sefcontext_compile clang src/label_file.c [linux_glibc] (priority: 13)
-[ 60% 18010/29694] //external/selinux/libselinux:sefcontext_compile clang src/load_policy.c [linux_glibc] (priority: 13)
-[ 60% 18011/29694] //external/selinux/libselinux:sefcontext_compile clang src/lsetfilecon.c [linux_glibc] (priority: 13)
-[ 60% 18012/29694] //external/selinux/libselinux:sefcontext_compile clang src/mapping.c [linux_glibc] (priority: 13)
-[ 60% 18013/29694] //external/selinux/libselinux:sefcontext_compile clang src/matchpathcon.c [linux_glibc] (priority: 13)
-[ 60% 18014/29694] //external/selinux/libselinux:sefcontext_compile clang src/policyvers.c [linux_glibc] (priority: 13)
-[ 60% 18015/29694] //external/selinux/libselinux:sefcontext_compile clang src/procattr.c [linux_glibc] (priority: 13)
-[ 60% 18016/29694] //external/selinux/libselinux:sefcontext_compile clang src/regex.c [linux_glibc] (priority: 13)
-[ 60% 18017/29694] //external/selinux/libselinux:sefcontext_compile clang src/reject_unknown.c [linux_glibc] (priority: 13)
-[ 60% 18018/29694] //external/selinux/libselinux:sefcontext_compile clang src/selinux_internal.c [linux_glibc] (priority: 13)
-[ 60% 18019/29694] //external/selinux/libselinux:sefcontext_compile clang src/sestatus.c [linux_glibc] (priority: 13)
-[ 60% 18020/29694] //external/selinux/libselinux:sefcontext_compile clang src/setenforce.c [linux_glibc] (priority: 13)
-[ 60% 18021/29694] //external/selinux/libselinux:sefcontext_compile clang src/setfilecon.c [linux_glibc] (priority: 13)
-[ 60% 18022/29694] //external/selinux/libselinux:sefcontext_compile clang src/setrans_client.c [linux_glibc] (priority: 13)
-[ 60% 18023/29694] //external/selinux/libselinux:sefcontext_compile clang src/sha1.c [linux_glibc] (priority: 13)
-[ 60% 18024/29694] //external/selinux/libselinux:sefcontext_compile clang src/stringrep.c [linux_glibc] (priority: 13)
-[ 60% 18025/29694] //system/server_configurable_flags/libflags:server_configurable_flags strip server_configurable_flags.so [arm] (priority: 13)
-[ 60% 18026/29694] //external/selinux/libselinux:sefcontext_compile clang utils/sefcontext_compile.c [linux_glibc] (priority: 13)
-[ 60% 18027/29694] //system/hardware/interfaces/suspend/1.0/default:suspend_service_flags_c_lib clang++ suspend_service_flags.cc [arm] (priority: 13)
-[ 60% 18028/29694] //system/sepolicy/contexts:system_ext_property_contexts building contexts: system_ext_property_contexts [common] (priority: 13)
-[ 60% 18029/29694] //system/core/toolbox:toolbox clang toolbox.c (priority: 13)
-[ 60% 18030/29694] //system/core/toolbox:toolbox clang getevent.c (priority: 13)
-[ 60% 18031/29694] //external/f2fs-tools:sload_f2fs.recovery link sload_f2fs (priority: 13)
-[ 60% 18032/29694] //system/core/toolbox:toolbox clang++ getprop.cpp (priority: 13)
-[ 60% 18033/29694] //system/core/toolbox:toolbox clang++ modprobe.cpp (priority: 13)
-[ 60% 18034/29694] //system/core/toolbox:toolbox clang++ setprop.cpp (priority: 13)
-[ 60% 18035/29694] //external/toybox:toybox clang lib/args.c (priority: 13)
-[ 60% 18036/29694] //external/toybox:toybox clang lib/commas.c (priority: 13)
-[ 60% 18037/29694] //external/toybox:toybox clang lib/dirtree.c (priority: 13)
-[ 60% 18038/29694] //system/core/toolbox:toolbox clang++ start.cpp (priority: 13)
-[ 60% 18039/29694] //external/toybox:toybox clang lib/elf.c (priority: 13)
-[ 60% 18040/29694] //external/toybox:toybox clang lib/env.c (priority: 13)
-[ 60% 18041/29694] //external/toybox:toybox clang lib/hash.c (priority: 13)
-[ 60% 18042/29694] //external/toybox:toybox clang lib/llist.c (priority: 13)
-[ 60% 18043/29694] //external/toybox:toybox clang lib/lib.c (priority: 13)
-[ 60% 18044/29694] //external/toybox:toybox clang lib/net.c (priority: 13)
-[ 60% 18045/29694] //external/toybox:toybox clang lib/portability.c (priority: 13)
-[ 60% 18046/29694] //external/toybox:toybox clang lib/tty.c (priority: 13)
-[ 60% 18047/29694] //external/toybox:toybox clang lib/utf8.c (priority: 13)
-[ 60% 18048/29694] //external/toybox:toybox clang lib/xwrap.c (priority: 13)
-[ 60% 18049/29694] //external/toybox:toybox clang main.c (priority: 13)
-[ 60% 18050/29694] //external/toybox:toybox clang toys/lsb/gzip.c (priority: 13)
-[ 60% 18051/29694] //external/toybox:toybox clang toys/lsb/hostname.c (priority: 13)
-[ 60% 18052/29694] //external/toybox:toybox clang toys/lsb/md5sum.c (priority: 13)
-[ 60% 18053/29694] //external/toybox:toybox clang toys/lsb/mktemp.c (priority: 13)
-[ 60% 18054/29694] //external/toybox:toybox clang toys/lsb/seq.c (priority: 13)
-[ 60% 18055/29694] //external/toybox:toybox clang toys/net/microcom.c (priority: 13)
-[ 60% 18056/29694] //external/toybox:toybox clang toys/other/dos2unix.c (priority: 13)
-[ 60% 18057/29694] //external/toybox:toybox clang toys/other/getopt.c (priority: 13)
-[ 60% 18058/29694] //external/toybox:toybox clang toys/other/readlink.c (priority: 13)
-[ 60% 18059/29694] //external/toybox:toybox clang toys/other/setsid.c (priority: 13)
-[ 60% 18060/29694] //external/toybox:toybox clang toys/other/stat.c (priority: 13)
-[ 60% 18061/29694] //external/toybox:toybox clang toys/other/timeout.c (priority: 13)
-[ 60% 18062/29694] //external/toybox:toybox clang toys/other/truncate.c (priority: 13)
-[ 60% 18063/29694] //external/toybox:toybox clang toys/other/which.c (priority: 13)
-[ 60% 18064/29694] //external/toybox:toybox clang toys/other/xxd.c (priority: 13)
-[ 60% 18065/29694] //external/toybox:toybox clang toys/other/yes.c (priority: 13)
-[ 60% 18066/29694] //external/toybox:toybox clang toys/pending/expr.c (priority: 13)
-[ 60% 18067/29694] //external/toybox:toybox clang toys/pending/diff.c (priority: 13)
-[ 60% 18068/29694] //external/toybox:toybox clang toys/pending/tr.c (priority: 13)
-[ 60% 18069/29694] //external/toybox:toybox clang toys/posix/basename.c (priority: 13)
-[ 60% 18070/29694] //external/toybox:toybox clang toys/posix/cat.c (priority: 13)
-[ 60% 18071/29694] //external/toybox:toybox clang toys/posix/chmod.c (priority: 13)
-[ 60% 18072/29694] //external/toybox:toybox clang toys/posix/cmp.c (priority: 13)
-[ 60% 18073/29694] //external/toybox:toybox clang toys/posix/comm.c (priority: 13)
-[ 60% 18074/29694] //external/toybox:toybox clang toys/posix/cpio.c (priority: 13)
-[ 60% 18075/29694] //external/toybox:toybox clang toys/posix/cp.c (priority: 13)
-[ 60% 18076/29694] //external/toybox:toybox clang toys/posix/date.c (priority: 13)
-[ 60% 18077/29694] //external/toybox:toybox clang toys/posix/cut.c (priority: 13)
-[ 60% 18078/29694] //external/toybox:toybox clang toys/posix/dirname.c (priority: 13)
-[ 60% 18079/29694] //external/toybox:toybox clang toys/posix/dd.c (priority: 13)
-[ 60% 18080/29694] //external/toybox:toybox clang toys/posix/du.c (priority: 13)
-[ 60% 18081/29694] //external/toybox:toybox clang toys/posix/echo.c (priority: 13)
-[ 60% 18082/29694] //external/toybox:toybox clang toys/posix/env.c (priority: 13)
-[ 60% 18083/29694] //external/toybox:toybox clang toys/posix/file.c (priority: 13)
-[ 60% 18084/29694] //external/toybox:toybox clang toys/posix/find.c (priority: 13)
-[ 60% 18085/29694] //external/toybox:toybox clang toys/posix/getconf.c (priority: 13)
-[ 60% 18086/29694] //external/toybox:toybox clang toys/posix/head.c (priority: 13)
-[ 60% 18087/29694] //external/toybox:toybox clang toys/posix/grep.c (priority: 13)
-[ 60% 18088/29694] //external/toybox:toybox clang toys/posix/id.c (priority: 13)
-[ 60% 18089/29694] //external/toybox:toybox clang toys/posix/ln.c (priority: 13)
-[ 60% 18090/29694] //external/toybox:toybox clang toys/posix/mkdir.c (priority: 13)
-[ 60% 18091/29694] //external/toybox:toybox clang toys/posix/ls.c (priority: 13)
-[ 60% 18092/29694] //external/toybox:toybox clang toys/posix/nl.c (priority: 13)
-[ 60% 18093/29694] //external/toybox:toybox clang toys/posix/od.c (priority: 13)
-[ 60% 18094/29694] //external/toybox:toybox clang toys/posix/paste.c (priority: 13)
-[ 60% 18095/29694] //external/toybox:toybox clang toys/posix/patch.c (priority: 13)
-[ 60% 18096/29694] //external/toybox:toybox clang toys/posix/printf.c (priority: 13)
-[ 60% 18097/29694] //external/toybox:toybox clang toys/posix/pwd.c (priority: 13)
-[ 60% 18098/29694] //external/toybox:toybox clang toys/posix/rm.c (priority: 13)
-[ 60% 18099/29694] //external/toybox:toybox clang toys/posix/rmdir.c (priority: 13)
-[ 60% 18100/29694] //external/toybox:toybox clang toys/posix/sleep.c (priority: 13)
-[ 60% 18101/29694] //external/toybox:toybox clang toys/posix/sed.c (priority: 13)
-[ 60% 18102/29694] //external/toybox:toybox clang toys/posix/sort.c (priority: 13)
-[ 60% 18103/29694] //external/toybox:toybox clang toys/posix/tail.c (priority: 13)
-[ 60% 18104/29694] //external/toybox:toybox clang toys/posix/tee.c (priority: 13)
-[ 60% 18105/29694] //external/toybox:toybox clang toys/posix/tar.c (priority: 13)
-[ 60% 18106/29694] //external/toybox:toybox clang toys/posix/test.c (priority: 13)
-[ 60% 18107/29694] //external/toybox:toybox clang toys/posix/touch.c (priority: 13)
-[ 60% 18108/29694] //external/toybox:toybox clang toys/posix/true.c (priority: 13)
-[ 60% 18109/29694] //external/toybox:toybox clang toys/posix/uname.c (priority: 13)
-[ 60% 18110/29694] //external/toybox:toybox clang toys/posix/uniq.c (priority: 13)
-[ 60% 18111/29694] //external/toybox:toybox clang toys/posix/wc.c (priority: 13)
-[ 60% 18112/29694] //external/toybox:toybox clang toys/posix/xargs.c (priority: 13)
-[ 60% 18113/29694] //external/toybox:toybox clang toys/lsb/mount.c (priority: 13)
-[ 61% 18114/29694] //external/toybox:toybox clang toys/lsb/umount.c (priority: 13)
-[ 61% 18115/29694] //external/toybox:toybox clang toys/other/flock.c (priority: 13)
-[ 61% 18116/29694] //external/toybox:toybox clang toys/posix/ps.c (priority: 13)
-[ 61% 18117/29694] //external/toybox:toybox clang toys/other/nsenter.c (priority: 13)
-[ 61% 18118/29694] //external/toybox:toybox clang toys/other/taskset.c (priority: 13)
-[ 61% 18119/29694] //external/toybox:toybox clang toys/android/getenforce.c (priority: 13)
-[ 61% 18120/29694] //external/toybox:toybox clang toys/android/load_policy.c (priority: 13)
-[ 61% 18121/29694] //external/toybox:toybox clang toys/android/log.c (priority: 13)
-[ 61% 18122/29694] //external/toybox:toybox clang toys/android/restorecon.c (priority: 13)
-[ 61% 18123/29694] //external/toybox:toybox clang toys/android/runcon.c (priority: 13)
-[ 61% 18124/29694] //external/toybox:toybox clang toys/android/sendevent.c (priority: 13)
-[ 61% 18125/29694] //external/toybox:toybox clang toys/android/setenforce.c (priority: 13)
-[ 61% 18126/29694] //external/toybox:toybox clang toys/lsb/dmesg.c (priority: 13)
-[ 61% 18127/29694] //external/toybox:toybox clang toys/lsb/killall.c (priority: 13)
-[ 61% 18128/29694] //external/toybox:toybox clang toys/lsb/mknod.c (priority: 13)
-[ 61% 18129/29694] //external/toybox:toybox clang toys/lsb/pidof.c (priority: 13)
-[ 61% 18130/29694] //external/toybox:toybox clang toys/lsb/sync.c (priority: 13)
-[ 61% 18131/29694] //external/toybox:toybox clang toys/net/ifconfig.c (priority: 13)
-[ 61% 18132/29694] //external/toybox:toybox clang toys/net/netcat.c (priority: 13)
-[ 61% 18133/29694] //external/toybox:toybox clang toys/net/netstat.c (priority: 13)
-[ 61% 18134/29694] //external/toybox:toybox clang toys/net/ping.c (priority: 13)
-[ 61% 18135/29694] //external/toybox:toybox clang toys/net/rfkill.c (priority: 13)
-[ 61% 18136/29694] //external/toybox:toybox clang toys/net/tunctl.c (priority: 13)
-[ 61% 18137/29694] //external/toybox:toybox clang toys/other/acpi.c (priority: 13)
-[ 61% 18138/29694] //external/toybox:toybox clang toys/other/base64.c (priority: 13)
-[ 61% 18139/29694] //external/toybox:toybox clang toys/other/blkdiscard.c (priority: 13)
-[ 61% 18140/29694] //external/toybox:toybox clang toys/other/blkid.c (priority: 13)
-[ 61% 18141/29694] //external/toybox:toybox clang toys/other/blockdev.c (priority: 13)
-[ 61% 18142/29694] //external/toybox:toybox clang toys/other/chcon.c (priority: 13)
-[ 61% 18143/29694] //external/toybox:toybox clang toys/other/chroot.c (priority: 13)
-[ 61% 18144/29694] //external/toybox:toybox clang toys/other/chrt.c (priority: 13)
-[ 61% 18145/29694] //external/toybox:toybox clang toys/other/clear.c (priority: 13)
-[ 61% 18146/29694] //external/toybox:toybox clang toys/other/devmem.c (priority: 13)
-[ 61% 18147/29694] //external/toybox:toybox clang toys/other/fallocate.c (priority: 13)
-[ 61% 18148/29694] //external/toybox:toybox clang toys/other/fmt.c (priority: 13)
-[ 61% 18149/29694] //external/toybox:toybox clang toys/other/free.c (priority: 13)
-[ 61% 18150/29694] //external/toybox:toybox clang toys/other/freeramdisk.c (priority: 13)
-[ 61% 18151/29694] //external/toybox:toybox clang toys/other/fsfreeze.c (priority: 13)
-[ 61% 18152/29694] //external/toybox:toybox clang toys/other/fsync.c (priority: 13)
-[ 61% 18153/29694] //external/toybox:toybox clang toys/other/gpiod.c (priority: 13)
-[ 61% 18154/29694] //external/toybox:toybox clang toys/other/help.c (priority: 13)
-[ 61% 18155/29694] //external/toybox:toybox clang toys/other/hwclock.c (priority: 13)
-[ 61% 18156/29694] //external/toybox:toybox clang toys/other/i2ctools.c (priority: 13)
-[ 61% 18157/29694] //external/toybox:toybox clang toys/other/inotifyd.c (priority: 13)
-[ 61% 18158/29694] //external/toybox:toybox clang toys/other/insmod.c (priority: 13)
-[ 61% 18159/29694] //external/toybox:toybox clang toys/other/ionice.c (priority: 13)
-[ 61% 18160/29694] //external/toybox:toybox clang toys/other/losetup.c (priority: 13)
-[ 61% 18161/29694] //external/toybox:toybox clang toys/other/lsattr.c (priority: 13)
-[ 61% 18162/29694] //external/toybox:toybox clang toys/other/lsmod.c (priority: 13)
-[ 61% 18163/29694] //external/toybox:toybox clang toys/other/lsusb.c (priority: 13)
-[ 61% 18164/29694] //external/toybox:toybox clang toys/other/makedevs.c (priority: 13)
-[ 61% 18165/29694] //external/toybox:toybox clang toys/other/memeater.c (priority: 13)
-[ 61% 18166/29694] //external/toybox:toybox clang toys/other/mkswap.c (priority: 13)
-[ 61% 18167/29694] //external/toybox:toybox clang toys/other/modinfo.c (priority: 13)
-[ 61% 18168/29694] //external/toybox:toybox clang toys/other/mountpoint.c (priority: 13)
-[ 61% 18169/29694] //external/toybox:toybox clang toys/other/nbd_client.c (priority: 13)
-[ 61% 18170/29694] //external/toybox:toybox clang toys/other/partprobe.c (priority: 13)
-[ 61% 18171/29694] //external/toybox:toybox clang toys/other/pivot_root.c (priority: 13)
-[ 61% 18172/29694] //external/toybox:toybox clang toys/other/pmap.c (priority: 13)
-[ 61% 18173/29694] //external/toybox:toybox clang toys/other/printenv.c (priority: 13)
-[ 61% 18174/29694] //external/toybox:toybox clang toys/other/pwdx.c (priority: 13)
-[ 61% 18175/29694] //external/toybox:toybox clang toys/other/rev.c (priority: 13)
-[ 61% 18176/29694] //external/toybox:toybox clang toys/other/readelf.c (priority: 13)
-[ 61% 18177/29694] //external/toybox:toybox clang toys/other/rmmod.c (priority: 13)
-[ 61% 18178/29694] //external/toybox:toybox clang toys/other/rtcwake.c (priority: 13)
-[ 61% 18179/29694] //external/toybox:toybox clang toys/other/setfattr.c (priority: 13)
-[ 61% 18180/29694] //external/toybox:toybox clang toys/other/swapoff.c (priority: 13)
-[ 61% 18181/29694] //external/toybox:toybox clang toys/other/swapon.c (priority: 13)
-[ 61% 18182/29694] //external/toybox:toybox clang toys/other/sysctl.c (priority: 13)
-[ 61% 18183/29694] //external/toybox:toybox clang toys/other/tac.c (priority: 13)
-[ 61% 18184/29694] //external/toybox:toybox clang toys/other/uclampset.c (priority: 13)
-[ 61% 18185/29694] //external/toybox:toybox clang toys/other/uptime.c (priority: 13)
-[ 61% 18186/29694] //external/toybox:toybox clang toys/other/usleep.c (priority: 13)
-[ 61% 18187/29694] //external/toybox:toybox clang toys/other/uuidgen.c (priority: 13)
-[ 61% 18188/29694] //external/toybox:toybox clang toys/other/vconfig.c (priority: 13)
-[ 61% 18189/29694] //external/toybox:toybox clang toys/other/vmstat.c (priority: 13)
-[ 61% 18190/29694] //external/toybox:toybox clang toys/other/watch.c (priority: 13)
-[ 61% 18191/29694] //external/toybox:toybox clang toys/pending/brctl.c (priority: 13)
+  568 |       rv = errno = EINVAL;
+      |       ~~~~~~~~~~~~~~~~~~~~
+  569 | #endif
+      | ~~~~~~
+  570 |       goto truncate_exit;
+      |       ~~~~~~~~~~~~~~~~~~~
+  571 |     }
+      |     ~
+external/bash/lib/readline/histfile.c:560:7: warning: variable 'orig_lines' is used uninitialized whenever '||' condition is true [-Wsometimes-uninitialized]
+  560 |   if (file_size != finfo.st_size || file_size + 1 < file_size)
+      |       ^~~~~~~~~~~~~~~~~~~~~~~~~~
+external/bash/lib/readline/histfile.c:646:35: note: uninitialized use occurs here
+  646 |   history_lines_written_to_file = orig_lines - lines;
+      |                                   ^~~~~~~~~~
+external/bash/lib/readline/histfile.c:560:7: note: remove the '||' if its condition is always false
+  560 |   if (file_size != finfo.st_size || file_size + 1 < file_size)
+      |       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+external/bash/lib/readline/histfile.c:546:7: warning: variable 'orig_lines' is used uninitialized whenever 'if' condition is true [-Wsometimes-uninitialized]
+  546 |   if (S_ISREG (finfo.st_mode) == 0)
+      |       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+bionic/libc/kernel/uapi/linux/stat.h:23:20: note: expanded from macro 'S_ISREG'
+   23 | #define S_ISREG(m) (((m) & S_IFMT) == S_IFREG)
+      |                    ^
+external/bash/lib/readline/histfile.c:646:35: note: uninitialized use occurs here
+  646 |   history_lines_written_to_file = orig_lines - lines;
+      |                                   ^~~~~~~~~~
+external/bash/lib/readline/histfile.c:546:3: note: remove the 'if' if its condition is always false
+  546 |   if (S_ISREG (finfo.st_mode) == 0)
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  547 |     {
+      |     ~
+  548 |       close (file);
+      |       ~~~~~~~~~~~~~
+  549 | #ifdef EFTYPE
+      | ~~~~~~~~~~~~~
+  550 |       rv = EFTYPE;
+      |       ~~~~~~~~~~~~
+  551 | #else
+      | ~~~~~
+  552 |       rv = EINVAL;
+      |       ~~~~~~~~~~~~
+  553 | #endif
+      | ~~~~~~
+  554 |       goto truncate_exit;
+      |       ~~~~~~~~~~~~~~~~~~~
+  555 |     }
+      |     ~
+external/bash/lib/readline/histfile.c:534:7: warning: variable 'orig_lines' is used uninitialized whenever 'if' condition is true [-Wsometimes-uninitialized]
+  534 |   if (file == -1 || fstat (file, &finfo) == -1)
+      |       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+external/bash/lib/readline/histfile.c:646:35: note: uninitialized use occurs here
+  646 |   history_lines_written_to_file = orig_lines - lines;
+      |                                   ^~~~~~~~~~
+external/bash/lib/readline/histfile.c:534:3: note: remove the 'if' if its condition is always false
+  534 |   if (file == -1 || fstat (file, &finfo) == -1)
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  535 |     {
+      |     ~
+  536 |       rv = errno;
+      |       ~~~~~~~~~~~
+  537 |       if (file != -1)
+      |       ~~~~~~~~~~~~~~~
+  538 |         close (file);
+      |         ~~~~~~~~~~~~~
+  539 |       goto truncate_exit;
+      |       ~~~~~~~~~~~~~~~~~~~
+  540 |     }
+      |     ~
+external/bash/lib/readline/histfile.c:534:7: warning: variable 'orig_lines' is used uninitialized whenever '||' condition is true [-Wsometimes-uninitialized]
+  534 |   if (file == -1 || fstat (file, &finfo) == -1)
+      |       ^~~~~~~~~~
+external/bash/lib/readline/histfile.c:646:35: note: uninitialized use occurs here
+  646 |   history_lines_written_to_file = orig_lines - lines;
+      |                                   ^~~~~~~~~~
+external/bash/lib/readline/histfile.c:534:7: note: remove the '||' if its condition is always false
+  534 |   if (file == -1 || fstat (file, &finfo) == -1)
+      |       ^~~~~~~~~~~~~
+external/bash/lib/readline/histfile.c:521:39: note: initialize the variable 'orig_lines' to silence this warning
+  521 |   int file, chars_read, rv, orig_lines, exists, r;
+      |                                       ^
+      |                                        = 0
+9 warnings generated.
+[ 63% 18846/29694] //external/bash:bash clang lib/readline/histexpand.c (priority: 12)
+external/bash/lib/readline/histexpand.c:213:27: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+  213 |   for (local_index = i; c = string[i]; i++)
+      |                         ~~^~~~~~~~~~~
+external/bash/lib/readline/histexpand.c:213:27: note: place parentheses around the assignment to silence this warning
+  213 |   for (local_index = i; c = string[i]; i++)
+      |                           ^          
+      |                         (            )
+external/bash/lib/readline/histexpand.c:213:27: note: use '==' to turn this assignment into an equality comparison
+  213 |   for (local_index = i; c = string[i]; i++)
+      |                           ^
+      |                           ==
+1 warning generated.
+[ 63% 18847/29694] //external/bash:bash clang lib/readline/history.c (priority: 12)
+[ 63% 18848/29694] //external/bash:bash clang lib/readline/histsearch.c (priority: 12)
+external/bash/lib/readline/histsearch.c:212:27: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+  212 |   if (unescaped_backslash = (string[ret] == '\\'))
+      |       ~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~
+external/bash/lib/readline/histsearch.c:212:27: note: place parentheses around the assignment to silence this warning
+  212 |   if (unescaped_backslash = (string[ret] == '\\'))
+      |                           ^                      
+      |       (                                          )
+external/bash/lib/readline/histsearch.c:212:27: note: use '==' to turn this assignment into an equality comparison
+  212 |   if (unescaped_backslash = (string[ret] == '\\'))
+      |                           ^
+      |                           ==
+1 warning generated.
+[ 63% 18849/29694] //external/bash:bash clang lib/readline/input.c (priority: 12)
+external/bash/lib/readline/input.c:764:13: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+  764 |       if (c = _rl_next_macro_key ())
+      |           ~~^~~~~~~~~~~~~~~~~~~~~~~
+external/bash/lib/readline/input.c:764:13: note: place parentheses around the assignment to silence this warning
+  764 |       if (c = _rl_next_macro_key ())
+      |             ^                      
+      |           (                        )
+external/bash/lib/readline/input.c:764:13: note: use '==' to turn this assignment into an equality comparison
+  764 |       if (c = _rl_next_macro_key ())
+      |             ^
+      |             ==
+1 warning generated.
+[ 63% 18850/29694] //external/bash:bash clang lib/readline/isearch.c (priority: 12)
+[ 63% 18851/29694] //external/bash:bash clang lib/readline/keymaps.c (priority: 12)
+[ 63% 18852/29694] //external/bash:bash clang lib/readline/kill.c (priority: 12)
+[ 63% 18853/29694] //external/bash:bash clang lib/readline/macro.c (priority: 12)
+[ 63% 18854/29694] //external/bash:bash clang lib/readline/misc.c (priority: 12)
+external/bash/lib/readline/misc.c:460:14: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+  460 |       if (ul = (UNDO_LIST *)entry->data)
+      |           ~~~^~~~~~~~~~~~~~~~~~~~~~~~~~
+external/bash/lib/readline/misc.c:460:14: note: place parentheses around the assignment to silence this warning
+  460 |       if (ul = (UNDO_LIST *)entry->data)
+      |              ^                         
+      |           (                            )
+external/bash/lib/readline/misc.c:460:14: note: use '==' to turn this assignment into an equality comparison
+  460 |       if (ul = (UNDO_LIST *)entry->data)
+      |              ^
+      |              ==
+external/bash/lib/readline/misc.c:520:14: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+  520 |       if (ul = (UNDO_LIST *)hent->data)
+      |           ~~~^~~~~~~~~~~~~~~~~~~~~~~~~
+external/bash/lib/readline/misc.c:520:14: note: place parentheses around the assignment to silence this warning
+  520 |       if (ul = (UNDO_LIST *)hent->data)
+      |              ^                        
+      |           (                           )
+external/bash/lib/readline/misc.c:520:14: note: use '==' to turn this assignment into an equality comparison
+  520 |       if (ul = (UNDO_LIST *)hent->data)
+      |              ^
+      |              ==
+2 warnings generated.
+[ 63% 18855/29694] //external/bash:bash clang lib/readline/mbutil.c (priority: 12)
+[ 63% 18856/29694] //external/bash:bash clang lib/readline/parens.c (priority: 12)
+[ 63% 18857/29694] //external/bash:bash clang lib/readline/nls.c (priority: 12)
+[ 63% 18858/29694] //external/bash:bash clang lib/readline/parse-colors.c (priority: 12)
+[ 63% 18859/29694] //external/bash:bash clang lib/readline/readline.c (priority: 12)
+[ 63% 18860/29694] //external/bash:bash clang lib/readline/rltty.c (priority: 12)
+[ 63% 18861/29694] //external/bash:bash clang lib/readline/savestring.c (priority: 12)
+[ 63% 18862/29694] //external/bash:bash clang lib/readline/search.c (priority: 12)
+[ 63% 18863/29694] //external/bash:bash clang lib/readline/signals.c (priority: 12)
+[ 63% 18864/29694] //external/bash:bash clang lib/readline/terminal.c (priority: 12)
+[ 63% 18865/29694] //external/bash:bash clang lib/readline/text.c (priority: 12)
+[ 63% 18866/29694] //external/bash:bash clang lib/readline/undo.c (priority: 12)
+[ 63% 18867/29694] //external/bash:bash clang lib/readline/util.c (priority: 12)
+[ 63% 18868/29694] //external/bash:bash clang lib/sh/casemod.c (priority: 12)
+[ 63% 18869/29694] //external/bash:bash clang lib/sh/clktck.c (priority: 12)
+[ 63% 18870/29694] //external/bash:bash clang lib/readline/vi_mode.c (priority: 12)
+[ 63% 18871/29694] //external/bash:bash clang lib/sh/clock.c (priority: 12)
+[ 63% 18872/29694] //external/bash:bash clang lib/sh/dprintf.c (priority: 12)
+[ 63% 18873/29694] //external/bash:bash clang lib/sh/eaccess.c (priority: 12)
+[ 63% 18874/29694] //external/bash:bash clang lib/sh/fmtullong.c (priority: 12)
+[ 63% 18875/29694] //external/bash:bash clang lib/sh/fmtulong.c (priority: 12)
+[ 63% 18876/29694] //external/bash:bash clang lib/sh/fmtumax.c (priority: 12)
+[ 63% 18877/29694] //external/bash:bash clang lib/sh/fpurge.c (priority: 12)
+[ 63% 18878/29694] //external/bash:bash clang lib/sh/fnxform.c (priority: 12)
+[ 63% 18879/29694] //external/bash:bash clang lib/sh/getcwd.c (priority: 12)
+[ 63% 18880/29694] //external/bash:bash clang lib/sh/getenv.c (priority: 12)
+[ 63% 18881/29694] //external/bash:bash clang lib/sh/gettimeofday.c (priority: 12)
+[ 63% 18882/29694] //external/bash:bash clang lib/sh/inet_aton.c (priority: 12)
+[ 63% 18883/29694] //external/bash:bash clang lib/sh/input_avail.c (priority: 12)
+[ 63% 18884/29694] //external/bash:bash clang lib/sh/itos.c (priority: 12)
+[ 63% 18885/29694] //external/bash:bash clang lib/sh/mailstat.c (priority: 12)
+[ 63% 18886/29694] //external/bash:bash clang lib/sh/makepath.c (priority: 12)
+external/bash/lib/sh/makepath.c:123:15: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+  123 |   while (*r++ = *s++)
+      |          ~~~~~^~~~~~
+external/bash/lib/sh/makepath.c:123:15: note: place parentheses around the assignment to silence this warning
+  123 |   while (*r++ = *s++)
+      |               ^     
+      |          (          )
+external/bash/lib/sh/makepath.c:123:15: note: use '==' to turn this assignment into an equality comparison
+  123 |   while (*r++ = *s++)
+      |               ^
+      |               ==
+1 warning generated.
+[ 63% 18887/29694] //external/bash:bash clang lib/sh/mbscasecmp.c (priority: 12)
+[ 63% 18888/29694] //external/bash:bash clang lib/sh/mbschr.c (priority: 12)
+[ 63% 18889/29694] //external/bash:bash clang lib/sh/mbscmp.c (priority: 12)
+[ 63% 18890/29694] //external/bash:bash clang lib/sh/memset.c (priority: 12)
+external/bash/lib/sh/memset.c:22:1: warning: incompatible redeclaration of library function 'memset' [-Wincompatible-library-redeclaration]
+   22 | memset (char *str, int c, unsigned int len)
+      | ^
+external/bash/lib/sh/memset.c:22:1: note: 'memset' is a builtin with type 'void *(void *, int, unsigned long)'
+1 warning generated.
+[ 63% 18891/29694] //external/bash:bash clang lib/sh/mktime.c (priority: 12)
+[ 63% 18892/29694] //external/bash:bash clang lib/sh/netconn.c (priority: 12)
+[ 63% 18893/29694] //external/bash:bash clang lib/sh/netopen.c (priority: 12)
+[ 63% 18894/29694] //external/bash:bash clang lib/sh/oslib.c (priority: 12)
+[ 63% 18895/29694] //external/bash:bash clang lib/sh/pathcanon.c (priority: 12)
+external/bash/lib/sh/pathcanon.c:117:14: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+  117 |   if (rooted = ROOTEDPATH(path))
+      |       ~~~~~~~^~~~~~~~~~~~~~~~~~
+external/bash/lib/sh/pathcanon.c:117:14: note: place parentheses around the assignment to silence this warning
+  117 |   if (rooted = ROOTEDPATH(path))
+      |              ^                 
+      |       (                        )
+external/bash/lib/sh/pathcanon.c:117:14: note: use '==' to turn this assignment into an equality comparison
+  117 |   if (rooted = ROOTEDPATH(path))
+      |              ^
+      |              ==
+1 warning generated.
+[ 63% 18896/29694] //external/bash:bash clang lib/sh/pathphys.c (priority: 12)
+[ 63% 18897/29694] //external/bash:bash clang lib/sh/rename.c (priority: 12)
+[ 63% 18898/29694] //external/bash:bash clang lib/sh/random.c (priority: 12)
+[ 63% 18899/29694] //external/bash:bash clang lib/sh/setlinebuf.c (priority: 12)
+[ 63% 18900/29694] //external/bash:bash clang lib/sh/shmatch.c (priority: 12)
+[ 63% 18901/29694] //external/bash:bash clang lib/sh/shmbchar.c (priority: 12)
+[ 63% 18902/29694] //external/bash:bash clang lib/sh/shquote.c (priority: 12)
+[ 63% 18903/29694] //external/bash:bash clang lib/sh/shtty.c (priority: 12)
+[ 63% 18904/29694] //external/bash:bash clang lib/sh/snprintf.c (priority: 12)
+[ 63% 18905/29694] //external/bash:bash clang lib/sh/spell.c (priority: 12)
+external/bash/lib/sh/spell.c:98:26: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+   98 |       for (p = best; *np = *p++; np++)
+      |                      ~~~~^~~~~~
+external/bash/lib/sh/spell.c:98:26: note: place parentheses around the assignment to silence this warning
+   98 |       for (p = best; *np = *p++; np++)
+      |                          ^     
+      |                      (         )
+external/bash/lib/sh/spell.c:98:26: note: use '==' to turn this assignment into an equality comparison
+   98 |       for (p = best; *np = *p++; np++)
+      |                          ^
+      |                          ==
+1 warning generated.
+[ 63% 18906/29694] //external/bash:bash clang lib/sh/strcasecmp.c (priority: 12)
+[ 63% 18907/29694] //external/bash:bash clang lib/sh/strchrnul.c (priority: 12)
+[ 63% 18908/29694] //external/bash:bash clang lib/sh/strcasestr.c (priority: 12)
+[ 63% 18909/29694] //external/bash:bash clang lib/sh/strerror.c (priority: 12)
+[ 63% 18910/29694] //external/bash:bash clang lib/sh/strdup.c (priority: 12)
+[ 63% 18911/29694] //external/bash:bash clang lib/sh/strftime.c (priority: 12)
+[ 63% 18912/29694] //external/bash:bash clang lib/sh/stringlist.c (priority: 12)
+[ 63% 18913/29694] //external/bash:bash clang lib/sh/strnlen.c (priority: 12)
 == out/error.log
