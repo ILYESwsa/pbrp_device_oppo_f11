@@ -26,6 +26,12 @@ while [ "$i" -lt 1800 ]; do
     if [ -r /tmp/recovery.log ] && cat /tmp/recovery.log > "$dir/.aera_recovery.tmp"; then
         mv -f "$dir/.aera_recovery.tmp" "$dir/aera_recovery.log"
     fi
+    # logd must be running for this (AERA_INCLUDE_LOGCAT + TARGET_USES_LOGD);
+    # when it is, this catches every vold LOG(ERROR) and HAL linker error the
+    # recovery log itself never shows. Skipped silently otherwise.
+    if logcat -d -b all > "$dir/.aera_logcat.tmp" 2>/dev/null; then
+        mv -f "$dir/.aera_logcat.tmp" "$dir/aera_logcat.txt"
+    fi
     sync
     i=$((i + 1))
     sleep 1

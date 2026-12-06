@@ -249,6 +249,27 @@ jobs:
         with:
           path: aera/device/oppo/CPH1911
 
+      - name: Apply device patches to AERA sources
+        # Tree-local patches against the AERA source repos, applied after every
+        # sync (the trees come out of .repo pristine, so this never double-
+        # applies) and before the build. A patch that no longer applies must
+        # not brick the build: warn loudly and continue without it.
+        shell: bash
+        run: |
+          AERA="$GITHUB_WORKSPACE/aera"
+          DEV="$AERA/device/oppo/CPH1911"
+          apply_one() {  # $1 = patch file, $2 = repo dir under $AERA
+            echo "== applying $(basename "$1") to $2"
+            if git -C "$AERA/$2" apply --check "$1" 2>/dev/null; then
+              git -C "$AERA/$2" apply "$1" && echo "applied cleanly"
+            elif patch -d "$AERA/$2" -p1 --batch --forward --silent < "$1"; then
+              echo "applied with patch(1)"
+            else
+              echo "::warning::$(basename "$1") failed to apply to $2 - building WITHOUT it"
+            fi
+          }
+          apply_one "$DEV/patches/system_vold-tolerant-user0-bindmount.patch" system/vold
+
       - name: Prepare ci-logs branch
         shell: bash
         env:

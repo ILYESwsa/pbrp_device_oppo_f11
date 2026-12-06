@@ -1,0 +1,20 @@
+--- a/FsCrypt.cpp
++++ b/FsCrypt.cpp
+@@ -674,7 +674,16 @@
+         // EnsurePolicy() will have to happen later, in fscrypt_prepare_user_storage().
+     }
+     if (!prepare_dir(data_user_0_dir, 0700, AID_SYSTEM, AID_SYSTEM)) return false;
+-    if (android::vold::BindMount(data_data_dir, data_user_0_dir) != 0) return false;
++    // Recovery builds never rely on this bind mount: it only matters for the
++    // zygote's app-data isolation at a normal boot, and the android-12.1 vold
++    // never created it here. Treating a failure as fatal aborts user-0 key
++    // init and leaves FBE decryption dead before the PIN prompt (observed on
++    // CPH1911, MT6771 FBE v1 with the prebuilt 4.14 kernel: "fscrypt_init_user0
++    // returned fail" three times, no password page ever shown).
++    if (android::vold::BindMount(data_data_dir, data_user_0_dir) != 0) {
++        PLOG(WARNING) << "bind mount " << data_data_dir << " -> " << data_user_0_dir
++                      << " failed; continuing without it";
++    }
+ 
+     // If /data/media/obb doesn't exist, create it and encrypt it with the
+     // device policy.  Normally, device-policy-encrypted directories are created

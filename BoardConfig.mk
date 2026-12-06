@@ -215,6 +215,12 @@ AERA_USE_EXTREME_COMPRESSION := 1
 
 # Logging
 TARGET_USES_LOGD := true
+# Ship logd + logcat + init.recovery.logd.rc (TWRP_INCLUDE_LOGCAT, mapped from
+# AERA_INCLUDE_LOGCAT). With only TARGET_USES_LOGD set, the rc never ships,
+# logd never starts, and every vold LOG(ERROR) / HAL linker error from the
+# crypto stack is silently dropped: the 2026-12-03 boot showed
+# fscrypt_init_user0 failing three times with zero error detail in the logs.
+AERA_INCLUDE_LOGCAT := true
 
 # MTK build properties (ro.hardware etc.), like the selene tree
 TARGET_SYSTEM_PROP += $(DEVICE_PATH)/system.prop
