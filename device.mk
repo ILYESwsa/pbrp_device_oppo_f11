@@ -1,7 +1,7 @@
 #
 # SPDX-License-Identifier: Apache-2.0
 #
-# OPPO F11 (CPH1911, MT6771) - AERA bring-up, decryption disabled.
+# OPPO F11 (CPH1911, MT6771) - AERA bring-up with FBE decryption.
 
 LOCAL_PATH := device/oppo/CPH1911
 
@@ -15,8 +15,13 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/updatable_apex.mk)
 
 PRODUCT_SOONG_NAMESPACES += $(LOCAL_PATH)
 
-# Stock vendor is Android 11 (API 30 / VNDK 30), same pairing as the selene tree. Legacy non-A/B, no dynamic partitions.
-PRODUCT_SHIPPING_API_LEVEL := 30
+# Legacy non-A/B, no dynamic partitions. The stock vendor is Android 11 (VNDK 30), but the
+# device shipped with Android 9, so the shipping level has to stay 28 (as in the android-12.1
+# branch): vold picks the fscrypt policy flags from ro.product.first_api_level, and with 30 it
+# builds v1 policies with 16-byte filename padding that do not match the 4-byte-padding
+# policies /data was encrypted with, so FS_IOC_SET_ENCRYPTION_POLICY fails with EEXIST and
+# fscrypt_init_user0() aborts before the PIN prompt.
+PRODUCT_SHIPPING_API_LEVEL := 28
 PRODUCT_TARGET_VNDK_VERSION := 30
 
 # AERA_* device configuration moved into BoardConfig.mk: the AERA translation

@@ -18,8 +18,34 @@ fi
 
 date > "$dir/aera_info.txt"
 sync
+
+# Snapshot of the on-disk fscrypt state: the encryption policy each /data
+# directory really carries (version, modes, padding flags, key reference), the
+# keys currently installed in the kernel, the crypto HAL services and the
+# synthetic-password blobs of user 0. Written atomically every 5 seconds.
+policies() {
+    {
+        date
+        for d in /data /data/system_de/0 /data/system_ce/0 /data/user_de/0 \
+                 /data/user/0 /data/misc_de/0 /data/misc_ce/0; do
+            [ -d "$d" ] || continue
+            echo "--- policy $d"
+            fscryptpolicyget "$d" 2>&1
+        done
+        echo "--- kernel keys"
+        cat /proc/keys 2>&1
+        echo "--- crypto services"
+        getprop 2>/dev/null | grep -E 'init\.svc\.(gatekeeper|keymaster|mobicore|keystore)'
+        echo "--- spblob user 0"
+        ls -l /data/system_de/0/spblob/ 2>&1
+    } > "$dir/.aera_fscrypt.tmp" 2>&1 && mv -f "$dir/.aera_fscrypt.tmp" "$dir/aera_fscrypt.txt"
+}
+
 i=0
 while [ "$i" -lt 1800 ]; do
+    if [ $((i % 5)) -eq 0 ]; then
+        policies
+    fi
     if dmesg > "$dir/.aera_dmesg.tmp" 2>&1; then
         mv -f "$dir/.aera_dmesg.tmp" "$dir/aera_dmesg.txt"
     fi
