@@ -20,9 +20,6 @@ on fs
     install_keyring
     setprop crypto.ready 1
 
-on fs
-    write /proc/touchpanel/tp_fw_update 0
-
 on fs && property:ro.debuggable=0
     # distinguish USB should connect or not, i.e. CDP vs SDP
     write /sys/class/udc/musb-hdrc/device/cmode 2
@@ -44,9 +41,21 @@ on post-fs
 # Do NOT write 1 to /proc/touchpanel/tp_fw_update: the prebuilt kernel panics
 # in syna_tcm_fw_update (fw_free_buf translation fault, expdb KE dump of
 # 2026-12-04) ~46 s after being triggered and exception-reboots the phone,
-# bootlooping the recovery. The touch IC firmware is loaded from
-# /vendor/firmware/tp/ at probe; the manual update path is never needed in
-# recovery and stays broken in this kernel. (The write of 0 at on fs stays.)
+# bootlooping the recovery. The manual update path is never needed in recovery
+# and stays broken in this kernel.
+
+# The write of 0 makes the touch driver request tp/18561/*_FAE.img. The ramdisk
+# does not carry /vendor/firmware/tp/ (the android-12.1 tree did), so ueventd
+# finds nothing and, while /dev/.booting exists, retries every 100 ms instead
+# of answering. init removes that marker in "on firmware_mounts_complete",
+# which it cannot reach while the write blocks its "on fs" queue: every boot
+# stalled here for 40 s (19:30:05 -> 19:30:45 in the 7eb0bb0 log) until the
+# driver gave up and fell back to its built-in firmware. Issued from
+# "on early-boot", after the marker is gone, the request fails at once and
+# the driver takes the same built-in fallback.
+
+on early-boot
+    write /proc/touchpanel/tp_fw_update 0
 
 # --- bring-up debug logger (keeps logs on /cache across a bootloop)
 service aera_dbglog /system/bin/sh /system/bin/aera_dbglog.sh
