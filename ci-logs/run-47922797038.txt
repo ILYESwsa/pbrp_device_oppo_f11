@@ -1,0 +1,20 @@
+== Mon Dec  7 21:51:02 UTC 2026 run=47922797038 sha=b6c24df6e341bfad0949eb3a08896c04bf39cc29
+               total        used        free      shared  buff/cache   available
+Mem:           15987         724        2719          51       12543       14817
+Swap:              0           0           0
+/dev/root       146G  102G   44G  71% /
+== oom/kill messages
+== last 250 lines of build.log
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root       146G  102G   44G  71% /
+tmpfs           7.9G  172K  7.9G   1% /dev/shm
+tmpfs           3.2G 1004K  3.2G   1% /run
+tmpfs           5.0M     0  5.0M   0% /run/lock
+/dev/sda15      105M  6.1M   99M   6% /boot/efi
+tmpfs           1.6G   12K  1.6G   1% /run/user/1001
+               total        used        free      shared  buff/cache   available
+Mem:           15987         685        4275          51       11026       14904
+Swap:              0           0           0
+20G	/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/.repo
+60G	/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera
+== out/error.log
