@@ -1,8 +1,8 @@
-== Tue Dec  8 23:38:22 UTC 2026 run=48180724622 sha=b118b8e562cd09c2a178ab6ec6d1fbfad801032e
+== Tue Dec  8 23:40:24 UTC 2026 run=48180724622 sha=b118b8e562cd09c2a178ab6ec6d1fbfad801032e
                total        used        free      shared  buff/cache   available
-Mem:           15988       15422         204           8         361         213
-Swap:          28671       14785       13886
-/dev/root       146G  109G   37G  75% /
+Mem:           15988        2897       11845           8        1245       12736
+Swap:          28671         248       28423
+/dev/root       146G  110G   36G  76% /
 == oom/kill messages
 == last 250 lines of build.log
 fatal: not a git repository (or any of the parent directories): .git
@@ -166,4 +166,18 @@ Running globs...
 [ 97% 128/131] compile /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/go/soong_build/obj/soong_build.a
 [ 98% 129/131] link /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/go/soong_build/obj/soong_build
 [ 99% 130/131] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/soong_build
+[100% 131/131] analyzing Android.bp files and generating ninja file at /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/build.twrp_CPH1911.ninja
+Warning: Module 'CameraExtensionsProxy' depends on non-existing optional_uses_libs 'androidx.camera.extensions.impl'
+Warning: Module 'androidx.test.uiautomator_uiautomator' depends on non-existing optional_uses_libs 'com.android.extensions.xr'
+Warning: Module 'androidx.wear.watchface_watchface-complications-data' depends on non-existing optional_uses_libs 'wear-sdk'
+Warning: Module 'androidx.wear.watchface_watchface-complications-data-source' depends on non-existing optional_uses_libs 'wear-sdk'
+Warning: Module 'androidx.wear.watchface_watchface' depends on non-existing optional_uses_libs 'wear-sdk'
+Warning: Module 'androidx.wear.compose_compose-foundation' depends on non-existing optional_uses_libs 'wear-sdk'
+Warning: Module 'androidx.wear_wear' depends on non-existing optional_uses_libs 'wear-sdk'
+/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/build-twrp_CPH1911-cleanspec.ninja is missing, regenerating...
+fatal: not a git repository (or any of the parent directories): .git
+/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/build-twrp_CPH1911.ninja is missing, regenerating...
+[100% 132/132] initializing legacy Make module parser ...
+fatal: not a git repository (or any of the parent directories): .git
+[ 91% 133/145] including /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/installs-twrp_CPH1911.mk ...
 == out/error.log
