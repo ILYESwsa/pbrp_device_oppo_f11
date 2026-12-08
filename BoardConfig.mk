@@ -185,6 +185,18 @@ AERA_EXCLUDE_DEFAULT_USB_INIT := true
 AERA_UI_ADAPTIVE_RESOLUTION := true
 AERA_EXCLUDE_APEX := true
 
+# MTP. The MediaTek kernel provides MTP through /dev/mtp_usb (configfs function
+# mtp.gs0), not through FunctionFS. AERA's MTP server opens that node once as a
+# "control" descriptor and then opens it again with O_RDWR in
+# MtpDevHandle::start(). The kernel driver allows a single opener, so the second
+# open failed with EBUSY and the first start logged
+# "E:[MTP] Failed to start usb driver!" before the retry 0.8 s later succeeded.
+# /dev/null stands in for the control descriptor: it is only stored and is
+# replaced by the real node before anything is read or written, so the real node
+# is opened exactly once and MTP starts on the first attempt. (The log then
+# says "Using '/dev/null' for MTP device.", which is expected.)
+AERA_MTP_DEVICE := /dev/null
+
 # Flashlight: OF-style config backed by the ramdisk files under /system/flashlight.
 AERA_FLASHLIGHT_ENABLE := 1
 AERA_FL_PATH1 := /system/flashlight

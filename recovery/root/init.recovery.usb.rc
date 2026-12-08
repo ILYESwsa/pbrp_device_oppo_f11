@@ -38,6 +38,17 @@ on boot
     write /config/usb_gadget/g1/os_desc/qw_sign "MSFT100"
     symlink /config/usb_gadget/g1/configs/b.1 /config/usb_gadget/g1/os_desc/b.1
 
+# AERA's own init.rc (/system/etc/init/hw/init.rc) answers sys.usb.config=none by
+# unbinding the gadget and removing f1 only. With MTP active the config is
+# f1 = mtp.gs0 and f2 = ffs.adb, so f2 is left behind. AERA's next adb trigger
+# then links ffs.adb as f1 next to that leftover f2, i.e. two links to the same
+# FunctionFS instance in one config. Remove every link here; triggers for one
+# event run in file order, so this runs after AERA's unbind.
+on property:sys.usb.config=none && property:sys.usb.configfs=1
+    rm /config/usb_gadget/g1/configs/b.1/f1
+    rm /config/usb_gadget/g1/configs/b.1/f2
+    rm /config/usb_gadget/g1/configs/b.1/f3
+
 #on property:sys.usb.config=adb && property:sys.usb.configfs=1
  #   start adbd
 
