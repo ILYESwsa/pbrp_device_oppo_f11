@@ -201,20 +201,6 @@ AERA_MTP_DEVICE := /dev/null
 AERA_FLASHLIGHT_ENABLE := 1
 AERA_FL_PATH1 := /system/flashlight
 
-# Root Manager (Tools > Root Manager): puts "Root Manager" in the Tools menu,
-# ships ksud in the ramdisk and the bundled KernelSU modules under
-# /system/etc/aera/root-providers (about 8.0 MiB uncompressed, ksud included; the
-# recovery partition is 64 MiB).
-# Limits on this device: the bundled modules are built for GKI kernels
-# (android14-6.1 ... android17-6.18) and are installed by patching an init_boot
-# partition, but the F11 runs the stock 4.14.186 kernel and has no init_boot
-# partition. The Root Manager therefore shows "Patching unavailable" here; it can
-# still list and toggle modules of a KernelSU that is already built into the
-# kernel.
-# Do not set AERA_ROOT_MODULE_KERNELS to drop the unused modules: a provider
-# version with no matching module fails the build (tools/package_root_modules.py).
-AERA_ENABLE_ROOT_MANAGER := 1
-
 # NOTE: all AERA_* device configuration must live in this file (BoardConfig.mk).
 # bootable/recovery/aera_config.mk and vendor/recovery/aera_soong_config.mk are
 # included from build/make/core/config.mk right after the device BoardConfig,
