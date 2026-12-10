@@ -119,6 +119,13 @@ jobs:
           restore-keys: |
             aera-src-aera16-
 
+      - name: Checkout device tree
+        # Runs before the source sync: the sync step copies local_manifests/
+        # from this checkout into .repo before `repo sync`.
+        uses: actions/checkout@v4
+        with:
+          path: aera/device/oppo/CPH1911
+
       - name: Sync AERA 16.0 sources
         shell: bash
         run: |
@@ -127,15 +134,18 @@ jobs:
 
           sync_tree() {
             # The device tree pins bootable/recovery to the fork branch with
-            # the two upstream GPU PRs (local_manifests/aera-gpu.xml); it must
-            # be inside .repo before `repo init` finishes, so it is copied
-            # right after init, before the sync. The checkout step must run
-            # before this one (device tree is at .github path below).
+            # the two upstream GPU PRs (local_manifests/aera-gpu.xml); the
+            # file must be inside .repo before `repo sync` reads the
+            # manifests, so it is copied right after init. The device-tree
+            # checkout step above ran before this one.
             repo init -u https://github.com/AERA-Recovery/android_manifest.git -b aera-16.0 --depth=1 &&
             mkdir -p .repo/local_manifests &&
             cp "$GITHUB_WORKSPACE/aera/device/oppo/CPH1911/local_manifests/"*.xml .repo/local_manifests/ &&
             ls -1 .repo/local_manifests/ &&
-            repo sync -c -j8 --force-sync --no-clone-bundle --no-tags
+            # The seeded .repo may carry the pinned project's checkout state
+            # from an earlier run; force the manifest-driven update so the
+            # fork branch is really fetched and checked out.
+            repo sync -c -j8 --force-sync --force-remove-dirty --no-clone-bundle --no-tags
           }
 
           # Seed .repo from the bounded source cache (git object stores for the
@@ -251,13 +261,6 @@ jobs:
         with:
           path: aera-src-cache.tar.zst
           key: aera-src-aera16-${{ github.run_id }}
-
-      - name: Checkout device tree
-        # Must run before the source sync: the sync step copies
-        # local_manifests/ from this checkout into .repo before `repo sync`.
-        uses: actions/checkout@v4
-        with:
-          path: aera/device/oppo/CPH1911
 
       - name: Apply device patches to AERA sources
         # Tree-local patches against the AERA source repos, applied after every
