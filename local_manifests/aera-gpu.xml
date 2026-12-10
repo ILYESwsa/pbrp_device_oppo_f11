@@ -18,9 +18,14 @@
   CI copies this file into .repo/local_manifests/ before `repo sync`.
 -->
 <manifest>
+  <remote name="aera-fork"
+          fetch="https://github.com/ILYESwsa" />
   <remove-project name="android_bootable_recovery" />
+  <!-- remote must be the fork: "AERA" resolves to the upstream org, which has
+       no aera-16.0-gpu branch (run 48525431814 failed with "couldn't find
+       remote ref refs/heads/aera-16.0-gpu"). -->
   <project path="bootable/recovery"
            name="android_bootable_recovery"
-           remote="AERA"
+           remote="aera-fork"
            revision="refs/heads/aera-16.0-gpu" />
 </manifest>
