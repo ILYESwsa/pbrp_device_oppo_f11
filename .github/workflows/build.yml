@@ -126,7 +126,15 @@ jobs:
           cd "$GITHUB_WORKSPACE/aera"
 
           sync_tree() {
+            # The device tree pins bootable/recovery to the fork branch with
+            # the two upstream GPU PRs (local_manifests/aera-gpu.xml); it must
+            # be inside .repo before `repo init` finishes, so it is copied
+            # right after init, before the sync. The checkout step must run
+            # before this one (device tree is at .github path below).
             repo init -u https://github.com/AERA-Recovery/android_manifest.git -b aera-16.0 --depth=1 &&
+            mkdir -p .repo/local_manifests &&
+            cp "$GITHUB_WORKSPACE/aera/device/oppo/CPH1911/local_manifests/"*.xml .repo/local_manifests/ &&
+            ls -1 .repo/local_manifests/ &&
             repo sync -c -j8 --force-sync --no-clone-bundle --no-tags
           }
 
@@ -245,6 +253,8 @@ jobs:
           key: aera-src-aera16-${{ github.run_id }}
 
       - name: Checkout device tree
+        # Must run before the source sync: the sync step copies
+        # local_manifests/ from this checkout into .repo before `repo sync`.
         uses: actions/checkout@v4
         with:
           path: aera/device/oppo/CPH1911

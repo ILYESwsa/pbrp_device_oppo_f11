@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  AERA local manifest: pick up the two upstream GPU PRs on this device.
+
+  AERA-Recovery/android_bootable_recovery aera-16.0 hardcodes the Adreno
+  vendor EGL/GLES libraries in aeraui/core/gpu_renderer.cpp and aborts the
+  Browser jail when /dev/kgsl-3d0 is missing, so non-Adreno devices never get
+  the GPU code paths. Upstream PRs #43 (multi-vendor GpuRenderer probing,
+  including ARM Mali) and #44 (browser jail and worker software fallback
+  without KGSL) are not merged yet; this branch is the current upstream tip
+  (1cabc509, 2026-12) plus exactly those two commits:
+      f11c2434 aeraui: support non-Adreno vendor EGL/GLES drivers in GpuRenderer
+      eceda4bf aeraui: allow browser jail and worker software fallback without KGSL
+  hosted in the fork ILYESwsa/android_bootable_recovery (branch
+  aera-16.0-gpu) so the build is reproducible without depending on the
+  contributor's fork staying online.
+
+  CI copies this file into .repo/local_manifests/ before `repo sync`.
+-->
+<manifest>
+  <remove-project name="android_bootable_recovery" />
+  <project path="bootable/recovery"
+           name="android_bootable_recovery"
+           remote="AERA"
+           revision="refs/heads/aera-16.0-gpu" />
+</manifest>
