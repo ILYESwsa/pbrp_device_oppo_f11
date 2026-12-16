@@ -508,10 +508,10 @@ index 269f2bd..2840382 100644
  bool gr_fingerprint_pressed(void);
 diff --git a/minuitwrp/include/minuitwrp/software_frame.hpp b/minuitwrp/include/minuitwrp/software_frame.hpp
 new file mode 100644
-index 0000000..f00fc72
+index 0000000..7ce3c3b
 --- /dev/null
 +++ b/minuitwrp/include/minuitwrp/software_frame.hpp
-@@ -0,0 +1,238 @@
+@@ -0,0 +1,244 @@
 +// SPDX-License-Identifier: Apache-2.0
 +#pragma once
 +#include <algorithm>
@@ -659,9 +659,15 @@ index 0000000..f00fc72
 +          vst1q_u32(reinterpret_cast<uint32_t *>(block_destination),
 +                    vreinterpretq_u32_u8(converted));
 +        } else {
-+          for (int i = 0; i < block; ++i)
-+            reinterpret_cast<uint32_t *>(block_destination)[i] =
-+                vgetq_lane_u32(vreinterpretq_u32_u8(converted), i);
++          // vgetq_lane_u32 needs a constant lane index, so unroll the
++          // at-most-3 remaining lanes (4 takes the full store above).
++          uint32_t lanes[3];
++          lanes[0] = vgetq_lane_u32(vreinterpretq_u32_u8(converted), 0);
++          if (block > 1)
++            lanes[1] = vgetq_lane_u32(vreinterpretq_u32_u8(converted), 1);
++          if (block > 2)
++            lanes[2] = vgetq_lane_u32(vreinterpretq_u32_u8(converted), 2);
++          std::memcpy(block_destination, lanes, static_cast<size_t>(block) * 4);
 +        }
 +        block_source += static_cast<size_t>(tbl.source_px) * 4;
 +        block_destination += static_cast<size_t>(block) * 4;
