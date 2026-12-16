@@ -1,8 +1,8 @@
-== Wed Dec 16 14:48:49 UTC 2026 run=49814179455 sha=f40ebebba4bbb5d946cbcf30683016daed9e0a1e
+== Wed Dec 16 14:50:51 UTC 2026 run=49814179455 sha=f40ebebba4bbb5d946cbcf30683016daed9e0a1e
                total        used        free      shared  buff/cache   available
-Mem:           15988       15478         190           7         320         169
-Swap:          28671       17667       11004
-/dev/root       146G  106G   40G  73% /
+Mem:           15988       14267         179           7        1542        1367
+Swap:          28671       18850        9821
+/dev/root       146G  108G   39G  74% /
 == oom/kill messages
 == last 250 lines of build.log
 fatal: not a git repository (or any of the parent directories): .git
