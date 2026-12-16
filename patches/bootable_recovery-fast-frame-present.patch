@@ -1,40 +1,240 @@
 diff --git a/aeraui/core/engine.cpp b/aeraui/core/engine.cpp
-index 01dd21e..74aff7c 100644
+index 01dd21e..9fca6e6 100644
 --- a/aeraui/core/engine.cpp
 +++ b/aeraui/core/engine.cpp
-@@ -3947,6 +3947,16 @@ private:
+@@ -3947,6 +3947,32 @@ private:
      surface.data = pixels;
      surface.format = GGL_PIXEL_FORMAT_BGRA_8888;
  
 +    // The LVGL canvas is already composited. Present it as a complete frame
-+    // without allocating a scaled surface or blending every pixel again.
-+    if (lv_display_flush_is_last(display) && gr_blit_full_frame(&surface) == 0) {
-+      gr_flip();
-+      self->TrackSubmittedFrame();
-+      recorder::CapturePresentedFrame();
-+      lv_display_flush_ready(display);
-+      return;
++    // - or only the rectangles LVGL flushed, which keeps small animations
++    // from paying for a full-frame pass - without allocating a scaled
++    // surface or blending every pixel again.
++    self->RecordFlushedArea(area);
++    if (lv_display_flush_is_last(display)) {
++      const int *flushed_rects = nullptr;
++      const int flushed_count = self->TakeFlushedRects(flushed_rects);
++      if (flushed_count > 0 &&
++          gr_blit_frame_regions(static_cast<gr_surface>(&surface), flushed_rects,
++                                flushed_count) == 0) {
++        gr_flip();
++        self->TrackSubmittedFrame();
++        recorder::CapturePresentedFrame();
++        lv_display_flush_ready(display);
++        return;
++      }
++      if (gr_blit_full_frame(static_cast<gr_surface>(&surface)) == 0) {
++        gr_flip();
++        self->TrackSubmittedFrame();
++        recorder::CapturePresentedFrame();
++        lv_display_flush_ready(display);
++        return;
++      }
 +    }
 +
      if (lv_display_flush_is_last(display)) {
        gr_surface output = static_cast<gr_surface>(&surface);
        gr_surface scaled = nullptr;
+@@ -4039,6 +4065,49 @@ private:
+     submitted_frames_ = 1;
+   }
+ 
++  // Rectangles flushed since the last present, in canvas coordinates
++  // (x1, y1, x2, y2 inclusive). LVGL reports one flushed area per
++  // invalidated region; more than kMaxFlushedRects of them falls back to a
++  // full-frame present.
++  static constexpr int kMaxFlushedRects = 8;
++
++  void RecordFlushedArea(const lv_area_t *area) {
++    if (area == nullptr) {
++      flushed_overflow_ = true;
++      return;
++    }
++    if (flushed_overflow_)
++      return;
++    int x1 = static_cast<int>(area->x1);
++    int y1 = static_cast<int>(area->y1);
++    int x2 = static_cast<int>(area->x2);
++    int y2 = static_cast<int>(area->y2);
++    if (x1 < 0) x1 = 0;
++    if (y1 < 0) y1 = 0;
++    if (x2 > width_ - 1) x2 = width_ - 1;
++    if (y2 > height_ - 1) y2 = height_ - 1;
++    if (x2 < x1 || y2 < y1)
++      return;
++    if (flushed_count_ >= kMaxFlushedRects) {
++      flushed_overflow_ = true;
++      return;
++    }
++    int *rect = flushed_rects_ + flushed_count_ * 4;
++    rect[0] = x1;
++    rect[1] = y1;
++    rect[2] = x2;
++    rect[3] = y2;
++    ++flushed_count_;
++  }
++
++  int TakeFlushedRects(const int *&rects) {
++    rects = flushed_rects_;
++    const int count = flushed_overflow_ ? 0 : flushed_count_;
++    flushed_count_ = 0;
++    flushed_overflow_ = false;
++    return count;
++  }
++
+   static void ReadMouse(lv_indev_t *input, lv_indev_data_t *data) {
+     auto *self = static_cast<Impl *>(lv_indev_get_user_data(input));
+     const int w = self->landscape_ ? self->height_ : self->width_;
+@@ -4130,6 +4199,9 @@ private:
+   Action current_tool_ = Action::kNone;
+   Action current_scene_ = Action::kBackHome;
+   int32_t height_ = 0;
++  int flushed_rects_[kMaxFlushedRects * 4] = {};
++  int flushed_count_ = 0;
++  bool flushed_overflow_ = false;
+   DisplayTransform transform_{};
+   size_t buffer_size_ = 0;
+   void *draw_buffer_ = nullptr;
 diff --git a/minuitwrp/graphics.cpp b/minuitwrp/graphics.cpp
-index 0669f36..01d36a7 100644
+index 0669f36..0f6eba0 100644
 --- a/minuitwrp/graphics.cpp
 +++ b/minuitwrp/graphics.cpp
-@@ -39,6 +39,7 @@
- #include "minuitwrp/placement.h"
- #include "minuitwrp/minui.h"
- #include "graphics.h"
-+#include "minuitwrp/software_frame.hpp"
+@@ -42,8 +42,11 @@
  // For std::min and std::max
  #include <algorithm>
  #include <atomic>
-@@ -613,6 +614,30 @@ unsigned int gr_get_height(gr_surface surface) {
++#include "minuitwrp/software_frame.hpp"
+ #include "minuitwrp/truetype.hpp"
+ 
++#include <android/log.h>
++
+ // for fox_16.0
+ #include <math.h>
+ 
+@@ -74,6 +77,18 @@ static int gr_is_curr_clr_opaque = 0;
+ 
+ unsigned int gr_rotation = 0;
+ 
++// Fast present state. When a backend composited the last frame straight
++// into the framebuffer, gr_flip() has nothing left to publish; any legacy
++// draw into the drawing surface cancels that so the next flip copies the
++// shadow buffer again.
++static bool gr_fast_frame_pending_ = false;
++static gr_surface gr_presented_surface_ = NULL;
++
++static void CancelFastPresent() {
++    gr_fast_frame_pending_ = false;
++    gr_presented_surface_ = NULL;
++}
++
+ int gr_textEx_scaleW(int x, int y, const char *s, void* pFont, int max_width, int placement, int scale)
+ {
+     GGLContext *gl = gr_context;
+@@ -326,6 +341,7 @@ void gr_color(unsigned char r, unsigned char g, unsigned char b, unsigned char a
+ 
+ void gr_clear()
+ {
++    CancelFastPresent();
+     if (gr_draw->pixel_bytes == 2) {
+         gr_fill(0, 0, gr_fb_width(), gr_fb_height());
+         return;
+@@ -354,6 +370,7 @@ void gr_fill(int x, int y, int w, int h)
+     int x0_disp, y0_disp, x1_disp, y1_disp;
+     int l_disp, r_disp, t_disp, b_disp;
+ 
++    CancelFastPresent();
+     if(gr_is_curr_clr_opaque)
+         gl->disable(gl, GGL_BLEND);
+ 
+@@ -377,6 +394,8 @@ void gr_blit(gr_surface source, int sx, int sy, int w, int h, int dx, int dy)
+         return;
+     }
+ 
++    CancelFastPresent();
++
+     GGLContext *gl = gr_context;
+     GGLSurface *surface = (GGLSurface*)source;
+ 
+@@ -613,7 +632,127 @@ unsigned int gr_get_height(gr_surface surface) {
      return ((GGLSurface*) surface)->height;
  }
  
++static double PresentMonotonicMs() {
++    timespec now{};
++    clock_gettime(CLOCK_MONOTONIC, &now);
++    return static_cast<double>(now.tv_sec) * 1000.0 +
++           static_cast<double>(now.tv_nsec) / 1000000.0;
++}
++
++// Periodic timing summary so the recovery log shows how much of the frame
++// budget the present path consumes and how many frames were partial.
++static void NotePresentTiming(int rect_count, double elapsed_ms) {
++    static uint32_t frames = 0, partial_frames = 0, slow_frames = 0;
++    static double total_ms = 0.0, worst_ms = 0.0;
++    ++frames;
++    total_ms += elapsed_ms;
++    if (rect_count > 0)
++        ++partial_frames;
++    if (elapsed_ms > 30.0)
++        ++slow_frames;
++    if (elapsed_ms > worst_ms)
++        worst_ms = elapsed_ms;
++    if ((frames % 120) == 0) {
++        __android_log_print(ANDROID_LOG_INFO, "minui",
++                            "fast present: %.2f ms avg, %.2f ms worst over %u frames"
++                            " (%u partial, %u over 30 ms)",
++                            total_ms / frames, worst_ms, frames, partial_frames,
++                            slow_frames);
++        frames = partial_frames = slow_frames = 0;
++        total_ms = worst_ms = 0.0;
++    }
++}
++
++// Present a fully composited canvas through the backend fast path when
++// available; otherwise compose it into the drawing surface so gr_flip()
++// publishes it with a full copy.
++static int PresentCanvas(GGLSurface *surface, const int *rects, int rect_count) {
++    if (gr_backend != NULL && gr_backend->present_fast != NULL) {
++        const gr_surface presented = gr_backend->present_fast(
++            gr_backend, static_cast<gr_surface>(surface), rects, rect_count);
++        if (presented != NULL) {
++            gr_fast_frame_pending_ = true;
++            gr_presented_surface_ = presented;
++            return 0;
++        }
++        // The backend rejected this frame; let the caller use the
++        // pixelflinger path.
++        gr_presented_surface_ = NULL;
++        return -1;
++    }
++
++    bool swap_rb;
++    if (gr_draw->format == GGL_PIXEL_FORMAT_BGRA_8888)
++        swap_rb = false;
++    else if (gr_draw->format == GGL_PIXEL_FORMAT_RGBX_8888)
++        swap_rb = true;
++    else
++        return -1;
++    const size_t source_stride = static_cast<size_t>(surface->stride) * 4;
++    if (rects == NULL || rect_count <= 0) {
++        return minui_software_frame::Copy(
++                   surface->data, surface->width, surface->height, source_stride,
++                   gr_draw->data, gr_draw->width, gr_draw->height, gr_draw->row_bytes,
++                   swap_rb)
++                   ? 0
++                   : -1;
++    }
++    for (int i = 0; i < rect_count; ++i) {
++        const int *rect = rects + i * 4;
++        if (!minui_software_frame::CopyRegion(
++                surface->data, surface->width, surface->height, source_stride,
++                gr_draw->data, gr_draw->width, gr_draw->height, gr_draw->row_bytes,
++                swap_rb, rect[0], rect[1], rect[2] - rect[0] + 1, rect[3] - rect[1] + 1))
++            return -1;
++    }
++    return 0;
++}
++
 +int gr_blit_full_frame(gr_surface input) {
 +    auto *surface = static_cast<GGLSurface *>(input);
 +    if (!surface || !gr_draw || gr_rotation != 0 || overscan_offset_x || overscan_offset_y ||
@@ -42,103 +242,511 @@ index 0669f36..01d36a7 100644
 +        surface->width <= 0 || surface->height <= 0 ||
 +        gr_draw->pixel_bytes != 4 || gr_draw->width <= 0 || gr_draw->height <= 0)
 +        return -1;
-+    // The canvas is fully composited, so it can be presented as a complete
-+    // frame without the per-pixel pixelflinger blend. RGBX framebuffers take
-+    // the same bytes with the R and B lanes swapped; the canvas is composed
-+    // over an opaque background, so its colors are already final.
-+    if (gr_draw->format == GGL_PIXEL_FORMAT_BGRA_8888)
-+        return minui_software_frame::Copy(
-+                   surface->data, surface->width, surface->height, surface->stride * 4,
-+                   gr_draw->data, gr_draw->width, gr_draw->height, gr_draw->row_bytes,
-+                   false) ? 0 : -1;
-+    if (gr_draw->format == GGL_PIXEL_FORMAT_RGBX_8888)
-+        return minui_software_frame::Copy(
-+                   surface->data, surface->width, surface->height, surface->stride * 4,
-+                   gr_draw->data, gr_draw->width, gr_draw->height, gr_draw->row_bytes,
-+                   true) ? 0 : -1;
-+    return -1;
++    const double started_ms = PresentMonotonicMs();
++    const int status = PresentCanvas(surface, NULL, 0);
++    NotePresentTiming(0, PresentMonotonicMs() - started_ms);
++    return status;
++}
++
++int gr_blit_frame_regions(gr_surface input, const int *rects, int count) {
++    auto *surface = static_cast<GGLSurface *>(input);
++    if (rects == NULL || count <= 0 || count > 16 ||
++        !surface || !gr_draw || gr_rotation != 0 || overscan_offset_x || overscan_offset_y ||
++        surface->format != GGL_PIXEL_FORMAT_BGRA_8888 ||
++        surface->width <= 0 || surface->height <= 0 ||
++        gr_draw->pixel_bytes != 4 || gr_draw->width <= 0 || gr_draw->height <= 0)
++        return -1;
++    for (int i = 0; i < count; ++i) {
++        const int *rect = rects + i * 4;
++        if (rect[0] < 0 || rect[1] < 0 || rect[0] > rect[2] || rect[1] > rect[3] ||
++            rect[2] >= static_cast<int>(surface->width) ||
++            rect[3] >= static_cast<int>(surface->height))
++            return -1;
++    }
++    const double started_ms = PresentMonotonicMs();
++    const int status = PresentCanvas(surface, rects, count);
++    NotePresentTiming(count, PresentMonotonicMs() - started_ms);
++    return status;
++}
++
++gr_surface gr_get_presented_surface(void) {
++    return gr_presented_surface_;
 +}
 +
  void gr_flip() {
++    if (gr_fast_frame_pending_) {
++        // The fast present already composited the frame into the
++        // framebuffer and panned to it; the shadow buffer holds nothing new.
++        gr_fast_frame_pending_ = false;
++        return;
++    }
      gr_draw = gr_backend->flip(gr_backend);
      // On double buffered back ends, when we flip, we need to tell
+     // pixel flinger to draw to the other buffer
+@@ -633,6 +772,7 @@ static void get_memory_surface(GGLSurface* ms) {
+ int gr_init(void)
+ {
+     gr_draw = NULL;
++    CancelFastPresent();
+ 
+     char gr_rotation_string[PROPERTY_VALUE_MAX];
+     char default_rotation[4];
+diff --git a/minuitwrp/graphics.h b/minuitwrp/graphics.h
+index a6c76e9..d3247ee 100644
+--- a/minuitwrp/graphics.h
++++ b/minuitwrp/graphics.h
+@@ -34,6 +34,15 @@ struct minui_backend {
+ 
+     // Device cleanup when drawing is done.
+     void (*exit)(minui_backend*);
++
++    // Optional: composite a fully composited 32-bit canvas straight into
++    // the framebuffer, either the whole frame or only the sub-rectangles
++    // (canvas coordinates x1,y1,x2,y2 inclusive) that changed. Returns the
++    // surface holding the presented frame, or NULL when the backend cannot
++    // present this frame and the caller must fall back. A NULL hook keeps
++    // the shadow-buffer present.
++    gr_surface (*present_fast)(struct minui_backend*, gr_surface canvas,
++                               const int *rects, int rect_count);
+ };
+ 
+ minui_backend* open_fbdev();
+diff --git a/minuitwrp/graphics_fbdev.cpp b/minuitwrp/graphics_fbdev.cpp
+index 499e0ea..5c10e1b 100644
+--- a/minuitwrp/graphics_fbdev.cpp
++++ b/minuitwrp/graphics_fbdev.cpp
+@@ -34,15 +34,22 @@
+ #include "graphics.h"
+ #include <pixelflinger/pixelflinger.h>
+ 
++#include "minuitwrp/software_frame.hpp"
++#include <android/log.h>
++
+ static GRSurface* fbdev_init(minui_backend*);
+ static GRSurface* fbdev_flip(minui_backend*);
+ static void fbdev_blank(minui_backend*, bool);
+ static void fbdev_exit(minui_backend*);
++static gr_surface fbdev_present_fast(minui_backend*, gr_surface, const int*, int);
+ 
+ static GRSurface gr_framebuffer[2];
+ static bool double_buffered;
+ static GRSurface* gr_draw = NULL;
+ static int displayed_buffer;
++// True when both framebuffer buffers hold a complete current frame, so a
++// partial present only has to write its rectangles into the back buffer.
++static bool fast_back_current = false;
+ 
+ static fb_var_screeninfo vi;
+ static int fb_fd = -1;
+@@ -53,6 +60,7 @@ static minui_backend my_backend = {
+     .flip = fbdev_flip,
+     .blank = fbdev_blank,
+     .exit = fbdev_exit,
++    .present_fast = fbdev_present_fast,
+ };
+ 
+ minui_backend* open_fbdev() {
+@@ -282,7 +290,113 @@ static GRSurface* fbdev_init(minui_backend* backend) {
+     return gr_draw;
+ }
+ 
++// Composite a fully composited BGRA canvas straight into the framebuffer,
++// skipping the shadow drawing surface and the full-frame copy in fbdev_flip.
++// Full frames fill the back buffer, pan, and refresh the other buffer so
++// both stay complete; partial frames write only their rectangles and mirror
++// them, which keeps single-pixel animations cheap.
++static gr_surface fbdev_present_fast(minui_backend* backend __unused,
++                                     gr_surface canvas_surface,
++                                     const int* rects, int rect_count) {
++#ifndef RECOVERY_BGRA
++    const GGLSurface* canvas = static_cast<const GGLSurface*>(canvas_surface);
++    if (canvas == NULL || canvas->data == NULL ||
++        canvas->format != GGL_PIXEL_FORMAT_BGRA_8888 ||
++        canvas->width <= 0 || canvas->height <= 0)
++        return NULL;
++    GRSurface* const back = double_buffered
++        ? &gr_framebuffer[1 - displayed_buffer]
++        : &gr_framebuffer[0];
++    if (back->pixel_bytes != 4 || back->width <= 0 || back->height <= 0 ||
++        back->data == NULL)
++        return NULL;
++    bool swap_rb;
++    if (back->format == GGL_PIXEL_FORMAT_RGBX_8888)
++        swap_rb = true;
++    else if (back->format == GGL_PIXEL_FORMAT_BGRA_8888)
++        swap_rb = false;
++    else
++        return NULL;
++
++    static bool announced = false;
++    if (!announced) {
++        announced = true;
++        __android_log_print(ANDROID_LOG_INFO, "minui",
++                            "fbdev fast present: %dx%d %s, %s buffered",
++                            back->width, back->height,
++                            swap_rb ? "RGBX_8888 with R/B swap" : "BGRA_8888",
++                            double_buffered ? "double" : "single");
++    }
++
++    bool partial = rects != NULL && rect_count > 0;
++    if (partial && !fast_back_current) {
++        // The target buffer missed earlier frames (or was never filled);
++        // refill it completely.
++        partial = false;
++    }
++    const size_t source_stride = static_cast<size_t>(canvas->stride) * 4;
++    if (!partial) {
++        if (!minui_software_frame::Copy(
++                canvas->data, canvas->width, canvas->height, source_stride,
++                back->data, back->width, back->height, back->row_bytes, swap_rb))
++            return NULL;
++    } else {
++        for (int i = 0; i < rect_count; ++i) {
++            const int* rect = rects + i * 4;
++            if (!minui_software_frame::CopyRegion(
++                    canvas->data, canvas->width, canvas->height, source_stride,
++                    back->data, back->width, back->height, back->row_bytes,
++                    swap_rb, rect[0], rect[1], rect[2] - rect[0] + 1,
++                    rect[3] - rect[1] + 1))
++                return NULL;
++        }
++    }
++
++    if (!double_buffered) {
++        fast_back_current = true;
++        return static_cast<gr_surface>(back);
++    }
++
++    GRSurface* const previously_displayed = &gr_framebuffer[displayed_buffer];
++    set_displayed_framebuffer(1 - displayed_buffer);
++    // Keep both buffers complete: the buffer that was just on screen becomes
++    // the back buffer of the next present.
++    if (!partial) {
++        memcpy(previously_displayed->data, back->data,
++               static_cast<size_t>(back->height) * back->row_bytes);
++    } else {
++        for (int i = 0; i < rect_count; ++i) {
++            const int* rect = rects + i * 4;
++            int x0, y0, x1, y1;
++            if (!minui_software_frame::MapRegion(
++                    canvas->width, canvas->height, back->width, back->height,
++                    rect[0], rect[1], rect[2] - rect[0] + 1, rect[3] - rect[1] + 1,
++                    &x0, &y0, &x1, &y1))
++                continue;
++            for (int y = y0; y <= y1; ++y)
++                memcpy(previously_displayed->data +
++                           static_cast<size_t>(y) * previously_displayed->row_bytes +
++                           static_cast<size_t>(x0) * 4,
++                       back->data + static_cast<size_t>(y) * back->row_bytes +
++                           static_cast<size_t>(x0) * 4,
++                       static_cast<size_t>(x1 - x0 + 1) * 4);
++        }
++    }
++    fast_back_current = true;
++    return static_cast<gr_surface>(back);
++#else
++    (void) canvas_surface;
++    (void) rects;
++    (void) rect_count;
++    return NULL;
++#endif
++}
++
+ static GRSurface* fbdev_flip(minui_backend* backend __unused) {
++    // The legacy double-buffered path only refreshes the buffer it pans to;
++    // the next fast present must refill the other one completely. A single
++    // buffer is fully rewritten by the copy below.
++    fast_back_current = !double_buffered;
+ #if defined(RECOVERY_BGRA)
+     // In case of BGRA, do some byte swapping
+     unsigned char* ucfb_vaddr = (unsigned char*)gr_draw->data;
+diff --git a/minuitwrp/graphics_utils.cpp b/minuitwrp/graphics_utils.cpp
+index 165de60..4267a73 100644
+--- a/minuitwrp/graphics_utils.cpp
++++ b/minuitwrp/graphics_utils.cpp
+@@ -44,6 +44,20 @@ static void aera_jpeg_error_exit(j_common_ptr info)
+ 
+ static bool gr_capture_source(GGLSurface *source)
+ {
++    // A fast present composited straight into the framebuffer; capture the
++    // displayed buffer instead of the stale shadow surface.
++    const gr_surface fast_presented = gr_get_presented_surface();
++    if (fast_presented != NULL) {
++        const GRSurface *presented = (const GRSurface *)fast_presented;
++        source->version = sizeof(*source);
++        source->width = presented->width;
++        source->height = presented->height;
++        source->stride = presented->row_bytes / presented->pixel_bytes;
++        source->data = presented->data;
++        source->format = presented->format;
++        return source->data != NULL && source->width != 0 &&
++               source->height != 0 && source->stride != 0;
++    }
+     *source = gr_mem_surface;
+     const gr_surface presented = gr_drm_get_presented_surface();
+     if (presented != NULL) {
 diff --git a/minuitwrp/include/minuitwrp/minui.h b/minuitwrp/include/minuitwrp/minui.h
-index 269f2bd..e9068e7 100644
+index 269f2bd..2840382 100644
 --- a/minuitwrp/include/minuitwrp/minui.h
 +++ b/minuitwrp/include/minuitwrp/minui.h
-@@ -52,6 +52,9 @@ int gr_fb_width(void);
+@@ -52,6 +52,16 @@ int gr_fb_width(void);
  int gr_fb_height(void);
  gr_pixel *gr_fb_data(void);
  void gr_flip(void);
 +// Copy/scale a fully composited BGRA frame straight to the framebuffer;
 +// -1 requests the legacy pixelflinger fallback.
 +int gr_blit_full_frame(gr_surface surface);
++// Present only the changed rectangles (canvas coordinates x1,y1,x2,y2
++// inclusive) of a fully composited BGRA frame; -1 requests a full-frame or
++// legacy fallback.
++int gr_blit_frame_regions(gr_surface surface, const int *rects, int count);
++// Framebuffer surface of the last fast present, for capture; NULL when the
++// last frame went through the shadow buffer.
++gr_surface gr_get_presented_surface(void);
  // Optical fingerprint frontends mark only frames containing the lit sensor.
  void gr_set_fingerprint_pressed(bool pressed);
  bool gr_fingerprint_pressed(void);
 diff --git a/minuitwrp/include/minuitwrp/software_frame.hpp b/minuitwrp/include/minuitwrp/software_frame.hpp
 new file mode 100644
-index 0000000..c357509
+index 0000000..f00fc72
 --- /dev/null
 +++ b/minuitwrp/include/minuitwrp/software_frame.hpp
-@@ -0,0 +1,60 @@
+@@ -0,0 +1,238 @@
 +// SPDX-License-Identifier: Apache-2.0
 +#pragma once
++#include <algorithm>
 +#include <cstddef>
 +#include <cstdint>
 +#include <cstring>
 +#include <limits>
++#include <numeric>
 +#include <vector>
 +
++#if defined(__aarch64__)
++#include <arm_neon.h>
++#endif
++
++// Present a fully composited 32-bit canvas: nearest-neighbour resampling and
++// an optional R/B lane swap for RGBX framebuffers, either for the whole
++// frame or only for the destination pixels a source rectangle can change.
++// All strides are in bytes and multiples of 4 because both buffers hold
++// 32-bit pixels.
 +namespace minui_software_frame {
-+// Present a fully composited 32-bit canvas as one complete frame: optional
-+// nearest-neighbor resampling and an R/B lane swap for RGBX framebuffers.
-+// All strides are in bytes; every offset used below stays 4-byte aligned
-+// because both buffers are 32-bit pixel arrays with 4-multiple strides.
++namespace detail {
++
++inline uint32_t SwapLanes(uint32_t pixel) {
++  return (pixel & 0xFF00FF00u) | ((pixel & 0x000000FFu) << 16) | ((pixel >> 16) & 0x000000FFu);
++}
++
++// Destination pixel x samples source pixel floor(x * sw / dw). The map is
++// cached per (sw, dw) so presenting never divides per pixel.
++struct ColumnMap {
++  int source_width = 0, destination_width = 0;
++  std::vector<size_t> columns;  // destination pixel -> source byte offset
++};
++
++inline const ColumnMap &GetColumns(int source_width, int destination_width) {
++  static thread_local ColumnMap map;
++  if (map.source_width != source_width || map.destination_width != destination_width) {
++    map.columns.resize(static_cast<size_t>(destination_width));
++    for (int x = 0; x < destination_width; ++x)
++      map.columns[static_cast<size_t>(x)] =
++          static_cast<size_t>(static_cast<int64_t>(x) * source_width / destination_width) * 4;
++    map.source_width = source_width;
++    map.destination_width = destination_width;
++  }
++  return map;
++}
++
++inline void BlitRangeScalar(const uint8_t *source_row, uint8_t *destination_row,
++                            const ColumnMap &map, int x0, int x1, bool swap_rb) {
++  for (int x = x0; x <= x1; ++x) {
++    const uint32_t pixel =
++        *reinterpret_cast<const uint32_t *>(source_row + map.columns[static_cast<size_t>(x)]);
++    *reinterpret_cast<uint32_t *>(destination_row + static_cast<size_t>(x) * 4) =
++        swap_rb ? SwapLanes(pixel) : pixel;
++  }
++}
++
++inline void BlitPixelScalar(const uint8_t *source_row, uint8_t *destination_row,
++                            int source_width, int destination_width, int x, bool swap_rb) {
++  const size_t offset =
++      static_cast<size_t>(static_cast<int64_t>(x) * source_width / destination_width) * 4;
++  const uint32_t pixel = *reinterpret_cast<const uint32_t *>(source_row + offset);
++  *reinterpret_cast<uint32_t *>(destination_row + static_cast<size_t>(x) * 4) =
++      swap_rb ? SwapLanes(pixel) : pixel;
++}
++
++// Repeating resample pattern: with p = sw / gcd(sw, dw) and q = dw / gcd(sw, dw),
++// every block of q destination pixels samples p consecutive source pixels,
++// and byte index i of a block is a constant. Unscaled frames use a
++// 4-pixel block so the R/B lane swap also runs through the table path.
++// p and q must fit in [1, 4] so one 16-byte table lookup covers a block.
++struct TblMap {
++  int source_width = 0, destination_width = 0, swap_rb = -1;
++  int source_px = 0, destination_px = 0, valid = 0;
++  uint8_t index[16] = {};  // destination byte i within a block <- source byte index[i]
++};
++
++inline const TblMap &GetTblMap(int source_width, int destination_width, bool swap_rb) {
++  static thread_local TblMap map;
++  if (map.source_width == source_width && map.destination_width == destination_width &&
++      map.swap_rb == (swap_rb ? 1 : 0))
++    return map;
++  map.source_width = source_width;
++  map.destination_width = destination_width;
++  map.swap_rb = swap_rb ? 1 : 0;
++  map.valid = 0;
++  map.source_px = map.destination_px = 0;
++  int source_px, destination_px;
++  if (source_width == destination_width) {
++    source_px = destination_px = 4;
++  } else {
++    const int divisor = std::gcd(source_width, destination_width);
++    source_px = source_width / divisor;
++    destination_px = destination_width / divisor;
++    if (source_px < 1 || source_px > 4 || destination_px < 1 || destination_px > 4) return map;
++  }
++  for (int j = 0; j < destination_px; ++j) {
++    const int source_pixel =
++        static_cast<int>(static_cast<int64_t>(j) * source_px / destination_px);
++    for (int k = 0; k < 4; ++k) {
++      // BGRA bytes -> RGBX bytes swaps the first and third source lanes.
++      const int source_lane = swap_rb ? (k == 0 ? 2 : (k == 2 ? 0 : k)) : k;
++      map.index[static_cast<size_t>(4 * j + k)] =
++          static_cast<uint8_t>(4 * source_pixel + source_lane);
++    }
++  }
++  map.source_px = source_px;
++  map.destination_px = destination_px;
++  map.valid = 1;
++  return map;
++}
++
++// Present destination rows [y0, y1] and columns [x0, x1] of the frame; every
++// destination pixel samples floor(x * sw / dw), floor(y * sh / dh), which is
++// exactly the full-frame mapping, so partial and full presents agree.
++inline void PresentRange(const uint8_t *source, int sw, int sh, size_t source_stride,
++                         uint8_t *destination, int dw, int dh, size_t destination_stride,
++                         bool swap_rb, int y0, int y1, int x0, int x1) {
++  const ColumnMap &columns = GetColumns(sw, dw);
++#if defined(__aarch64__)
++  const TblMap &tbl = GetTblMap(sw, dw, swap_rb);
++#endif
++  for (int y = y0; y <= y1; ++y) {
++    const size_t source_row =
++        static_cast<size_t>(static_cast<int64_t>(y) * sh / dh);
++    const uint8_t *in = source + source_row * source_stride;
++    uint8_t *out = destination + static_cast<size_t>(y) * destination_stride;
++#if defined(__aarch64__)
++    if (tbl.valid) {
++      // Full blocks go through one table lookup per q destination pixels;
++      // only region edges fall back to the scalar pixel path.
++      const uint8x16_t indices = vld1q_u8(tbl.index);
++      const int block = tbl.destination_px;
++      const int first_block = (x0 + block - 1) / block;
++      const int head_end = std::min(x1 + 1, first_block * block);
++      int x = x0;
++      for (; x < head_end; ++x)
++        BlitPixelScalar(in, out, sw, dw, x, swap_rb);
++      const int tail_start = (x1 + 1) / block * block;
++      const uint8_t *block_source = in + static_cast<size_t>(first_block) * tbl.source_px * 4;
++      uint8_t *block_destination = out + static_cast<size_t>(first_block) * block * 4;
++      for (int b = first_block * block; b < tail_start; b += block) {
++        const uint8x16_t pixels = vld1q_u8(block_source);
++        const uint8x16_t converted = vqtbl1q_u8(pixels, indices);
++        if (block == 4) {
++          vst1q_u32(reinterpret_cast<uint32_t *>(block_destination),
++                    vreinterpretq_u32_u8(converted));
++        } else {
++          for (int i = 0; i < block; ++i)
++            reinterpret_cast<uint32_t *>(block_destination)[i] =
++                vgetq_lane_u32(vreinterpretq_u32_u8(converted), i);
++        }
++        block_source += static_cast<size_t>(tbl.source_px) * 4;
++        block_destination += static_cast<size_t>(block) * 4;
++      }
++      for (x = tail_start; x <= x1; ++x)
++        BlitPixelScalar(in, out, sw, dw, x, swap_rb);
++      continue;
++    }
++#endif
++    BlitRangeScalar(in, out, columns, x0, x1, swap_rb);
++  }
++}
++
++inline bool ValidateBuffers(const uint8_t *source, int sw, int sh, size_t source_stride,
++                            uint8_t *destination, int dw, int dh, size_t destination_stride) {
++  return source && destination && sw > 0 && sh > 0 && dw > 0 && dh > 0 &&
++         static_cast<size_t>(sw) <= SIZE_MAX / 4 &&
++         static_cast<size_t>(dw) <= SIZE_MAX / 4 &&
++         source_stride >= static_cast<size_t>(sw) * 4 &&
++         destination_stride >= static_cast<size_t>(dw) * 4 &&
++         source_stride <= SIZE_MAX / static_cast<size_t>(sh) &&
++         destination_stride <= SIZE_MAX / static_cast<size_t>(dh);
++}
++
++}  // namespace detail
++
++// Present the whole canvas. Equivalent to the reference per-pixel loop:
++// dest(x, y) = swap_rb ? swap(BGRA->RGBX) : copy of src(floor(x*sw/dw),
++// floor(y*sh/dh)); rows with identical widths and no lane swap copy verbatim.
 +inline bool Copy(const uint8_t *source, int sw, int sh, size_t source_stride,
 +                 uint8_t *destination, int dw, int dh, size_t destination_stride,
 +                 bool swap_rb) {
-+  if (!source || !destination || sw <= 0 || sh <= 0 || dw <= 0 || dh <= 0 ||
-+      static_cast<size_t>(sw) > SIZE_MAX / 4 || static_cast<size_t>(dw) > SIZE_MAX / 4 ||
-+      source_stride < static_cast<size_t>(sw) * 4 ||
-+      destination_stride < static_cast<size_t>(dw) * 4 ||
-+      source_stride > SIZE_MAX / static_cast<size_t>(sh) ||
-+      destination_stride > SIZE_MAX / static_cast<size_t>(dh)) return false;
-+  // Retain the resample map between frames: no framebuffer-sized allocations
-+  // or per-pixel divides in the presentation loop.
-+  static thread_local std::vector<size_t> columns;
-+  static thread_local int previous_sw = 0, previous_dw = 0;
-+  const bool scaled = sw != dw;
-+  if (scaled && (previous_sw != sw || previous_dw != dw)) {
-+    columns.resize(dw);
-+    for (int x = 0; x < dw; ++x)
-+      columns[x] = static_cast<size_t>(static_cast<int64_t>(x) * sw / dw) * 4;
-+    previous_sw = sw; previous_dw = dw;
-+  }
-+  for (int y = 0; y < dh; ++y) {
-+    const size_t sy = static_cast<size_t>(static_cast<int64_t>(y) * sh / dh);
-+    const uint8_t *row = source + sy * source_stride;
-+    uint8_t *output = destination + static_cast<size_t>(y) * destination_stride;
-+    if (!scaled && !swap_rb) {
-+      std::memcpy(output, row, static_cast<size_t>(dw) * 4);
-+    } else if (!scaled) {
-+      uint32_t *out = reinterpret_cast<uint32_t *>(output);
-+      const uint32_t *in = reinterpret_cast<const uint32_t *>(row);
-+      for (int x = 0; x < dw; ++x) {
-+        const uint32_t p = in[x];  // BGRA bytes -> RGBX bytes
-+        out[x] = (p & 0xFF00FF00u) | ((p & 0x000000FFu) << 16) | ((p >> 16) & 0x000000FFu);
-+      }
-+    } else if (!swap_rb) {
-+      for (int x = 0; x < dw; ++x)
-+        std::memcpy(output + static_cast<size_t>(x) * 4, row + columns[x], 4);
-+    } else {
-+      for (int x = 0; x < dw; ++x) {
-+        const uint32_t p = *reinterpret_cast<const uint32_t *>(row + columns[x]);  // BGRA -> RGBX
-+        *reinterpret_cast<uint32_t *>(output + static_cast<size_t>(x) * 4) =
-+            (p & 0xFF00FF00u) | ((p & 0x000000FFu) << 16) | ((p >> 16) & 0x000000FFu);
-+      }
++  if (!detail::ValidateBuffers(source, sw, sh, source_stride,
++                                destination, dw, dh, destination_stride))
++    return false;
++  if (sw == dw && !swap_rb) {
++    for (int y = 0; y < dh; ++y) {
++      const size_t sy = static_cast<size_t>(static_cast<int64_t>(y) * sh / dh);
++      std::memcpy(destination + static_cast<size_t>(y) * destination_stride,
++                  source + sy * source_stride, static_cast<size_t>(dw) * 4);
 +    }
++    return true;
 +  }
++  detail::PresentRange(source, sw, sh, source_stride, destination, dw, dh,
++                       destination_stride, swap_rb, 0, dh - 1, 0, dw - 1);
 +  return true;
 +}
++
++// Destination rectangle (inclusive) that a source rectangle can change:
++// every destination pixel whose nearest-neighbour source sample lies in
++// [sx, sx+rw) x [sy, sy+rh). False when the rectangle is invalid or maps to
++// no destination pixel.
++inline bool MapRegion(int sw, int sh, int dw, int dh,
++                      int sx, int sy, int rw, int rh,
++                      int *x0, int *y0, int *x1, int *y1) {
++  if (sx < 0 || sy < 0 || rw < 1 || rh < 1 || sx + rw > sw || sy + rh > sh)
++    return false;
++  *x0 = static_cast<int>((static_cast<int64_t>(sx) * dw + sw - 1) / sw);
++  *y0 = static_cast<int>((static_cast<int64_t>(sy) * dh + sh - 1) / sh);
++  *x1 = static_cast<int>((static_cast<int64_t>(sx + rw) * dw + sw - 1) / sw) - 1;
++  *y1 = static_cast<int>((static_cast<int64_t>(sy + rh) * dh + sh - 1) / sh) - 1;
++  if (*x1 >= dw) *x1 = dw - 1;
++  if (*y1 >= dh) *y1 = dh - 1;
++  return *x0 <= *x1 && *y0 <= *y1;
++}
++
++// Present only the destination pixels that a source rectangle can change;
++// everything else in the destination is left untouched. Returns false for
++// invalid arguments (the caller then presents the full frame), true if the
++// region - possibly empty after mapping - was handled.
++inline bool CopyRegion(const uint8_t *source, int sw, int sh, size_t source_stride,
++                       uint8_t *destination, int dw, int dh, size_t destination_stride,
++                       bool swap_rb, int source_x, int source_y,
++                       int region_width, int region_height) {
++  if (!detail::ValidateBuffers(source, sw, sh, source_stride,
++                                destination, dw, dh, destination_stride))
++    return false;
++  int x0, y0, x1, y1;
++  if (!MapRegion(sw, sh, dw, dh, source_x, source_y, region_width, region_height,
++                 &x0, &y0, &x1, &y1))
++    return source_x >= 0 && source_y >= 0 && region_width >= 1 && region_height >= 1 &&
++           source_x + region_width <= sw && source_y + region_height <= sh;
++  detail::PresentRange(source, sw, sh, source_stride, destination, dw, dh,
++                       destination_stride, swap_rb, y0, y1, x0, x1);
++  return true;
++}
++
 +}  // namespace minui_software_frame
