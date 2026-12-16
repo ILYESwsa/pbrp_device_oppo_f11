@@ -1,225 +1,132 @@
-== Wed Dec 16 15:37:35 UTC 2026 run=49814179455 sha=f40ebebba4bbb5d946cbcf30683016daed9e0a1e
+== Wed Dec 16 15:39:37 UTC 2026 run=49814179455 sha=f40ebebba4bbb5d946cbcf30683016daed9e0a1e
                total        used        free      shared  buff/cache   available
-Mem:           15988        5457         297          32       10233       10152
-Swap:          28671        1339       27332
-/dev/root       146G  117G   29G  81% /
+Mem:           15988        4819         418          32       10750       10790
+Swap:          28671        2116       26555
+/dev/root       146G  118G   28G  81% /
 == oom/kill messages
 == last 250 lines of build.log
-       |                            (                               )
-external/bash/subst.c:12431:33: note: use '==' to turn this assignment into an equality comparison
- 12431 |           for (eindex = 0; temp_string = expansions[eindex]; eindex++)
-       |                                        ^
-       |                                        ==
-external/bash/subst.c:12692:12: warning: array subscript is of type 'char' [-Wchar-subscripts]
- 12692 |               omap[l->word->word[oind]] = 1;
-       |                   ^~~~~~~~~~~~~~~~~~~~
-19 warnings generated.
-[ 63% 19067/29876] //external/bc:bc clang src/args.c (priority: 12)
-[ 63% 19068/29876] //external/bc:bc clang src/bc.c (priority: 12)
-[ 63% 19069/29876] //external/bc:bc clang src/bc_lex.c (priority: 12)
-[ 63% 19070/29876] //external/bc:bc clang src/bc_parse.c (priority: 12)
-[ 63% 19071/29876] //external/bc:bc clang src/data.c (priority: 12)
-[ 63% 19072/29876] //external/bc:bc clang src/dc.c (priority: 12)
-[ 63% 19073/29876] //external/bc:bc clang src/dc_lex.c (priority: 12)
-[ 63% 19074/29876] //external/bash:bash clang y.tab.c (priority: 12)
-/usr/local/src/chet/src/bash/src/parse.y:2924:28: warning: passing 'const char *' to parameter of type 'char *' discards qualifiers [-Wincompatible-pointer-types-discards-qualifiers]
- 2924 |       report_syntax_error (_("maximum here-document count exceeded"));
-      |                            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-external/bash/bashintl.h:36:18: note: expanded from macro '_'
-   36 | #define _(msgid)        gettext(msgid)
-      |                         ^~~~~~~~~~~~~~
-external/bash/include/gettext.h:46:25: note: expanded from macro 'gettext'
-   46 | # define gettext(Msgid) ((const char *) (Msgid))
-      |                         ^~~~~~~~~~~~~~~~~~~~~~~~
-/usr/local/src/chet/src/bash/src/parse.y:210:47: note: passing argument to parameter here
-  210 | static void report_syntax_error PARAMS((char *));
-      |                                               ^
-/usr/local/src/chet/src/bash/src/parse.y:4550:17: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
- 4550 |       if (etext = error_token_from_token (cond_token))
-      |           ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-/usr/local/src/chet/src/bash/src/parse.y:4550:17: note: place parentheses around the assignment to silence this warning
- 4550 |       if (etext = error_token_from_token (cond_token))
-      |                 ^                                    
-      |           (                                          )
-/usr/local/src/chet/src/bash/src/parse.y:4550:17: note: use '==' to turn this assignment into an equality comparison
- 4550 |       if (etext = error_token_from_token (cond_token))
-      |                 ^
-      |                 ==
-/usr/local/src/chet/src/bash/src/parse.y:4632:14: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
- 4632 |           if (etext = error_token_from_token (cond_token))
-      |               ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-/usr/local/src/chet/src/bash/src/parse.y:4632:14: note: place parentheses around the assignment to silence this warning
- 4632 |           if (etext = error_token_from_token (cond_token))
-      |                     ^                                    
-      |               (                                          )
-/usr/local/src/chet/src/bash/src/parse.y:4632:14: note: use '==' to turn this assignment into an equality comparison
- 4632 |           if (etext = error_token_from_token (cond_token))
-      |                     ^
-      |                     ==
-/usr/local/src/chet/src/bash/src/parse.y:4664:14: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
- 4664 |           if (etext = error_token_from_token (tok))
-      |               ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-/usr/local/src/chet/src/bash/src/parse.y:4664:14: note: place parentheses around the assignment to silence this warning
- 4664 |           if (etext = error_token_from_token (tok))
-      |                     ^                             
-      |               (                                   )
-/usr/local/src/chet/src/bash/src/parse.y:4664:14: note: use '==' to turn this assignment into an equality comparison
- 4664 |           if (etext = error_token_from_token (tok))
-      |                     ^
-      |                     ==
-/usr/local/src/chet/src/bash/src/parse.y:4715:14: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
- 4715 |           if (etext = error_token_from_token (tok))
-      |               ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-/usr/local/src/chet/src/bash/src/parse.y:4715:14: note: place parentheses around the assignment to silence this warning
- 4715 |           if (etext = error_token_from_token (tok))
-      |                     ^                             
-      |               (                                   )
-/usr/local/src/chet/src/bash/src/parse.y:4715:14: note: use '==' to turn this assignment into an equality comparison
- 4715 |           if (etext = error_token_from_token (tok))
-      |                     ^
-      |                     ==
-/usr/local/src/chet/src/bash/src/parse.y:4742:14: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
- 4742 |           if (etext = error_token_from_token (tok))
-      |               ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-/usr/local/src/chet/src/bash/src/parse.y:4742:14: note: place parentheses around the assignment to silence this warning
- 4742 |           if (etext = error_token_from_token (tok))
-      |                     ^                             
-      |               (                                   )
-/usr/local/src/chet/src/bash/src/parse.y:4742:14: note: use '==' to turn this assignment into an equality comparison
- 4742 |           if (etext = error_token_from_token (tok))
-      |                     ^
-      |                     ==
-/usr/local/src/chet/src/bash/src/parse.y:4760:22: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
- 4760 |       else if (etext = error_token_from_token (tok))
-      |                ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-/usr/local/src/chet/src/bash/src/parse.y:4760:22: note: place parentheses around the assignment to silence this warning
- 4760 |       else if (etext = error_token_from_token (tok))
-      |                      ^                             
-      |                (                                   )
-/usr/local/src/chet/src/bash/src/parse.y:4760:22: note: use '==' to turn this assignment into an equality comparison
- 4760 |       else if (etext = error_token_from_token (tok))
-      |                      ^
-      |                      ==
-/usr/local/src/chet/src/bash/src/parse.y:5690:12: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
- 5690 |   while (c = *string++)
-      |          ~~^~~~~~~~~~~
-/usr/local/src/chet/src/bash/src/parse.y:5690:12: note: place parentheses around the assignment to silence this warning
- 5690 |   while (c = *string++)
-      |            ^          
-      |          (            )
-/usr/local/src/chet/src/bash/src/parse.y:5690:12: note: use '==' to turn this assignment into an equality comparison
- 5690 |   while (c = *string++)
-      |            ^
-      |            ==
-/usr/local/src/chet/src/bash/src/parse.y:6106:9: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
- 6106 |   if (t = find_token_in_alist (tok, word_token_alist, 0))
-      |       ~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-/usr/local/src/chet/src/bash/src/parse.y:6106:9: note: place parentheses around the assignment to silence this warning
- 6106 |   if (t = find_token_in_alist (tok, word_token_alist, 0))
-      |         ^                                               
-      |       (                                                 )
-/usr/local/src/chet/src/bash/src/parse.y:6106:9: note: use '==' to turn this assignment into an equality comparison
- 6106 |   if (t = find_token_in_alist (tok, word_token_alist, 0))
-      |         ^
-      |         ==
-/usr/local/src/chet/src/bash/src/parse.y:6109:9: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
- 6109 |   if (t = find_token_in_alist (tok, other_token_alist, 0))
-      |       ~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-/usr/local/src/chet/src/bash/src/parse.y:6109:9: note: place parentheses around the assignment to silence this warning
- 6109 |   if (t = find_token_in_alist (tok, other_token_alist, 0))
-      |         ^                                                
-      |       (                                                  )
-/usr/local/src/chet/src/bash/src/parse.y:6109:9: note: use '==' to turn this assignment into an equality comparison
- 6109 |   if (t = find_token_in_alist (tok, other_token_alist, 0))
-      |         ^
-      |         ==
-/usr/local/src/chet/src/bash/src/parse.y:6261:8: warning: assigning to 'char *' from 'const char *' discards qualifiers [-Wincompatible-pointer-types-discards-qualifiers]
- 6261 |           msg = EOF_Reached ? _("syntax error: unexpected end of file") : _("syntax error");
-      |               ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-/usr/local/src/chet/src/bash/src/parse.y:6385:10: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
- 6385 |   if (ea = expanding_alias ())
-      |       ~~~^~~~~~~~~~~~~~~~~~~~
-/usr/local/src/chet/src/bash/src/parse.y:6385:10: note: place parentheses around the assignment to silence this warning
- 6385 |   if (ea = expanding_alias ())
-      |          ^                   
-      |       (                      )
-/usr/local/src/chet/src/bash/src/parse.y:6385:10: note: use '==' to turn this assignment into an equality comparison
- 6385 |   if (ea = expanding_alias ())
-      |          ^
-      |          ==
-12 warnings generated.
-[ 63% 19075/29876] //external/bc:bc clang src/dc_parse.c (priority: 12)
-[ 63% 19076/29876] //external/bc:bc clang src/history.c (priority: 12)
-[ 63% 19077/29876] //external/bc:bc clang src/file.c (priority: 12)
-[ 63% 19078/29876] //external/bc:bc clang src/lang.c (priority: 12)
-[ 63% 19079/29876] //external/bc:bc clang src/library.c (priority: 12)
-[ 63% 19080/29876] //external/bc:bc clang src/lex.c (priority: 12)
-[ 63% 19081/29876] //external/bc:bc clang src/main.c (priority: 12)
-[ 63% 19082/29876] //external/bc:bc clang src/opt.c (priority: 12)
-[ 63% 19083/29876] //external/bc:bc clang src/parse.c (priority: 12)
-[ 63% 19084/29876] //external/bc:bc clang src/num.c (priority: 12)
-[ 63% 19085/29876] //external/bc:bc clang src/rand.c (priority: 12)
-[ 63% 19086/29876] //external/bc:bc clang src/program.c (priority: 12)
-[ 63% 19087/29876] //external/bc:bc clang src/read.c (priority: 12)
-[ 63% 19088/29876] //external/bc:bc clang src/vector.c (priority: 12)
-[ 63% 19089/29876] //external/bc:bc clang gen/bc_help.c (priority: 12)
-[ 63% 19090/29876] //external/bc:bc clang gen/lib.c (priority: 12)
-[ 63% 19091/29876] //external/bc:bc clang src/vm.c (priority: 12)
-[ 63% 19092/29876] //external/boringssl:bcm_object remove addrsig bcm_object.o [apex31] (priority: 12)
-[ 63% 19093/29876] //system/core/healthd:charger clang++ charger_utils.cpp (priority: 12)
-[ 63% 19094/29876] //build/make/tools:check_radio_versions embedded python archive [linux_glibc] (priority: 12)
-[ 63% 19095/29876] //bionic/libc:crtbegin_static remove addrsig crtbegin_static.o (priority: 12)
-[ 63% 19096/29876] //bionic/libc:crtbegin_static remove addrsig crtbegin_static.o (priority: 12)
-[ 63% 19097/29876] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/bionic/libc/crtend_android/android_ramdisk_arm64_armv8-a/crtend_android.o (priority: 12)
-[ 63% 19098/29876] //external/e2fsprogs/misc:e2freefrag strip e2freefrag (priority: 12)
-[ 63% 19099/29876] //external/e2fsprogs/e2fsck:e2fsck clang e2fsck.c (priority: 12)
-[ 63% 19100/29876] //external/e2fsprogs/e2fsck:e2fsck clang super.c (priority: 12)
-[ 63% 19101/29876] //system/core/healthd:charger clang++ charger.cpp (priority: 12)
-[ 63% 19102/29876] //external/e2fsprogs/e2fsck:e2fsck clang pass1.c (priority: 12)
-[ 63% 19103/29876] //external/e2fsprogs/e2fsck:e2fsck clang pass1b.c (priority: 12)
-[ 63% 19104/29876] //external/e2fsprogs/e2fsck:e2fsck clang pass3.c (priority: 12)
-[ 63% 19105/29876] //external/e2fsprogs/e2fsck:e2fsck clang pass2.c (priority: 12)
-[ 63% 19106/29876] //external/e2fsprogs/e2fsck:e2fsck clang pass4.c (priority: 12)
-[ 63% 19107/29876] //external/e2fsprogs/e2fsck:e2fsck clang pass5.c (priority: 12)
-[ 63% 19108/29876] //external/e2fsprogs/e2fsck:e2fsck clang logfile.c (priority: 12)
-[ 63% 19109/29876] //external/e2fsprogs/e2fsck:e2fsck clang recovery.c (priority: 12)
-[ 63% 19110/29876] //external/e2fsprogs/e2fsck:e2fsck clang journal.c (priority: 12)
-[ 63% 19111/29876] //external/e2fsprogs/e2fsck:e2fsck clang revoke.c (priority: 12)
-[ 63% 19112/29876] //external/e2fsprogs/e2fsck:e2fsck clang badblocks.c (priority: 12)
-[ 63% 19113/29876] //external/e2fsprogs/e2fsck:e2fsck clang util.c (priority: 12)
-[ 63% 19114/29876] //external/e2fsprogs/e2fsck:e2fsck clang dirinfo.c (priority: 12)
-[ 63% 19115/29876] //external/e2fsprogs/e2fsck:e2fsck clang unix.c (priority: 12)
-[ 63% 19116/29876] //external/e2fsprogs/e2fsck:e2fsck clang dx_dirinfo.c (priority: 12)
-[ 63% 19117/29876] //external/e2fsprogs/e2fsck:e2fsck clang ehandler.c (priority: 12)
-[ 63% 19118/29876] //external/e2fsprogs/e2fsck:e2fsck clang message.c (priority: 12)
-[ 63% 19119/29876] //external/e2fsprogs/e2fsck:e2fsck clang problem.c (priority: 12)
-[ 63% 19120/29876] //external/e2fsprogs/e2fsck:e2fsck clang quota.c (priority: 12)
-[ 64% 19121/29876] //external/e2fsprogs/e2fsck:e2fsck clang ea_refcount.c (priority: 12)
-[ 64% 19122/29876] //external/e2fsprogs/e2fsck:e2fsck clang region.c (priority: 12)
-[ 64% 19123/29876] //external/e2fsprogs/e2fsck:e2fsck clang sigcatcher.c (priority: 12)
-[ 64% 19124/29876] //external/e2fsprogs/e2fsck:e2fsck clang rehash.c (priority: 12)
-[ 64% 19125/29876] //external/e2fsprogs/e2fsck:e2fsck clang readahead.c (priority: 12)
-[ 64% 19126/29876] //external/e2fsprogs/e2fsck:e2fsck clang extents.c (priority: 12)
-[ 64% 19127/29876] //external/e2fsprogs/contrib/android:e2fsdroid strip e2fsdroid (priority: 12)
-[ 64% 19128/29876] //system/sepolicy:file_contexts.concat.tmp generate file_contexts.concat.tmp [common] (priority: 12)
-[ 64% 19129/29876] //system/sepolicy:file_contexts_bin_gen raw genrule.sbox.textproto [common] (priority: 12)
-[ 64% 19130/29876] //external/e2fsprogs/e2fsck:e2fsck clang encrypted_files.c (priority: 12)
-[ 64% 19131/29876] //build/soong/scripts:gen_build_prop embedded python archive [linux_glibc] (priority: 12)
-[ 64% 19132/29876] //system/vold:fscryptpolicyget clang++ fscryptpolicyget.cpp (priority: 12)
-[ 64% 19133/29876]  (priority: 12)
-[ 64% 19134/29876] //system/hwservicemanager:hwservicemanager clang++ service.cpp (priority: 12)
-[ 64% 19135/29876] //system/core/init:init_first_stage clang++ block_dev_initializer.cpp (priority: 12)
-[ 64% 19136/29876] //system/core/init:init_first_stage clang++ first_stage_console.cpp (priority: 12)
-[ 64% 19137/29876] //system/core/init:init_first_stage clang++ devices.cpp (priority: 12)
-[ 64% 19138/29876] //system/core/init:init_first_stage clang++ first_stage_main.cpp (priority: 12)
-[ 64% 19139/29876] //system/core/init:init_first_stage clang++ first_stage_init.cpp (priority: 12)
-[ 64% 19140/29876] //system/core/init:init_first_stage clang++ first_stage_mount.cpp (priority: 12)
-[ 64% 19141/29876] //system/core/init:init_first_stage clang++ selabel.cpp (priority: 12)
-[ 64% 19142/29876] //system/core/init:init_first_stage clang++ reboot_utils.cpp (priority: 12)
-[ 64% 19143/29876] //system/core/init:init_first_stage clang++ service_utils.cpp (priority: 12)
-[ 64% 19144/29876] //system/core/init:init_first_stage clang++ snapuserd_transition.cpp (priority: 12)
-[ 64% 19145/29876] //system/core/init:init_first_stage clang++ switch_root.cpp (priority: 12)
-[ 64% 19146/29876] //system/core/init:init_first_stage clang++ uevent_listener.cpp (priority: 12)
+[ 66% 19825/29876] //external/e2fsprogs/lib/e2p:libext2_e2p clang hashstr.c [arm] (priority: 12)
+[ 66% 19826/29876] //external/e2fsprogs/lib/e2p:libext2_e2p clang ljs.c [arm] (priority: 12)
+[ 66% 19827/29876] //external/e2fsprogs/lib/e2p:libext2_e2p clang ls.c [arm] (priority: 12)
+[ 66% 19828/29876] //external/e2fsprogs/lib/e2p:libext2_e2p clang mntopts.c [arm] (priority: 12)
+[ 66% 19829/29876] //external/e2fsprogs/lib/e2p:libext2_e2p clang parse_num.c [arm] (priority: 12)
+[ 66% 19830/29876] //external/e2fsprogs/lib/e2p:libext2_e2p clang pe.c [arm] (priority: 12)
+[ 66% 19831/29876] //external/e2fsprogs/lib/e2p:libext2_e2p clang pf.c [arm] (priority: 12)
+[ 66% 19832/29876] //external/e2fsprogs/lib/e2p:libext2_e2p clang ps.c [arm] (priority: 12)
+[ 66% 19833/29876] //external/e2fsprogs/lib/e2p:libext2_e2p clang setflags.c [arm] (priority: 12)
+[ 66% 19834/29876] //external/e2fsprogs/lib/e2p:libext2_e2p clang setversion.c [arm] (priority: 12)
+[ 66% 19835/29876] //external/e2fsprogs/lib/e2p:libext2_e2p clang uuid.c [arm] (priority: 12)
+[ 66% 19836/29876] //external/e2fsprogs/lib/e2p:libext2_e2p clang ostype.c [arm] (priority: 12)
+[ 66% 19837/29876] //external/e2fsprogs/lib/e2p:libext2_e2p clang percent.c [arm] (priority: 12)
+[ 66% 19838/29876] //external/e2fsprogs/lib/support:libext2_profile clang prof_err.c (priority: 12)
+[ 66% 19839/29876] //external/e2fsprogs/lib/support:libext2_profile clang profile.c (priority: 12)
+[ 66% 19840/29876] //external/e2fsprogs/lib/support:libext2_profile clang prof_err.c [arm] (priority: 12)
+[ 66% 19841/29876] //external/e2fsprogs/lib/support:libext2_profile clang profile.c [arm] (priority: 12)
+[ 66% 19842/29876] //external/e2fsprogs/lib/support:libext2_quota generate toc libext2_quota.so [arm] (priority: 12)
+[ 66% 19843/29876] //external/e2fsprogs/lib/uuid:libext2_uuid static link libext2_uuid.a (priority: 12)
+[ 66% 19844/29876] //system/extras/ext4_utils:libext4_utils clang++ ext4_utils.cpp (priority: 12)
+[ 66% 19845/29876] //external/e2fsprogs/misc:libext2_misc clang create_inode.c [arm] (priority: 12)
+[ 66% 19846/29876] //system/extras/ext4_utils:libext4_utils clang++ ext4_sb.cpp (priority: 12)
+[ 66% 19847/29876] //system/extras/libfec:libfec static link libfec.a (priority: 12)
+[ 66% 19848/29876] //system/extras/libfec:libfec static link libfec.a (priority: 12)
+[ 66% 19849/29876] //external/fec:libfec_rs static link libfec_rs.a (priority: 12)
+[ 66% 19850/29876] //system/core/fs_mgr/libfs_avb:libfs_avb static link libfs_avb.a (priority: 12)
+[ 66% 19851/29876] //system/core/fs_mgr:libfs_mgr static link libfs_mgr.a (priority: 12)
+[ 66% 19852/29876] //system/extras/ext4_utils:libext4_utils clang++ wipe.cpp (priority: 12)
+[ 66% 19853/29876] //system/core/fs_mgr:libfs_mgr static link libfs_mgr.a (priority: 12)
+[ 66% 19854/29876] //external/freetype:libft2 generate toc libft2.so [arm] (priority: 12)
+[ 66% 19855/29876] //bootable/recovery/fuse_sideload:libfusesideload generate toc libfusesideload.so [arm] (priority: 12)
+[ 66% 19856/29876] //bootable/recovery/fuse_sideload:libfusesideload static link libfusesideload.a (priority: 12)
+[ 66% 19857/29876] //system/gatekeeper:libgatekeeper clang++ gatekeeper.cpp (priority: 12)
+[ 66% 19858/29876] //system/gatekeeper:libgatekeeper clang++ gatekeeper_messages.cpp (priority: 12)
+[ 66% 19859/29876] //system/gatekeeper:libgatekeeper clang++ gatekeeper.cpp [arm] (priority: 12)
+[ 66% 19860/29876] //external/gptfdisk:libgptf static link libgptf.a (priority: 12)
+[ 66% 19861/29876] //system/gatekeeper:libgatekeeper clang++ gatekeeper_messages.cpp [arm] (priority: 12)
+[ 66% 19862/29876] //system/gsid:libgsi static link libgsi.a (priority: 12)
+[ 66% 19863/29876] //system/gsid:libgsi generate toc libgsi.so (priority: 12)
+[ 66% 19864/29876] //hardware/libhardware_legacy:libhardware_legacy generate toc libhardware_legacy.so (priority: 12)
+[ 66% 19865/29876] //hardware/libhardware_legacy:libhardware_legacy clang uevent.c [arm] (priority: 12)
+[ 66% 19866/29876] //hardware/interfaces/health/utils/libhealth2impl:libhealth2impl static link libhealth2impl.a (priority: 12)
+[ 66% 19867/29876] //hardware/interfaces/health/utils/libhealth2impl:libhealth2impl clang++ BinderHealth.cpp (priority: 12)
+[ 66% 19868/29876] //hardware/interfaces/health/utils/libhealth2impl:libhealth2impl clang++ HalHealthLoop.cpp (priority: 12)
+[ 66% 19869/29876] //hardware/interfaces/health/utils/libhealth2impl:libhealth2impl clang++ Health.cpp (priority: 12)
+[ 66% 19870/29876] //hardware/interfaces/health/utils/libhealth2impl:libhealth2impl static link libhealth2impl.a (priority: 12)
+[ 66% 19871/29876] //system/core/healthd:libhealthd_charger static link libhealthd_charger.a (priority: 12)
+[ 66% 19872/29876] //system/core/healthd:libhealthd_charger_nops static link libhealthd_charger_nops.a (priority: 12)
+[ 66% 19873/29876] //system/core/healthd:libhealthd_charger_ui static link libhealthd_charger_ui.a (priority: 12)
+[ 66% 19874/29876] //system/core/healthd:libhealthd_draw static link libhealthd_draw.a (priority: 12)
+[ 66% 19875/29876] //hardware/interfaces/health/2.0/utils/libhealthhalutils:libhealthhalutils clang++ HealthHalUtils.cpp (priority: 12)
+[ 66% 19876/29876] //hardware/interfaces/health/2.0/utils/libhealthhalutils:libhealthhalutils static link libhealthhalutils.a (priority: 12)
+[ 66% 19877/29876] //hardware/interfaces/health/utils/libhealthloop:libhealthloop static link libhealthloop.a (priority: 12)
+[ 66% 19878/29876] //hardware/interfaces/health/utils/libhealthloop:libhealthloop clang++ HealthLoop.cpp (priority: 12)
+[ 66% 19879/29876] //hardware/libhardware_legacy:libhardware_legacy clang++ power.cpp [arm] (priority: 12)
+[ 66% 19880/29876] //hardware/interfaces/health/utils/libhealthloop:libhealthloop static link libhealthloop.a (priority: 12)
+[ 66% 19881/29876] //hardware/interfaces/health/utils/libhealthloop:libhealthloop clang++ utils.cpp (priority: 12)
+[ 66% 19882/29876] //hardware/interfaces/health/utils/libhealthshim:libhealthshim static link libhealthshim.a (priority: 12)
+[ 66% 19883/29876] //system/tools/hidl/utils:libhidl-gen-utils generate toc libhidl-gen-utils.so [arm] (priority: 12)
+[ 66% 19884/29876] //system/tools/hidl/utils:libhidl-gen-utils static link libhidl-gen-utils.a [arm] (priority: 12)
+[ 66% 19885/29876] //system/hwservicemanager:libhwservicemanager static link libhwservicemanager.a (priority: 12)
+[ 66% 19886/29876] //system/incremental_delivery/incfs:libincfs generate toc libincfs.so [arm] (priority: 12)
+[ 66% 19887/29876] //system/incremental_delivery/incfs:libincfs-utils static link libincfs-utils.a [arm] (priority: 12)
+[ 66% 19888/29876] //hardware/interfaces/health/utils/libhealthshim:libhealthshim clang++ shim.cpp (priority: 12)
+hardware/interfaces/health/utils/libhealthshim/shim.cpp:224:67: warning: parameter 'in_value' set but not used [-Wunused-but-set-parameter]
+  224 | ScopedAStatus HealthShim::setChargingPolicy(BatteryChargingPolicy in_value) {
+      |                                                                   ^
+1 warning generated.
+[ 66% 19889/29876] //system/core/init:libinit clang++ action_manager.cpp (priority: 12)
+[ 66% 19890/29876] //system/core/init:libinit clang++ action.cpp (priority: 12)
+[ 66% 19891/29876] //system/core/init:libinit clang++ capabilities.cpp (priority: 12)
+[ 66% 19892/29876] //system/core/init:libinit clang++ epoll.cpp (priority: 12)
+[ 66% 19893/29876] //system/core/init:libinit clang++ import_parser.cpp (priority: 12)
+[ 66% 19894/29876] //system/core/init:libinit clang++ interprocess_fifo.cpp (priority: 12)
+[ 66% 19895/29876] //system/core/init:libinit clang++ keychords.cpp (priority: 12)
+[ 66% 19896/29876] //system/core/init:libinit clang++ parser.cpp (priority: 12)
+[ 66% 19897/29876] //system/core/init:libinit clang++ property_type.cpp (priority: 12)
+[ 66% 19898/29876] //system/core/init:libinit clang++ rlimit_parser.cpp (priority: 12)
+[ 66% 19899/29876] //system/core/init:libinit clang++ action_parser.cpp (priority: 12)
+[ 66% 19900/29876] //system/core/init:libinit clang++ service_list.cpp (priority: 12)
+[ 66% 19901/29876] //system/core/init:libinit clang++ service.cpp (priority: 12)
+system/core/init/service.cpp:490:14: warning: 'setProcessGroupSwappiness' is deprecated: Unsupported in memcg v2 [-Wdeprecated-declarations]
+  490 |         if (!setProcessGroupSwappiness(uid(), pid_, swappiness_)) {
+      |              ^
+system/core/libprocessgroup/include/processgroup/processgroup.h:82:3: note: 'setProcessGroupSwappiness' has been explicitly marked deprecated here
+   82 | [[deprecated("Unsupported in memcg v2")]]
+      |   ^
+1 warning generated.
+[ 66% 19902/29876] //system/core/init:libinit clang++ service_utils.cpp (priority: 12)
+[ 66% 19903/29876] //system/core/init:libinit clang++ subcontext.cpp (priority: 12)
+[ 66% 19904/29876] //system/core/init:libinit clang++ service_parser.cpp (priority: 12)
+[ 66% 19905/29876] //system/core/init:libinit clang++ tokenizer.cpp (priority: 12)
+[ 66% 19906/29876] //system/core/init:libinit clang++ util.cpp (priority: 12)
+[ 66% 19907/29876] //system/core/init:libinit clang++ proto/system/core/init/subcontext.pb.cc (priority: 12)
+[ 66% 19908/29876] //system/core/init:libinit clang++ block_dev_initializer.cpp (priority: 12)
+[ 66% 19909/29876] //system/core/init:libinit clang++ bootchart.cpp (priority: 12)
+[ 66% 19910/29876] //system/core/init:libinit clang++ apex_init_util.cpp (priority: 12)
+[ 66% 19911/29876] //system/core/init:libinit clang++ devices.cpp (priority: 12)
+[ 66% 19912/29876] //system/core/init:libinit clang++ firmware_handler.cpp (priority: 12)
+[ 66% 19913/29876] //system/core/init:libinit clang++ first_stage_console.cpp (priority: 12)
+[ 66% 19914/29876] //system/core/init:libinit clang++ builtins.cpp (priority: 12)
+[ 66% 19915/29876] //system/core/init:libinit clang++ first_stage_init.cpp (priority: 12)
+[ 66% 19916/29876] //system/core/init:libinit clang++ fscrypt_init_extensions.cpp (priority: 12)
+[ 66% 19917/29876] //system/core/init:libinit clang++ first_stage_mount.cpp (priority: 12)
+[ 66% 19918/29876] //system/core/init:libinit clang++ lmkd_service.cpp (priority: 12)
+[ 66% 19919/29876] //system/core/init:libinit clang++ modalias_handler.cpp (priority: 12)
+[ 66% 19920/29876] //system/core/init:libinit clang++ init.cpp (priority: 12)
+[ 66% 19921/29876] //system/core/init:libinit clang++ mount_handler.cpp (priority: 12)
+[ 66% 19922/29876] //system/core/init:libinit clang++ mount_namespace.cpp (priority: 12)
+[ 66% 19923/29876] //system/core/init:libinit clang++ proto/system/core/init/persistent_properties.pb.cc (priority: 12)
+[ 66% 19924/29876] //system/core/init:libinit clang++ persistent_properties.cpp (priority: 12)
+[ 66% 19925/29876] //system/core/init:libinit clang++ proto/system/core/init/property_service.pb.cc (priority: 12)
+[ 66% 19926/29876] //system/core/init:libinit clang++ property_service.cpp (priority: 12)
+[ 66% 19927/29876] //system/core/init:libinit clang++ reboot_utils.cpp (priority: 12)
+[ 66% 19928/29876] //system/core/init:libinit clang++ security.cpp (priority: 12)
+[ 66% 19929/29876] //system/core/init:libinit clang++ selabel.cpp (priority: 12)
+[ 66% 19930/29876] //system/core/init:libinit clang++ reboot.cpp (priority: 12)
+[ 66% 19931/29876] //system/core/init:libinit clang++ selinux.cpp (priority: 12)
+[ 66% 19932/29876] //system/core/init:libinit clang++ sigchld_handler.cpp (priority: 12)
+[ 66% 19933/29876] //system/core/init:libinit clang++ switch_root.cpp (priority: 12)
+[ 66% 19934/29876] //system/core/init:libinit clang++ tradeinmode.cpp (priority: 12)
+[ 66% 19935/29876] //system/core/init:libinit clang++ uevent_listener.cpp (priority: 12)
 system/core/init/uevent_listener.cpp:196:19: warning: ISO C++ requires field designators to be specified in declaration order; field 'events' will be initialized after field 'fd' [-Wreorder-init-list]
   196 |             .fd = device_fd_.get(),
       |             ~~~~~~^~~~~~~~~~~~~~~~
@@ -230,29 +137,122 @@ bionic/libc/kernel/uapi/asm-generic/poll.h:9:16: note: expanded from macro 'POLL
     9 | #define POLLIN 0x0001
       |                ^~~~~~
 1 warning generated.
-[ 64% 19147/29876] //system/core/init:init_first_stage rustc generated_rust_staticlib/librustlibs.rs (priority: 12)
-[ 64% 19148/29876] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/bootable/recovery/init_recovery.rc/android_recovery_arm64_armv8-a/init.rc (priority: 12)
-[ 64% 19149/29876] //system/core/init:init_first_stage clang++ util.cpp (priority: 12)
-[ 64% 19150/29876] //system/security/keystore2:keystore2 clippy src/keystore2_main.rs (priority: 12)
-[ 64% 19151/29876] //system/security/keystore:keystore_cli_v2 link keystore_cli_v2 (priority: 12)
-[ 64% 19152/29876] //system/apex/proto:lib_apex_manifest_proto_lite clang++ proto/system/apex/proto/apex_manifest.pb.cc [linux_glibc] (priority: 12)
-[ 64% 19153/29876] //build/soong/linkerconfig/proto:lib_linker_config_proto_lite clang++ proto/build/soong/linkerconfig/proto/linker_config.pb.cc [linux_glibc] (priority: 12)
-[ 64% 19154/29876] //build/make/tools/aconfig/aconfig_storage_read_api:libaconfig_storage_read_api_cc generate toc libaconfig_storage_read_api_cc.so [arm] (priority: 12)
-[ 64% 19155/29876] //packages/modules/adb/crypto:libadb_crypto strip libadb_crypto.so (priority: 12)
-[ 64% 19156/29876] //packages/modules/adb/crypto:libadb_crypto static link libadb_crypto.a (priority: 12)
-[ 64% 19157/29876] //packages/modules/adb/proto:libadb_protos static link libadb_protos.a (priority: 12)
-[ 64% 19158/29876] //packages/modules/adb:libadb_sysdeps static link libadb_sysdeps.a (priority: 12)
-[ 64% 19159/29876] //packages/modules/adb/tls:libadb_tls_connection strip libadb_tls_connection.so (priority: 12)
-[ 64% 19160/29876] //packages/modules/adb/tls:libadb_tls_connection static link libadb_tls_connection.a (priority: 12)
-[ 64% 19161/29876] //packages/modules/adb/libs/adbconnection:libadbconnection_server strip libadbconnection_server.so (priority: 12)
-[ 64% 19162/29876] //packages/modules/adb/libs/adbconnection:libadbconnection_server static link libadbconnection_server.a (priority: 12)
-[ 64% 19163/29876] //packages/modules/adb:libadbd static link libadbd.a (priority: 12)
-[ 64% 19164/29876] //frameworks/native/libs/adbd_auth:libadbd_auth generate toc libadbd_auth.so (priority: 12)
-[ 64% 19165/29876] //packages/modules/adb:libadbd_core static link libadbd_core.a (priority: 12)
-[ 64% 19166/29876] //packages/modules/adb/libs/libadbd_fs:libadbd_fs generate toc libadbd_fs.so (priority: 12)
-[ 64% 19167/29876] //packages/modules/adb:libadbd_services clang++ daemon/file_sync_service.cpp (priority: 12)
-[ 64% 19168/29876] //packages/modules/adb:libadbd_services clang++ daemon/services.cpp (priority: 12)
-[ 64% 19169/29876] //packages/modules/adb:libadbd_services clang++ daemon/shell_service.cpp (priority: 12)
-[ 64% 19170/29876] //packages/modules/adb:libadbd_services clang++ daemon/tradeinmode.cpp (priority: 12)
-[ 64% 19171/29876] //packages/modules/adb:libadbd_services clang++ shell_service_protocol.cpp (priority: 12)
+[ 66% 19936/29876] //system/core/init:libinit clang++ ueventd.cpp (priority: 12)
+[ 66% 19937/29876] //system/core/init:libinit clang++ ueventd_parser.cpp (priority: 12)
+[ 66% 19938/29876] //system/core/init:libinit clang++ cpp/com_android_apex.cpp (priority: 12)
+[ 66% 19939/29876] //system/core/init:libinit clang++ snapuserd_transition.cpp (priority: 12)
+[ 66% 19940/29876] //bootable/recovery/install:libinstall static link libinstall.a [arm] (priority: 12)
+[ 66% 19941/29876] //external/libjpeg-turbo:libjpeg generate toc libjpeg.so [arm] (priority: 12)
+[ 66% 19942/29876] //external/jsoncpp:libjsoncpp generate toc libjsoncpp.so (priority: 12)
+[ 66% 19943/29876] //external/jsoncpp:libjsoncpp clang++ src/lib_json/json_reader.cpp [apex31] (priority: 12)
+[ 66% 19944/29876] //external/jsoncpp:libjsoncpp clang++ src/lib_json/json_value.cpp [apex31] (priority: 12)
+[ 66% 19945/29876] //external/jsoncpp:libjsoncpp clang++ src/lib_json/json_writer.cpp [apex31] (priority: 12)
+[ 66% 19946/29876] //external/jsoncpp:libjsoncpp generate toc libjsoncpp.so [arm] (priority: 12)
+[ 66% 19947/29876] //external/jsoncpp:libjsoncpp static link libjsoncpp.a [arm] (priority: 12)
+[ 66% 19948/29876] //system/libvintf:libkernelconfigs static link libkernelconfigs.a [arm] (priority: 12)
+[ 66% 19949/29876] //system/core/init:libinit clang++ cpp/com_android_apex_enums.cpp (priority: 12)
+[ 66% 19950/29876] //system/security/keystore2/aaid:libkeystore2_aaid clang++ aaid.cpp [arm] (priority: 12)
+[ 66% 19951/29876] //system/vold:libkeystoreinfo strip libkeystoreinfo.so (priority: 12)
+[ 66% 19952/29876] //system/security/keystore2/src/km_compat:libkm_compat generate toc libkm_compat.so [arm] (priority: 12)
+[ 66% 19953/29876] //system/security/keystore2/apc_compat:libkeystore2_apc_compat clang++ apc_compat.cpp [arm] (priority: 12)
+[ 66% 19954/29876] //packages/modules/Gki/libkver:libkver static link libkver.a [arm] (priority: 12)
+[ 66% 19955/29876] //bionic/linker:liblinker_main static link liblinker_main.a (priority: 12)
+[ 66% 19956/29876] //bionic/linker:liblinker_malloc static link liblinker_malloc.a (priority: 12)
+[ 66% 19957/29876] //system/logging/liblog:liblog static link liblog.a (priority: 12)
+[ 66% 19958/29876] //system/logging/liblog:liblog static link liblog.a (priority: 12)
+[ 66% 19959/29876] //system/logging/liblog:liblog static link liblog.a (priority: 12)
+[ 66% 19960/29876] //system/logging/liblog:liblog_for_runtime_apex static link liblog_for_runtime_apex.a (priority: 12)
+[ 66% 19961/29876] //system/logging/liblog:liblog_for_runtime_apex clang++ log_event_list.cpp [linux_glibc] (priority: 12)
+[ 66% 19962/29876] //system/logging/liblog:liblog_for_runtime_apex clang++ log_event_write.cpp [linux_glibc] (priority: 12)
+[ 66% 19963/29876] //system/logging/liblog:liblog_for_runtime_apex clang++ logger_name.cpp [linux_glibc] (priority: 12)
+[ 66% 19964/29876] //system/logging/liblog:liblog_for_runtime_apex clang++ logger_read.cpp [linux_glibc] (priority: 12)
+[ 66% 19965/29876] //system/logging/liblog:liblog_for_runtime_apex clang++ logger_write.cpp [linux_glibc] (priority: 12)
+[ 66% 19966/29876] //system/logging/liblog:liblog_for_runtime_apex clang++ logprint.cpp [linux_glibc] (priority: 12)
+[ 66% 19967/29876] //system/logging/liblog:liblog_for_runtime_apex clang++ properties.cpp [linux_glibc] (priority: 12)
+[ 66% 19968/29876] //system/logging/liblog:liblog_for_runtime_apex clang++ event_tag_map.cpp [linux_glibc] (priority: 12)
+[ 66% 19969/29876] //system/logging/logd:liblogd static link liblogd.a (priority: 12)
+[ 66% 19970/29876] //system/logging/logd:liblogd_binder static link liblogd_binder.a (priority: 12)
+[ 66% 19971/29876] //system/core/fs_mgr/liblp:liblp static link liblp.a (priority: 12)
+[ 66% 19972/29876] //external/lvgl:liblvgl_recovery clang src/lv_init.c (priority: 12)
+[ 66% 19973/29876] //external/lvgl:liblvgl_recovery clang src/core/lv_group.c (priority: 12)
+[ 66% 19974/29876] //external/lvgl:liblvgl_recovery clang src/core/lv_obj.c (priority: 12)
+[ 66% 19975/29876] //external/lvgl:liblvgl_recovery clang src/core/lv_obj_class.c (priority: 12)
+[ 66% 19976/29876] //external/lvgl:liblvgl_recovery clang src/core/lv_obj_draw.c (priority: 12)
+[ 66% 19977/29876] //external/lvgl:liblvgl_recovery clang src/core/lv_obj_event.c (priority: 12)
+[ 66% 19978/29876] //external/lvgl:liblvgl_recovery clang src/core/lv_obj_id_builtin.c (priority: 12)
+[ 66% 19979/29876] //system/security/keystore2/src/km_compat:libkm_compat_service clang++ km_compat_service.cpp [arm] (priority: 12)
+[ 66% 19980/29876] //external/lvgl:liblvgl_recovery clang src/core/lv_obj_pos.c (priority: 12)
+[ 66% 19981/29876] //external/lvgl:liblvgl_recovery clang src/core/lv_obj_property.c (priority: 12)
+[ 66% 19982/29876] //external/lvgl:liblvgl_recovery clang src/core/lv_obj_scroll.c (priority: 12)
+[ 66% 19983/29876] //external/lvgl:liblvgl_recovery clang src/core/lv_obj_style_gen.c (priority: 12)
+[ 66% 19984/29876] //external/lvgl:liblvgl_recovery clang src/core/lv_obj_style.c (priority: 12)
+[ 66% 19985/29876] //external/lvgl:liblvgl_recovery clang src/core/lv_obj_tree.c (priority: 12)
+[ 66% 19986/29876] //external/lvgl:liblvgl_recovery clang src/core/lv_observer.c (priority: 12)
+[ 66% 19987/29876] //external/lvgl:liblvgl_recovery clang src/debugging/monkey/lv_monkey.c (priority: 12)
+[ 66% 19988/29876] //external/lvgl:liblvgl_recovery clang src/core/lv_refr.c (priority: 12)
+[ 66% 19989/29876] //external/lvgl:liblvgl_recovery clang src/debugging/sysmon/lv_sysmon.c (priority: 12)
+[ 66% 19990/29876] //external/lvgl:liblvgl_recovery clang src/debugging/test/lv_test_display.c (priority: 12)
+[ 66% 19991/29876] //external/lvgl:liblvgl_recovery clang src/debugging/test/lv_test_fs.c (priority: 12)
+[ 66% 19992/29876] //external/lvgl:liblvgl_recovery clang src/debugging/test/lv_test_helpers.c (priority: 12)
+[ 66% 19993/29876] //external/lvgl:liblvgl_recovery clang src/debugging/test/lv_test_indev.c (priority: 12)
+[ 66% 19994/29876] //external/lvgl:liblvgl_recovery clang src/debugging/test/lv_test_indev_gesture.c (priority: 12)
+[ 66% 19995/29876] //external/lvgl:liblvgl_recovery clang src/debugging/test/lv_test_screenshot_compare.c (priority: 12)
+[ 66% 19996/29876] //external/lvgl:liblvgl_recovery clang src/debugging/vg_lite_tvg/vg_lite_matrix.c (priority: 12)
+[ 66% 19997/29876] //external/lvgl:liblvgl_recovery clang src/draw/lv_draw.c (priority: 12)
+[ 66% 19998/29876] //external/lvgl:liblvgl_recovery clang src/display/lv_display.c (priority: 12)
+[ 66% 19999/29876] //external/lvgl:liblvgl_recovery clang src/draw/lv_draw_3d.c (priority: 12)
+[ 66% 20000/29876] //external/lvgl:liblvgl_recovery clang src/draw/lv_draw_arc.c (priority: 12)
+[ 66% 20001/29876] //external/lvgl:liblvgl_recovery clang src/draw/lv_draw_blur.c (priority: 12)
+[ 66% 20002/29876] //external/lvgl:liblvgl_recovery clang src/draw/lv_draw_buf.c (priority: 12)
+[ 66% 20003/29876] //external/lvgl:liblvgl_recovery clang src/draw/lv_draw_image.c (priority: 12)
+[ 66% 20004/29876] //external/lvgl:liblvgl_recovery clang src/draw/lv_draw_line.c (priority: 12)
+[ 66% 20005/29876] //external/lvgl:liblvgl_recovery clang src/draw/lv_draw_label.c (priority: 12)
+[ 66% 20006/29876] //external/lvgl:liblvgl_recovery clang src/draw/lv_draw_mask.c (priority: 12)
+[ 66% 20007/29876] //external/lvgl:liblvgl_recovery clang src/draw/lv_draw_rect.c (priority: 12)
+[ 66% 20008/29876] //external/lvgl:liblvgl_recovery clang src/draw/lv_draw_triangle.c (priority: 12)
+[ 66% 20009/29876] //external/lvgl:liblvgl_recovery clang src/draw/lv_draw_vector.c (priority: 12)
+[ 66% 20010/29876] //external/lvgl:liblvgl_recovery clang src/draw/convert/lv_draw_buf_convert.c (priority: 12)
+[ 66% 20011/29876] //external/lvgl:liblvgl_recovery clang src/draw/lv_image_decoder.c (priority: 12)
+[ 66% 20012/29876] //external/lvgl:liblvgl_recovery clang src/draw/convert/helium/lv_draw_buf_convert_helium.c (priority: 12)
+[ 66% 20013/29876] //external/lvgl:liblvgl_recovery clang src/draw/convert/neon/lv_draw_buf_convert_neon.c (priority: 12)
+[ 66% 20014/29876] //external/lvgl:liblvgl_recovery clang src/draw/dma2d/lv_draw_dma2d.c (priority: 12)
+[ 66% 20015/29876] //external/lvgl:liblvgl_recovery clang src/draw/dma2d/lv_draw_dma2d_fill.c (priority: 12)
+[ 66% 20016/29876] //external/lvgl:liblvgl_recovery clang src/draw/dma2d/lv_draw_dma2d_img.c (priority: 12)
+[ 67% 20017/29876] //external/lvgl:liblvgl_recovery clang src/draw/espressif/ppa/lv_draw_ppa.c (priority: 12)
+[ 67% 20018/29876] //external/lvgl:liblvgl_recovery clang src/draw/espressif/ppa/lv_draw_ppa_buf.c (priority: 12)
+[ 67% 20019/29876] //external/lvgl:liblvgl_recovery clang src/draw/espressif/ppa/lv_draw_ppa_fill.c (priority: 12)
+[ 67% 20020/29876] //external/lvgl:liblvgl_recovery clang src/draw/espressif/ppa/lv_draw_ppa_img.c (priority: 12)
+[ 67% 20021/29876] //external/lvgl:liblvgl_recovery clang src/draw/eve/lv_draw_eve.c (priority: 12)
+[ 67% 20022/29876] //external/lvgl:liblvgl_recovery clang src/draw/eve/lv_draw_eve_arc.c (priority: 12)
+[ 67% 20023/29876] //external/lvgl:liblvgl_recovery clang src/draw/eve/lv_draw_eve_fill.c (priority: 12)
+[ 67% 20024/29876] //external/lvgl:liblvgl_recovery clang src/draw/eve/lv_draw_eve_image.c (priority: 12)
+[ 67% 20025/29876] //external/lvgl:liblvgl_recovery clang src/draw/eve/lv_draw_eve_letter.c (priority: 12)
+[ 67% 20026/29876] //external/lvgl:liblvgl_recovery clang src/draw/eve/lv_draw_eve_line.c (priority: 12)
+[ 67% 20027/29876] //external/lvgl:liblvgl_recovery clang src/draw/eve/lv_draw_eve_ram_g.c (priority: 12)
+[ 67% 20028/29876] //external/lvgl:liblvgl_recovery clang src/draw/eve/lv_draw_eve_triangle.c (priority: 12)
+[ 67% 20029/29876] //external/lvgl:liblvgl_recovery clang src/draw/eve/lv_eve.c (priority: 12)
+[ 67% 20030/29876] //external/lvgl:liblvgl_recovery clang src/draw/nanovg/lv_draw_nanovg_3d.c (priority: 12)
+[ 67% 20031/29876] //external/lvgl:liblvgl_recovery clang src/draw/nanovg/lv_draw_nanovg.c (priority: 12)
+[ 67% 20032/29876] //external/lvgl:liblvgl_recovery clang src/draw/nanovg/lv_draw_nanovg_arc.c (priority: 12)
+[ 67% 20033/29876] //external/lvgl:liblvgl_recovery clang src/draw/nanovg/lv_draw_nanovg_border.c (priority: 12)
+[ 67% 20034/29876] //external/lvgl:liblvgl_recovery clang src/draw/nanovg/lv_draw_nanovg_box_shadow.c (priority: 12)
+[ 67% 20035/29876] //external/lvgl:liblvgl_recovery clang src/draw/nanovg/lv_draw_nanovg_fill.c (priority: 12)
+[ 67% 20036/29876] //external/lvgl:liblvgl_recovery clang src/draw/nanovg/lv_draw_nanovg_grad.c (priority: 12)
+[ 67% 20037/29876] //external/lvgl:liblvgl_recovery clang src/draw/nanovg/lv_draw_nanovg_image.c (priority: 12)
+[ 67% 20038/29876] //external/lvgl:liblvgl_recovery clang src/draw/nanovg/lv_draw_nanovg_label.c (priority: 12)
+[ 67% 20039/29876] //external/lvgl:liblvgl_recovery clang src/draw/nanovg/lv_draw_nanovg_line.c (priority: 12)
+[ 67% 20040/29876] //external/lvgl:liblvgl_recovery clang src/draw/nanovg/lv_draw_nanovg_layer.c (priority: 12)
+[ 67% 20041/29876] //external/lvgl:liblvgl_recovery clang src/draw/nanovg/lv_draw_nanovg_mask_rect.c (priority: 12)
+[ 67% 20042/29876] //external/lvgl:liblvgl_recovery clang src/draw/nanovg/lv_draw_nanovg_triangle.c (priority: 12)
+[ 67% 20043/29876] //external/lvgl:liblvgl_recovery clang src/draw/nanovg/lv_draw_nanovg_vector.c (priority: 12)
+[ 67% 20044/29876] //external/lvgl:liblvgl_recovery clang src/draw/nanovg/lv_nanovg_fbo_cache.c (priority: 12)
+[ 67% 20045/29876] //external/lvgl:liblvgl_recovery clang src/draw/nanovg/lv_nanovg_image_cache.c (priority: 12)
+[ 67% 20046/29876] //external/lvgl:liblvgl_recovery clang src/draw/nanovg/lv_nanovg_utils.c (priority: 12)
+[ 67% 20047/29876] //external/lvgl:liblvgl_recovery clang src/draw/nema_gfx/lv_draw_nema_gfx_arc.c (priority: 12)
+[ 67% 20048/29876] //external/lvgl:liblvgl_recovery clang src/draw/nema_gfx/lv_draw_nema_gfx.c (priority: 12)
+[ 67% 20049/29876] //external/lvgl:liblvgl_recovery clang src/draw/nema_gfx/lv_draw_nema_gfx_border.c (priority: 12)
+[ 67% 20050/29876] //external/lvgl:liblvgl_recovery clang src/draw/nema_gfx/lv_draw_nema_gfx_fill.c (priority: 12)
+[ 67% 20051/29876] //external/lvgl:liblvgl_recovery clang src/draw/nema_gfx/lv_draw_nema_gfx_img.c (priority: 12)
+[ 67% 20052/29876] //external/lvgl:liblvgl_recovery clang src/draw/nema_gfx/lv_draw_nema_gfx_label.c (priority: 12)
+[ 67% 20053/29876] //external/lvgl:liblvgl_recovery clang src/draw/nema_gfx/lv_draw_nema_gfx_layer.c (priority: 12)
 == out/error.log
