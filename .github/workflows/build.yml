@@ -3,7 +3,7 @@ name: Build AERA recovery (CPH1911, v5)
 
 on:
   push:
-    branches: [aera-16.0-v7]
+    branches: [aera-16.0-v5]
     # Doc-only pushes must not burn a 6-hour runner (the 2026-11-16 README push did).
     paths-ignore:
       - '**.md'
