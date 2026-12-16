@@ -3,7 +3,7 @@ name: Build AERA recovery (CPH1911, v5)
 
 on:
   push:
-    branches: [aera-16.0-v5]
+    branches: [aera-16.0-v7]
     # Doc-only pushes must not burn a 6-hour runner (the 2026-11-16 README push did).
     paths-ignore:
       - '**.md'
@@ -282,6 +282,12 @@ jobs:
             fi
           }
           apply_one "$DEV/patches/system_vold-tolerant-user0-bindmount.patch" system/vold
+          # Fast software present for the fbdev (mtkfb) RGBX_8888 panel:
+          # copy the fully composited BGRA canvas to the framebuffer in one
+          # pass (nearest-neighbor resample + R/B lane swap), replacing the
+          # per-pixel pixelflinger blend. Falls back to the legacy path on
+          # any rotation, overscan, or format mismatch.
+          apply_one "$DEV/patches/bootable_recovery-fast-frame-present.patch" bootable/recovery
 
       - name: Prepare ci-logs branch
         shell: bash

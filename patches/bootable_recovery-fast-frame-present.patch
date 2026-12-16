@@ -1,0 +1,144 @@
+diff --git a/aeraui/core/engine.cpp b/aeraui/core/engine.cpp
+index 01dd21e..74aff7c 100644
+--- a/aeraui/core/engine.cpp
++++ b/aeraui/core/engine.cpp
+@@ -3947,6 +3947,16 @@ private:
+     surface.data = pixels;
+     surface.format = GGL_PIXEL_FORMAT_BGRA_8888;
+ 
++    // The LVGL canvas is already composited. Present it as a complete frame
++    // without allocating a scaled surface or blending every pixel again.
++    if (lv_display_flush_is_last(display) && gr_blit_full_frame(&surface) == 0) {
++      gr_flip();
++      self->TrackSubmittedFrame();
++      recorder::CapturePresentedFrame();
++      lv_display_flush_ready(display);
++      return;
++    }
++
+     if (lv_display_flush_is_last(display)) {
+       gr_surface output = static_cast<gr_surface>(&surface);
+       gr_surface scaled = nullptr;
+diff --git a/minuitwrp/graphics.cpp b/minuitwrp/graphics.cpp
+index 0669f36..01d36a7 100644
+--- a/minuitwrp/graphics.cpp
++++ b/minuitwrp/graphics.cpp
+@@ -39,6 +39,7 @@
+ #include "minuitwrp/placement.h"
+ #include "minuitwrp/minui.h"
+ #include "graphics.h"
++#include "minuitwrp/software_frame.hpp"
+ // For std::min and std::max
+ #include <algorithm>
+ #include <atomic>
+@@ -613,6 +614,30 @@ unsigned int gr_get_height(gr_surface surface) {
+     return ((GGLSurface*) surface)->height;
+ }
+ 
++int gr_blit_full_frame(gr_surface input) {
++    auto *surface = static_cast<GGLSurface *>(input);
++    if (!surface || !gr_draw || gr_rotation != 0 || overscan_offset_x || overscan_offset_y ||
++        surface->format != GGL_PIXEL_FORMAT_BGRA_8888 ||
++        surface->width <= 0 || surface->height <= 0 ||
++        gr_draw->pixel_bytes != 4 || gr_draw->width <= 0 || gr_draw->height <= 0)
++        return -1;
++    // The canvas is fully composited, so it can be presented as a complete
++    // frame without the per-pixel pixelflinger blend. RGBX framebuffers take
++    // the same bytes with the R and B lanes swapped; the canvas is composed
++    // over an opaque background, so its colors are already final.
++    if (gr_draw->format == GGL_PIXEL_FORMAT_BGRA_8888)
++        return minui_software_frame::Copy(
++                   surface->data, surface->width, surface->height, surface->stride * 4,
++                   gr_draw->data, gr_draw->width, gr_draw->height, gr_draw->row_bytes,
++                   false) ? 0 : -1;
++    if (gr_draw->format == GGL_PIXEL_FORMAT_RGBX_8888)
++        return minui_software_frame::Copy(
++                   surface->data, surface->width, surface->height, surface->stride * 4,
++                   gr_draw->data, gr_draw->width, gr_draw->height, gr_draw->row_bytes,
++                   true) ? 0 : -1;
++    return -1;
++}
++
+ void gr_flip() {
+     gr_draw = gr_backend->flip(gr_backend);
+     // On double buffered back ends, when we flip, we need to tell
+diff --git a/minuitwrp/include/minuitwrp/minui.h b/minuitwrp/include/minuitwrp/minui.h
+index 269f2bd..e9068e7 100644
+--- a/minuitwrp/include/minuitwrp/minui.h
++++ b/minuitwrp/include/minuitwrp/minui.h
+@@ -52,6 +52,9 @@ int gr_fb_width(void);
+ int gr_fb_height(void);
+ gr_pixel *gr_fb_data(void);
+ void gr_flip(void);
++// Copy/scale a fully composited BGRA frame straight to the framebuffer;
++// -1 requests the legacy pixelflinger fallback.
++int gr_blit_full_frame(gr_surface surface);
+ // Optical fingerprint frontends mark only frames containing the lit sensor.
+ void gr_set_fingerprint_pressed(bool pressed);
+ bool gr_fingerprint_pressed(void);
+diff --git a/minuitwrp/include/minuitwrp/software_frame.hpp b/minuitwrp/include/minuitwrp/software_frame.hpp
+new file mode 100644
+index 0000000..c357509
+--- /dev/null
++++ b/minuitwrp/include/minuitwrp/software_frame.hpp
+@@ -0,0 +1,60 @@
++// SPDX-License-Identifier: Apache-2.0
++#pragma once
++#include <cstddef>
++#include <cstdint>
++#include <cstring>
++#include <limits>
++#include <vector>
++
++namespace minui_software_frame {
++// Present a fully composited 32-bit canvas as one complete frame: optional
++// nearest-neighbor resampling and an R/B lane swap for RGBX framebuffers.
++// All strides are in bytes; every offset used below stays 4-byte aligned
++// because both buffers are 32-bit pixel arrays with 4-multiple strides.
++inline bool Copy(const uint8_t *source, int sw, int sh, size_t source_stride,
++                 uint8_t *destination, int dw, int dh, size_t destination_stride,
++                 bool swap_rb) {
++  if (!source || !destination || sw <= 0 || sh <= 0 || dw <= 0 || dh <= 0 ||
++      static_cast<size_t>(sw) > SIZE_MAX / 4 || static_cast<size_t>(dw) > SIZE_MAX / 4 ||
++      source_stride < static_cast<size_t>(sw) * 4 ||
++      destination_stride < static_cast<size_t>(dw) * 4 ||
++      source_stride > SIZE_MAX / static_cast<size_t>(sh) ||
++      destination_stride > SIZE_MAX / static_cast<size_t>(dh)) return false;
++  // Retain the resample map between frames: no framebuffer-sized allocations
++  // or per-pixel divides in the presentation loop.
++  static thread_local std::vector<size_t> columns;
++  static thread_local int previous_sw = 0, previous_dw = 0;
++  const bool scaled = sw != dw;
++  if (scaled && (previous_sw != sw || previous_dw != dw)) {
++    columns.resize(dw);
++    for (int x = 0; x < dw; ++x)
++      columns[x] = static_cast<size_t>(static_cast<int64_t>(x) * sw / dw) * 4;
++    previous_sw = sw; previous_dw = dw;
++  }
++  for (int y = 0; y < dh; ++y) {
++    const size_t sy = static_cast<size_t>(static_cast<int64_t>(y) * sh / dh);
++    const uint8_t *row = source + sy * source_stride;
++    uint8_t *output = destination + static_cast<size_t>(y) * destination_stride;
++    if (!scaled && !swap_rb) {
++      std::memcpy(output, row, static_cast<size_t>(dw) * 4);
++    } else if (!scaled) {
++      uint32_t *out = reinterpret_cast<uint32_t *>(output);
++      const uint32_t *in = reinterpret_cast<const uint32_t *>(row);
++      for (int x = 0; x < dw; ++x) {
++        const uint32_t p = in[x];  // BGRA bytes -> RGBX bytes
++        out[x] = (p & 0xFF00FF00u) | ((p & 0x000000FFu) << 16) | ((p >> 16) & 0x000000FFu);
++      }
++    } else if (!swap_rb) {
++      for (int x = 0; x < dw; ++x)
++        std::memcpy(output + static_cast<size_t>(x) * 4, row + columns[x], 4);
++    } else {
++      for (int x = 0; x < dw; ++x) {
++        const uint32_t p = *reinterpret_cast<const uint32_t *>(row + columns[x]);  // BGRA -> RGBX
++        *reinterpret_cast<uint32_t *>(output + static_cast<size_t>(x) * 4) =
++            (p & 0xFF00FF00u) | ((p & 0x000000FFu) << 16) | ((p >> 16) & 0x000000FFu);
++      }
++    }
++  }
++  return true;
++}
++}  // namespace minui_software_frame
