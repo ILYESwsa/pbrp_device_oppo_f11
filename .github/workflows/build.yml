@@ -180,6 +180,12 @@ jobs:
 
       - name: Snapshot source cache
         id: srcsnap
+        # Only when the restore missed. Re-saving a 6.6 GB snapshot every run
+        # pushed the repo over the 10 GB cache quota (old + new source cache
+        # + ccache), and GitHub then evicted the source cache or ccache, so
+        # the next build started cold. A hit keeps the existing snapshot; the
+        # sync step only fetches the delta (~13 min either way).
+        if: steps.srccache.outputs.cache-matched-key == ''
         shell: bash
         run: |
           # Rebuild the bounded source cache after every sync: manifests, every
