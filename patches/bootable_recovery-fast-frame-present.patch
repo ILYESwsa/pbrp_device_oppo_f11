@@ -312,7 +312,7 @@ index a6c76e9..d3247ee 100644
  
  minui_backend* open_fbdev();
 diff --git a/minuitwrp/graphics_fbdev.cpp b/minuitwrp/graphics_fbdev.cpp
-index 499e0ea..5c10e1b 100644
+index 499e0ea..c66aefc 100644
 --- a/minuitwrp/graphics_fbdev.cpp
 +++ b/minuitwrp/graphics_fbdev.cpp
 @@ -34,15 +34,22 @@
@@ -346,15 +346,19 @@ index 499e0ea..5c10e1b 100644
  };
  
  minui_backend* open_fbdev() {
-@@ -282,7 +290,113 @@ static GRSurface* fbdev_init(minui_backend* backend) {
+@@ -282,7 +290,125 @@ static GRSurface* fbdev_init(minui_backend* backend) {
      return gr_draw;
  }
  
 +// Composite a fully composited BGRA canvas straight into the framebuffer,
 +// skipping the shadow drawing surface and the full-frame copy in fbdev_flip.
-+// Full frames fill the back buffer, pan, and refresh the other buffer so
-+// both stay complete; partial frames write only their rectangles and mirror
-+// them, which keeps single-pixel animations cheap.
++// Full frames fill the back buffer and pan; partial frames write only their
++// rectangles. The other buffer is refreshed from the cached canvas so
++// partial presents stay valid - framebuffer memory is never read back (its
++// mapping is uncached/write-combined and reads cost several frames). A full
++// present only pays that refresh when the frame had partial intent:
++// back-to-back full-screen frames would otherwise double their framebuffer
++// writes for a mirror only partial presents need.
 +static gr_surface fbdev_present_fast(minui_backend* backend __unused,
 +                                     gr_surface canvas_surface,
 +                                     const int* rects, int rect_count) {
@@ -388,10 +392,12 @@ index 499e0ea..5c10e1b 100644
 +                            double_buffered ? "double" : "single");
 +    }
 +
-+    bool partial = rects != NULL && rect_count > 0;
-+    if (partial && !fast_back_current) {
++    const bool wants_partial = rects != NULL && rect_count > 0;
++    bool partial = wants_partial && fast_back_current;
++    if (wants_partial && !fast_back_current) {
 +        // The target buffer missed earlier frames (or was never filled);
-+        // refill it completely.
++        // refill it completely. The partial intent still refreshes the
++        // other buffer below, so partial presents stay enabled afterwards.
 +        partial = false;
 +    }
 +    const size_t source_stride = static_cast<size_t>(canvas->stride) * 4;
@@ -419,30 +425,36 @@ index 499e0ea..5c10e1b 100644
 +
 +    GRSurface* const previously_displayed = &gr_framebuffer[displayed_buffer];
 +    set_displayed_framebuffer(1 - displayed_buffer);
-+    // Keep both buffers complete: the buffer that was just on screen becomes
-+    // the back buffer of the next present.
-+    if (!partial) {
-+        memcpy(previously_displayed->data, back->data,
-+               static_cast<size_t>(back->height) * back->row_bytes);
-+    } else {
-+        for (int i = 0; i < rect_count; ++i) {
-+            const int* rect = rects + i * 4;
-+            int x0, y0, x1, y1;
-+            if (!minui_software_frame::MapRegion(
-+                    canvas->width, canvas->height, back->width, back->height,
-+                    rect[0], rect[1], rect[2] - rect[0] + 1, rect[3] - rect[1] + 1,
-+                    &x0, &y0, &x1, &y1))
-+                continue;
-+            for (int y = y0; y <= y1; ++y)
-+                memcpy(previously_displayed->data +
-+                           static_cast<size_t>(y) * previously_displayed->row_bytes +
-+                           static_cast<size_t>(x0) * 4,
-+                       back->data + static_cast<size_t>(y) * back->row_bytes +
-+                           static_cast<size_t>(x0) * 4,
-+                       static_cast<size_t>(x1 - x0 + 1) * 4);
++    // Keep the buffer that was just on screen current by re-presenting from
++    // the cached canvas (never read the framebuffer back). A partial
++    // presents only needs its rectangles; an escalated one must refill the
++    // whole buffer because it could be stale from before the fast path
++    // engaged. Genuine full frames skip the refresh: the next partial
++    // escalates to a full present instead, which costs no more than the
++    // mirror would.
++    if (wants_partial) {
++        if (partial) {
++            for (int i = 0; i < rect_count; ++i) {
++                const int* rect = rects + i * 4;
++                if (!minui_software_frame::CopyRegion(
++                        canvas->data, canvas->width, canvas->height, source_stride,
++                        previously_displayed->data, previously_displayed->width,
++                        previously_displayed->height, previously_displayed->row_bytes,
++                        swap_rb, rect[0], rect[1], rect[2] - rect[0] + 1,
++                        rect[3] - rect[1] + 1))
++                    return NULL;
++            }
++        } else if (!minui_software_frame::Copy(
++                canvas->data, canvas->width, canvas->height, source_stride,
++                previously_displayed->data, previously_displayed->width,
++                previously_displayed->height, previously_displayed->row_bytes,
++                swap_rb)) {
++            return NULL;
 +        }
++        fast_back_current = true;
++    } else {
++        fast_back_current = false;
 +    }
-+    fast_back_current = true;
 +    return static_cast<gr_surface>(back);
 +#else
 +    (void) canvas_surface;
