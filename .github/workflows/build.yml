@@ -440,7 +440,10 @@ jobs:
           ccache -s 2>&1 | tail -12 || true
 
       - name: Save ccache
-        if: always()
+        # Not on cancellation: a run cancelled by a newer push has only a
+        # partial ccache (~1 GB), and saving it made "Prune stale caches"
+        # delete the full 3 GB one, so the next build ran cold (2.5 h vs 1.5 h).
+        if: steps.build.outcome == 'success' || steps.build.outcome == 'failure'
         continue-on-error: true
         uses: actions/cache/save@v4
         with:
