@@ -1,0 +1,22 @@
+diff --git a/aeraui/core/engine.cpp b/aeraui/core/engine.cpp
+index 9fca6e6..314f2a4 100644
+--- a/aeraui/core/engine.cpp
++++ b/aeraui/core/engine.cpp
+@@ -327,12 +327,16 @@ public:
+           LV_DISPLAY_RENDER_MODE_DIRECT);
+     } else {
+       // A full-frame compositor is retained only as a safe non-DRM fallback.
++      // DIRECT keeps this one full-screen canvas between frames and lets LVGL
++      // redraw only the invalidated areas; FULL re-rendered all of the
++      // 1440x3120 canvas on the CPU for every frame (~4 fps on the F11). The
++      // canvas stays ARGB8888: it is fully opaque after the first frame.
+       lv_display_set_color_format(
+           display_, direct_scanout_ ? LV_COLOR_FORMAT_XRGB8888
+                                     : LV_COLOR_FORMAT_ARGB8888);
+       lv_display_set_buffers(display_, draw_buffer_, nullptr,
+                              static_cast<uint32_t>(buffer_size_),
+-                             LV_DISPLAY_RENDER_MODE_FULL);
++                             LV_DISPLAY_RENDER_MODE_DIRECT);
+     }
+     lv_display_set_flush_cb(display_, FlushDisplay);
+     SyncAudioRotation();
