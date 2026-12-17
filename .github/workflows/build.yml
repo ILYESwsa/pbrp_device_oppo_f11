@@ -288,6 +288,10 @@ jobs:
           # per-pixel pixelflinger blend. Falls back to the legacy path on
           # any rotation, overscan, or format mismatch.
           apply_one "$DEV/patches/bootable_recovery-fast-frame-present.patch" bootable/recovery
+          # The F11 panel is 60 Hz and the UI renders on the CPU: stop the
+          # engine loop waking every 2 ms (tuned for a 120 Hz Adreno flagship)
+          # and report a 60 Hz scheduler. Must come after the patch above.
+          apply_one "$DEV/patches/bootable_recovery-60hz-frame-cap.patch" bootable/recovery
 
       - name: Prepare ci-logs branch
         shell: bash
