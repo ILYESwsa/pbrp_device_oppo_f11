@@ -1,258 +1,258 @@
-== Fri Dec 18 07:23:30 UTC 2026 run=50237393019 sha=96e58f2b49d180d71286206b6bd032f58b3aeb28
+== Fri Dec 18 07:25:32 UTC 2026 run=50237393019 sha=96e58f2b49d180d71286206b6bd032f58b3aeb28
                total        used        free      shared  buff/cache   available
-Mem:           15987        6415        1086          19        8485        9205
-Swap:          28671         217       28454
-/dev/root       146G  116G   30G  80% /
+Mem:           15987        6536         380          27        9070        9076
+Swap:          28671         208       28463
+/dev/root       146G  118G   28G  81% /
 == oom/kill messages
 == last 250 lines of build.log
-[ 41% 12495/29876] AIDL ndk hardware/interfaces/health/aidl/aidl_api/android.hardware.health/3/android/hardware/health/IHealthInfoCallback.aidl (priority: 16)
-[ 41% 12496/29876] AIDL ndk hardware/interfaces/health/aidl/aidl_api/android.hardware.health/3/android/hardware/health/StorageInfo.aidl (priority: 16)
-[ 41% 12497/29876] //hardware/interfaces/health/aidl:android.hardware.health-V4-ndk link android.hardware.health-V4-ndk.so (priority: 16)
-[ 41% 12498/29876] //hardware/interfaces/health/2.0:android.hardware.health@2.0 strip android.hardware.health@2.0.so [arm] (priority: 16)
-[ 41% 12499/29876] //hardware/interfaces/health/2.0:android.hardware.health@2.0 link android.hardware.health@2.0.so (priority: 16)
-[ 41% 12500/29876] //hardware/interfaces/health/2.0:android.hardware.health@2.0 strip android.hardware.health@2.0.so (priority: 16)
-[ 41% 12501/29876] //hardware/interfaces/health/2.1:android.hardware.health@2.1 link android.hardware.health@2.1.so (priority: 16)
-[ 41% 12502/29876] HIDL c++-sources: hardware/interfaces/oemlock/1.0/types.hal hardware/interfaces/oemlock/1.0/IOemLock.hal hardware/interfaces/current.txt => '/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/oemlock/1.0/android.hardware.oemlock@1.0_genc++/gen/android/hardware/oemlock/1.0/OemLockAll.cpp' (priority: 16)
-[ 41% 12503/29876] HIDL c++-headers: hardware/interfaces/oemlock/1.0/types.hal hardware/interfaces/oemlock/1.0/IOemLock.hal hardware/interfaces/current.txt => '/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/oemlock/1.0/android.hardware.oemlock@1.0_genc++_headers/gen/android/hardware/oemlock/1.0/IOemLock.h' (priority: 16)
-[ 41% 12504/29876] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V3-ndk generate toc android.hardware.security.keymint-V3-ndk.so [arm] (priority: 16)
-[ 41% 12505/29876] //hardware/interfaces/vibrator/1.0:android.hardware.vibrator@1.0 strip android.hardware.vibrator@1.0.so (priority: 16)
-[ 41% 12506/29876] //hardware/interfaces/vibrator/1.0:android.hardware.vibrator@1.0 strip android.hardware.vibrator@1.0.so [arm] (priority: 16)
-[ 41% 12507/29876] //hardware/interfaces/weaver/aidl:android.hardware.weaver-V2-ndk strip android.hardware.weaver-V2-ndk.so (priority: 16)
-[ 41% 12508/29876] //hardware/interfaces/weaver/aidl:android.hardware.weaver-V2-ndk clang++ android/hardware/weaver/IWeaver.cpp [arm] (priority: 16)
-[ 41% 12509/29876] //hardware/interfaces/weaver/aidl:android.hardware.weaver-V2-ndk clang++ android/hardware/weaver/WeaverConfig.cpp [arm] (priority: 16)
-[ 41% 12510/29876] //hardware/interfaces/weaver/aidl:android.hardware.weaver-V2-ndk clang++ android/hardware/weaver/WeaverReadResponse.cpp [arm] (priority: 16)
-[ 41% 12511/29876] //hardware/interfaces/weaver/aidl:android.hardware.weaver-V2-ndk clang++ android/hardware/weaver/WeaverReadStatus.cpp [arm] (priority: 16)
-[ 41% 12512/29876] //hardware/interfaces/weaver/1.0:android.hardware.weaver@1.0 strip android.hardware.weaver@1.0.so (priority: 16)
-[ 41% 12513/29876] //hardware/interfaces/weaver/1.0:android.hardware.weaver@1.0 clang++ android/hardware/weaver/1.0/WeaverAll.cpp [arm] (priority: 16)
-[ 41% 12514/29876] //hardware/interfaces/weaver/1.0:android.hardware.weaver@1.0 clang++ android/hardware/weaver/1.0/types.cpp [arm] (priority: 16)
-[ 41% 12515/29876] //frameworks/base/keystore/aaid/aidl:android.security.aaid_aidl-cpp generate toc android.security.aaid_aidl-cpp.so [arm] (priority: 16)
-[ 41% 12516/29876] //system/security/keystore2/aidl:android.security.apc-ndk strip android.security.apc-ndk.so (priority: 16)
-[ 41% 12517/29876] //system/security/keystore2/aidl:android.security.apc-ndk clang++ android/security/apc/IConfirmationCallback.cpp [arm] (priority: 16)
-[ 41% 12518/29876] //system/security/keystore2/aidl:android.security.apc-ndk clang++ android/security/apc/IProtectedConfirmation.cpp [arm] (priority: 16)
-[ 41% 12519/29876] //system/security/keystore2/aidl:android.security.apc-ndk clang++ android/security/apc/ResponseCode.cpp [arm] (priority: 16)
-[ 41% 12520/29876] //system/security/keystore2/aidl:android.security.authorization-ndk strip android.security.authorization-ndk.so (priority: 16)
-[ 41% 12521/29876] //system/security/keystore2/aidl:android.security.authorization-ndk clang++ android/security/authorization/AuthorizationTokens.cpp [arm] (priority: 16)
-[ 41% 12522/29876] //system/security/keystore2/aidl:android.security.authorization-ndk clang++ android/security/authorization/IKeystoreAuthorization.cpp [arm] (priority: 16)
-[ 41% 12523/29876] //system/security/keystore2/aidl:android.security.authorization-ndk clang++ android/security/authorization/ResponseCode.cpp [arm] (priority: 16)
-[ 41% 12524/29876] //system/security/keystore2/aidl:android.security.compat-ndk strip android.security.compat-ndk.so [arm] (priority: 16)
-[ 41% 12525/29876]  (priority: 16)
-[ 41% 12526/29876] //system/security/keystore2/aidl:android.security.maintenance-ndk strip android.security.maintenance-ndk.so (priority: 16)
-[ 41% 12527/29876] //system/security/keystore2/aidl:android.security.maintenance-ndk clang++ android/security/maintenance/IKeystoreMaintenance.cpp [arm] (priority: 16)
-[ 41% 12528/29876] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V4-ndk strip android.system.keystore2-V4-ndk.so (priority: 16)
-[ 41% 12529/29876] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V4-ndk clang++ android/system/keystore2/AuthenticatorSpec.cpp [arm] (priority: 16)
-[ 41% 12530/29876] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V4-ndk clang++ android/system/keystore2/Authorization.cpp [arm] (priority: 16)
-[ 41% 12531/29876] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V4-ndk clang++ android/system/keystore2/CreateOperationResponse.cpp [arm] (priority: 16)
-[ 41% 12532/29876] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V4-ndk clang++ android/system/keystore2/Domain.cpp [arm] (priority: 16)
-[ 41% 12533/29876] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V4-ndk clang++ android/system/keystore2/EphemeralStorageKeyResponse.cpp [arm] (priority: 16)
-[ 41% 12534/29876] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V4-ndk clang++ android/system/keystore2/IKeystoreOperation.cpp [arm] (priority: 16)
-[ 41% 12535/29876] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V4-ndk clang++ android/system/keystore2/IKeystoreSecurityLevel.cpp [arm] (priority: 16)
-[ 41% 12536/29876] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V4-ndk clang++ android/system/keystore2/IKeystoreService.cpp [arm] (priority: 16)
-[ 41% 12537/29876] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V4-ndk clang++ android/system/keystore2/KeyDescriptor.cpp [arm] (priority: 16)
-[ 41% 12538/29876] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V4-ndk clang++ android/system/keystore2/KeyEntryResponse.cpp [arm] (priority: 16)
-[ 41% 12539/29876] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V4-ndk clang++ android/system/keystore2/KeyMetadata.cpp [arm] (priority: 16)
-[ 41% 12540/29876] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V4-ndk clang++ android/system/keystore2/KeyParameters.cpp [arm] (priority: 16)
-[ 41% 12541/29876] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V4-ndk clang++ android/system/keystore2/KeyPermission.cpp [arm] (priority: 16)
-[ 41% 12542/29876] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V4-ndk clang++ android/system/keystore2/OperationChallenge.cpp [arm] (priority: 16)
-[ 41% 12543/29876] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V4-ndk clang++ android/system/keystore2/ResponseCode.cpp [arm] (priority: 16)
-[ 41% 12544/29876] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V5-ndk generate toc android.system.keystore2-V5-ndk.so [arm] (priority: 16)
-[ 41% 12545/29876] //system/hardware/interfaces/suspend/aidl:android.system.suspend-V1-ndk strip android.system.suspend-V1-ndk.so (priority: 16)
-[ 41% 12546/29876] //build/make/backported_fixes:backported_fixes_proto javac [linux_glibc common] (priority: 16)
-[ 41% 12547/29876] //build/make/tools:check_elf_file python library archive [linux_glibc] (priority: 16)
-[ 42% 12548/29876] //bionic/libc:crt_pad_segment clang arch-common/bionic/crt_pad_segment.S [arm] (priority: 16)
-[ 42% 12549/29876] //bionic/libc:crtbegin_dynamic clang arch-common/bionic/crtbegin.c (priority: 16)
-[ 42% 12550/29876] //bionic/libc:crtbegin_dynamic link crtbegin_dynamic.o (priority: 16)
-[ 42% 12551/29876] //bionic/libc:crtbegin_so clang arch-common/bionic/crtbegin_so.c [apex31] (priority: 16)
-[ 42% 12552/29876] //bionic/libc:crtbegin_so link crtbegin_so.o [arm] (priority: 16)
-[ 42% 12553/29876] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/bionic/libc/crtbrand/android_arm64_armv8-a_apex31/crtbrand.o (priority: 16)
-[ 42% 12554/29876] //bionic/libc:crtend_android clang arch-common/bionic/crtend.S (priority: 16)
-[ 42% 12555/29876] //bionic/libc:crtend_so clang arch-common/bionic/crtend_so.S [arm] (priority: 16)
-[ 42% 12556/29876] //external/fmtlib:fmtlib clang++ src/format.cc [arm] (priority: 16)
-[ 42% 12557/29876] //external/icu:icu_aconfig_flags_lib aconfig.srcjar [linux_glibc common] (priority: 16)
-[ 42% 12558/29876] //system/apex/proto:lib_apex_manifest_proto_lite protoc apex_manifest.proto (priority: 16)
-[ 42% 12559/29876] //build/make/tools/aconfig/aconfig_storage_read_api:libaconfig_storage_read_api_cc strip libaconfig_storage_read_api_cc.so (priority: 16)
-[ 42% 12560/29876] //build/make/tools/aconfig/aconfig_storage_read_api:libaconfig_storage_read_api_cc raw librustlibs.rs [arm] (priority: 16)
-[ 42% 12561/29876] //build/make/tools/aconfig/aconfig_storage_read_api:libaconfig_storage_read_api_cxx_bridge rustc src/lib.rs [arm] (priority: 16)
-[ 42% 12562/29876] //packages/modules/adb/proto:libadb_protos link libadb_protos.so (priority: 16)
-[ 42% 12563/29876] //packages/modules/adb:libadb_sysdeps link libadb_sysdeps.so (priority: 16)
-[ 42% 12564/29876] //system/tools/aidl/metadata:libaidlmetadata clang++ metadata.cpp [linux_glibc] (priority: 16)
-[ 42% 12565/29876] //system/apex/libs/libapexsupport:libapexsupport generate toc libapexsupport.so (priority: 16)
-[ 42% 12566/29876] //system/libvintf:libassemblevintf clang++ AssembleVintf.cpp [linux_glibc] (priority: 16)
-[ 42% 12567/29876] //system/core/libasyncio:libasyncio strip libasyncio.so (priority: 16)
-[ 42% 12568/29876] //system/core/libasyncio:libasyncio clang++ AsyncIO.cpp [arm] (priority: 16)
-[ 42% 12569/29876] //system/libbase:libbase static link libbase.a (priority: 16)
-[ 42% 12570/29876] //frameworks/native/libs/binder:libbinder clang++ BufferedTextOutput.cpp (priority: 16)
-[ 42% 12571/29876] //frameworks/native/libs/binder:libbinder clang++ BackendUnifiedServiceManager.cpp (priority: 16)
-[ 42% 12572/29876] //frameworks/native/libs/binder:libbinder clang++ IPCThreadState.cpp (priority: 16)
-[ 42% 12573/29876] //frameworks/native/libs/binder:libbinder clang++ IServiceManager.cpp (priority: 16)
-[ 42% 12574/29876] //frameworks/native/libs/binder:libbinder clang++ IServiceManagerFFI.cpp (priority: 16)
-[ 42% 12575/29876] //frameworks/native/libs/binder:libbinder clang++ ProcessState.cpp (priority: 16)
-[ 42% 12576/29876] //frameworks/native/libs/binder:libbinder clang++ Static.cpp (priority: 16)
-[ 42% 12577/29876] //frameworks/native/libs/binder:libbinder clang++ android/os/ConnectionInfo.cpp (priority: 16)
-[ 42% 12578/29876] //frameworks/native/libs/binder:libbinder clang++ android/os/IClientCallback.cpp (priority: 16)
-[ 42% 12579/29876] //frameworks/native/libs/binder:libbinder clang++ android/os/IServiceCallback.cpp (priority: 16)
-[ 42% 12580/29876] //frameworks/native/libs/binder:libbinder clang++ android/os/IServiceManager.cpp (priority: 16)
-[ 42% 12581/29876] //frameworks/native/libs/binder:libbinder clang++ android/os/Service.cpp (priority: 16)
-[ 42% 12582/29876] //frameworks/native/libs/binder:libbinder clang++ android/os/ServiceWithMetadata.cpp (priority: 16)
-[ 42% 12583/29876] //frameworks/native/libs/binder:libbinder clang++ android/os/ServiceDebugInfo.cpp (priority: 16)
-[ 42% 12584/29876] //frameworks/native/libs/binder:libbinder clang++ android/os/IAccessor.cpp (priority: 16)
-[ 42% 12585/29876] //frameworks/native/libs/binder:libbinder clang++ OS_android.cpp (priority: 16)
-[ 42% 12586/29876] //frameworks/native/libs/binder:libbinder clang++ OS_unix_base.cpp (priority: 16)
-[ 42% 12587/29876] //frameworks/native/libs/binder:libbinder clang++ Binder.cpp (priority: 16)
-[ 42% 12588/29876] //frameworks/native/libs/binder:libbinder clang++ BpBinder.cpp (priority: 16)
-[ 42% 12589/29876] //frameworks/native/libs/binder:libbinder clang++ Debug.cpp (priority: 16)
-[ 42% 12590/29876] //frameworks/native/libs/binder:libbinder clang++ FdTrigger.cpp (priority: 16)
-[ 42% 12591/29876] //frameworks/native/libs/binder:libbinder clang++ IInterface.cpp (priority: 16)
-[ 42% 12592/29876] //frameworks/native/libs/binder:libbinder clang++ IResultReceiver.cpp (priority: 16)
-[ 42% 12593/29876] //frameworks/native/libs/binder:libbinder clang++ Parcel.cpp (priority: 16)
-[ 42% 12594/29876] //frameworks/native/libs/binder:libbinder clang++ ParcelFileDescriptor.cpp (priority: 16)
-[ 42% 12595/29876] //frameworks/native/libs/binder:libbinder clang++ RecordedTransaction.cpp (priority: 16)
-[ 42% 12596/29876] //frameworks/native/libs/binder:libbinder clang++ RpcSession.cpp (priority: 16)
-[ 42% 12597/29876] //frameworks/native/libs/binder:libbinder clang++ RpcServer.cpp (priority: 16)
-[ 42% 12598/29876] //frameworks/native/libs/binder:libbinder clang++ RpcState.cpp (priority: 16)
-[ 42% 12599/29876] //frameworks/native/libs/binder:libbinder clang++ RpcTransportRaw.cpp (priority: 16)
-[ 42% 12600/29876] //frameworks/native/libs/binder:libbinder clang++ Stability.cpp (priority: 16)
-[ 42% 12601/29876] //frameworks/native/libs/binder:libbinder clang++ Status.cpp (priority: 16)
-[ 42% 12602/29876] //frameworks/native/libs/binder:libbinder clang++ TextOutput.cpp (priority: 16)
-[ 42% 12603/29876] //frameworks/native/libs/binder:libbinder clang++ Utils.cpp (priority: 16)
-[ 42% 12604/29876] //frameworks/native/libs/binder:libbinder clang++ file.cpp (priority: 16)
-[ 42% 12605/29876] //frameworks/native/libs/binder:libbinder clang++ IMemory.cpp (priority: 16)
-[ 42% 12606/29876] //frameworks/native/libs/binder:libbinder clang++ IShellCallback.cpp (priority: 16)
-[ 42% 12607/29876] //frameworks/native/libs/binder:libbinder clang++ LazyServiceRegistrar.cpp (priority: 16)
-[ 42% 12608/29876] //frameworks/native/libs/binder:libbinder clang++ MemoryBase.cpp (priority: 16)
-[ 42% 12609/29876] //frameworks/native/libs/binder:libbinder clang++ MemoryDealer.cpp (priority: 16)
-[ 42% 12610/29876] //frameworks/native/libs/binder:libbinder clang++ MemoryHeapBase.cpp (priority: 16)
-[ 42% 12611/29876] //frameworks/native/libs/binder:libbinder clang++ ParcelableHolder.cpp (priority: 16)
-[ 42% 12612/29876] //frameworks/native/libs/binder:libbinder clang++ PersistableBundle.cpp (priority: 16)
-[ 42% 12613/29876] //frameworks/native/libs/binder/ndk:libbinder_ndk header-abi-diff libbinder_ndk.so.llndk202404.abidiff [arm] (priority: 16)
-[ 42% 12614/29876] //frameworks/native/libs/binder/ndk:libbinder_ndk header-abi-diff libbinder_ndk.so.llndk.abidiff [arm] (priority: 16)
-[ 42% 12615/29876] //frameworks/native/libs/binder/ndk:libbinder_ndk header-abi-diff libbinder_ndk.so.apex35.abidiff [arm] (priority: 16)
-[ 42% 12616/29876] //frameworks/native/libs/binder/ndk:libbinder_ndk header-abi-diff libbinder_ndk.so.apex.abidiff [arm] (priority: 16)
-[ 42% 12617/29876] //frameworks/native/libs/binder/ndk:libbinder_ndk strip libbinder_ndk.so (priority: 16)
-[ 42% 12618/29876] //hardware/interfaces/boot/aidl/client:libboot_control_client strip libboot_control_client.so (priority: 16)
-[ 42% 12619/29876] //hardware/interfaces/boot/aidl/client:libboot_control_client clang++ BootControlClient.cpp [arm] (priority: 16)
-[ 42% 12620/29876] //bootable/recovery/bootloader_message:libbootloader_message strip libbootloader_message.so (priority: 16)
-[ 42% 12621/29876] //bootable/recovery/bootloader_message:libbootloader_message clang++ bootloader_message.cpp [arm] (priority: 16)
-[ 42% 12622/29876] //bionic/libc:libc link libc.so [arm] (priority: 16)
-[ 42% 12623/29876] //prebuilts/clang/host/linux-x86:libc++ strip libc++.so [apex31] (priority: 16)
-[ 42% 12624/29876] //prebuilts/clang/host/linux-x86:libc++ prebuilt shared library [arm] (priority: 16)
-[ 42% 12625/29876] //external/libcap:libcap clang libcap/cap_alloc.c [linux_glibc] (priority: 16)
-[ 42% 12626/29876] //external/libcap:libcap clang libcap/cap_extint.c [linux_glibc] (priority: 16)
-[ 42% 12627/29876] //external/libcap:libcap clang libcap/cap_file.c [linux_glibc] (priority: 16)
-[ 42% 12628/29876] //external/libcap:libcap clang libcap/cap_flag.c [linux_glibc] (priority: 16)
-[ 42% 12629/29876] //external/libcap:libcap clang libcap/cap_proc.c [linux_glibc] (priority: 16)
-[ 42% 12630/29876] //external/libcap:libcap clang libcap/cap_text.c [linux_glibc] (priority: 16)
-[ 42% 12631/29876] //external/libchrome:libchrome strip libchrome.so (priority: 16)
-[ 42% 12632/29876] //external/libchrome:libchrome clang++ base/at_exit.cc [arm] (priority: 16)
-[ 42% 12633/29876] //external/libchrome:libchrome clang++ base/barrier_closure.cc [arm] (priority: 16)
-[ 42% 12634/29876] //external/libchrome:libchrome clang++ base/base64.cc [arm] (priority: 16)
-[ 42% 12635/29876] //external/libchrome:libchrome clang++ base/base64url.cc [arm] (priority: 16)
-[ 42% 12636/29876] //external/libchrome:libchrome clang++ base/base_paths.cc [arm] (priority: 16)
-[ 42% 12637/29876] //external/libchrome:libchrome clang++ base/base_paths_posix.cc [arm] (priority: 16)
-[ 42% 12638/29876] //external/libchrome:libchrome clang++ base/base_switches.cc [arm] (priority: 16)
-[ 42% 12639/29876] //external/libchrome:libchrome clang++ base/big_endian.cc [arm] (priority: 16)
-[ 42% 12640/29876] //external/libchrome:libchrome clang++ base/build_time.cc [arm] (priority: 16)
-[ 42% 12641/29876] //external/libchrome:libchrome clang++ base/callback_helpers.cc [arm] (priority: 16)
-[ 42% 12642/29876] //external/libchrome:libchrome clang++ base/callback_internal.cc [arm] (priority: 16)
-[ 42% 12643/29876] //external/libchrome:libchrome clang++ base/command_line.cc [arm] (priority: 16)
-[ 42% 12644/29876] //external/libchrome:libchrome clang++ base/cpu.cc [arm] (priority: 16)
-[ 42% 12645/29876] //external/libchrome:libchrome clang++ base/debug/activity_tracker.cc [arm] (priority: 16)
-[ 42% 12646/29876] //external/libchrome:libchrome clang++ base/debug/alias.cc [arm] (priority: 16)
-[ 42% 12647/29876] //external/libchrome:libchrome clang++ base/debug/crash_logging.cc [arm] (priority: 16)
-[ 42% 12648/29876] //external/libchrome:libchrome clang++ base/debug/debugger.cc [arm] (priority: 16)
-[ 42% 12649/29876] //external/libchrome:libchrome clang++ base/debug/debugger_posix.cc [arm] (priority: 16)
-[ 42% 12650/29876] //external/libchrome:libchrome clang++ base/debug/dump_without_crashing.cc [arm] (priority: 16)
-[ 42% 12651/29876] //external/libchrome:libchrome clang++ base/debug/proc_maps_linux.cc [arm] (priority: 16)
-[ 42% 12652/29876] //external/libchrome:libchrome clang++ base/debug/profiler.cc [arm] (priority: 16)
-[ 42% 12653/29876] //external/libchrome:libchrome clang++ base/debug/stack_trace.cc [arm] (priority: 16)
-[ 42% 12654/29876] //external/libchrome:libchrome clang++ base/debug/task_annotator.cc [arm] (priority: 16)
-[ 42% 12655/29876] //external/libchrome:libchrome clang++ base/environment.cc [arm] (priority: 16)
-[ 42% 12656/29876] //external/libchrome:libchrome clang++ base/feature_list.cc [arm] (priority: 16)
-[ 42% 12657/29876] //external/libchrome:libchrome clang++ base/files/file.cc [arm] (priority: 16)
-[ 42% 12658/29876] //external/libchrome:libchrome clang++ base/files/file_descriptor_watcher_posix.cc [arm] (priority: 16)
-[ 42% 12659/29876] //external/libchrome:libchrome clang++ base/files/file_enumerator.cc [arm] (priority: 16)
-[ 42% 12660/29876] //external/libchrome:libchrome clang++ base/files/file_enumerator_posix.cc [arm] (priority: 16)
-[ 42% 12661/29876] //external/libchrome:libchrome clang++ base/files/file_path.cc [arm] (priority: 16)
-[ 42% 12662/29876] //external/libchrome:libchrome clang++ base/files/file_path_constants.cc [arm] (priority: 16)
-[ 42% 12663/29876] //external/libchrome:libchrome clang++ base/files/file_path_watcher.cc [arm] (priority: 16)
-[ 42% 12664/29876] //external/libchrome:libchrome clang++ base/files/file_posix.cc [arm] (priority: 16)
-[ 42% 12665/29876] //external/libchrome:libchrome clang++ base/files/file_tracing.cc [arm] (priority: 16)
-[ 42% 12666/29876] //external/libchrome:libchrome clang++ base/files/file_util.cc [arm] (priority: 16)
-[ 42% 12667/29876] //external/libchrome:libchrome clang++ base/files/file_util_posix.cc [arm] (priority: 16)
-[ 42% 12668/29876] //external/libchrome:libchrome clang++ base/files/important_file_writer.cc [arm] (priority: 16)
-[ 42% 12669/29876] //external/libchrome:libchrome clang++ base/files/memory_mapped_file.cc [arm] (priority: 16)
-[ 42% 12670/29876] //external/libchrome:libchrome clang++ base/files/memory_mapped_file_posix.cc [arm] (priority: 16)
-[ 42% 12671/29876] //external/libchrome:libchrome clang++ base/files/scoped_file.cc [arm] (priority: 16)
-[ 42% 12672/29876] //external/libchrome:libchrome clang++ base/files/scoped_temp_dir.cc [arm] (priority: 16)
-[ 42% 12673/29876] //external/libchrome:libchrome clang++ base/guid.cc [arm] (priority: 16)
-[ 42% 12674/29876] //external/libchrome:libchrome clang++ base/hash.cc [arm] (priority: 16)
-[ 42% 12675/29876] //external/libchrome:libchrome clang++ base/json/json_file_value_serializer.cc [arm] (priority: 16)
-[ 42% 12676/29876] //external/libchrome:libchrome clang++ base/json/json_parser.cc [arm] (priority: 16)
-[ 42% 12677/29876] //external/libchrome:libchrome clang++ base/json/json_reader.cc [arm] (priority: 16)
-[ 42% 12678/29876] //external/libchrome:libchrome clang++ base/json/json_string_value_serializer.cc [arm] (priority: 16)
-[ 42% 12679/29876] //external/libchrome:libchrome clang++ base/json/json_value_converter.cc [arm] (priority: 16)
-[ 42% 12680/29876] //external/libchrome:libchrome clang++ base/json/json_writer.cc [arm] (priority: 16)
-[ 42% 12681/29876] //external/libchrome:libchrome clang++ base/json/string_escape.cc [arm] (priority: 16)
-[ 42% 12682/29876] //external/libchrome:libchrome clang++ base/lazy_instance_helpers.cc [arm] (priority: 16)
-[ 42% 12683/29876] //external/libchrome:libchrome clang++ base/location.cc [arm] (priority: 16)
-[ 42% 12684/29876] //external/libchrome:libchrome clang++ base/logging.cc [arm] (priority: 16)
-[ 42% 12685/29876] //external/libchrome:libchrome clang++ base/md5.cc [arm] (priority: 16)
-[ 42% 12686/29876] //external/libchrome:libchrome clang++ base/memory/aligned_memory.cc [arm] (priority: 16)
-[ 42% 12687/29876] //external/libchrome:libchrome clang++ base/memory/platform_shared_memory_region.cc [arm] (priority: 16)
-[ 42% 12688/29876] //external/libchrome:libchrome clang++ base/memory/read_only_shared_memory_region.cc [arm] (priority: 16)
-[ 42% 12689/29876] //external/libchrome:libchrome clang++ base/memory/ref_counted.cc [arm] (priority: 16)
-[ 42% 12690/29876] //external/libchrome:libchrome clang++ base/memory/ref_counted_memory.cc [arm] (priority: 16)
-[ 42% 12691/29876] //external/libchrome:libchrome clang++ base/memory/shared_memory_handle.cc [arm] (priority: 16)
-[ 42% 12692/29876] //external/libchrome:libchrome clang++ base/memory/shared_memory_helper.cc [arm] (priority: 16)
-[ 42% 12693/29876] //external/libchrome:libchrome clang++ base/memory/shared_memory_mapping.cc [arm] (priority: 16)
-[ 42% 12694/29876] //external/libchrome:libchrome clang++ base/memory/unsafe_shared_memory_region.cc [arm] (priority: 16)
-[ 42% 12695/29876] //external/libchrome:libchrome clang++ base/memory/weak_ptr.cc [arm] (priority: 16)
-[ 42% 12696/29876] //external/libchrome:libchrome clang++ base/memory/writable_shared_memory_region.cc [arm] (priority: 16)
-[ 42% 12697/29876] //external/libchrome:libchrome clang++ base/message_loop/incoming_task_queue.cc [arm] (priority: 16)
-[ 42% 12698/29876] //external/libchrome:libchrome clang++ base/message_loop/message_loop.cc [arm] (priority: 16)
-[ 42% 12699/29876] //external/libchrome:libchrome clang++ base/message_loop/message_loop_current.cc [arm] (priority: 16)
-[ 42% 12700/29876] //external/libchrome:libchrome clang++ base/message_loop/message_loop_task_runner.cc [arm] (priority: 16)
-[ 42% 12701/29876] //external/libchrome:libchrome clang++ base/message_loop/message_pump.cc [arm] (priority: 16)
-[ 42% 12702/29876] //external/libchrome:libchrome clang++ base/message_loop/message_pump_default.cc [arm] (priority: 16)
-[ 42% 12703/29876] //external/libchrome:libchrome clang++ base/message_loop/message_pump_libevent.cc [arm] (priority: 16)
-[ 42% 12704/29876] //external/libchrome:libchrome clang++ base/message_loop/watchable_io_message_pump_posix.cc [arm] (priority: 16)
-[ 42% 12705/29876] //external/libchrome:libchrome clang++ base/metrics/bucket_ranges.cc [arm] (priority: 16)
-[ 42% 12706/29876] //external/libchrome:libchrome clang++ base/metrics/dummy_histogram.cc [arm] (priority: 16)
-[ 42% 12707/29876] //external/libchrome:libchrome clang++ base/metrics/field_trial.cc [arm] (priority: 16)
-[ 42% 12708/29876] //external/libchrome:libchrome clang++ base/metrics/field_trial_param_associator.cc [arm] (priority: 16)
-[ 42% 12709/29876] //external/libchrome:libchrome clang++ base/metrics/histogram.cc [arm] (priority: 16)
-[ 42% 12710/29876] //external/libchrome:libchrome clang++ base/metrics/histogram_base.cc [arm] (priority: 16)
-[ 42% 12711/29876] //external/libchrome:libchrome clang++ base/metrics/histogram_functions.cc [arm] (priority: 16)
-[ 42% 12712/29876] //external/libchrome:libchrome clang++ base/metrics/histogram_samples.cc [arm] (priority: 16)
-[ 42% 12713/29876] //external/libchrome:libchrome clang++ base/metrics/histogram_snapshot_manager.cc [arm] (priority: 16)
-[ 42% 12714/29876] //external/libchrome:libchrome clang++ base/metrics/metrics_hashes.cc [arm] (priority: 16)
-[ 42% 12715/29876] //external/libchrome:libchrome clang++ base/metrics/persistent_histogram_allocator.cc [arm] (priority: 16)
-[ 42% 12716/29876] //external/libchrome:libchrome clang++ base/metrics/persistent_memory_allocator.cc [arm] (priority: 16)
-[ 42% 12717/29876] //external/libchrome:libchrome clang++ base/metrics/persistent_sample_map.cc [arm] (priority: 16)
-[ 42% 12718/29876] //external/libchrome:libchrome clang++ base/metrics/sample_map.cc [arm] (priority: 16)
-[ 42% 12719/29876] //external/libchrome:libchrome clang++ base/metrics/sample_vector.cc [arm] (priority: 16)
-[ 42% 12720/29876] //external/libchrome:libchrome clang++ base/metrics/sparse_histogram.cc [arm] (priority: 16)
-[ 42% 12721/29876] //external/libchrome:libchrome clang++ base/metrics/statistics_recorder.cc [arm] (priority: 16)
-[ 42% 12722/29876] //external/libchrome:libchrome clang++ base/native_library.cc [arm] (priority: 16)
-[ 42% 12723/29876] //external/libchrome:libchrome clang++ base/native_library_posix.cc [arm] (priority: 16)
-[ 42% 12724/29876] //external/libchrome:libchrome clang++ base/observer_list_threadsafe.cc [arm] (priority: 16)
-[ 42% 12725/29876] //external/libchrome:libchrome clang++ base/path_service.cc [arm] (priority: 16)
-[ 42% 12726/29876] //external/libchrome:libchrome clang++ base/pending_task.cc [arm] (priority: 16)
-[ 42% 12727/29876] //external/libchrome:libchrome clang++ base/pickle.cc [arm] (priority: 16)
-[ 42% 12728/29876] //external/libchrome:libchrome clang++ base/posix/file_descriptor_shuffle.cc [arm] (priority: 16)
-[ 42% 12729/29876] //external/libchrome:libchrome clang++ base/posix/global_descriptors.cc [arm] (priority: 16)
-[ 42% 12730/29876] //external/libchrome:libchrome clang++ base/posix/safe_strerror.cc [arm] (priority: 16)
-[ 42% 12731/29876] //external/libchrome:libchrome clang++ base/process/kill.cc [arm] (priority: 16)
-[ 42% 12732/29876] //external/libchrome:libchrome clang++ base/process/kill_posix.cc [arm] (priority: 16)
-[ 42% 12733/29876] //external/libchrome:libchrome clang++ base/process/launch.cc [arm] (priority: 16)
-[ 42% 12734/29876] //external/libchrome:libchrome clang++ base/process/launch_posix.cc [arm] (priority: 16)
-[ 42% 12735/29876] //external/libchrome:libchrome clang++ base/process/memory.cc [arm] (priority: 16)
-[ 42% 12736/29876] //external/libchrome:libchrome clang++ base/process/process_handle.cc [arm] (priority: 16)
-[ 42% 12737/29876] //external/libchrome:libchrome clang++ base/process/process_handle_posix.cc [arm] (priority: 16)
-[ 42% 12738/29876] //external/libchrome:libchrome clang++ base/process/process_iterator.cc [arm] (priority: 16)
-[ 42% 12739/29876] //external/libchrome:libchrome clang++ base/process/process_metrics.cc [arm] (priority: 16)
-[ 42% 12740/29876] //external/libchrome:libchrome clang++ base/process/process_metrics_posix.cc [arm] (priority: 16)
-[ 42% 12741/29876] //external/libchrome:libchrome clang++ base/process/process_posix.cc [arm] (priority: 16)
-[ 42% 12742/29876] //external/libchrome:libchrome clang++ base/rand_util.cc [arm] (priority: 16)
-[ 42% 12743/29876] //external/libchrome:libchrome clang++ base/rand_util_posix.cc [arm] (priority: 16)
-[ 42% 12744/29876] //external/libchrome:libchrome clang++ base/run_loop.cc [arm] (priority: 16)
+      |         ==
+9 warnings generated.
+[ 63% 19065/29876] //external/bash:bash clang version.c (priority: 12)
+[ 63% 19066/29876] //external/bash:bash clang xmalloc.c (priority: 12)
+[ 63% 19067/29876] //external/bc:bc clang src/args.c (priority: 12)
+[ 63% 19068/29876] //external/bc:bc clang src/bc.c (priority: 12)
+[ 63% 19069/29876] //external/bc:bc clang src/bc_lex.c (priority: 12)
+[ 63% 19070/29876] //external/bc:bc clang src/bc_parse.c (priority: 12)
+[ 63% 19071/29876] //external/bc:bc clang src/data.c (priority: 12)
+[ 63% 19072/29876] //external/bash:bash clang y.tab.c (priority: 12)
+/usr/local/src/chet/src/bash/src/parse.y:2924:28: warning: passing 'const char *' to parameter of type 'char *' discards qualifiers [-Wincompatible-pointer-types-discards-qualifiers]
+ 2924 |       report_syntax_error (_("maximum here-document count exceeded"));
+      |                            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+external/bash/bashintl.h:36:18: note: expanded from macro '_'
+   36 | #define _(msgid)        gettext(msgid)
+      |                         ^~~~~~~~~~~~~~
+external/bash/include/gettext.h:46:25: note: expanded from macro 'gettext'
+   46 | # define gettext(Msgid) ((const char *) (Msgid))
+      |                         ^~~~~~~~~~~~~~~~~~~~~~~~
+/usr/local/src/chet/src/bash/src/parse.y:210:47: note: passing argument to parameter here
+  210 | static void report_syntax_error PARAMS((char *));
+      |                                               ^
+/usr/local/src/chet/src/bash/src/parse.y:4550:17: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+ 4550 |       if (etext = error_token_from_token (cond_token))
+      |           ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/local/src/chet/src/bash/src/parse.y:4550:17: note: place parentheses around the assignment to silence this warning
+ 4550 |       if (etext = error_token_from_token (cond_token))
+      |                 ^                                    
+      |           (                                          )
+/usr/local/src/chet/src/bash/src/parse.y:4550:17: note: use '==' to turn this assignment into an equality comparison
+ 4550 |       if (etext = error_token_from_token (cond_token))
+      |                 ^
+      |                 ==
+/usr/local/src/chet/src/bash/src/parse.y:4632:14: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+ 4632 |           if (etext = error_token_from_token (cond_token))
+      |               ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/local/src/chet/src/bash/src/parse.y:4632:14: note: place parentheses around the assignment to silence this warning
+ 4632 |           if (etext = error_token_from_token (cond_token))
+      |                     ^                                    
+      |               (                                          )
+/usr/local/src/chet/src/bash/src/parse.y:4632:14: note: use '==' to turn this assignment into an equality comparison
+ 4632 |           if (etext = error_token_from_token (cond_token))
+      |                     ^
+      |                     ==
+/usr/local/src/chet/src/bash/src/parse.y:4664:14: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+ 4664 |           if (etext = error_token_from_token (tok))
+      |               ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/local/src/chet/src/bash/src/parse.y:4664:14: note: place parentheses around the assignment to silence this warning
+ 4664 |           if (etext = error_token_from_token (tok))
+      |                     ^                             
+      |               (                                   )
+/usr/local/src/chet/src/bash/src/parse.y:4664:14: note: use '==' to turn this assignment into an equality comparison
+ 4664 |           if (etext = error_token_from_token (tok))
+      |                     ^
+      |                     ==
+/usr/local/src/chet/src/bash/src/parse.y:4715:14: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+ 4715 |           if (etext = error_token_from_token (tok))
+      |               ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/local/src/chet/src/bash/src/parse.y:4715:14: note: place parentheses around the assignment to silence this warning
+ 4715 |           if (etext = error_token_from_token (tok))
+      |                     ^                             
+      |               (                                   )
+/usr/local/src/chet/src/bash/src/parse.y:4715:14: note: use '==' to turn this assignment into an equality comparison
+ 4715 |           if (etext = error_token_from_token (tok))
+      |                     ^
+      |                     ==
+/usr/local/src/chet/src/bash/src/parse.y:4742:14: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+ 4742 |           if (etext = error_token_from_token (tok))
+      |               ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/local/src/chet/src/bash/src/parse.y:4742:14: note: place parentheses around the assignment to silence this warning
+ 4742 |           if (etext = error_token_from_token (tok))
+      |                     ^                             
+      |               (                                   )
+/usr/local/src/chet/src/bash/src/parse.y:4742:14: note: use '==' to turn this assignment into an equality comparison
+ 4742 |           if (etext = error_token_from_token (tok))
+      |                     ^
+      |                     ==
+/usr/local/src/chet/src/bash/src/parse.y:4760:22: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+ 4760 |       else if (etext = error_token_from_token (tok))
+      |                ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/local/src/chet/src/bash/src/parse.y:4760:22: note: place parentheses around the assignment to silence this warning
+ 4760 |       else if (etext = error_token_from_token (tok))
+      |                      ^                             
+      |                (                                   )
+/usr/local/src/chet/src/bash/src/parse.y:4760:22: note: use '==' to turn this assignment into an equality comparison
+ 4760 |       else if (etext = error_token_from_token (tok))
+      |                      ^
+      |                      ==
+/usr/local/src/chet/src/bash/src/parse.y:5690:12: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+ 5690 |   while (c = *string++)
+      |          ~~^~~~~~~~~~~
+/usr/local/src/chet/src/bash/src/parse.y:5690:12: note: place parentheses around the assignment to silence this warning
+ 5690 |   while (c = *string++)
+      |            ^          
+      |          (            )
+/usr/local/src/chet/src/bash/src/parse.y:5690:12: note: use '==' to turn this assignment into an equality comparison
+ 5690 |   while (c = *string++)
+      |            ^
+      |            ==
+/usr/local/src/chet/src/bash/src/parse.y:6106:9: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+ 6106 |   if (t = find_token_in_alist (tok, word_token_alist, 0))
+      |       ~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/local/src/chet/src/bash/src/parse.y:6106:9: note: place parentheses around the assignment to silence this warning
+ 6106 |   if (t = find_token_in_alist (tok, word_token_alist, 0))
+      |         ^                                               
+      |       (                                                 )
+/usr/local/src/chet/src/bash/src/parse.y:6106:9: note: use '==' to turn this assignment into an equality comparison
+ 6106 |   if (t = find_token_in_alist (tok, word_token_alist, 0))
+      |         ^
+      |         ==
+/usr/local/src/chet/src/bash/src/parse.y:6109:9: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+ 6109 |   if (t = find_token_in_alist (tok, other_token_alist, 0))
+      |       ~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/local/src/chet/src/bash/src/parse.y:6109:9: note: place parentheses around the assignment to silence this warning
+ 6109 |   if (t = find_token_in_alist (tok, other_token_alist, 0))
+      |         ^                                                
+      |       (                                                  )
+/usr/local/src/chet/src/bash/src/parse.y:6109:9: note: use '==' to turn this assignment into an equality comparison
+ 6109 |   if (t = find_token_in_alist (tok, other_token_alist, 0))
+      |         ^
+      |         ==
+/usr/local/src/chet/src/bash/src/parse.y:6261:8: warning: assigning to 'char *' from 'const char *' discards qualifiers [-Wincompatible-pointer-types-discards-qualifiers]
+ 6261 |           msg = EOF_Reached ? _("syntax error: unexpected end of file") : _("syntax error");
+      |               ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/local/src/chet/src/bash/src/parse.y:6385:10: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+ 6385 |   if (ea = expanding_alias ())
+      |       ~~~^~~~~~~~~~~~~~~~~~~~
+/usr/local/src/chet/src/bash/src/parse.y:6385:10: note: place parentheses around the assignment to silence this warning
+ 6385 |   if (ea = expanding_alias ())
+      |          ^                   
+      |       (                      )
+/usr/local/src/chet/src/bash/src/parse.y:6385:10: note: use '==' to turn this assignment into an equality comparison
+ 6385 |   if (ea = expanding_alias ())
+      |          ^
+      |          ==
+12 warnings generated.
+[ 63% 19073/29876] //external/bc:bc clang src/dc.c (priority: 12)
+[ 63% 19074/29876] //external/bc:bc clang src/dc_lex.c (priority: 12)
+[ 63% 19075/29876] //external/bc:bc clang src/dc_parse.c (priority: 12)
+[ 63% 19076/29876] //external/bc:bc clang src/history.c (priority: 12)
+[ 63% 19077/29876] //external/bc:bc clang src/file.c (priority: 12)
+[ 63% 19078/29876] //external/bc:bc clang src/lang.c (priority: 12)
+[ 63% 19079/29876] //external/bc:bc clang src/lex.c (priority: 12)
+[ 63% 19080/29876] //external/bc:bc clang src/library.c (priority: 12)
+[ 63% 19081/29876] //external/bc:bc clang src/main.c (priority: 12)
+[ 63% 19082/29876] //external/bc:bc clang src/opt.c (priority: 12)
+[ 63% 19083/29876] //external/bc:bc clang src/num.c (priority: 12)
+[ 63% 19084/29876] //external/bc:bc clang src/parse.c (priority: 12)
+[ 63% 19085/29876] //external/bc:bc clang src/program.c (priority: 12)
+[ 63% 19086/29876] //external/bc:bc clang src/rand.c (priority: 12)
+[ 63% 19087/29876] //external/bc:bc clang src/read.c (priority: 12)
+[ 63% 19088/29876] //external/bc:bc clang src/vector.c (priority: 12)
+[ 63% 19089/29876] //external/bc:bc clang src/vm.c (priority: 12)
+[ 63% 19090/29876] //external/bc:bc clang gen/bc_help.c (priority: 12)
+[ 63% 19091/29876] //external/bc:bc clang gen/lib.c (priority: 12)
+[ 63% 19092/29876] //external/boringssl:bcm_object remove addrsig bcm_object.o [apex31] (priority: 12)
+[ 63% 19093/29876] //system/core/healthd:charger clang++ charger.cpp (priority: 12)
+[ 63% 19094/29876] //system/core/healthd:charger clang++ charger_utils.cpp (priority: 12)
+[ 63% 19095/29876] //bionic/libc:crtbegin_static remove addrsig crtbegin_static.o (priority: 12)
+[ 63% 19096/29876] //bionic/libc:crtbegin_static remove addrsig crtbegin_static.o (priority: 12)
+[ 63% 19097/29876] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/bionic/libc/crtend_android/android_ramdisk_arm64_armv8-a/crtend_android.o (priority: 12)
+[ 63% 19098/29876] //build/make/tools:check_radio_versions embedded python archive [linux_glibc] (priority: 12)
+[ 63% 19099/29876] //external/e2fsprogs/e2fsck:e2fsck clang e2fsck.c (priority: 12)
+[ 63% 19100/29876] //external/e2fsprogs/e2fsck:e2fsck clang super.c (priority: 12)
+[ 63% 19101/29876] //external/e2fsprogs/misc:e2freefrag strip e2freefrag (priority: 12)
+[ 63% 19102/29876] //external/e2fsprogs/e2fsck:e2fsck clang pass1b.c (priority: 12)
+[ 63% 19103/29876] //external/e2fsprogs/e2fsck:e2fsck clang pass1.c (priority: 12)
+[ 63% 19104/29876] //external/e2fsprogs/e2fsck:e2fsck clang pass2.c (priority: 12)
+[ 63% 19105/29876] //external/e2fsprogs/e2fsck:e2fsck clang pass3.c (priority: 12)
+[ 63% 19106/29876] //external/e2fsprogs/e2fsck:e2fsck clang pass4.c (priority: 12)
+[ 63% 19107/29876] //external/e2fsprogs/e2fsck:e2fsck clang pass5.c (priority: 12)
+[ 63% 19108/29876] //external/e2fsprogs/e2fsck:e2fsck clang logfile.c (priority: 12)
+[ 63% 19109/29876] //external/e2fsprogs/e2fsck:e2fsck clang journal.c (priority: 12)
+[ 63% 19110/29876] //external/e2fsprogs/e2fsck:e2fsck clang recovery.c (priority: 12)
+[ 63% 19111/29876] //external/e2fsprogs/e2fsck:e2fsck clang revoke.c (priority: 12)
+[ 63% 19112/29876] //external/e2fsprogs/e2fsck:e2fsck clang badblocks.c (priority: 12)
+[ 63% 19113/29876] //external/e2fsprogs/e2fsck:e2fsck clang util.c (priority: 12)
+[ 63% 19114/29876] //external/e2fsprogs/e2fsck:e2fsck clang unix.c (priority: 12)
+[ 63% 19115/29876] //external/e2fsprogs/e2fsck:e2fsck clang dirinfo.c (priority: 12)
+[ 63% 19116/29876] //external/e2fsprogs/e2fsck:e2fsck clang dx_dirinfo.c (priority: 12)
+[ 63% 19117/29876] //external/e2fsprogs/e2fsck:e2fsck clang ehandler.c (priority: 12)
+[ 63% 19118/29876] //external/e2fsprogs/e2fsck:e2fsck clang message.c (priority: 12)
+[ 63% 19119/29876] //external/e2fsprogs/e2fsck:e2fsck clang problem.c (priority: 12)
+[ 63% 19120/29876] //external/e2fsprogs/e2fsck:e2fsck clang ea_refcount.c (priority: 12)
+[ 64% 19121/29876] //external/e2fsprogs/e2fsck:e2fsck clang quota.c (priority: 12)
+[ 64% 19122/29876] //external/e2fsprogs/e2fsck:e2fsck clang region.c (priority: 12)
+[ 64% 19123/29876] //external/e2fsprogs/e2fsck:e2fsck clang rehash.c (priority: 12)
+[ 64% 19124/29876] //external/e2fsprogs/e2fsck:e2fsck clang sigcatcher.c (priority: 12)
+[ 64% 19125/29876] //external/e2fsprogs/e2fsck:e2fsck clang readahead.c (priority: 12)
+[ 64% 19126/29876] //external/e2fsprogs/e2fsck:e2fsck clang extents.c (priority: 12)
+[ 64% 19127/29876] //external/e2fsprogs/e2fsck:e2fsck clang encrypted_files.c (priority: 12)
+[ 64% 19128/29876] //system/sepolicy:file_contexts.concat.tmp generate file_contexts.concat.tmp [common] (priority: 12)
+[ 64% 19129/29876] //system/sepolicy:file_contexts_bin_gen raw genrule.sbox.textproto [common] (priority: 12)
+[ 64% 19130/29876] //system/vold:fscryptpolicyget clang++ fscryptpolicyget.cpp (priority: 12)
+[ 64% 19131/29876] //external/e2fsprogs/contrib/android:e2fsdroid strip e2fsdroid (priority: 12)
+[ 64% 19132/29876] //system/hwservicemanager:hwservicemanager clang++ service.cpp (priority: 12)
+[ 64% 19133/29876] //build/soong/scripts:gen_build_prop embedded python archive [linux_glibc] (priority: 12)
+[ 64% 19134/29876] //system/core/init:init_first_stage clang++ block_dev_initializer.cpp (priority: 12)
+[ 64% 19135/29876]  (priority: 12)
+[ 64% 19136/29876] //system/core/init:init_first_stage clang++ first_stage_console.cpp (priority: 12)
+[ 64% 19137/29876] //system/core/init:init_first_stage clang++ devices.cpp (priority: 12)
+[ 64% 19138/29876] //system/core/init:init_first_stage clang++ first_stage_main.cpp (priority: 12)
+[ 64% 19139/29876] //system/core/init:init_first_stage clang++ first_stage_init.cpp (priority: 12)
+[ 64% 19140/29876] //system/core/init:init_first_stage clang++ first_stage_mount.cpp (priority: 12)
+[ 64% 19141/29876] //system/core/init:init_first_stage clang++ reboot_utils.cpp (priority: 12)
+[ 64% 19142/29876] //system/core/init:init_first_stage clang++ selabel.cpp (priority: 12)
+[ 64% 19143/29876] //system/core/init:init_first_stage clang++ service_utils.cpp (priority: 12)
+[ 64% 19144/29876] //system/core/init:init_first_stage clang++ snapuserd_transition.cpp (priority: 12)
+[ 64% 19145/29876] //system/core/init:init_first_stage clang++ switch_root.cpp (priority: 12)
+[ 64% 19146/29876] //system/core/init:init_first_stage clang++ uevent_listener.cpp (priority: 12)
+system/core/init/uevent_listener.cpp:196:19: warning: ISO C++ requires field designators to be specified in declaration order; field 'events' will be initialized after field 'fd' [-Wreorder-init-list]
+  196 |             .fd = device_fd_.get(),
+      |             ~~~~~~^~~~~~~~~~~~~~~~
+system/core/init/uevent_listener.cpp:195:23: note: previous initialization for field 'events' is here
+  195 |             .events = POLLIN,
+      |                       ^~~~~~
+bionic/libc/kernel/uapi/asm-generic/poll.h:9:16: note: expanded from macro 'POLLIN'
+    9 | #define POLLIN 0x0001
+      |                ^~~~~~
+1 warning generated.
+[ 64% 19147/29876] //system/core/init:init_first_stage clang++ util.cpp (priority: 12)
+[ 64% 19148/29876] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/bootable/recovery/init_recovery.rc/android_recovery_arm64_armv8-a/init.rc (priority: 12)
+[ 64% 19149/29876] //system/core/init:init_first_stage rustc generated_rust_staticlib/librustlibs.rs (priority: 12)
+[ 64% 19150/29876] //system/security/keystore2:keystore2 clippy src/keystore2_main.rs (priority: 12)
+[ 64% 19151/29876] //system/security/keystore:keystore_cli_v2 link keystore_cli_v2 (priority: 12)
+[ 64% 19152/29876] //system/apex/proto:lib_apex_manifest_proto_lite clang++ proto/system/apex/proto/apex_manifest.pb.cc [linux_glibc] (priority: 12)
+[ 64% 19153/29876] //build/soong/linkerconfig/proto:lib_linker_config_proto_lite clang++ proto/build/soong/linkerconfig/proto/linker_config.pb.cc [linux_glibc] (priority: 12)
+[ 64% 19154/29876] //build/make/tools/aconfig/aconfig_storage_read_api:libaconfig_storage_read_api_cc generate toc libaconfig_storage_read_api_cc.so [arm] (priority: 12)
+[ 64% 19155/29876] //packages/modules/adb/crypto:libadb_crypto strip libadb_crypto.so (priority: 12)
+[ 64% 19156/29876] //packages/modules/adb/crypto:libadb_crypto static link libadb_crypto.a (priority: 12)
+[ 64% 19157/29876] //packages/modules/adb/proto:libadb_protos static link libadb_protos.a (priority: 12)
+[ 64% 19158/29876] //packages/modules/adb:libadb_sysdeps static link libadb_sysdeps.a (priority: 12)
+[ 64% 19159/29876] //packages/modules/adb/tls:libadb_tls_connection strip libadb_tls_connection.so (priority: 12)
+[ 64% 19160/29876] //packages/modules/adb/tls:libadb_tls_connection static link libadb_tls_connection.a (priority: 12)
+[ 64% 19161/29876] //packages/modules/adb/libs/adbconnection:libadbconnection_server strip libadbconnection_server.so (priority: 12)
+[ 64% 19162/29876] //packages/modules/adb/libs/adbconnection:libadbconnection_server static link libadbconnection_server.a (priority: 12)
+[ 64% 19163/29876] //packages/modules/adb:libadbd static link libadbd.a (priority: 12)
+[ 64% 19164/29876] //frameworks/native/libs/adbd_auth:libadbd_auth generate toc libadbd_auth.so (priority: 12)
+[ 64% 19165/29876] //packages/modules/adb:libadbd_core static link libadbd_core.a (priority: 12)
+[ 64% 19166/29876] //packages/modules/adb/libs/libadbd_fs:libadbd_fs generate toc libadbd_fs.so (priority: 12)
+[ 64% 19167/29876] //packages/modules/adb:libadbd_services clang++ daemon/file_sync_service.cpp (priority: 12)
+[ 64% 19168/29876] //packages/modules/adb:libadbd_services clang++ daemon/services.cpp (priority: 12)
+[ 64% 19169/29876] //packages/modules/adb:libadbd_services clang++ daemon/shell_service.cpp (priority: 12)
+[ 64% 19170/29876] //packages/modules/adb:libadbd_services clang++ daemon/tradeinmode.cpp (priority: 12)
+[ 64% 19171/29876] //packages/modules/adb:libadbd_services clang++ shell_service_protocol.cpp (priority: 12)
+[ 64% 19172/29876] //packages/modules/adb:libadbd_services clang++ daemon/framebuffer_service.cpp (priority: 12)
+[ 64% 19173/29876] //packages/modules/adb:libadbd_services clang++ daemon/mdns.cpp (priority: 12)
+[ 64% 19174/29876] //packages/modules/adb:libadbd_services clang++ daemon/restart_service.cpp (priority: 12)
+[ 64% 19175/29876] //bootable/recovery/aeraui:libaera_android_adb_rescue clang++ features/developer/android_adb_rescue.cpp (priority: 12)
+[ 64% 19176/29876] //bootable/recovery/aeraui:libaera_android_adb_rescue clang++ features/backup/android_packages_xml.cpp (priority: 12)
 == out/error.log
