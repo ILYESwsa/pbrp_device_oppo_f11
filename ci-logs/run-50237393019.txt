@@ -1,90 +1,10 @@
-== Fri Dec 18 07:25:32 UTC 2026 run=50237393019 sha=96e58f2b49d180d71286206b6bd032f58b3aeb28
+== Fri Dec 18 07:25:46 UTC 2026 run=50237393019 sha=96e58f2b49d180d71286206b6bd032f58b3aeb28
                total        used        free      shared  buff/cache   available
-Mem:           15987        6536         380          27        9070        9076
-Swap:          28671         208       28463
+Mem:           15987         526        6415          27        9045       15086
+Swap:          28671         188       28483
 /dev/root       146G  118G   28G  81% /
 == oom/kill messages
 == last 250 lines of build.log
-      |         ==
-9 warnings generated.
-[ 63% 19065/29876] //external/bash:bash clang version.c (priority: 12)
-[ 63% 19066/29876] //external/bash:bash clang xmalloc.c (priority: 12)
-[ 63% 19067/29876] //external/bc:bc clang src/args.c (priority: 12)
-[ 63% 19068/29876] //external/bc:bc clang src/bc.c (priority: 12)
-[ 63% 19069/29876] //external/bc:bc clang src/bc_lex.c (priority: 12)
-[ 63% 19070/29876] //external/bc:bc clang src/bc_parse.c (priority: 12)
-[ 63% 19071/29876] //external/bc:bc clang src/data.c (priority: 12)
-[ 63% 19072/29876] //external/bash:bash clang y.tab.c (priority: 12)
-/usr/local/src/chet/src/bash/src/parse.y:2924:28: warning: passing 'const char *' to parameter of type 'char *' discards qualifiers [-Wincompatible-pointer-types-discards-qualifiers]
- 2924 |       report_syntax_error (_("maximum here-document count exceeded"));
-      |                            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-external/bash/bashintl.h:36:18: note: expanded from macro '_'
-   36 | #define _(msgid)        gettext(msgid)
-      |                         ^~~~~~~~~~~~~~
-external/bash/include/gettext.h:46:25: note: expanded from macro 'gettext'
-   46 | # define gettext(Msgid) ((const char *) (Msgid))
-      |                         ^~~~~~~~~~~~~~~~~~~~~~~~
-/usr/local/src/chet/src/bash/src/parse.y:210:47: note: passing argument to parameter here
-  210 | static void report_syntax_error PARAMS((char *));
-      |                                               ^
-/usr/local/src/chet/src/bash/src/parse.y:4550:17: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
- 4550 |       if (etext = error_token_from_token (cond_token))
-      |           ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-/usr/local/src/chet/src/bash/src/parse.y:4550:17: note: place parentheses around the assignment to silence this warning
- 4550 |       if (etext = error_token_from_token (cond_token))
-      |                 ^                                    
-      |           (                                          )
-/usr/local/src/chet/src/bash/src/parse.y:4550:17: note: use '==' to turn this assignment into an equality comparison
- 4550 |       if (etext = error_token_from_token (cond_token))
-      |                 ^
-      |                 ==
-/usr/local/src/chet/src/bash/src/parse.y:4632:14: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
- 4632 |           if (etext = error_token_from_token (cond_token))
-      |               ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-/usr/local/src/chet/src/bash/src/parse.y:4632:14: note: place parentheses around the assignment to silence this warning
- 4632 |           if (etext = error_token_from_token (cond_token))
-      |                     ^                                    
-      |               (                                          )
-/usr/local/src/chet/src/bash/src/parse.y:4632:14: note: use '==' to turn this assignment into an equality comparison
- 4632 |           if (etext = error_token_from_token (cond_token))
-      |                     ^
-      |                     ==
-/usr/local/src/chet/src/bash/src/parse.y:4664:14: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
- 4664 |           if (etext = error_token_from_token (tok))
-      |               ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-/usr/local/src/chet/src/bash/src/parse.y:4664:14: note: place parentheses around the assignment to silence this warning
- 4664 |           if (etext = error_token_from_token (tok))
-      |                     ^                             
-      |               (                                   )
-/usr/local/src/chet/src/bash/src/parse.y:4664:14: note: use '==' to turn this assignment into an equality comparison
- 4664 |           if (etext = error_token_from_token (tok))
-      |                     ^
-      |                     ==
-/usr/local/src/chet/src/bash/src/parse.y:4715:14: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
- 4715 |           if (etext = error_token_from_token (tok))
-      |               ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-/usr/local/src/chet/src/bash/src/parse.y:4715:14: note: place parentheses around the assignment to silence this warning
- 4715 |           if (etext = error_token_from_token (tok))
-      |                     ^                             
-      |               (                                   )
-/usr/local/src/chet/src/bash/src/parse.y:4715:14: note: use '==' to turn this assignment into an equality comparison
- 4715 |           if (etext = error_token_from_token (tok))
-      |                     ^
-      |                     ==
-/usr/local/src/chet/src/bash/src/parse.y:4742:14: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
- 4742 |           if (etext = error_token_from_token (tok))
-      |               ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-/usr/local/src/chet/src/bash/src/parse.y:4742:14: note: place parentheses around the assignment to silence this warning
- 4742 |           if (etext = error_token_from_token (tok))
-      |                     ^                             
-      |               (                                   )
-/usr/local/src/chet/src/bash/src/parse.y:4742:14: note: use '==' to turn this assignment into an equality comparison
- 4742 |           if (etext = error_token_from_token (tok))
-      |                     ^
-      |                     ==
-/usr/local/src/chet/src/bash/src/parse.y:4760:22: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
- 4760 |       else if (etext = error_token_from_token (tok))
-      |                ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 /usr/local/src/chet/src/bash/src/parse.y:4760:22: note: place parentheses around the assignment to silence this warning
  4760 |       else if (etext = error_token_from_token (tok))
       |                      ^                             
@@ -255,4 +175,101 @@ bionic/libc/kernel/uapi/asm-generic/poll.h:9:16: note: expanded from macro 'POLL
 [ 64% 19174/29876] //packages/modules/adb:libadbd_services clang++ daemon/restart_service.cpp (priority: 12)
 [ 64% 19175/29876] //bootable/recovery/aeraui:libaera_android_adb_rescue clang++ features/developer/android_adb_rescue.cpp (priority: 12)
 [ 64% 19176/29876] //bootable/recovery/aeraui:libaera_android_adb_rescue clang++ features/backup/android_packages_xml.cpp (priority: 12)
+[ 64% 19177/29876] //bootable/recovery/aeraui/platform:libaera_recovery_host clang++ aera_backend.cpp (priority: 12)
+[ 64% 19178/29876] //bootable/recovery/aeraui/platform:libaera_recovery_host clang++ screen_lock.cpp (priority: 12)
+[ 64% 19179/29876] //bootable/recovery/aeraui/platform:libaera_recovery_host clang++ aera_log.cpp (priority: 12)
+[ 64% 19180/29876] //bootable/recovery/aeraui/platform:libaera_recovery_host clang++ aera_message.cpp (priority: 12)
+[ 64% 19181/29876] //bootable/recovery/aeraui/platform:libaera_recovery_host clang++ aera_screen_timer.cpp (priority: 12)
+[ 64% 19182/29876] //bootable/recovery/aeraui/platform:libaera_recovery_host clang++ aera_terminal.cpp (priority: 12)
+[ 64% 19183/29876] //bootable/recovery/aeraui/platform:libaera_recovery_host clang++ aera_ui_host.cpp (priority: 12)
+[ 64% 19184/29876] //bootable/recovery/aeraui/platform:libaera_recovery_host clang++ aera_xml_support.cpp (priority: 12)
+[ 64% 19185/29876] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dec/alpha_dec.c (priority: 12)
+[ 64% 19186/29876] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dec/buffer_dec.c (priority: 12)
+[ 64% 19187/29876] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dec/frame_dec.c (priority: 12)
+[ 64% 19188/29876] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dec/idec_dec.c (priority: 12)
+[ 64% 19189/29876] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dec/io_dec.c (priority: 12)
+[ 64% 19190/29876] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dec/quant_dec.c (priority: 12)
+[ 64% 19191/29876] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dec/tree_dec.c (priority: 12)
+[ 64% 19192/29876] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dec/vp8_dec.c (priority: 12)
+[ 64% 19193/29876] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dec/vp8l_dec.c (priority: 12)
+[ 64% 19194/29876] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dec/webp_dec.c (priority: 12)
+[ 64% 19195/29876] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dsp/alpha_processing.c (priority: 12)
+[ 64% 19196/29876] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dsp/alpha_processing_neon.c (priority: 12)
+[ 64% 19197/29876] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dsp/cpu.c (priority: 12)
+[ 64% 19198/29876] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dsp/dec.c (priority: 12)
+[ 64% 19199/29876] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dsp/dec_clip_tables.c (priority: 12)
+[ 64% 19200/29876] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dsp/dec_neon.c (priority: 12)
+[ 64% 19201/29876] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dsp/filters.c (priority: 12)
+[ 64% 19202/29876] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dsp/filters_neon.c (priority: 12)
+[ 64% 19203/29876] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dsp/lossless.c (priority: 12)
+[ 64% 19204/29876] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dsp/lossless_neon.c (priority: 12)
+[ 64% 19205/29876] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dsp/rescaler.c (priority: 12)
+[ 64% 19206/29876] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dsp/upsampling.c (priority: 12)
+[ 64% 19207/29876] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dsp/upsampling_neon.c (priority: 12)
+[ 64% 19208/29876] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dsp/yuv.c (priority: 12)
+[ 64% 19209/29876] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dsp/yuv_neon.c (priority: 12)
+[ 64% 19210/29876] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/utils/bit_reader_utils.c (priority: 12)
+[ 64% 19211/29876] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/utils/color_cache_utils.c (priority: 12)
+[ 64% 19212/29876] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/utils/filters_utils.c (priority: 12)
+[ 64% 19213/29876] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/utils/huffman_utils.c (priority: 12)
+[ 64% 19214/29876] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/utils/palette.c (priority: 12)
+[ 64% 19215/29876] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/utils/quant_levels_dec_utils.c (priority: 12)
+[ 64% 19216/29876] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/utils/random_utils.c (priority: 12)
+[ 64% 19217/29876] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/utils/rescaler_utils.c (priority: 12)
+[ 64% 19218/29876] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/utils/thread_utils.c (priority: 12)
+[ 64% 19219/29876] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/utils/utils.c (priority: 12)
+[ 64% 19220/29876] //bootable/recovery/aeraui:libaeraui clang++ components/aera_logo.cpp (priority: 12)
+[ 64% 19221/29876] //bootable/recovery/aeraui:libaeraui clang++ components/home_plugin_grid.cpp (priority: 12)
+[ 64% 19222/29876] //bootable/recovery/aeraui:libaeraui clang++ components/android_icon.cpp (priority: 12)
+[ 64% 19223/29876] //bootable/recovery/aeraui:libaeraui clang++ components/plugin_desktop.cpp (priority: 12)
+[ 64% 19224/29876] //bootable/recovery/aeraui:libaeraui clang++ components/matrix_engraving.cpp (priority: 12)
+[ 64% 19225/29876] //bootable/recovery/aeraui:libaeraui clang++ components/picture_decode.cpp (priority: 12)
+[ 64% 19226/29876] //bootable/recovery/aeraui:libaeraui clang++ components/picture_viewer.cpp (priority: 12)
+[ 64% 19227/29876] //bootable/recovery/aeraui:libaeraui clang++ components/power_transition.cpp (priority: 12)
+[ 64% 19228/29876] //bootable/recovery/aeraui:libaeraui clang++ components/retroarch_icon.cpp (priority: 12)
+[ 64% 19229/29876] //system/core/init:init_second_stage.recovery link init (priority: 12)
+[ 64% 19230/29876] //bootable/recovery/aeraui:libaeraui clang++ components/text_edit.cpp (priority: 12)
+[ 64% 19231/29876] //bootable/recovery/aeraui:libaeraui clang++ features/security/lock_security.cpp (priority: 12)
+[ 64% 19232/29876] //bootable/recovery/aeraui:libaeraui clang++ components/wallpaper.cpp (priority: 12)
+[ 64% 19233/29876] //bootable/recovery/aeraui:libaeraui clang++ components/webkit_icon.cpp (priority: 12)
+[ 64% 19234/29876] //bootable/recovery/aeraui:libaeraui clang++ features/developer/kernel_settings.cpp (priority: 12)
+[ 64% 19235/29876] //bootable/recovery/aeraui:libaeraui clang++ components/lock_credential.cpp (priority: 12)
+[ 64% 19236/29876] //bootable/recovery/aeraui:libaeraui clang++ core/gpu_renderer.cpp (priority: 12)
+[ 64% 19237/29876] //bootable/recovery/aeraui:libaeraui clang++ core/engine.cpp (priority: 12)
+FAILED: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/bootable/recovery/aeraui/libaeraui/android_arm64_armv8-a_static/obj/bootable/recovery/aeraui/core/engine.o
+PWD=/proc/self/cwd /usr/bin/ccache prebuilts/clang/host/linux-x86/clang-r547379/bin/clang++ -c -nostdlibinc  -Werror=implicit-function-declaration -D__BIONIC_DEPRECATED_PAGE_SIZE_MACRO -O2 -Wall -Wextra -Winit-self -Wpointer-arith -Wunguarded-availability -Werror=date-time -Werror=int-conversion -Werror=pragma-pack -Werror=pragma-pack-suspicious-include -Werror=sizeof-array-div -Werror=string-plus-int -Werror=unreachable-code-loop-increment -Wno-error=deprecated-declarations -Wno-c23-extensions -Wno-c99-designator -Wno-gnu-folding-constant -Wno-inconsistent-missing-override -Wno-error=reorder-init-list -Wno-reorder-init-list -Wno-sign-compare -Wno-unused -DANDROID -DNDEBUG -UDEBUG -D__compiler_offsetof=__builtin_offsetof -D__ANDROID_UNAVAILABLE_SYMBOLS_ARE_WEAK__ -faddrsig -fdebug-default-version=5 -fcolor-diagnostics -ffp-contract=off -fno-exceptions -fno-strict-aliasing -fmessage-length=0 -gsimple-template-names -gz=zstd -no-canonical-prefixes -fdebug-prefix-map=/proc/self/cwd= -ftrivial-auto-var-init=zero -Wno-unused-command-line-argument -g -ffunction-sections -fdata-sections -fno-short-enums -funwind-tables -fstack-protector-strong -Wa,--noexecstack -D_FORTIFY_SOURCE=2 -Wstrict-aliasing=2 -Werror=return-type -Werror=non-virtual-dtor -Werror=address -Werror=sequence-point -Werror=format-security -march=armv8-a  -target aarch64-linux-android10000 -DANDROID_STRICT -fPIC -Wimplicit-fallthrough -D_LIBCPP_ENABLE_THREAD_SAFETY_ANNOTATIONS -Wno-gnu-include-next -fvisibility-inlines-hidden  -Ibootable/recovery/aeraui/include -Ibootable/recovery/aeraui -Ibootable/recovery/aeraui/assets -Ibootable/recovery/aeraui/components -Ibootable/recovery/aeraui/core -Ibootable/recovery/aeraui/features -Ibootable/recovery/aeraui/features/browser/prebuilt -Ibootable/recovery/aeraui/features/files -Ibootable/recovery/aeraui/features/root -Ibootable/recovery/aeraui/localization -Ibootable/recovery/aeraui/localization/fonts -Ibootable/recovery/aeraui/scenes -Ibootable/recovery/aeraui/third_party/nanosvg -Ibootable/recovery -Isystem -Ibootable/recovery/libpixelflinger/include -Ibootable/recovery/minuitwrp/include -Ibootable/recovery/twrpinstall/include -Ibootable/recovery/aeraui -D__LIBC_API__=10000 -D__LIBM_API__=10000 -D__LIBDL_API__=10000 -Iframeworks/native/libs/arect/include -Iframeworks/native/libs/nativewindow/include -Ibootable/recovery/aeraui/third_party/libwebp/src -Isystem/core/fs_mgr/liblp/include -Iexternal/lvgl -Iexternal/lvgl/src -Iexternal/xz-embedded/linux/include/linux -Iexternal/zstd/lib -Iexternal/jsoncpp/include -Iexternal/bzip2 -Iexternal/protobuf/src -I/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/update_engine/update_metadata-protos/android_arm64_armv8-a_static/gen/proto -I/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/build/make/tools/releasetools/ota_metadata_proto_cc/android_arm64_armv8-a_static/gen/proto -Iprebuilts/clang/host/linux-x86/clang-r547379/android_libc++/platform/aarch64/include/c++/v1 -Iprebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1 -Iframeworks/base/libs/androidfw/include -Iframeworks/base/libs/androidfw/include_pathutils -Isystem/incremental_delivery/incfs/util/include -Iexternal/zlib -Iexternal/freetype/include -Isystem/core/libcutils/include -Isystem/core/libprocessgroup/include -Isystem/logging/liblog/include -Ibootable/recovery/minuitwrp/include -Iexternal/libjpeg-turbo -Iexternal/libpng -Iexternal/selinux/libselinux/include -Iexternal/tinyxml2 -Isystem/core/libutils/include -Isystem/libbase/include -Iexternal/fmtlib/include -Isystem/core/libsystem/include -Isystem/core/libutils/binder/include -Isystem/libziparchive/include -Iexternal/googletest/googletest/include -Iexternal/boringssl/src/include -Ibionic/libc/async_safe/include -Ibionic/libc/system_properties/include -Isystem/core/property_service/libpropertyinfoparser/include -Ibionic/libdl/include_private -isystem bionic/libc/include -isystem bionic/libc/kernel/uapi/asm-arm64 -isystem bionic/libc/kernel/uapi -isystem bionic/libc/kernel/android/scsi -isystem bionic/libc/kernel/android/uapi '-DAERA_DEFAULT_LANGUAGE="en"' -DAERA_ENABLE_ROOT_MANAGER=0 -DAERA_ENABLE_MOBILE_DATA=0 -DAERA_ENABLE_EFISP=0 -DAERA_SUPPORT_FINGERPRINT=0 -Wall -Wextra -Werror -Wno-unused-function -fdata-sections -ffunction-sections -flto=thin -fsplit-lto-unit -std=c++17 -fno-rtti -Isystem/core/include -Isystem/logging/liblog/include -Ihardware/libhardware/include -Ihardware/libhardware_legacy/include -Iframeworks/native/include -Iframeworks/native/opengl/include -Iframeworks/av/include  -Werror=bool-operation -Werror=dangling -Werror=format-insufficient-args -Werror=implicit-int-float-conversion -Werror=int-in-bool-context -Werror=int-to-pointer-cast -Werror=pointer-to-int-cast -Werror=xor-used-as-pow -Wimplicit-int-float-conversion -Wno-void-pointer-to-enum-cast -Wno-void-pointer-to-int-cast -Wno-pointer-to-int-cast -Werror=fortify-source -Wno-unused-variable -Wno-missing-field-initializers -Wno-packed-non-pod -Werror=address-of-temporary -Werror=incompatible-function-pointer-types -Werror=null-dereference -Werror=return-type -Wno-tautological-constant-compare -Wno-tautological-type-limit-compare -Wno-implicit-int-float-conversion -Wno-tautological-overlap-compare -Wno-deprecated-copy -Wno-range-loop-construct -Wno-zero-as-null-pointer-constant -Wno-deprecated-anon-enum-enum-conversion -Wno-deprecated-enum-enum-conversion -Wno-error=pessimizing-move -Wno-non-c-typedef-for-linkage -Wno-align-mismatch -Wno-error=unused-but-set-variable -Wno-error=unused-but-set-parameter -Wno-error=deprecated-builtins -Wno-error=deprecated -Wno-error=invalid-offsetof -Wno-vla-cxx-extension -Wno-cast-function-type-mismatch  -MD -MF /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/bootable/recovery/aeraui/libaeraui/android_arm64_armv8-a_static/obj/bootable/recovery/aeraui/core/engine.o.d -o /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/bootable/recovery/aeraui/libaeraui/android_arm64_armv8-a_static/obj/bootable/recovery/aeraui/core/engine.o bootable/recovery/aeraui/core/engine.cpp
+In file included from bootable/recovery/aeraui/core/engine.cpp:6:
+bootable/recovery/aeraui/include/aeraui/engine.hpp:180:64: error: implicit instantiation of undefined template 'std::basic_string<char>'
+  180 |     void ShowScreenshotResult(bool success, const std::string &detail = {});
+      |                                                                ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__fwd/string.h:43:28: note: template is declared here
+   43 | class _LIBCPP_TEMPLATE_VIS basic_string;
+      |                            ^
+bootable/recovery/aeraui/include/aeraui/engine.hpp:180:64: note: passing argument to parameter 'detail' here
+  180 |     void ShowScreenshotResult(bool success, const std::string &detail = {});
+      |                                                                ^
+1 error generated.
+[ 64% 19238/29876] //bootable/recovery/aeraui:libaeraui clang++ core/runner.cpp (priority: 12)
+ninja: build stopped: subcommand failed.
+07:25:46 ninja failed with: exit status 1
+
+#### failed to build some targets (50:57 (mm:ss)) ####
+
 == out/error.log
+FAILED: //bootable/recovery/aeraui:libaeraui clang++ core/engine.cpp (priority: 12)
+Outputs: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/bootable/recovery/aeraui/libaeraui/android_arm64_armv8-a_static/obj/bootable/recovery/aeraui/core/engine.o
+Error: exited with code: 1
+Command: PWD=/proc/self/cwd /usr/bin/ccache prebuilts/clang/host/linux-x86/clang-r547379/bin/clang++ -c -nostdlibinc  -Werror=implicit-function-declaration -D__BIONIC_DEPRECATED_PAGE_SIZE_MACRO -O2 -Wall -Wextra -Winit-self -Wpointer-arith -Wunguarded-availability -Werror=date-time -Werror=int-conversion -Werror=pragma-pack -Werror=pragma-pack-suspicious-include -Werror=sizeof-array-div -Werror=string-plus-int -Werror=unreachable-code-loop-increment -Wno-error=deprecated-declarations -Wno-c23-extensions -Wno-c99-designator -Wno-gnu-folding-constant -Wno-inconsistent-missing-override -Wno-error=reorder-init-list -Wno-reorder-init-list -Wno-sign-compare -Wno-unused -DANDROID -DNDEBUG -UDEBUG -D__compiler_offsetof=__builtin_offsetof -D__ANDROID_UNAVAILABLE_SYMBOLS_ARE_WEAK__ -faddrsig -fdebug-default-version=5 -fcolor-diagnostics -ffp-contract=off -fno-exceptions -fno-strict-aliasing -fmessage-length=0 -gsimple-template-names -gz=zstd -no-canonical-prefixes -fdebug-prefix-map=/proc/self/cwd= -ftrivial-auto-var-init=zero -Wno-unused-command-line-argument -g -ffunction-sections -fdata-sections -fno-short-enums -funwind-tables -fstack-protector-strong -Wa,--noexecstack -D_FORTIFY_SOURCE=2 -Wstrict-aliasing=2 -Werror=return-type -Werror=non-virtual-dtor -Werror=address -Werror=sequence-point -Werror=format-security -march=armv8-a  -target aarch64-linux-android10000 -DANDROID_STRICT -fPIC -Wimplicit-fallthrough -D_LIBCPP_ENABLE_THREAD_SAFETY_ANNOTATIONS -Wno-gnu-include-next -fvisibility-inlines-hidden  -Ibootable/recovery/aeraui/include -Ibootable/recovery/aeraui -Ibootable/recovery/aeraui/assets -Ibootable/recovery/aeraui/components -Ibootable/recovery/aeraui/core -Ibootable/recovery/aeraui/features -Ibootable/recovery/aeraui/features/browser/prebuilt -Ibootable/recovery/aeraui/features/files -Ibootable/recovery/aeraui/features/root -Ibootable/recovery/aeraui/localization -Ibootable/recovery/aeraui/localization/fonts -Ibootable/recovery/aeraui/scenes -Ibootable/recovery/aeraui/third_party/nanosvg -Ibootable/recovery -Isystem -Ibootable/recovery/libpixelflinger/include -Ibootable/recovery/minuitwrp/include -Ibootable/recovery/twrpinstall/include -Ibootable/recovery/aeraui -D__LIBC_API__=10000 -D__LIBM_API__=10000 -D__LIBDL_API__=10000 -Iframeworks/native/libs/arect/include -Iframeworks/native/libs/nativewindow/include -Ibootable/recovery/aeraui/third_party/libwebp/src -Isystem/core/fs_mgr/liblp/include -Iexternal/lvgl -Iexternal/lvgl/src -Iexternal/xz-embedded/linux/include/linux -Iexternal/zstd/lib -Iexternal/jsoncpp/include -Iexternal/bzip2 -Iexternal/protobuf/src -I/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/update_engine/update_metadata-protos/android_arm64_armv8-a_static/gen/proto -I/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/build/make/tools/releasetools/ota_metadata_proto_cc/android_arm64_armv8-a_static/gen/proto -Iprebuilts/clang/host/linux-x86/clang-r547379/android_libc++/platform/aarch64/include/c++/v1 -Iprebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1 -Iframeworks/base/libs/androidfw/include -Iframeworks/base/libs/androidfw/include_pathutils -Isystem/incremental_delivery/incfs/util/include -Iexternal/zlib -Iexternal/freetype/include -Isystem/core/libcutils/include -Isystem/core/libprocessgroup/include -Isystem/logging/liblog/include -Ibootable/recovery/minuitwrp/include -Iexternal/libjpeg-turbo -Iexternal/libpng -Iexternal/selinux/libselinux/include -Iexternal/tinyxml2 -Isystem/core/libutils/include -Isystem/libbase/include -Iexternal/fmtlib/include -Isystem/core/libsystem/include -Isystem/core/libutils/binder/include -Isystem/libziparchive/include -Iexternal/googletest/googletest/include -Iexternal/boringssl/src/include -Ibionic/libc/async_safe/include -Ibionic/libc/system_properties/include -Isystem/core/property_service/libpropertyinfoparser/include -Ibionic/libdl/include_private -isystem bionic/libc/include -isystem bionic/libc/kernel/uapi/asm-arm64 -isystem bionic/libc/kernel/uapi -isystem bionic/libc/kernel/android/scsi -isystem bionic/libc/kernel/android/uapi '-DAERA_DEFAULT_LANGUAGE="en"' -DAERA_ENABLE_ROOT_MANAGER=0 -DAERA_ENABLE_MOBILE_DATA=0 -DAERA_ENABLE_EFISP=0 -DAERA_SUPPORT_FINGERPRINT=0 -Wall -Wextra -Werror -Wno-unused-function -fdata-sections -ffunction-sections -flto=thin -fsplit-lto-unit -std=c++17 -fno-rtti -Isystem/core/include -Isystem/logging/liblog/include -Ihardware/libhardware/include -Ihardware/libhardware_legacy/include -Iframeworks/native/include -Iframeworks/native/opengl/include -Iframeworks/av/include  -Werror=bool-operation -Werror=dangling -Werror=format-insufficient-args -Werror=implicit-int-float-conversion -Werror=int-in-bool-context -Werror=int-to-pointer-cast -Werror=pointer-to-int-cast -Werror=xor-used-as-pow -Wimplicit-int-float-conversion -Wno-void-pointer-to-enum-cast -Wno-void-pointer-to-int-cast -Wno-pointer-to-int-cast -Werror=fortify-source -Wno-unused-variable -Wno-missing-field-initializers -Wno-packed-non-pod -Werror=address-of-temporary -Werror=incompatible-function-pointer-types -Werror=null-dereference -Werror=return-type -Wno-tautological-constant-compare -Wno-tautological-type-limit-compare -Wno-implicit-int-float-conversion -Wno-tautological-overlap-compare -Wno-deprecated-copy -Wno-range-loop-construct -Wno-zero-as-null-pointer-constant -Wno-deprecated-anon-enum-enum-conversion -Wno-deprecated-enum-enum-conversion -Wno-error=pessimizing-move -Wno-non-c-typedef-for-linkage -Wno-align-mismatch -Wno-error=unused-but-set-variable -Wno-error=unused-but-set-parameter -Wno-error=deprecated-builtins -Wno-error=deprecated -Wno-error=invalid-offsetof -Wno-vla-cxx-extension -Wno-cast-function-type-mismatch  -MD -MF /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/bootable/recovery/aeraui/libaeraui/android_arm64_armv8-a_static/obj/bootable/recovery/aeraui/core/engine.o.d -o /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/bootable/recovery/aeraui/libaeraui/android_arm64_armv8-a_static/obj/bootable/recovery/aeraui/core/engine.o bootable/recovery/aeraui/core/engine.cpp
+Output:
+In file included from bootable/recovery/aeraui/core/engine.cpp:6:
+[1mbootable/recovery/aeraui/include/aeraui/engine.hpp:180:64: [0m[0;1;31merror: [0m[1mimplicit instantiation of undefined template 'std::basic_string<char>'[0m
+  180 |     [0;34mvoid[0m ShowScreenshotResult([0;34mbool[0m success, [0;34mconst[0m std::string &detail = {});[0m
+      | [0;1;32m                                                               ^
+[0m[1mprebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__fwd/string.h:43:28: [0m[0;1;36mnote: [0mtemplate is declared here[0m
+   43 | [0;34mclass[0m _LIBCPP_TEMPLATE_VIS basic_string;[0m
+      | [0;1;32m                           ^
+[0m[1mbootable/recovery/aeraui/include/aeraui/engine.hpp:180:64: [0m[0;1;36mnote: [0mpassing argument to parameter 'detail' here[0m
+  180 |     [0;34mvoid[0m ShowScreenshotResult([0;34mbool[0m success, [0;34mconst[0m std::string &detail = {});[0m
+      | [0;1;32m                                                               ^
+[0m1 error generated.
+
