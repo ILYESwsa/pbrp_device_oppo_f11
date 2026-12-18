@@ -1,0 +1,215 @@
+diff -ruN -x .git S/aeraui/core/engine.cpp A/aeraui/core/engine.cpp
+--- S/aeraui/core/engine.cpp	2026-12-18 06:06:47.947112753 +0000
++++ A/aeraui/core/engine.cpp	2026-12-18 06:06:12.783960590 +0000
+@@ -1533,7 +1533,7 @@
+     lv_obj_delete_delayed(panel, 3500);
+   }
+ 
+-  void ShowScreenshotResult(bool success) {
++  void ShowScreenshotResult(bool success, const std::string &detail = {}) {
+     if (!initialized_) return;
+     if (success) {
+       if (screenshot_flash_) lv_obj_delete(screenshot_flash_);
+@@ -1542,6 +1542,8 @@
+         auto *self = static_cast<Impl *>(lv_event_get_user_data(event));
+         if (self->screenshot_flash_ == lv_event_get_target(event)) self->screenshot_flash_ = nullptr;
+       }, LV_EVENT_DELETE, this);
++      if (!detail.empty())
++        __android_log_print(ANDROID_LOG_INFO, kLogTag, "%s", detail.c_str());
+       return;
+     }
+     if (notice_overlay_ != nullptr) lv_obj_delete(notice_overlay_);
+@@ -1565,8 +1567,9 @@
+                                success ? design::kGreen : design::kRed);
+     lv_obj_align(icon, LV_ALIGN_LEFT_MID, 46, 0);
+     auto *label = design::Label(panel,
+-        success ? "Screenshot saved to AERA/screenshots"
+-                : "Screenshot could not be saved",
++        !detail.empty() ? detail.c_str()
++                        : (success ? "Screenshot saved to AERA/screenshots"
++                                   : "Screenshot could not be saved"),
+         &lv_font_montserrat_24, design::kText);
+     lv_obj_align(label, LV_ALIGN_LEFT_MID, 118, 0);
+     lv_obj_set_style_opa(panel, LV_OPA_0, 0);
+@@ -1574,6 +1577,52 @@
+     lv_obj_delete_delayed(panel, 1800);
+   }
+ 
++  // Why CanReboot() currently refuses, for logs and the blocked-action toast.
++  std::string DescribeRebootBlockers() const {
++    std::string reasons;
++    auto add = [&reasons](const char *what) {
++      if (!reasons.empty()) reasons += ", ";
++      reasons += what;
++    };
++    if (operation_running_) add("an operation is running");
++    if (nas_running_) add("NAS sharing is running");
++    if (PluginBlocksUi()) add("a plugin is active");
++    if (decrypt_running_) add("decryption is running");
++    if (aera::backup::Operations().Active()) add("a backup is running");
++    if (plugin_api::PluginStorageBusy()) add("plugin storage is busy");
++    return reasons;
++  }
++
++  void ShowBlockedAction(const std::string &reasons) {
++    if (!initialized_) return;
++    if (notice_overlay_ != nullptr) lv_obj_delete(notice_overlay_);
++    auto *panel = lv_obj_create(lv_layer_top());
++    notice_overlay_ = panel;
++    design::Panel(panel, 58, design::kMainSheet);
++    lv_obj_set_size(panel, 1280, 154);
++    lv_obj_align(panel, LV_ALIGN_TOP_MID, 0, 440);
++    lv_obj_set_style_border_width(panel, 1, 0);
++    lv_obj_set_style_border_color(panel, design::kRed, 0);
++    lv_obj_set_style_border_opa(panel, LV_OPA_50, 0);
++    lv_obj_add_event_cb(panel, [](lv_event_t *event) {
++      auto *self = static_cast<Impl *>(lv_event_get_user_data(event));
++      auto *target = static_cast<lv_obj_t *>(lv_event_get_target(event));
++      if (self != nullptr && self->notice_overlay_ == target)
++        self->notice_overlay_ = nullptr;
++    }, LV_EVENT_DELETE, this);
++    auto *icon = design::Label(panel, LV_SYMBOL_CLOSE,
++                               &lv_font_montserrat_32, design::kRed);
++    lv_obj_align(icon, LV_ALIGN_LEFT_MID, 46, 0);
++    const std::string message = "Action unavailable: " +
++        (reasons.empty() ? std::string("device is busy") : reasons);
++    auto *label = design::Label(panel, message.c_str(),
++                                &lv_font_montserrat_24, design::kText);
++    lv_obj_align(label, LV_ALIGN_LEFT_MID, 118, 0);
++    lv_obj_set_style_opa(panel, LV_OPA_0, 0);
++    lv_obj_fade_in(panel, 180, 0);
++    lv_obj_delete_delayed(panel, 2800);
++  }
++
+   void ShowUpdateBanner(const std::string &version) {
+     if (!initialized_ || suspended_) return;
+     if (notice_overlay_ != nullptr) lv_obj_delete(notice_overlay_);
+@@ -4472,8 +4521,14 @@
+ bool Engine::NeedsWake() const { return impl_->NeedsWake(); }
+ bool Engine::WakeForOperation() { return impl_->WakeForOperation(); }
+ void Engine::ShowVolume(int percent) { impl_->ShowVolume(percent); }
+-void Engine::ShowScreenshotResult(bool success) {
+-  impl_->ShowScreenshotResult(success);
++void Engine::ShowScreenshotResult(bool success, const std::string &detail) {
++  impl_->ShowScreenshotResult(success, detail);
++}
++void Engine::ShowBlockedAction(const std::string &reasons) {
++  impl_->ShowBlockedAction(reasons);
++}
++std::string Engine::DescribeRebootBlockers() const {
++  return impl_->DescribeRebootBlockers();
+ }
+ int32_t Engine::Width() const { return impl_->Width(); }
+ int32_t Engine::Height() const { return impl_->Height(); }
+diff -ruN -x .git S/aeraui/core/runner.cpp A/aeraui/core/runner.cpp
+--- S/aeraui/core/runner.cpp	2026-12-18 06:06:47.636111424 +0000
++++ A/aeraui/core/runner.cpp	2026-12-18 06:05:56.486888574 +0000
+@@ -234,35 +234,52 @@
+ 
+ void CaptureHardwareScreenshot(Engine& engine) {
+     bool saved = false;
+-    if (EnsureDirectory("/sdcard/AERA") &&
+-        EnsureDirectory("/sdcard/AERA/screenshots")) {
+-        const time_t now = time(nullptr);
+-        struct tm local {};
+-        char stamp[32] = "unknown";
+-        if (localtime_r(&now, &local) != nullptr)
+-            strftime(stamp, sizeof(stamp), "%Y%m%d-%H%M%S", &local);
+-        const std::string path =
+-            std::string("/sdcard/AERA/screenshots/AERA-") + stamp + ".png";
+-        // AERA's GPU landscape mode keeps the physical KMS scanout in panel
+-        // orientation. Export a counter-clockwise view so the PNG matches
+-        // what the user sees while holding the device in landscape.
++    std::string detail;
++    const time_t now = time(nullptr);
++    struct tm local {};
++    char stamp[32] = "unknown";
++    if (localtime_r(&now, &local) != nullptr)
++        strftime(stamp, sizeof(stamp), "%Y%m%d-%H%M%S", &local);
++    // AERA's GPU landscape mode keeps the physical KMS scanout in panel
++    // orientation. Export a counter-clockwise view so the PNG matches
++    // what the user sees while holding the device in landscape.
++    for (const char *root : {"/sdcard", "/external_sd"}) {
++        const std::string dir = std::string(root) + "/AERA/screenshots";
++        if (!(EnsureDirectory((std::string(root) + "/AERA").c_str()) &&
++              EnsureDirectory(dir.c_str()))) {
++            __android_log_print(ANDROID_LOG_INFO, kLogTag,
++                                "screenshot: %s is unavailable, storing elsewhere",
++                                root);
++            continue;
++        }
++        const std::string path = dir + "/AERA-" + stamp + ".png";
+         saved = (engine.IsLandscape()
+                      ? gr_save_screenshot_rotated(path.c_str(), 270)
+                      : gr_save_screenshot(path.c_str())) == 0;
+         if (saved) {
+             aera::shared_storage::Normalize(path);
++            detail = "Screenshot saved to " + dir;
+             __android_log_print(ANDROID_LOG_INFO, kLogTag,
+                                 "hardware screenshot saved to %s", path.c_str());
++            break;
+         }
++        __android_log_print(ANDROID_LOG_WARN, kLogTag,
++                            "screenshot: writing under %s failed", root);
+     }
+     if (!saved) {
+-        if (engine.IsLandscape()) {
+-            gr_save_screenshot_rotated("/tmp/AERA-Screenshot.png", 270);
+-        } else {
+-            gr_save_screenshot("/tmp/AERA-Screenshot.png");
+-        }
+-    }
+-    engine.ShowScreenshotResult(saved);
++        // Internal and external storage are unavailable (common when data
++        // is still encrypted); keep the screenshot in the ramdisk so it is
++        // at least retrievable through the file manager, and say so.
++        saved = (engine.IsLandscape()
++                     ? gr_save_screenshot_rotated("/tmp/AERA-Screenshot.png", 270)
++                     : gr_save_screenshot("/tmp/AERA-Screenshot.png")) == 0;
++        if (saved)
++            detail = "Screenshot saved to /tmp/AERA-Screenshot.png";
++    }
++    __android_log_print(saved ? ANDROID_LOG_INFO : ANDROID_LOG_WARN, kLogTag,
++                        "screenshot result: saved=%d detail=%s",
++                        saved, detail.c_str());
++    engine.ShowScreenshotResult(saved, detail);
+ }
+ 
+ void AdjustVolume(Engine& engine, InteractionBoost& performance,
+@@ -600,7 +617,19 @@
+             action = cli_transition_action;
+             cli_transition_action = Action::kNone;
+         }
+-        if (action != Action::kNone && !engine.CanReboot()) action = Action::kNone;
++        if (action != Action::kNone && !engine.CanReboot()) {
++            // Never drop a power action silently: the user must learn why
++            // nothing happened, or a stuck busy state looks like a broken
++            // reboot button (seen on the fbdev software devices).
++            const std::string blockers = engine.DescribeRebootBlockers();
++            __android_log_print(ANDROID_LOG_WARN, kLogTag,
++                                "power action %d blocked: %s",
++                                static_cast<int>(action),
++                                blockers.empty() ? "device is busy"
++                                                 : blockers.c_str());
++            engine.ShowBlockedAction(blockers);
++            action = Action::kNone;
++        }
+         if (action != Action::kNone && aera_efisp::Enabled()) {
+             // Includes UI, hardware-key menu, PC requests and CLI transitions.
+             // Recheck after animations so a late ABL write cannot reuse consent.
+diff -ruN -x .git S/aeraui/include/aeraui/engine.hpp A/aeraui/include/aeraui/engine.hpp
+--- S/aeraui/include/aeraui/engine.hpp	2026-12-18 06:06:47.692111656 +0000
++++ A/aeraui/include/aeraui/engine.hpp	2026-12-18 06:06:17.489981292 +0000
+@@ -176,7 +176,11 @@
+     bool NeedsWake() const;
+     bool WakeForOperation();
+     void ShowVolume(int percent);
+-    void ShowScreenshotResult(bool success);
++    // detail (optional) replaces the toast text, e.g. the actual save path.
++    void ShowScreenshotResult(bool success, const std::string &detail = {});
++    // Surface why a power action was refused instead of dropping it.
++    void ShowBlockedAction(const std::string &reasons);
++    std::string DescribeRebootBlockers() const;
+ 
+     int32_t Width() const;
+     int32_t Height() const;

@@ -302,6 +302,10 @@ jobs:
           # of re-rendering the whole 1440x3120 canvas on the CPU every frame
           # (FULL). Must come after the fast-present patch.
           apply_one "$DEV/patches/bootable_recovery-direct-render.patch" bootable/recovery
+          # Screenshots: fall back /sdcard -> /external_sd -> /tmp and report
+          # the real path; power actions refused by CanReboot() get a toast
+          # naming the busy operation instead of silently doing nothing.
+          apply_one "$DEV/patches/bootable_recovery-action-feedback.patch" bootable/recovery
 
       - name: Prepare ci-logs branch
         shell: bash
