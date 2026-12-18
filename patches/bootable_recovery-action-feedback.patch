@@ -1,6 +1,6 @@
 diff -ruN -x .git S/aeraui/core/engine.cpp A/aeraui/core/engine.cpp
---- S/aeraui/core/engine.cpp	2026-12-18 06:06:47.947112753 +0000
-+++ A/aeraui/core/engine.cpp	2026-12-18 06:06:12.783960590 +0000
+--- S/aeraui/core/engine.cpp	2026-12-18 08:18:05.063311678 +0000
++++ A/aeraui/core/engine.cpp	2026-12-18 08:17:52.207344260 +0000
 @@ -1533,7 +1533,7 @@
      lv_obj_delete_delayed(panel, 3500);
    }
@@ -102,8 +102,8 @@ diff -ruN -x .git S/aeraui/core/engine.cpp A/aeraui/core/engine.cpp
  int32_t Engine::Width() const { return impl_->Width(); }
  int32_t Engine::Height() const { return impl_->Height(); }
 diff -ruN -x .git S/aeraui/core/runner.cpp A/aeraui/core/runner.cpp
---- S/aeraui/core/runner.cpp	2026-12-18 06:06:47.636111424 +0000
-+++ A/aeraui/core/runner.cpp	2026-12-18 06:05:56.486888574 +0000
+--- S/aeraui/core/runner.cpp	2026-12-18 08:18:04.745312496 +0000
++++ A/aeraui/core/runner.cpp	2026-12-18 08:17:52.207344260 +0000
 @@ -234,35 +234,52 @@
  
  void CaptureHardwareScreenshot(Engine& engine) {
@@ -198,9 +198,17 @@ diff -ruN -x .git S/aeraui/core/runner.cpp A/aeraui/core/runner.cpp
              // Includes UI, hardware-key menu, PC requests and CLI transitions.
              // Recheck after animations so a late ABL write cannot reuse consent.
 diff -ruN -x .git S/aeraui/include/aeraui/engine.hpp A/aeraui/include/aeraui/engine.hpp
---- S/aeraui/include/aeraui/engine.hpp	2026-12-18 06:06:47.692111656 +0000
-+++ A/aeraui/include/aeraui/engine.hpp	2026-12-18 06:06:17.489981292 +0000
-@@ -176,7 +176,11 @@
+--- S/aeraui/include/aeraui/engine.hpp	2026-12-18 08:18:04.812312324 +0000
++++ A/aeraui/include/aeraui/engine.hpp	2026-12-18 08:17:57.454330983 +0000
+@@ -6,6 +6,7 @@
+ 
+ #include <cstdint>
+ #include <memory>
++#include <string>
+ 
+ namespace aeraui {
+ 
+@@ -176,7 +177,11 @@
      bool NeedsWake() const;
      bool WakeForOperation();
      void ShowVolume(int percent);
