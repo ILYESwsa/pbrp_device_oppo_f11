@@ -1,17 +1,10 @@
-== Sun Dec 20 12:03:35 UTC 2026 run=50609339098 sha=379d44d70169b1b881d25b930bdc31a23c5d7fce
+== Sun Dec 20 12:03:39 UTC 2026 run=50609339098 sha=379d44d70169b1b881d25b930bdc31a23c5d7fce
                total        used        free      shared  buff/cache   available
-Mem:           15987        5784         359          29        9843        9827
-Swap:          28671         201       28470
+Mem:           15987        4773        1215          29        9998       10838
+Swap:          28671         184       28487
 /dev/root       146G  117G   29G  81% /
 == oom/kill messages
 == last 250 lines of build.log
-[ 99% 28484/28737] Symlink: out/target/product/CPH1911/recovery/root/system/bin/linker_hwasan64 (priority: 6)
-[ 99% 28485/28737] Install: out/target/product/CPH1911/recovery/root/system/bin/recovery (priority: 6)
-[ 99% 28486/28737] host Prebuilt: fec (out/host/linux-x86/obj/EXECUTABLES/fec_intermediates/fec) (priority: 6)
-[ 99% 28487/28737] host Prebuilt: fec_32 (out/host/linux-x86/obj32/EXECUTABLES/fec_intermediates/fec32) (priority: 6)
-[ 99% 28488/28737] Install: out/target/product/CPH1911/recovery/root/system/etc/security/otacerts.zip (priority: 6)
-[ 99% 28489/28737] Install: out/target/product/CPH1911/recovery/root/system/bin/sh (priority: 6)
-[ 99% 28490/28737] Symlink: out/target/product/CPH1911/recovery/root/system/bin/[ (priority: 6)
 [ 99% 28491/28737] Symlink: out/target/product/CPH1911/recovery/root/system/bin/acpi (priority: 6)
 [ 99% 28492/28737] Symlink: out/target/product/CPH1911/recovery/root/system/bin/base64 (priority: 6)
 [ 99% 28493/28737] Symlink: out/target/product/CPH1911/recovery/root/system/bin/basename (priority: 6)
@@ -255,4 +248,11 @@ Swap:          28671         201       28470
 [ 99% 28731/28737] build out/target/product/CPH1911/dtb.img (priority: 3)
 [ 99% 28732/28737] Prebuilt:  (out/target/product/CPH1911/kernel) (priority: 3)
 [ 99% 28733/28737] build out/target/product/CPH1911/obj/ETC/recovery_text_res_intermediates/installing_text.png (priority: 6)
+[ 99% 28734/28737] build out/target/product/CPH1911/obj/PACKAGING/recovery_intermediates/ramdisk_files-timestamp (priority: 5)
+[ 99% 28735/28737] ----- Making uncompressed recovery ramdisk ------ (priority: 4)
+[ 99% 28736/28737] ----- Making compressed recovery ramdisk ------ (priority: 3)
+[100% 28737/28737] build out/target/product/CPH1911/recovery.img (priority: 2)
+
+#### build completed successfully (01:55:31 (hh:mm:ss)) ####
+
 == out/error.log
