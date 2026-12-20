@@ -1,0 +1,44 @@
+== recovery.img: 67108864 bytes
+--header_version 2 --os_version 16.0.0 --os_patch_level 2099-12 --kernel <ub>/kernel --ramdisk <ub>/ramdisk --recovery_dtbo <ub>/recovery_dtbo --dtb <ub>/dtb --pagesize 0x00000800 --base 0x00000000 --kernel_offset 0x40080000 --ramdisk_offset 0x55000000 --second_offset 0x00000000 --tags_offset 0x54000000 --dtb_offset 0x0000000054000000 --board '' --cmdline bootopt=64S3,32N2,64N2
+== ramdisk file: 30734021 bytes, magic 1f8b0800
+== unpacked: 75261696 bytes, entries: 767
+== A/B or optional-tool artifacts in the ramdisk (want none of the A/B ones):
+5177387 res/fonts/wqy-microhei.ttf
+497 res/fonts/wqy-microhei_README.txt
+1010872 system/bin/bash
+0 system/bin/bash_twrp-timestamp
+0 system/etc/bash
+6 system/etc/bash/bash_logout
+1373 system/etc/bash/bashrc
+1748 system/etc/bash/inputrc
+98776 system/lib64/android.hardware.boot@1.0.so
+103152 system/lib64/android.hardware.boot@1.1.so
+99072 system/lib64/android.hardware.boot@1.2.so
+== 25 biggest files:
+sort: fflush failed: 'standard output': Broken pipe
+sort: write error
+5177387 res/fonts/wqy-microhei.ttf
+3241208 system/bin/recovery
+2799872 system/lib64/libicui18n.so
+2731904 system/bin/init
+2377240 system/bin/keystore2
+2163048 system/bin/linker64
+2106256 system/bin/adbd
+2091384 system/lib64/libadbd_services.so
+2051576 system/lib64/libvpx.so
+1954952 system/lib64/libicuuc.so
+1502376 system/lib64/liblvgl_twrp.so
+1489680 system/lib64/libgui2.so
+1489184 system/lib64/libcrypto.so
+1324228 file_contexts.bin
+1304168 system/lib64/libsqlite.so
+1230728 system/lib64/libadbconnection_server.so
+1222600 system/lib64/libchrome.so
+1188200 system/lib64/libc.so
+1163632 system/lib64/libxml2.so
+1049704 system/lib64/libc++.so
+1010872 system/bin/bash
+855240 system/lib64/libperfetto_c.so
+746744 system/lib64/libbinder.so
+742408 vendor/bin/mcDriverDaemon
+722003 sepolicy
