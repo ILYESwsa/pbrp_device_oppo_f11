@@ -132,13 +132,12 @@ jobs:
           cd "$GITHUB_WORKSPACE/twrp"
 
           sync_tree() {
-            # TWRP-Test twrp-16.0 is a full AOSP 16 manifest; remove-minimal.xml
-            # (shipped in the manifest repo) drops the ~600 projects a recovery
-            # build never touches, so it must be in local_manifests before sync.
+            # TWRP-Test twrp-16.0 is a full AOSP 16 manifest. Its twrp-default.xml
+            # already includes remove-minimal.xml (the ~600-project trim), so
+            # nothing may be added to local_manifests: a second copy removes the
+            # same projects again and repo aborts with "remove-project element
+            # specifies non-existent project" (run 50602757102).
             repo init -u https://github.com/TWRP-Test/platform_manifest_twrp_aosp.git -b twrp-16.0 --depth=1 &&
-            mkdir -p .repo/local_manifests &&
-            cp .repo/manifests/remove-minimal.xml .repo/local_manifests/ &&
-            ls -1 .repo/local_manifests/ &&
             # The seeded .repo may carry stale project checkout state
             # from an earlier run; force the manifest-driven update so the
             # manifest revisions are really fetched and checked out.
