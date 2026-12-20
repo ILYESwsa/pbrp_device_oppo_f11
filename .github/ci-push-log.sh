@@ -12,7 +12,7 @@ SNAP=/tmp/snap.txt
   echo "== last 250 lines of build.log"
   tail -n 250 "$GITHUB_WORKSPACE/build.log" 2>/dev/null
   echo "== out/error.log"
-  tail -n 100 "$GITHUB_WORKSPACE/aera/out/error.log" 2>/dev/null
+  tail -n 100 "$GITHUB_WORKSPACE/twrp/out/error.log" 2>/dev/null
 } > "$SNAP" 2>&1
 API="https://api.github.com/repos/$GITHUB_REPOSITORY/contents/ci-logs/run-$GITHUB_RUN_ID.txt"
 SHA=$(curl -s -H "Authorization: Bearer $GH_TOKEN" "$API?ref=ci-logs" | python3 -c "import sys,json; print(json.load(sys.stdin).get('sha',''))")

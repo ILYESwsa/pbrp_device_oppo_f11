@@ -2,7 +2,7 @@
 # Builds recovery_permissive.img from the freshly built recovery.img: ONLY the kernel cmdline changes
 # (adds androidboot.selinux=permissive); kernel, ramdisk, dtb, dtbo are byte-identical. Re-signed with the AOSP test key.
 set -e
-IMG="$GITHUB_WORKSPACE/aera/out/target/product/CPH1911/recovery.img"
+IMG="$GITHUB_WORKSPACE/twrp/out/target/product/CPH1911/recovery.img"
 OUT="$GITHUB_WORKSPACE/variants"; mkdir -p "$OUT"
 rm -rf /tmp/mk /tmp/avb /tmp/ubv
 git clone -q --depth 1 https://android.googlesource.com/platform/system/tools/mkbootimg /tmp/mk

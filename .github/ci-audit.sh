@@ -2,7 +2,7 @@
 # Reads the freshly built recovery.img and publishes header + ramdisk facts to ci-logs (hdr-<run>.txt).
 set +e
 IMG="$GITHUB_WORKSPACE/twrp/out/target/product/CPH1911/recovery.img"
-[ -f "$IMG" ] || IMG="$GITHUB_WORKSPACE/aera/out/target/product/CPH1911/recovery.img"
+[ -f "$IMG" ] || IMG="$GITHUB_WORKSPACE/twrp/out/target/product/CPH1911/recovery.img"
 [ -f "$IMG" ] || { echo "no recovery.img" > /tmp/hdr.txt; }
 if [ -f "$IMG" ]; then
   rm -rf /tmp/mk /tmp/ub; git clone -q --depth 1 https://android.googlesource.com/platform/system/tools/mkbootimg /tmp/mk

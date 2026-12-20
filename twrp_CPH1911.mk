@@ -3,8 +3,7 @@
 #
 PRODUCT_RELEASE_NAME := CPH1911
 
-# AERA product for OPPO F11. Lunch: twrp_CPH1911-bp2a-eng
-# (the twrp_ product prefix is only the build-system name, like the AERA reference trees)
+# TWRP product for OPPO F11. Lunch: twrp_CPH1911-bp2a-eng
 
 $(call inherit-product, $(SRC_TARGET_DIR)/product/base.mk)
 $(call inherit-product, $(SRC_TARGET_DIR)/product/core_64_bit.mk)
@@ -26,5 +25,3 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
     PRIVATE_BUILD_DESC="CPH1911-user 11 RP1A.200720.011 1705377488980 release-keys"
 
 BUILD_FINGERPRINT := OPPO/CPH1911/OP4883:11/RP1A.200720.011/1705377488980:user/release-keys
-
-AERA_STATUS_ICONS_ALIGN := center
