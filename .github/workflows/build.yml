@@ -291,17 +291,11 @@ jobs:
           # Fast software present for the fbdev (mtkfb) RGBX_8888 panel:
           # copy the fully composited BGRA canvas to the framebuffer in one
           # pass (nearest-neighbor resample + R/B lane swap), replacing the
-          # per-pixel pixelflinger blend. Falls back to the legacy path on
-          # any rotation, overscan, or format mismatch.
+          # per-pixel pixelflinger blend. Landscape (auto-rotate) renders into
+          # the canvas in the logical orientation and the same present rotates
+          # it onto the panel; any overscan or format mismatch falls back to
+          # the legacy path.
           apply_one "$DEV/patches/bootable_recovery-fast-frame-present.patch" bootable/recovery
-          # The F11 panel is 60 Hz and the UI renders on the CPU: stop the
-          # engine loop waking every 2 ms (tuned for a 120 Hz Adreno flagship)
-          # and report a 60 Hz scheduler. Must come after the patch above.
-          apply_one "$DEV/patches/bootable_recovery-60hz-frame-cap.patch" bootable/recovery
-          # fbdev path: let LVGL redraw only invalidated areas (DIRECT) instead
-          # of re-rendering the whole 1440x3120 canvas on the CPU every frame
-          # (FULL). Must come after the fast-present patch.
-          apply_one "$DEV/patches/bootable_recovery-direct-render.patch" bootable/recovery
           # Screenshots: fall back /sdcard -> /external_sd -> /tmp and report
           # the real path; power actions refused by CanReboot() get a toast
           # naming the busy operation instead of silently doing nothing.
