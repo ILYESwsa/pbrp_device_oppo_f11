@@ -1,258 +1,258 @@
-== Mon Dec 21 08:50:35 UTC 2026 run=50752705520 sha=5c96e9b902846e7c0e9bee2fcff0f63b98bf70ae
+== Mon Dec 21 08:52:31 UTC 2026 run=50752705520 sha=5c96e9b902846e7c0e9bee2fcff0f63b98bf70ae
                total        used        free      shared  buff/cache   available
-Mem:           15988        4065        1268          33       10654       11498
-Swap:          28671        2765       25906
-/dev/root       146G  119G   27G  82% /
+Mem:           15988         627        3315          33       12045       14978
+Swap:          28671         179       28492
+/dev/root       146G  120G   26G  83% /
 == oom/kill messages
 == last 250 lines of build.log
-[ 90% 26908/29876] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/system/lib/libkeystore2_crypto.so (priority: 10)
-[ 90% 26909/29876] target Prebuilt: libkm_compat_32 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj_arm/SHARED_LIBRARIES/libkm_compat_intermediates/libkm_compat.so) (priority: 10)
-[ 90% 26910/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib/libkm_compat_service.so (priority: 10)
-[ 90% 26911/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib64/libmdnssd.so (priority: 10)
-[ 90% 26912/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib/libmdnssd.so (priority: 10)
-[ 90% 26913/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib64/libminijail.so (priority: 10)
-[ 90% 26914/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib/libminijail.so (priority: 10)
-[ 90% 26915/29876] target Prebuilt: libsync (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libsync_intermediates/libsync.so) (priority: 10)
-[ 90% 26916/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib/libminuitwrp.so (priority: 10)
-[ 90% 26917/29876] target Prebuilt: libsync_32 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj_arm/SHARED_LIBRARIES/libsync_intermediates/libsync.so) (priority: 10)
-[ 90% 26918/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/system_ext/lib/libncurses.so (priority: 10)
-[ 90% 26919/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib64/libnetd_client.so (priority: 10)
-[ 90% 26920/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib/libnetd_client.so (priority: 10)
-[ 90% 26921/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib64/libnl.so (priority: 10)
-[ 90% 26922/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib/libnl.so (priority: 10)
-[ 90% 26923/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/vendor/lib64/libnos_datagram.so (priority: 10)
-[ 90% 26924/29876] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/vendor/lib/libc++.so (priority: 10)
-[ 90% 26925/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/vendor/lib/libnos_datagram.so (priority: 10)
-[ 90% 26926/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/vendor/lib64/libnos_transport.so (priority: 10)
-[ 90% 26927/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/vendor/lib/libnos_transport.so (priority: 10)
-[ 90% 26928/29876] target Prebuilt: libbase.vendor_32 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj_arm/SHARED_LIBRARIES/libbase.vendor_intermediates/libbase.vendor.so) (priority: 10)
-[ 90% 26929/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib/libprocessgroup.so (priority: 10)
-[ 90% 26930/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib/libperfetto_c.so (priority: 10)
-[ 90% 26931/29876] target Prebuilt: libjsoncpp (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libjsoncpp_intermediates/libjsoncpp.so) (priority: 10)
-[ 90% 26932/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib64/libprocessgroup_setup.so (priority: 10)
-[ 90% 26933/29876] target Prebuilt: libjsoncpp_32 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj_arm/SHARED_LIBRARIES/libjsoncpp_intermediates/libjsoncpp.so) (priority: 10)
-[ 90% 26934/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib/libprocessgroup_setup.so (priority: 10)
-[ 90% 26935/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib/libservices.so (priority: 10)
-[ 90% 26936/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib64/libservices.so (priority: 10)
-[ 90% 26937/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib64/libsoftkeymasterdevice.so (priority: 10)
-[ 90% 26938/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib/libsoftkeymasterdevice.so (priority: 10)
-[ 90% 26939/29876] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/system/lib64/libstdc++.so (priority: 10)
-[ 90% 26940/29876] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/system/lib/libstdc++.so (priority: 10)
-[ 90% 26941/29876] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/system/lib/libsqlite.so (priority: 10)
-[ 90% 26942/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib/libtar.so (priority: 10)
-[ 90% 26943/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib/libtwadbbu.so (priority: 10)
-[ 90% 26944/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib/libtwrpmtp-ffs.so (priority: 10)
-[ 90% 26945/29876] target Prebuilt: libunwindstack (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libunwindstack_intermediates/libunwindstack.so) (priority: 10)
-[ 90% 26946/29876] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/system/lib64/liblzma.so (priority: 10)
-[ 90% 26947/29876] target Prebuilt: libunwindstack_32 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj_arm/SHARED_LIBRARIES/libunwindstack_intermediates/libunwindstack.so) (priority: 10)
-[ 90% 26948/29876] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/system/lib/liblzma.so (priority: 10)
-[ 90% 26949/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib64/libutilscallstack.so (priority: 10)
-[ 90% 26950/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib/libutilscallstack.so (priority: 10)
-[ 90% 26951/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib/libvintf.so (priority: 10)
-[ 90% 26952/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib64/libxml2.so (priority: 10)
-[ 90% 26953/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib/libxml2.so (priority: 10)
-[ 90% 26954/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/recovery/root/system/bin/aera-audio-null-bridge (priority: 10)
-[ 90% 26955/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/recovery/root/system/lib64/android.hardware.health@2.1.so (priority: 10)
-[ 90% 26956/29876] target Executable: twrpbu (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/RECOVERY_EXECUTABLES/twrpbu_intermediates/LINKED/bu) (priority: 10)
-[ 90% 26957/29876] target Executable: exfat-fuse (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/RECOVERY_EXECUTABLES/exfat-fuse_intermediates/LINKED/exfat-fuse) (priority: 10)
-[ 90% 26958/29876] target Executable: fatlabel (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/RECOVERY_EXECUTABLES/fatlabel_intermediates/LINKED/fatlabel) (priority: 10)
-[ 90% 26959/29876] target Executable: fsckexfat (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/RECOVERY_EXECUTABLES/fsckexfat_intermediates/LINKED/fsck.exfat) (priority: 10)
-[ 90% 26960/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/recovery/root/system/lib64/libncurses_recovery.so (priority: 10)
-[ 90% 26961/29876] target Executable: fsck.fat (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/RECOVERY_EXECUTABLES/fsck.fat_intermediates/LINKED/fsck.fat) (priority: 10)
-[ 90% 26962/29876] target Prebuilt: libncurses-terminfo-x-xterm_recovery (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/ETC/libncurses-terminfo-x-xterm_recovery_intermediates/libncurses-terminfo-x-xterm_recovery) (priority: 10)
-[ 90% 26963/29876] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/lib64/libgsi.so (priority: 10)
-[ 90% 26964/29876] target Prebuilt: init_second_stage.recovery (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/EXECUTABLES/init_second_stage.recovery_intermediates/init) (priority: 10)
-[ 90% 26965/29876] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/lib64/liblogwrap.so (priority: 10)
-[ 90% 26966/29876] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/lib64/libprocessgroup_setup.so (priority: 10)
-[ 90% 26967/29876] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/lib64/libunwindstack.so (priority: 10)
-[ 90% 26968/29876] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/lib64/libvendorsupport.so (priority: 10)
-[ 90% 26969/29876] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/make_f2fs (priority: 10)
-[ 90% 26970/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/mkfs.ext2 (priority: 10)
-[ 90% 26971/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/mkfs.ext3 (priority: 10)
-[ 90% 26972/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/mkfs.ext4 (priority: 10)
-[ 90% 26973/29876] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/sload_f2fs (priority: 10)
-[ 90% 26974/29876] target Executable: mkexfatfs (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/RECOVERY_EXECUTABLES/mkexfatfs_intermediates/LINKED/mkexfatfs) (priority: 10)
-[ 90% 26975/29876] target Executable: mkfs.fat (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/RECOVERY_EXECUTABLES/mkfs.fat_intermediates/LINKED/mkfs.fat) (priority: 10)
-[ 90% 26976/29876] target Executable: pigz (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/RECOVERY_EXECUTABLES/pigz_intermediates/LINKED/pigz) (priority: 10)
-[ 90% 26977/29876] target  C++: recovery <= bootable/recovery/twrp.cpp (priority: 10)
-[ 90% 26978/29876] target  C++: recovery <= bootable/recovery/fixContexts.cpp (priority: 10)
-[ 90% 26979/29876] target  C++: recovery <= bootable/recovery/twrpTar.cpp (priority: 10)
-[ 90% 26980/29876] target  C++: recovery <= bootable/recovery/exclude.cpp (priority: 10)
-[ 90% 26981/29876] target  C++: recovery <= bootable/recovery/find_file.cpp (priority: 10)
-[ 90% 26982/29876] target  C++: recovery <= bootable/recovery/infomanager.cpp (priority: 10)
-[ 90% 26983/29876] target  C++: recovery <= bootable/recovery/partition.cpp (priority: 10)
-[ 90% 26984/29876] target  C++: recovery <= bootable/recovery/partitionmanager.cpp (priority: 10)
-[ 90% 26985/29876] target  C++: recovery <= bootable/recovery/progresstracking.cpp (priority: 10)
-[ 90% 26986/29876] target  C++: recovery <= bootable/recovery/startupArgs.cpp (priority: 10)
-[ 90% 26987/29876] target  C++: recovery <= bootable/recovery/twrp-functions.cpp (priority: 10)
-bootable/recovery/twrp-functions.cpp:1414:29: warning: 'codecvt_utf8<wchar_t>' is deprecated [-Wdeprecated-declarations]
- 1414 |   using convert_type = std::codecvt_utf8<wchar_t>;
-      |                             ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/codecvt:193:28: note: 'codecvt_utf8<wchar_t>' has been explicitly marked deprecated here
-  193 | class _LIBCPP_TEMPLATE_VIS _LIBCPP_DEPRECATED_IN_CXX17 codecvt_utf8 : public __codecvt_utf8<_Elem> {
-      |                            ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:715:41: note: expanded from macro '_LIBCPP_DEPRECATED_IN_CXX17'
-  715 | #    define _LIBCPP_DEPRECATED_IN_CXX17 _LIBCPP_DEPRECATED
-      |                                         ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:688:49: note: expanded from macro '_LIBCPP_DEPRECATED'
-  688 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
-      |                                                 ^
-bootable/recovery/twrp-functions.cpp:1415:24: warning: 'convert_type' is deprecated [-Wdeprecated-declarations]
- 1415 |   std::wstring_convert<convert_type, wchar_t> converter;
-      |                        ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/codecvt:193:28: note: 'codecvt_utf8<wchar_t>' has been explicitly marked deprecated here
-  193 | class _LIBCPP_TEMPLATE_VIS _LIBCPP_DEPRECATED_IN_CXX17 codecvt_utf8 : public __codecvt_utf8<_Elem> {
-      |                            ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:715:41: note: expanded from macro '_LIBCPP_DEPRECATED_IN_CXX17'
-  715 | #    define _LIBCPP_DEPRECATED_IN_CXX17 _LIBCPP_DEPRECATED
-      |                                         ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:688:49: note: expanded from macro '_LIBCPP_DEPRECATED'
-  688 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
-      |                                                 ^
-bootable/recovery/twrp-functions.cpp:1415:8: warning: 'wstring_convert<std::codecvt_utf8<wchar_t>>' is deprecated [-Wdeprecated-declarations]
- 1415 |   std::wstring_convert<convert_type, wchar_t> converter;
-      |        ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/locale:3145:28: note: 'wstring_convert<std::codecvt_utf8<wchar_t>>' has been explicitly marked deprecated here
- 3145 | class _LIBCPP_TEMPLATE_VIS _LIBCPP_DEPRECATED_IN_CXX17 wstring_convert {
-      |                            ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:715:41: note: expanded from macro '_LIBCPP_DEPRECATED_IN_CXX17'
-  715 | #    define _LIBCPP_DEPRECATED_IN_CXX17 _LIBCPP_DEPRECATED
-      |                                         ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:688:49: note: expanded from macro '_LIBCPP_DEPRECATED'
-  688 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
-      |                                                 ^
-In file included from bootable/recovery/twrp-functions.cpp:28:
-In file included from prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/vector:3022:
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/locale:3288:1: warning: 'wstring_convert<std::codecvt_utf8<wchar_t>>' is deprecated [-Wdeprecated-declarations]
- 3288 | wstring_convert<_Codecvt, _Elem, _WideAlloc, _ByteAlloc>::to_bytes(const _Elem* __frm, const _Elem* __frm_end) {
-      | ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/locale:3192:12: note: in instantiation of member function 'std::wstring_convert<std::codecvt_utf8<wchar_t>>::to_bytes' requested here
- 3192 |     return to_bytes(__wstr.data(), __wstr.data() + __wstr.size());
-      |            ^
-bootable/recovery/twrp-functions.cpp:1417:20: note: in instantiation of member function 'std::wstring_convert<std::codecvt_utf8<wchar_t>>::to_bytes' requested here
- 1417 |   return converter.to_bytes(wstr);
-      |                    ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/locale:3145:28: note: 'wstring_convert<std::codecvt_utf8<wchar_t>>' has been explicitly marked deprecated here
- 3145 | class _LIBCPP_TEMPLATE_VIS _LIBCPP_DEPRECATED_IN_CXX17 wstring_convert {
-      |                            ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:715:41: note: expanded from macro '_LIBCPP_DEPRECATED_IN_CXX17'
-  715 | #    define _LIBCPP_DEPRECATED_IN_CXX17 _LIBCPP_DEPRECATED
-      |                                         ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:688:49: note: expanded from macro '_LIBCPP_DEPRECATED'
-  688 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
-      |                                                 ^
-4 warnings generated.
-[ 90% 26988/29876] target  C++: recovery <= bootable/recovery/aera_core.cpp (priority: 10)
-[ 90% 26989/29876] target  C++: recovery <= bootable/recovery/aera_flash_log.cpp (priority: 10)
-[ 90% 26990/29876] target  C++: recovery <= bootable/recovery/aera_abl.cpp (priority: 10)
-[ 90% 26991/29876] target  C++: recovery <= bootable/recovery/aera_flash_log_platform.cpp (priority: 10)
-[ 90% 26992/29876] target  C++: recovery <= bootable/recovery/twrpDigestDriver.cpp (priority: 10)
-[ 90% 26993/29876] target  C++: recovery <= bootable/recovery/openrecoveryscript.cpp (priority: 10)
-[ 90% 26994/29876] target  C++: recovery <= bootable/recovery/aera_rpc/aera_channel.cpp (priority: 10)
-[ 90% 26995/29876] target  C++: recovery <= bootable/recovery/aera_rpc/aera_dispatcher.cpp (priority: 10)
-[ 90% 26996/29876] target  C++: recovery <= bootable/recovery/aera_rpc/aera_engine.cpp (priority: 10)
-[ 90% 26997/29876] target  C++: recovery <= bootable/recovery/aera_rpc/aera_protocol.cpp (priority: 10)
-[ 90% 26998/29876] target  C++: recovery <= bootable/recovery/aera_remote/aera_remote.cpp (priority: 10)
-[ 90% 26999/29876] target  C++: recovery <= bootable/recovery/aera_remote/pc_connection.cpp (priority: 10)
-[ 90% 27000/29876] target  C++: recovery <= bootable/recovery/aera_remote/pc_storage.cpp (priority: 10)
-[ 90% 27001/29876] target  C++: recovery <= bootable/recovery/aera_remote/frame_broker.cpp (priority: 10)
-[ 90% 27002/29876] target  C++: recovery <= bootable/recovery/aera_remote/input.cpp (priority: 10)
-[ 90% 27003/29876] target  C++: recovery <= bootable/recovery/aeraui/features/plugin_api/operations.cpp (priority: 10)
-[ 90% 27004/29876] target  C++: recovery <= bootable/recovery/twrpAdbBuFifo.cpp (priority: 10)
-[ 90% 27005/29876] target  C++: recovery <= bootable/recovery/twrpRepacker.cpp (priority: 10)
-bootable/recovery/twrpRepacker.cpp:114:22: warning: moving a temporary object prevents copy elision [-Wpessimizing-move]
-  114 |                                 ramdisk_format = std::move(magisk_unpack_output.substr(start + 1, end - start - 1));
-      |                                                  ^
-bootable/recovery/twrpRepacker.cpp:114:22: note: remove std::move call here
-  114 |                                 ramdisk_format = std::move(magisk_unpack_output.substr(start + 1, end - start - 1));
-      |                                                  ^~~~~~~~~~                                                       ~
-1 warning generated.
-[ 90% 27006/29876] target  C++: recovery <= bootable/recovery/BasePartition.cpp (priority: 10)
-[ 90% 27007/29876] target  C: recovery <= bootable/recovery/tarWrite.c (priority: 10)
-[ 90% 27008/29876] Copy: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/android.hardware.boot@1.1_intermediates/android.hardware.boot@1.1.so.toc (priority: 10)
-[ 90% 27009/29876] Copy: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/android.hardware.boot@1.2_intermediates/android.hardware.boot@1.2.so.toc (priority: 10)
-[ 90% 27010/29876] Copy: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/android.hardware.health@2.0_intermediates/android.hardware.health@2.0.so.toc (priority: 10)
-[ 90% 27011/29876] Copy: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/android.hardware.health@2.1_intermediates/android.hardware.health@2.1.so.toc (priority: 10)
-[ 90% 27012/29876] Copy: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/android.hardware.health-V3-ndk_intermediates/android.hardware.health-V3-ndk.so.toc (priority: 10)
-[ 90% 27013/29876] Copy: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/android.hardware.health-translate-ndk_intermediates/android.hardware.health-translate-ndk.so.toc (priority: 10)
-[ 90% 27014/29876] Copy: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/liblp_intermediates/liblp.so.toc (priority: 10)
-[ 90% 27015/29876] Copy: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/liblz4_intermediates/liblz4.so.toc (priority: 10)
-[ 90% 27016/29876] build /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libtar_intermediates/libtar.so.toc (priority: 10)
-[ 90% 27017/29876] build /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libblkid_intermediates/libblkid.so.toc (priority: 10)
-[ 90% 27018/29876] Copy: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libminuitwrp_intermediates/libminuitwrp.so.toc (priority: 10)
-[ 90% 27019/29876] Copy: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libjpeg_intermediates/libjpeg.so.toc (priority: 10)
-[ 90% 27020/29876] Copy: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libpng_intermediates/libpng.so.toc (priority: 10)
-[ 90% 27021/29876] Copy: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libaosprecovery_intermediates/libaosprecovery.so.toc (priority: 10)
-[ 90% 27022/29876] Copy: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libandroidfw_intermediates/libandroidfw.so.toc (priority: 10)
-[ 90% 27023/29876] Copy: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libziparchive_intermediates/libziparchive.so.toc (priority: 10)
-[ 90% 27024/29876] Copy: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libdl_android.bootstrap_intermediates/libdl_android.bootstrap.so.toc (priority: 10)
-[ 90% 27025/29876] Copy: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libft2_intermediates/libft2.so.toc (priority: 10)
-[ 90% 27026/29876] Copy: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libtinyxml2_intermediates/libtinyxml2.so.toc (priority: 10)
-[ 90% 27027/29876] build /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libtwrpmtp-ffs_intermediates/libtwrpmtp-ffs.so.toc (priority: 10)
-[ 90% 27028/29876] build /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libgpt_twrp_intermediates/libgpt_twrp.so.toc (priority: 10)
-[ 90% 27029/29876] Copy: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/android.frameworks.stats@1.0_intermediates/android.frameworks.stats@1.0.so.toc (priority: 10)
-[ 90% 27030/29876] Copy: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/android.hardware.authsecret@1.0_intermediates/android.hardware.authsecret@1.0.so.toc (priority: 10)
-[ 90% 27031/29876] Copy: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/android.hardware.oemlock@1.0_intermediates/android.hardware.oemlock@1.0.so.toc (priority: 10)
-[ 90% 27032/29876] Copy: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libandroidicu.recovery_intermediates/libandroidicu.recovery.so.toc (priority: 10)
-[ 90% 27033/29876] Copy: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libsqlite.recovery_intermediates/libsqlite.recovery.so.toc (priority: 10)
-[ 90% 27034/29876] Copy: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libkeystoreinfo.recovery_intermediates/libkeystoreinfo.recovery.so.toc (priority: 10)
-[ 90% 27035/29876] Copy: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libresetprop_intermediates/libresetprop.so.toc (priority: 10)
-[ 90% 27036/29876] target Prebuilt: libjsoncpp (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/STATIC_LIBRARIES/libjsoncpp_intermediates/libjsoncpp.a) (priority: 10)
-[ 90% 27037/29876] target Prebuilt: libavb_user (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/STATIC_LIBRARIES/libavb_user_intermediates/libavb_user.a) (priority: 10)
-[ 90% 27038/29876] target Prebuilt: libhealthhalutils (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/STATIC_LIBRARIES/libhealthhalutils_intermediates/libhealthhalutils.a) (priority: 10)
-[ 90% 27039/29876] target Prebuilt: libhealthshim (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/STATIC_LIBRARIES/libhealthshim_intermediates/libhealthshim.a) (priority: 10)
-[ 90% 27040/29876] target Prebuilt: libinit (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/STATIC_LIBRARIES/libinit_intermediates/libinit.a) (priority: 10)
-[ 90% 27041/29876] target Prebuilt: libminadbd_services (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/STATIC_LIBRARIES/libminadbd_services_intermediates/libminadbd_services.a) (priority: 10)
-[ 90% 27042/29876] target Prebuilt: libsnapshot (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/STATIC_LIBRARIES/libsnapshot_intermediates/libsnapshot.a) (priority: 10)
-[ 90% 27043/29876] target Prebuilt: libsnapshot_cow (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/STATIC_LIBRARIES/libsnapshot_cow_intermediates/libsnapshot_cow.a) (priority: 10)
-[ 90% 27044/29876] target Prebuilt: libsnapshot_nobinder (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/STATIC_LIBRARIES/libsnapshot_nobinder_intermediates/libsnapshot_nobinder.a) (priority: 10)
-[ 90% 27045/29876] target Prebuilt: libzstd (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/STATIC_LIBRARIES/libzstd_intermediates/libzstd.a) (priority: 10)
-[ 90% 27046/29876] target Prebuilt: update_metadata-protos (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/STATIC_LIBRARIES/update_metadata-protos_intermediates/update_metadata-protos.a) (priority: 10)
-[ 90% 27047/29876] target Prebuilt: libaera_recovery_host (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/STATIC_LIBRARIES/libaera_recovery_host_intermediates/libaera_recovery_host.a) (priority: 10)
-[ 90% 27048/29876] target Prebuilt: libaeraui (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/STATIC_LIBRARIES/libaeraui_intermediates/libaeraui.a) (priority: 10)
-[ 90% 27049/29876] target Prebuilt: libaera_webp_decoder (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/STATIC_LIBRARIES/libaera_webp_decoder_intermediates/libaera_webp_decoder.a) (priority: 10)
-[ 90% 27050/29876] target Prebuilt: liblvgl_recovery (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/STATIC_LIBRARIES/liblvgl_recovery_intermediates/liblvgl_recovery.a) (priority: 10)
-[ 90% 27051/29876] target Prebuilt: libxz (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/STATIC_LIBRARIES/libxz_intermediates/libxz.a) (priority: 10)
-[ 90% 27052/29876] target Prebuilt: libbz (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/STATIC_LIBRARIES/libbz_intermediates/libbz.a) (priority: 10)
-[ 90% 27053/29876] target Prebuilt: libkeymint_support (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/STATIC_LIBRARIES/libkeymint_support_intermediates/libkeymint_support.a) (priority: 10)
-[ 90% 27054/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/recovery/root/system/lib64/libadbconnection_server.so (priority: 10)
-[ 90% 27055/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/recovery/root/system/lib64/libapp_processes_protos_lite.so (priority: 10)
-[ 90% 27056/29876] target  C++: recovery <= bootable/recovery/data.cpp (priority: 10)
-[ 90% 27057/29876] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/lib64/libprotobuf-cpp-lite.so (priority: 10)
-[ 90% 27058/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/recovery/root/system/lib64/libadb_crypto.so (priority: 10)
-[ 90% 27059/29876] target Prebuilt: libadb_protos.recovery (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libadb_protos.recovery_intermediates/libadb_protos.recovery.so) (priority: 10)
-[ 90% 27060/29876] target Prebuilt: libadb_sysdeps.recovery (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libadb_sysdeps.recovery_intermediates/libadb_sysdeps.recovery.so) (priority: 10)
-[ 90% 27061/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/recovery/root/system/lib64/libadb_tls_connection.so (priority: 10)
-[ 90% 27062/29876] target Prebuilt: libssl.recovery (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libssl.recovery_intermediates/libssl.recovery.so) (priority: 10)
-[ 90% 27063/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/recovery/root/system/lib64/libasyncio.so (priority: 10)
-[ 90% 27064/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/recovery/root/system/lib64/libcutils_sockets.so (priority: 10)
-[ 90% 27065/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/recovery/root/system/lib64/libmdnssd.so (priority: 10)
-[ 90% 27066/29876] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/lib64/libicui18n.so (priority: 10)
-[ 90% 27067/29876] target Executable: orscmd (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/RECOVERY_EXECUTABLES/orscmd_intermediates/LINKED/twrp) (priority: 10)
-[ 90% 27068/29876] target Executable: recovery-persist (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/EXECUTABLES/recovery-persist_intermediates/LINKED/recovery-persist) (priority: 10)
-[ 90% 27069/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/recovery/root/system/lib64/libresetprop.so (priority: 10)
-[ 90% 27070/29876] target Executable: simg2img_twrp (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/EXECUTABLES/simg2img_twrp_intermediates/LINKED/simg2img) (priority: 10)
-[ 90% 27071/29876] target Executable: recovery-refresh (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/EXECUTABLES/recovery-refresh_intermediates/LINKED/recovery-refresh) (priority: 10)
-[ 90% 27072/29876] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/post_process_props (priority: 10)
-[ 90% 27073/29876] build /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/dexpreopt/kernel_version_for_uffd_gc.txt (priority: 10)
-Unable to determine UFFD GC flag because the kernel version is not available and
-PRODUCT_ENABLE_UFFD_GC is "default".
-You can fix this by:
-  1. [Recommended] Making the kernel version available.
-    (1). Set PRODUCT_OTA_ENFORCE_VINTF_KERNEL_REQUIREMENTS to "true".
-    (2). If you are still getting this message after doing so, see the warning about
-         PRODUCT_OTA_ENFORCE_VINTF_KERNEL_REQUIREMENTS in the build logs.
-  or
-  2. Explicitly setting PRODUCT_ENABLE_UFFD_GC to "true" or "false" based on the kernel version.
-    (1). Set PRODUCT_ENABLE_UFFD_GC to "true" if the kernel is a GKI kernel and is android12-5.4
-         or above, or a non-GKI kernel that supports userfaultfd(2) and MREMAP_DONTUNMAP.
-    (2). Set PRODUCT_ENABLE_UFFD_GC to "false" otherwise.
-[ 90% 27074/29876] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/check_radio_versions (priority: 10)
-[ 90% 27075/29876] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/gen_build_prop (priority: 10)
-[ 90% 27076/29876] //packages/modules/adb:adbd.recovery clang++ daemon/main.cpp (priority: 10)
-[ 90% 27077/29876] //bootable/recovery/aeraui:aera-artillery-audio link aera-artillery-audio (priority: 10)
-[ 90% 27078/29876] //bootable/recovery/tools/image_generator:RecoveryImageGenerator for resources [linux_glibc common] (priority: 10)
-[ 90% 27079/29876] //bootable/recovery/aeraui:aera-audio-null-bridge strip aera-audio-null-bridge (priority: 10)
-[ 90% 27080/29876] //bootable/recovery/tools/otaripper:aera-otaripper prebuilt (priority: 10)
-[ 90% 27081/29876] //bootable/recovery/aeraui:aera-browser-jail link aera-browser-jail (priority: 10)
+[ 99% 29714/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/memeater (priority: 6)
+[ 99% 29715/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/microcom (priority: 6)
+[ 99% 29716/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/mkdir (priority: 6)
+[ 99% 29717/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/mkfifo (priority: 6)
+[ 99% 29718/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/mknod (priority: 6)
+[ 99% 29719/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/mkswap (priority: 6)
+[ 99% 29720/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/mktemp (priority: 6)
+[ 99% 29721/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/modinfo (priority: 6)
+[ 99% 29722/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/modprobe (priority: 6)
+[ 99% 29723/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/more (priority: 6)
+[ 99% 29724/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/mount (priority: 6)
+[ 99% 29725/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/mountpoint (priority: 6)
+[ 99% 29726/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/mv (priority: 6)
+[ 99% 29727/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/nc (priority: 6)
+[ 99% 29728/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/netcat (priority: 6)
+[ 99% 29729/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/netstat (priority: 6)
+[ 99% 29730/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/nice (priority: 6)
+[ 99% 29731/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/nl (priority: 6)
+[ 99% 29732/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/nohup (priority: 6)
+[ 99% 29733/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/nproc (priority: 6)
+[ 99% 29734/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/nsenter (priority: 6)
+[ 99% 29735/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/od (priority: 6)
+[ 99% 29736/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/paste (priority: 6)
+[ 99% 29737/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/patch (priority: 6)
+[ 99% 29738/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/pgrep (priority: 6)
+[ 99% 29739/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/pidof (priority: 6)
+[ 99% 29740/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/pkill (priority: 6)
+[ 99% 29741/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/pmap (priority: 6)
+[ 99% 29742/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/printenv (priority: 6)
+[ 99% 29743/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/printf (priority: 6)
+[ 99% 29744/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/ps (priority: 6)
+[ 99% 29745/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/pwd (priority: 6)
+[ 99% 29746/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/readelf (priority: 6)
+[ 99% 29747/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/readlink (priority: 6)
+[ 99% 29748/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/realpath (priority: 6)
+[ 99% 29749/29876] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/recovery (priority: 6)
+[ 99% 29750/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/renice (priority: 6)
+[ 99% 29751/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/restorecon (priority: 6)
+[ 99% 29752/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/rm (priority: 6)
+[ 99% 29753/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/rmdir (priority: 6)
+[ 99% 29754/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/rmmod (priority: 6)
+[ 99% 29755/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/rtcwake (priority: 6)
+[ 99% 29756/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/runcon (priority: 6)
+[ 99% 29757/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/sed (priority: 6)
+[ 99% 29758/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/sendevent (priority: 6)
+[ 99% 29759/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/seq (priority: 6)
+[ 99% 29760/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/setenforce (priority: 6)
+[ 99% 29761/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/setfattr (priority: 6)
+[ 99% 29762/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/setprop (priority: 6)
+[ 99% 29763/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/setsid (priority: 6)
+[ 99% 29764/29876] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/sh (priority: 6)
+[ 99% 29765/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/sha1sum (priority: 6)
+[ 99% 29766/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/sha224sum (priority: 6)
+[ 99% 29767/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/sha256sum (priority: 6)
+[ 99% 29768/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/sha384sum (priority: 6)
+[ 99% 29769/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/sha512sum (priority: 6)
+[ 99% 29770/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/sleep (priority: 6)
+[ 99% 29771/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/sort (priority: 6)
+[ 99% 29772/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/split (priority: 6)
+[ 99% 29773/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/start (priority: 6)
+[ 99% 29774/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/stat (priority: 6)
+[ 99% 29775/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/stop (priority: 6)
+[ 99% 29776/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/strings (priority: 6)
+[ 99% 29777/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/stty (priority: 6)
+[ 99% 29778/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/swapoff (priority: 6)
+[ 99% 29779/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/swapon (priority: 6)
+[ 99% 29780/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/sync (priority: 6)
+[ 99% 29781/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/sysctl (priority: 6)
+[ 99% 29782/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/tac (priority: 6)
+[ 99% 29783/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/tail (priority: 6)
+[ 99% 29784/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/tar (priority: 6)
+[ 99% 29785/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/taskset (priority: 6)
+[ 99% 29786/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/tee (priority: 6)
+[ 99% 29787/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/test (priority: 6)
+[ 99% 29788/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/time (priority: 6)
+[ 99% 29789/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/timeout (priority: 6)
+[ 99% 29790/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/top (priority: 6)
+[ 99% 29791/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/touch (priority: 6)
+[ 99% 29792/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/tr (priority: 6)
+[ 99% 29793/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/true (priority: 6)
+[ 99% 29794/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/truncate (priority: 6)
+[ 99% 29795/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/tty (priority: 6)
+[ 99% 29796/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/uclampset (priority: 6)
+[ 99% 29797/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/ulimit (priority: 6)
+[ 99% 29798/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/umount (priority: 6)
+[ 99% 29799/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/uname (priority: 6)
+[ 99% 29800/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/uniq (priority: 6)
+[ 99% 29801/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/unix2dos (priority: 6)
+[ 99% 29802/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/unlink (priority: 6)
+[ 99% 29803/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/unshare (priority: 6)
+[ 99% 29804/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/uptime (priority: 6)
+[ 99% 29805/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/usleep (priority: 6)
+[ 99% 29806/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/uudecode (priority: 6)
+[ 99% 29807/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/uuencode (priority: 6)
+[ 99% 29808/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/uuidgen (priority: 6)
+[ 99% 29809/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/vi (priority: 6)
+[ 99% 29810/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/vmstat (priority: 6)
+[ 99% 29811/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/watch (priority: 6)
+[ 99% 29812/29876] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/watchdogd (priority: 6)
+[ 99% 29813/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/wc (priority: 6)
+[ 99% 29814/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/which (priority: 6)
+[ 99% 29815/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/whoami (priority: 6)
+[ 99% 29816/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/xargs (priority: 6)
+[ 99% 29817/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/xxd (priority: 6)
+[ 99% 29818/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/yes (priority: 6)
+[ 99% 29819/29876] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/zcat (priority: 6)
+[ 99% 29820/29876] Packing AERA Remote client (priority: 6)
+[ 99% 29821/29876] AERA offline root providers: disabled (priority: 6)
+[ 99% 29822/29876] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/etc/cgroups.json (priority: 6)
+[ 99% 29823/29876] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/etc/ld.config.txt (priority: 6)
+[ 99% 29824/29876] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/etc/security/otacerts.zip (priority: 6)
+[ 99% 29825/29876] Copy: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/etc/task_profiles.json (priority: 6)
+[ 99% 29826/29876] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/root/init.environ.rc (priority: 6)
+[ 99% 29827/29876] host Prebuilt: fec (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/obj/EXECUTABLES/fec_intermediates/fec) (priority: 6)
+[ 99% 29828/29876] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/lib/libc++.so (priority: 6)
+[ 99% 29829/29876] host Prebuilt: fec_32 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/obj32/EXECUTABLES/fec_intermediates/fec32) (priority: 6)
+[ 99% 29830/29876] Target ramdisk: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/ramdisk.img (priority: 6)
+[ 99% 29831/29876] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/sepolicy (priority: 6)
+[ 99% 29832/29876] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/plat_file_contexts (priority: 6)
+[ 99% 29833/29876] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/plat_service_contexts (priority: 6)
+[ 99% 29834/29876] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/plat_property_contexts (priority: 6)
+[ 99% 29835/29876] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system_ext_file_contexts (priority: 6)
+[ 99% 29836/29876] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system_ext_service_contexts (priority: 6)
+[ 99% 29837/29876] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system_ext_property_contexts (priority: 6)
+[ 99% 29838/29876] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/vendor_file_contexts (priority: 6)
+[ 99% 29839/29876] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/vendor_service_contexts (priority: 6)
+[ 99% 29840/29876] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/vendor_property_contexts (priority: 6)
+[ 99% 29841/29876] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/odm_file_contexts (priority: 6)
+[ 99% 29842/29876] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/odm_property_contexts (priority: 6)
+[ 99% 29843/29876] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/product_file_contexts (priority: 6)
+[ 99% 29844/29876] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/product_service_contexts (priority: 6)
+[ 99% 29845/29876] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/product_property_contexts (priority: 6)
+[ 99% 29846/29876] Target recovery buildinfo: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/prop.default (priority: 6)
+[ 99% 29847/29876] //packages/modules/adb:adbd link adbd [apex31] (priority: 7)
+[ 99% 29848/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/apex/com.android.adbd/bin/adbd (priority: 6)
+[ 99% 29849/29876] //packages/modules/adb:adbd strip adbd [apex31] (priority: 6)
+[ 99% 29850/29876] //packages/modules/adb:adbd inject version symbol [linux_glibc] (priority: 6)
+[ 99% 29851/29876] //external/avb:avbtool embedded python archive [linux_glibc] (priority: 6)
+[ 99% 29852/29876] //system/tools/mkbootimg:mkbootimg Precompile the python sources of mkbootimg [linux_glibc] (priority: 6)
+[ 99% 29853/29876] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/fec (priority: 5)
+[ 99% 29854/29876] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/fec32 (priority: 5)
+[ 99% 29855/29876] host Prebuilt: avbtool (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/obj/EXECUTABLES/avbtool_intermediates/avbtool) (priority: 5)
+[ 99% 29856/29876] host Prebuilt: libadbd_auth (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/obj/SHARED_LIBRARIES/libadbd_auth_intermediates/libadbd_auth.so) (priority: 5)
+[ 99% 29857/29876] target Prebuilt: adbd.com.android.adbd (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/EXECUTABLES/adbd.com.android.adbd_intermediates/adbd) (priority: 5)
+[ 99% 29858/29876] host Prebuilt: libadbd_fs (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/obj/SHARED_LIBRARIES/libadbd_fs_intermediates/libadbd_fs.so) (priority: 5)
+[ 99% 29859/29876] //packages/modules/adb:adbd strip adbd [linux_glibc] (priority: 5)
+[ 99% 29860/29876] //system/tools/mkbootimg:mkbootimg embedded python archive [linux_glibc] (priority: 5)
+[ 99% 29861/29876] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/avbtool (priority: 4)
+[ 99% 29862/29876] host Prebuilt: mkbootimg (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/obj/EXECUTABLES/mkbootimg_intermediates/mkbootimg) (priority: 4)
+[ 99% 29863/29876] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/lib64/libadbd_auth.so (priority: 4)
+[ 99% 29864/29876] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/apex/com.android.adbd/bin/adbd (priority: 4)
+[ 99% 29865/29876] host Prebuilt: adbd (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/obj/EXECUTABLES/adbd_intermediates/adbd) (priority: 4)
+[ 99% 29866/29876] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/lib64/libadbd_fs.so (priority: 4)
+[ 99% 29867/29876] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/mkbootimg (priority: 3)
+[ 99% 29868/29876] Prebuilt:  (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/kernel) (priority: 3)
+[ 99% 29869/29876] build /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/dtb.img (priority: 3)
+[ 99% 29870/29876] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/adbd (priority: 3)
+[ 99% 29871/29876] build /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/ETC/recovery_text_res_intermediates/installing_text.png (priority: 6)
+[ 99% 29872/29876] build /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/PACKAGING/recovery_intermediates/ramdisk_files-timestamp (priority: 5)
+#########################################################################
+Variables exported from build/core/Makefile:
+AERA_ENABLE_MOBILE_DATA=0 AERA_SUPPORT_FINGERPRINT=0 AERA_FINGERPRINT_BACKEND=aidl AERA_ENABLE_ROOT_MANAGER=0 AERA_VENDOR_CMD=Fox_Before_Recovery_Image AERA_MANIFEST_VER=16.0 BOARD_BOOT_HEADER_VERSION=2 TARGET_ARCH=arm64 TARGET_RECOVERY_ROOT_OUT=/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root TARGET_VENDOR_RAMDISK_OUT=/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/vendor_ramdisk MKBOOTIMG=/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/mkbootimg MKBOOTFS=bootable/recovery/runtime_compression/pack_ramdisk.py INTERNAL_RECOVERYIMAGE_ARGS="--ramdisk /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/ramdisk-recovery.img  --cmdline "bootopt=64S3,32N2,64N2" --base 0x40078000 --pagesize 2048 --recovery_dtbo device/oppo/CPH1911/prebuilt/dtbo.img --dtb /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/dtb.img" INTERNAL_MKBOOTIMG_VERSION_ARGS=--os_version 16 --os_patch_level 2099-12-31 BOARD_MKBOOTIMG_ARGS="--ramdisk_offset 0x14f88000 --tags_offset 0x13f88000 --second_offset 0xbff88000 --dtb_offset 0x13f88000 --header_version 2" TARGET_OUT=/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/system COMPRESSION_COMMAND=prebuilts/build-tools/path/linux-x86/gzip INSTALLED_RECOVERYIMAGE_TARGET=/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery.img BOARD_BOOTIMAGE_PARTITION_SIZE=33554432 BOARD_RECOVERYIMAGE_PARTITION_SIZE=67108864 BOARD_USES_RECOVERY_AS_BOOT=false INTERNAL_KERNEL_CMDLINE=bootopt=64S3,32N2,64N2 BOARD_INCLUDE_RECOVERY_RAMDISK_IN_VENDOR_BOOT= BOARD_MOVE_RECOVERY_RESOURCES_TO_VENDOR_BOOT= ORANGEFOX_CALLING_CARD=2.0 recovery_ramdisk=/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/ramdisk-recovery.img
+#########################################################################
+Building AERA Recovery Project...
+-- Setting up environment variables
+-- ARM64 arch detected. Copying ARM64 binaries
+-- Symlinking "resetprop" ...
+-- This build will use magiskboot for patching boot images ...
+-- Backing up /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root//sbin/magiskboot to: /tmp/fox_build_tmp/ ...
+-- Cleaning up any bash stragglers...
+-- Cleaning up any ash stragglers...
+-- Removing the nano files from the build ...
+-- Do a clean build, or remove "/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root//system/etc/terminfo" ...
+-- Copying the AERA InfoZip "zip" binary ...
+-- This build will use /data/recovery for its internal settings ... 
+-- This build will use /sdcard for its stuff ... 
+-- Omitting the aapt binary (it is useless if the app manager is not enabled) ...
+fatal: not a git repository (or any of the parent directories): .git
+-- Generating the build ID 
+-- Saving some original file sizes 
+-- Building the recovery image, using the official AOSP recovery image builder ...
+[ 99% 29873/29876] ----- Making uncompressed recovery ramdisk ------ (priority: 4)
+AERA runtime: 3105 files, 52.11 MB -> 13.24 MB XZ; bootstrap closure preserved
+[ 99% 29874/29876] ----- Making compressed recovery ramdisk ------ (priority: 3)
+[ 99% 29875/29876] build /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery.img (priority: 2)
+[100% 29876/29876] build recoveryimage (priority: 1)
+#########################################################################
+Variables exported from build/core/Makefile:
+AERA_ENABLE_MOBILE_DATA=0 AERA_SUPPORT_FINGERPRINT=0 AERA_FINGERPRINT_BACKEND=aidl AERA_ENABLE_ROOT_MANAGER=0 AERA_VENDOR_CMD=Fox_After_Recovery_Image AERA_MANIFEST_VER=16.0 BOARD_BOOT_HEADER_VERSION=2 TARGET_ARCH=arm64 TARGET_RECOVERY_ROOT_OUT=/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root TARGET_VENDOR_RAMDISK_OUT=/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/vendor_ramdisk MKBOOTIMG=/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/mkbootimg MKBOOTFS=/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/mkbootfs INTERNAL_RECOVERYIMAGE_ARGS="--ramdisk /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/ramdisk-recovery.img  --cmdline "bootopt=64S3,32N2,64N2" --base 0x40078000 --pagesize 2048 --recovery_dtbo device/oppo/CPH1911/prebuilt/dtbo.img --dtb /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/dtb.img" INTERNAL_MKBOOTIMG_VERSION_ARGS=--os_version 16 --os_patch_level 2099-12-31 BOARD_MKBOOTIMG_ARGS="--ramdisk_offset 0x14f88000 --tags_offset 0x13f88000 --second_offset 0xbff88000 --dtb_offset 0x13f88000 --header_version 2" TARGET_OUT=/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/system COMPRESSION_COMMAND=prebuilts/build-tools/path/linux-x86/gzip INSTALLED_RECOVERYIMAGE_TARGET=/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery.img INSTALLED_BOOTIMAGE_TARGET=/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/boot.img BOARD_BOOTIMAGE_PARTITION_SIZE=33554432 BOARD_RECOVERYIMAGE_PARTITION_SIZE=67108864 BOARD_USES_RECOVERY_AS_BOOT=false INTERNAL_KERNEL_CMDLINE=bootopt=64S3,32N2,64N2 ORANGEFOX_CALLING_CARD=4.0 recovery_ramdisk=/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/ramdisk-recovery.img
+#########################################################################
+-- Setting up environment variables
+-- This is a system-as-root build ...
+-- Copying recovery: "/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery.img" --> "/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/AERA-R1.0-Alpha-Unofficial-CPH1911.img" 
+-- Creating the AERA zip installer ...
+- Creating /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/AERA-R1.0-Alpha-Unofficial-CPH1911.zip for deployment ...
+-- This build will skip all AERA patches ... 
+-- This build will use /sdcard for its stuff ... 
+-- This build will use /data/recovery for its settings ... 
+-- Deleting the initd addon ...
+-- Adding the alternative device codename(s): "CPH1911,OP4883,OP4863" 
+- Running ZIP command: zip --exclude=*.git* -r9 /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/AERA-R1.0-Alpha-Unofficial-CPH1911.zip .
+  adding: INSTALL.txt (deflated 41%)
+  adding: sdcard/ (stored 0%)
+  adding: sdcard/AERA/ (stored 0%)
+  adding: sdcard/AERA/Files/ (stored 0%)
+  adding: sdcard/AERA/aera.bashrc (deflated 47%)
+  adding: META-INF/ (stored 0%)
+  adding: META-INF/debug/ (stored 0%)
+  adding: META-INF/debug/default.prop (deflated 73%)
+  adding: META-INF/debug/fox_build_vars.txt (deflated 49%)
+  adding: META-INF/com/ (stored 0%)
+  adding: META-INF/com/google/ (stored 0%)
+  adding: META-INF/com/google/android/ (stored 0%)
+  adding: META-INF/com/google/android/update-binary (deflated 71%)
+  adding: META-INF/com/google/android/aera-installer (deflated 71%)
+  adding: META-INF/com/google/android/updater-script (stored 0%)
+  adding: recovery.img (deflated 36%)
+enter new zip file comment (end with .):
+- Running ZIP command: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/vendor/recovery/signature/sign_zip.sh -z /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/AERA-R1.0-Alpha-Unofficial-CPH1911.zip
+- Signing /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/AERA-R1.0-Alpha-Unofficial-CPH1911.zip ...
+-- Creating md5 for /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/AERA-R1.0-Alpha-Unofficial-CPH1911.zip
+- Finished:
+---------------------------------
+ -rw-r--r-- 1 nobody nogroup 43322857 Dec 21 08:52 /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/AERA-R1.0-Alpha-Unofficial-CPH1911.zip
+---------------------------------
+
+
+
+        █████╗ ███████╗██████╗  █████╗
+       ██╔══██╗██╔════╝██╔══██╗██╔══██╗
+       ███████║█████╗  ██████╔╝███████║
+       ██╔══██║██╔══╝  ██╔══██╗██╔══██║
+       ██║  ██║███████╗██║  ██║██║  ██║
+       ╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝
+
+                 RECOVERY PROJECT R1.0
+
+
+=================Finished building AERA R1.0=================
+
+Recovery image: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/AERA-R1.0-Alpha-Unofficial-CPH1911.img
+          MD5: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/AERA-R1.0-Alpha-Unofficial-CPH1911.img.md5
+
+Recovery zip: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/AERA-R1.0-Alpha-Unofficial-CPH1911.zip
+          MD5: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/AERA-R1.0-Alpha-Unofficial-CPH1911.zip.md5
+
+==================================================================
+
+#### build completed successfully (54:39 (mm:ss)) ####
+
 == out/error.log
