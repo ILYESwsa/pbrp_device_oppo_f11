@@ -1,0 +1,30 @@
+# OPPO F11 (CPH1911, MT6771, Helio P70) — Wi-Fi bring-up.
+#
+# The MediaTek CONSYS_6771 combo WLAN driver is built into the prebuilt
+# kernel (CONFIG_MTK_COMBO_WIFI=y, not a module), so there is no driver
+# bring-up to gate on here: wlan0 appears when the kernel probes consys
+# at boot. The trigger only needs to start wpa_supplicant and make
+# sure the control socket directory exists before it binds.
+#
+# wlan.cpp (AERA_ENABLE_WLAN=1) fires sys.aera.wlan.up=1 on Enable;
+# init must then start the supplicant service. The control socket path
+# must match Wlan::GetCtrlDir() = /tmp/recovery/sockets, and the
+# supplicant -O argument must be the same directory (wpa_supplicant
+# creates the per-interface socket wlan0 there; wlan.cpp connects to
+# /tmp/recovery/sockets/wlan0).
+#
+# Pattern follows AERA-Recovery/android_device_oneplus_waffle-AERA
+# (init.recovery.wifi.rc), minus the Qualcomm CNSS fs_ready dance which
+# this MediaTek platform does not have.
+
+on property:sys.aera.wlan.up=1
+    setprop sys.aera.wlan.up 0
+    mkdir /tmp/recovery 0777 root root
+    mkdir /tmp/recovery/sockets 0777 root root
+    start wpa_supplicant
+
+service wpa_supplicant /system/bin/wpa_supplicant -Dnl80211 -iwlan0 -dd -O/tmp/recovery/sockets -c/vendor/etc/wifi/wpa_supplicant.conf
+    user root
+    group root
+    disabled
+    seclabel u:r:recovery:s0
