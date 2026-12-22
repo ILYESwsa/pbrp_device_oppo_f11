@@ -1,258 +1,258 @@
-== Tue Dec 22 12:53:23 UTC 2026 run=51037451322 sha=92165656f8ca184dbdc22f7cc30debc943cd8eb2
+== Tue Dec 22 12:55:25 UTC 2026 run=51037451322 sha=92165656f8ca184dbdc22f7cc30debc943cd8eb2
                total        used        free      shared  buff/cache   available
-Mem:           15988        6438        1110          30        8439        9172
+Mem:           15988        6400         875          30        8713        9210
 Swap:          28671         189       28482
-/dev/root       146G  116G   30G  80% /
+/dev/root       146G  117G   30G  80% /
 == oom/kill messages
 == last 250 lines of build.log
-[ 48% 14473/29876] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_thread_descriptor.pbzero.cc (priority: 15)
-[ 48% 14474/29876] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_user_event.pbzero.cc (priority: 15)
-[ 48% 14475/29876] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/chrome_window_handle_event_info.pbzero.cc (priority: 15)
-[ 48% 14476/29876] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/counter_descriptor.pbzero.cc (priority: 15)
-[ 48% 14477/29876] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/debug_annotation.pbzero.cc (priority: 15)
-[ 48% 14478/29876] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/log_message.pbzero.cc (priority: 15)
-[ 48% 14479/29876] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/process_descriptor.pbzero.cc (priority: 15)
-[ 48% 14480/29876] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/range_of_interest.pbzero.cc (priority: 15)
-[ 48% 14481/29876] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/screenshot.pbzero.cc (priority: 15)
-[ 48% 14482/29876] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/source_location.pbzero.cc (priority: 15)
-[ 48% 14483/29876] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/task_execution.pbzero.cc (priority: 15)
-[ 48% 14484/29876] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/thread_descriptor.pbzero.cc (priority: 15)
-[ 48% 14485/29876] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/track_descriptor.pbzero.cc (priority: 15)
-[ 48% 14486/29876] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/track_event.pbzero.cc (priority: 15)
-[ 48% 14487/29876] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/translation/translation_table.pbzero.cc (priority: 15)
-[ 48% 14488/29876] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/trace/track_event/track_event.gen.cc (priority: 15)
-[ 48% 14489/29876] //external/perfetto:libperfetto_c clang++ src/android_internal/lazy_library_loader.cc (priority: 15)
-[ 48% 14490/29876] //external/perfetto:libperfetto_c clang++ src/android_stats/statsd_logging_helper.cc (priority: 15)
-[ 48% 14491/29876] //external/perfetto:libperfetto_c clang++ src/base/android_utils.cc (priority: 15)
-[ 48% 14492/29876] //external/perfetto:libperfetto_c clang++ src/base/crash_keys.cc (priority: 15)
-[ 48% 14493/29876] //external/perfetto:libperfetto_c clang++ src/base/base64.cc (priority: 15)
-[ 48% 14494/29876] //external/perfetto:libperfetto_c clang++ src/base/ctrl_c_handler.cc (priority: 15)
-[ 48% 14495/29876] //external/perfetto:libperfetto_c clang++ src/base/event_fd.cc (priority: 15)
-[ 48% 14496/29876] //external/perfetto:libperfetto_c clang++ src/base/file_utils.cc (priority: 15)
-[ 48% 14497/29876] //external/perfetto:libperfetto_c clang++ src/base/getopt_compat.cc (priority: 15)
-[ 48% 14498/29876] //external/perfetto:libperfetto_c clang++ src/base/logging.cc (priority: 15)
-[ 48% 14499/29876] //external/perfetto:libperfetto_c clang++ src/base/metatrace.cc (priority: 15)
-[ 48% 14500/29876] //external/perfetto:libperfetto_c clang++ src/base/paged_memory.cc (priority: 15)
-[ 48% 14501/29876] //external/perfetto:libperfetto_c clang++ src/base/pipe.cc (priority: 15)
-[ 48% 14502/29876] //external/perfetto:libperfetto_c clang++ src/base/periodic_task.cc (priority: 15)
-[ 48% 14503/29876] //external/perfetto:libperfetto_c clang++ src/base/scoped_mmap.cc (priority: 15)
-[ 48% 14504/29876] //external/perfetto:libperfetto_c clang++ src/base/status.cc (priority: 15)
-[ 48% 14505/29876] //external/perfetto:libperfetto_c clang++ src/base/string_splitter.cc (priority: 15)
-[ 48% 14506/29876] //external/perfetto:libperfetto_c clang++ src/base/string_utils.cc (priority: 15)
-[ 48% 14507/29876] //external/perfetto:libperfetto_c clang++ src/base/string_view.cc (priority: 15)
-[ 48% 14508/29876] //external/perfetto:libperfetto_c clang++ src/base/string_view_splitter.cc (priority: 15)
-[ 48% 14509/29876] //external/perfetto:libperfetto_c clang++ src/base/subprocess.cc (priority: 15)
-[ 48% 14510/29876] //external/perfetto:libperfetto_c clang++ src/base/subprocess_posix.cc (priority: 15)
-[ 48% 14511/29876] //external/perfetto:libperfetto_c clang++ src/base/subprocess_windows.cc (priority: 15)
-[ 48% 14512/29876] //external/perfetto:libperfetto_c clang++ src/base/temp_file.cc (priority: 15)
-[ 48% 14513/29876] //external/perfetto:libperfetto_c clang++ src/base/thread_checker.cc (priority: 15)
-[ 48% 14514/29876] //external/perfetto:libperfetto_c clang++ src/base/thread_utils.cc (priority: 15)
-[ 48% 14515/29876] //external/perfetto:libperfetto_c clang++ src/base/thread_task_runner.cc (priority: 15)
-[ 48% 14516/29876] //external/perfetto:libperfetto_c clang++ src/base/time.cc (priority: 15)
-[ 48% 14517/29876] //external/perfetto:libperfetto_c clang++ src/base/unix_task_runner.cc (priority: 15)
-[ 48% 14518/29876] //external/perfetto:libperfetto_c clang++ src/base/utils.cc (priority: 15)
-[ 48% 14519/29876] //external/perfetto:libperfetto_c clang++ src/base/virtual_destructors.cc (priority: 15)
-[ 48% 14520/29876] //external/perfetto:libperfetto_c clang++ src/base/uuid.cc (priority: 15)
-[ 48% 14521/29876] //external/perfetto:libperfetto_c clang++ src/base/waitable_event.cc (priority: 15)
-[ 48% 14522/29876] //external/perfetto:libperfetto_c clang++ src/base/watchdog_posix.cc (priority: 15)
-[ 48% 14523/29876] //external/perfetto:libperfetto_c clang++ src/base/weak_runner.cc (priority: 15)
-[ 48% 14524/29876] //external/perfetto:libperfetto_c clang++ src/base/clock_snapshots.cc (priority: 15)
-[ 48% 14525/29876] //external/perfetto:libperfetto_c clang++ src/base/version.cc (priority: 15)
-[ 48% 14526/29876] //external/perfetto:libperfetto_c clang++ src/base/unix_socket.cc (priority: 15)
-[ 48% 14527/29876] //external/perfetto:libperfetto_c clang++ src/ipc/client_impl.cc (priority: 15)
-[ 48% 14528/29876] //external/perfetto:libperfetto_c clang++ src/ipc/service_proxy.cc (priority: 15)
-[ 48% 14529/29876] //external/perfetto:libperfetto_c clang++ src/ipc/buffered_frame_deserializer.cc (priority: 15)
-[ 48% 14530/29876] //external/perfetto:libperfetto_c clang++ src/ipc/deferred.cc (priority: 15)
-[ 48% 14531/29876] //external/perfetto:libperfetto_c clang++ src/ipc/virtual_destructors.cc (priority: 15)
-[ 48% 14532/29876] //external/perfetto:libperfetto_c clang++ src/ipc/host_impl.cc (priority: 15)
-[ 48% 14533/29876] //external/perfetto:libperfetto_c clang++ src/protozero/filtering/filter_bytecode_parser.cc (priority: 15)
-[ 48% 14534/29876] //external/perfetto:libperfetto_c clang++ src/protozero/filtering/message_filter.cc (priority: 15)
-[ 48% 14535/29876] //external/perfetto:libperfetto_c clang++ src/protozero/filtering/string_filter.cc (priority: 15)
-[ 48% 14536/29876] //external/perfetto:libperfetto_c clang++ src/protozero/field.cc (priority: 15)
-[ 48% 14537/29876] //external/perfetto:libperfetto_c clang++ src/protozero/gen_field_helpers.cc (priority: 15)
-[ 48% 14538/29876] //external/perfetto:libperfetto_c clang++ src/protozero/message.cc (priority: 15)
-[ 48% 14539/29876] //external/perfetto:libperfetto_c clang++ src/protozero/message_arena.cc (priority: 15)
-[ 48% 14540/29876] //external/perfetto:libperfetto_c clang++ src/protozero/packed_repeated_fields.cc (priority: 15)
-[ 48% 14541/29876] //external/perfetto:libperfetto_c clang++ src/protozero/proto_decoder.cc (priority: 15)
-[ 48% 14542/29876] //external/perfetto:libperfetto_c clang++ src/protozero/scattered_heap_buffer.cc (priority: 15)
-[ 48% 14543/29876] //external/perfetto:libperfetto_c clang++ src/protozero/scattered_stream_writer.cc (priority: 15)
-[ 48% 14544/29876] //external/perfetto:libperfetto_c clang++ src/protozero/scattered_stream_null_delegate.cc (priority: 15)
-[ 48% 14545/29876] //external/perfetto:libperfetto_c clang++ src/protozero/static_buffer.cc (priority: 15)
-[ 48% 14546/29876] //external/perfetto:libperfetto_c clang++ src/protozero/virtual_destructors.cc (priority: 15)
-[ 48% 14547/29876] //external/perfetto:libperfetto_c clang++ src/shared_lib/intern_map.cc (priority: 15)
-[ 48% 14548/29876] //external/perfetto:libperfetto_c clang++ src/shared_lib/data_source.cc (priority: 15)
-[ 48% 14549/29876] //external/perfetto:libperfetto_c clang++ src/shared_lib/pb_decoder.cc (priority: 15)
-[ 48% 14550/29876] //external/perfetto:libperfetto_c clang++ src/shared_lib/heap_buffer.cc (priority: 15)
-[ 48% 14551/29876] //external/perfetto:libperfetto_c clang++ src/shared_lib/stream_writer.cc (priority: 15)
-[ 48% 14552/29876] //external/perfetto:libperfetto_c clang++ src/shared_lib/thread_utils.cc (priority: 15)
-[ 48% 14553/29876] //external/perfetto:libperfetto_c clang++ src/shared_lib/producer.cc (priority: 15)
-[ 48% 14554/29876] //external/perfetto:libperfetto_c clang++ src/shared_lib/tracing_session.cc (priority: 15)
-[ 48% 14555/29876] //external/perfetto:libperfetto_c clang++ src/shared_lib/track_event.cc (priority: 15)
-[ 48% 14556/29876] //external/perfetto:libperfetto_c clang++ src/tracing/console_interceptor.cc (priority: 15)
-[ 48% 14557/29876] //external/perfetto:libperfetto_c clang++ src/tracing/data_source.cc (priority: 15)
-[ 48% 14558/29876] //external/perfetto:libperfetto_c clang++ src/tracing/debug_annotation.cc (priority: 15)
-[ 48% 14559/29876] //external/perfetto:libperfetto_c clang++ src/tracing/interceptor.cc (priority: 15)
-[ 48% 14560/29876] //external/perfetto:libperfetto_c clang++ src/tracing/internal/checked_scope.cc (priority: 15)
-[ 48% 14561/29876] //external/perfetto:libperfetto_c clang++ src/tracing/event_context.cc (priority: 15)
-[ 48% 14562/29876] //external/perfetto:libperfetto_c clang++ src/tracing/internal/interceptor_trace_writer.cc (priority: 15)
-[ 48% 14563/29876] //external/perfetto:libperfetto_c clang++ src/tracing/internal/tracing_backend_fake.cc (priority: 15)
-[ 48% 14564/29876] //external/perfetto:libperfetto_c clang++ src/tracing/internal/tracing_muxer_fake.cc (priority: 15)
-[ 48% 14565/29876] //external/perfetto:libperfetto_c clang++ src/tracing/internal/track_event_internal.cc (priority: 15)
-[ 48% 14566/29876] //external/perfetto:libperfetto_c clang++ src/tracing/internal/track_event_interned_fields.cc (priority: 15)
-[ 48% 14567/29876] //external/perfetto:libperfetto_c clang++ src/tracing/platform.cc (priority: 15)
-[ 48% 14568/29876] //external/perfetto:libperfetto_c clang++ src/tracing/internal/tracing_muxer_impl.cc (priority: 15)
-[ 48% 14569/29876] //external/perfetto:libperfetto_c clang++ src/tracing/platform_windows.cc (priority: 15)
-[ 48% 14570/29876] //external/perfetto:libperfetto_c clang++ src/tracing/platform_posix.cc (priority: 15)
-[ 48% 14571/29876] //external/perfetto:libperfetto_c clang++ src/tracing/traced_value.cc (priority: 15)
-[ 48% 14572/29876] //external/perfetto:libperfetto_c clang++ src/tracing/tracing_policy.cc (priority: 15)
-[ 48% 14573/29876] //external/perfetto:libperfetto_c clang++ src/tracing/tracing.cc (priority: 15)
-[ 48% 14574/29876] //external/perfetto:libperfetto_c clang++ src/tracing/track_event_category_registry.cc (priority: 15)
-[ 48% 14575/29876] //external/perfetto:libperfetto_c clang++ src/tracing/track.cc (priority: 15)
-[ 48% 14576/29876] //external/perfetto:libperfetto_c clang++ src/tracing/track_event_legacy.cc (priority: 15)
-[ 48% 14577/29876] //external/perfetto:libperfetto_c clang++ src/tracing/track_event_state_tracker.cc (priority: 15)
-[ 48% 14578/29876] //external/perfetto:libperfetto_c clang++ src/tracing/virtual_destructors.cc (priority: 15)
-[ 48% 14579/29876] //external/perfetto:libperfetto_c clang++ src/tracing/trace_writer_base.cc (priority: 15)
-[ 48% 14580/29876] //external/perfetto:libperfetto_c clang++ src/tracing/core/in_process_shared_memory.cc (priority: 15)
-[ 48% 14581/29876] //external/perfetto:libperfetto_c clang++ src/tracing/core/id_allocator.cc (priority: 15)
-[ 48% 14582/29876] //external/perfetto:libperfetto_c clang++ src/tracing/core/null_trace_writer.cc (priority: 15)
-[ 48% 14583/29876] //external/perfetto:libperfetto_c clang++ src/tracing/core/shared_memory_abi.cc (priority: 15)
-[ 48% 14584/29876] //external/perfetto:libperfetto_c clang++ src/tracing/core/trace_packet.cc (priority: 15)
-[ 48% 14585/29876] //external/perfetto:libperfetto_c clang++ src/tracing/core/shared_memory_arbiter_impl.cc (priority: 15)
-[ 48% 14586/29876] //external/perfetto:libperfetto_c clang++ src/tracing/core/trace_writer_impl.cc (priority: 15)
-[ 48% 14587/29876] //external/perfetto:libperfetto_c clang++ src/tracing/core/virtual_destructors.cc (priority: 15)
-[ 48% 14588/29876] //external/perfetto:libperfetto_c clang++ src/tracing/internal/in_process_tracing_backend.cc (priority: 15)
-[ 48% 14589/29876] //external/perfetto:libperfetto_c clang++ src/tracing/ipc/memfd.cc (priority: 15)
-[ 48% 14590/29876] //external/perfetto:libperfetto_c clang++ src/tracing/ipc/shared_memory_windows.cc (priority: 15)
-[ 48% 14591/29876] //external/perfetto:libperfetto_c clang++ src/tracing/ipc/posix_shared_memory.cc (priority: 15)
-[ 48% 14592/29876] //external/perfetto:libperfetto_c clang++ src/tracing/ipc/default_socket.cc (priority: 15)
-[ 48% 14593/29876] //external/perfetto:libperfetto_c clang++ src/tracing/ipc/consumer/consumer_ipc_client_impl.cc (priority: 15)
-[ 48% 14594/29876] //external/perfetto:libperfetto_c clang++ src/tracing/ipc/producer/producer_ipc_client_impl.cc (priority: 15)
-[ 48% 14595/29876] //external/perfetto:libperfetto_c clang++ src/tracing/ipc/service/producer_ipc_service.cc (priority: 15)
-[ 48% 14596/29876] //external/perfetto:libperfetto_c clang++ src/tracing/ipc/service/consumer_ipc_service.cc (priority: 15)
-[ 48% 14597/29876] //external/perfetto:libperfetto_c clang++ src/tracing/ipc/service/relay_ipc_service.cc (priority: 15)
-[ 48% 14598/29876] //external/perfetto:libperfetto_c clang++ src/tracing/ipc/service/service_ipc_host_impl.cc (priority: 15)
-[ 48% 14599/29876] //external/perfetto:libperfetto_c clang++ src/tracing/service/clock.cc (priority: 15)
-[ 48% 14600/29876] //external/perfetto:libperfetto_c clang++ src/tracing/service/metatrace_writer.cc (priority: 15)
-[ 48% 14601/29876] //external/perfetto:libperfetto_c clang++ src/tracing/service/packet_stream_validator.cc (priority: 15)
-[ 48% 14602/29876] //external/perfetto:libperfetto_c clang++ src/tracing/service/random.cc (priority: 15)
-[ 48% 14603/29876] //external/perfetto:libperfetto_c clang++ src/tracing/service/trace_buffer.cc (priority: 15)
-[ 48% 14604/29876] //external/perfetto:libperfetto_c clang++ src/tracing/internal/system_tracing_backend.cc (priority: 15)
-[ 48% 14605/29876] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang++ codeflinger/ARMAssemblerInterface.cpp (priority: 15)
-[ 48% 14606/29876] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang++ codeflinger/ARMAssemblerProxy.cpp (priority: 15)
-[ 48% 14607/29876] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang++ codeflinger/CodeCache.cpp (priority: 15)
-[ 48% 14608/29876] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang++ codeflinger/GGLAssembler.cpp (priority: 15)
-[ 48% 14609/29876] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang++ codeflinger/load_store.cpp (priority: 15)
-[ 48% 14610/29876] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang++ codeflinger/blending.cpp (priority: 15)
-[ 48% 14611/29876] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang++ codeflinger/texturing.cpp (priority: 15)
-[ 48% 14612/29876] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang++ format.cpp (priority: 15)
-[ 48% 14613/29876] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang++ clear.cpp (priority: 15)
-[ 48% 14614/29876] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang++ raster.cpp (priority: 15)
-[ 48% 14615/29876] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang++ buffer.cpp (priority: 15)
-[ 48% 14616/29876] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang++ codeflinger/Arm64Assembler.cpp (priority: 15)
-[ 48% 14617/29876] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang++ codeflinger/Arm64Disassembler.cpp (priority: 15)
-[ 48% 14618/29876] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang arch-arm64/col32cb16blend.S (priority: 15)
-[ 48% 14619/29876] //bootable/recovery/libpixelflinger:libpixelflinger_twrp clang arch-arm64/t32cb16blend.S (priority: 15)
-[ 48% 14620/29876] //bootable/recovery/libpixelflinger:libpixelflingertwrp-arm clang++ fixed.cpp (priority: 15)
-[ 48% 14621/29876] //bootable/recovery/libpixelflinger:libpixelflingertwrp-arm clang++ picker.cpp (priority: 15)
-[ 48% 14622/29876] //bootable/recovery/libpixelflinger:libpixelflingertwrp-arm clang++ pixelflinger.cpp (priority: 15)
-[ 48% 14623/29876] //bootable/recovery/libpixelflinger:libpixelflingertwrp-arm clang++ trap.cpp (priority: 15)
-[ 48% 14624/29876] //bootable/recovery/libpixelflinger:libpixelflingertwrp-arm clang++ scanline.cpp (priority: 15)
-[ 48% 14625/29876] //external/libpng:libpng generate toc libpng.so [arm] (priority: 15)
-[ 48% 14626/29876] //system/core/libprocessgroup:libprocessgroup clang++ cgroup_map.cpp (priority: 15)
-[ 48% 14627/29876] //system/core/libprocessgroup:libprocessgroup clang++ processgroup.cpp (priority: 15)
-[ 48% 14628/29876] //system/core/libprocessgroup:libprocessgroup clang++ sched_policy.cpp (priority: 15)
-[ 48% 14629/29876] //system/core/libprocessgroup:libprocessgroup clang++ task_profiles.cpp (priority: 15)
-[ 48% 14630/29876] //system/core/libprocessgroup:libprocessgroup generate toc libprocessgroup.so (priority: 15)
-[ 48% 14631/29876] //system/core/libprocessgroup:libprocessgroup generate toc libprocessgroup.so [linux_glibc] (priority: 15)
-[ 48% 14632/29876] //external/perfetto:libperfetto_c clang++ src/tracing/service/tracing_service_impl.cc (priority: 15)
-[ 48% 14633/29876] //system/core/libprocessgroup/util:libprocessgroup_util static link libprocessgroup_util.a (priority: 15)
-[ 48% 14634/29876] //system/libprocinfo:libprocinfo static link libprocinfo.a (priority: 15)
-[ 48% 14635/29876] //system/libprocinfo:libprocinfo static link libprocinfo.a [arm] (priority: 15)
-[ 48% 14636/29876] //system/core/property_service/libpropertyinfoparser:libpropertyinfoparser static link libpropertyinfoparser.a [linux_glibc] (priority: 15)
-[ 48% 14637/29876] //external/protobuf:libprotobuf-cpp-lite generate toc libprotobuf-cpp-lite.so (priority: 15)
-[ 48% 14638/29876] //external/protobuf:libprotobuf-cpp-lite link libprotobuf-cpp-lite.so [arm] (priority: 15)
-[ 48% 14639/29876] //system/core/libprocessgroup/setup:libprocessgroup_setup link libprocessgroup_setup.so (priority: 15)
-[ 49% 14640/29876] //external/protobuf:libprotobuf-cpp-lite generate toc libprotobuf-cpp-lite.so [linux_glibc] (priority: 15)
-[ 49% 14641/29876] //bootable/recovery:librecovery_fastboot clang++ fastboot/fastboot.cpp (priority: 15)
-[ 49% 14642/29876] //bootable/recovery/recovery_utils:librecovery_utils clang++ battery_utils.cpp (priority: 15)
-[ 49% 14643/29876] //bootable/recovery/recovery_utils:librecovery_utils clang++ logging.cpp (priority: 15)
-[ 49% 14644/29876] //bootable/recovery/recovery_utils:librecovery_utils clang++ parse_install_logs.cpp (priority: 15)
-[ 49% 14645/29876] //bootable/recovery/recovery_utils:librecovery_utils clang++ roots.cpp (priority: 15)
-[ 49% 14646/29876] //external/scrypt:libscrypt_static static link libscrypt_static.a (priority: 15)
-[ 49% 14647/29876] //external/selinux/libselinux:libselinux header-abi-linker libselinux.so.llndk.lsdump [arm] (priority: 15)
-[ 49% 14648/29876] //external/selinux/libselinux:libselinux header-abi-linker libselinux.so.apex.lsdump [arm] (priority: 15)
-[ 49% 14649/29876] //external/selinux/libselinux:libselinux generate stubs exported.map.txt (priority: 15)
-[ 49% 14650/29876] //external/selinux/libselinux:libselinux static link libselinux.a [linux_glibc] (priority: 15)
-[ 49% 14651/29876] //frameworks/base/libs/services:libservices raw aidl_library.sbox.textproto (priority: 15)
-[ 49% 14652/29876] //frameworks/base/libs/services:libservices raw aidl_library.sbox.textproto [arm] (priority: 15)
-[ 49% 14653/29876] //system/core/fs_mgr/libsnapshot:libsnapshot_init protoc android/snapshot/snapshot.proto (priority: 15)
-[ 49% 14654/29876] //bootable/recovery/recovery_utils:librecovery_utils clang++ thermalutil.cpp (priority: 15)
-[ 49% 14655/29876] //system/core/fs_mgr/libsnapshot:libsnapshot_nobinder protoc android/snapshot/snapshot.proto [arm] (priority: 15)
-[ 49% 14656/29876] //external/boringssl:libssl strip libssl.so (priority: 15)
-[ 49% 14657/29876] //external/sqlite/dist:libsqlite strip libsqlite.so (priority: 15)
-[ 49% 14658/29876] //system/core/libsync:libsync clang sync.c (priority: 15)
-[ 49% 14659/29876] //system/core/libsync:libsync strip libsync.so (priority: 15)
-[ 49% 14660/29876] //system/core/libsysutils:libsysutils generate toc libsysutils.so (priority: 15)
-[ 49% 14661/29876] //system/core/libsysutils:libsysutils link libsysutils.so [arm] (priority: 15)
-[ 49% 14662/29876] //external/tinyxml2:libtinyxml2 generate toc libtinyxml2.so (priority: 15)
-[ 49% 14663/29876] //system/core/libsync:libsync clang sync.c [arm] (priority: 15)
-[ 49% 14664/29876] //system/core/debuggerd/proto:libtombstone_proto protoc tombstone.proto (priority: 15)
-[ 49% 14665/29876] //bootable/recovery/twrpinstall:libtwrpinstall static link libtwrpinstall.a (priority: 15)
-[ 49% 14666/29876] //external/tinyxml2:libtinyxml2 clang++ tinyxml2.cpp [arm] (priority: 15)
-[ 49% 14667/29876] //system/unwinding/libunwindstack:libunwindstack rustc generated_rust_staticlib/librustlibs.rs (priority: 15)
-[ 49% 14668/29876] //system/unwinding/libunwindstack:libunwindstack clang++ ArmExidx.cpp (priority: 15)
-[ 49% 14669/29876] //system/unwinding/libunwindstack:libunwindstack clang++ Demangle.cpp (priority: 15)
-[ 49% 14670/29876] //system/unwinding/libunwindstack:libunwindstack clang++ AndroidUnwinder.cpp (priority: 15)
-[ 49% 14671/29876] //system/unwinding/libunwindstack:libunwindstack clang++ DwarfCfa.cpp (priority: 15)
-[ 49% 14672/29876] //system/unwinding/libunwindstack:libunwindstack clang++ DwarfEhFrameWithHdr.cpp (priority: 15)
-[ 49% 14673/29876] //system/unwinding/libunwindstack:libunwindstack clang++ DwarfMemory.cpp (priority: 15)
-[ 49% 14674/29876] //system/unwinding/libunwindstack:libunwindstack clang++ DexFiles.cpp (priority: 15)
-[ 49% 14675/29876] //system/unwinding/libunwindstack:libunwindstack clang++ DwarfOp.cpp (priority: 15)
-[ 49% 14676/29876] //system/unwinding/libunwindstack:libunwindstack clang++ DwarfSection.cpp (priority: 15)
-[ 49% 14677/29876] //system/unwinding/libunwindstack:libunwindstack clang++ Elf.cpp (priority: 15)
-[ 49% 14678/29876] //system/unwinding/libunwindstack:libunwindstack clang++ ElfInterface.cpp (priority: 15)
-[ 49% 14679/29876] //system/unwinding/libunwindstack:libunwindstack clang++ ElfInterfaceArm.cpp (priority: 15)
-[ 49% 14680/29876] //system/unwinding/libunwindstack:libunwindstack clang++ Global.cpp (priority: 15)
-[ 49% 14681/29876] //system/unwinding/libunwindstack:libunwindstack clang++ JitDebug.cpp (priority: 15)
-[ 49% 14682/29876] //system/unwinding/libunwindstack:libunwindstack clang++ MapInfo.cpp (priority: 15)
-[ 49% 14683/29876] //system/unwinding/libunwindstack:libunwindstack clang++ Maps.cpp (priority: 15)
-[ 49% 14684/29876] //system/unwinding/libunwindstack:libunwindstack clang++ Memory.cpp (priority: 15)
-[ 49% 14685/29876] //system/unwinding/libunwindstack:libunwindstack clang++ MemoryMte.cpp (priority: 15)
-[ 49% 14686/29876] //system/unwinding/libunwindstack:libunwindstack clang++ MemoryXz.cpp (priority: 15)
-[ 49% 14687/29876] //system/unwinding/libunwindstack:libunwindstack clang++ Regs.cpp (priority: 15)
-[ 49% 14688/29876] //system/unwinding/libunwindstack:libunwindstack clang++ RegsArm.cpp (priority: 15)
-[ 49% 14689/29876] //system/unwinding/libunwindstack:libunwindstack clang++ RegsArm64.cpp (priority: 15)
-[ 49% 14690/29876] //system/unwinding/libunwindstack:libunwindstack clang++ RegsX86.cpp (priority: 15)
-[ 49% 14691/29876] //system/unwinding/libunwindstack:libunwindstack clang++ RegsX86_64.cpp (priority: 15)
-[ 49% 14692/29876] //system/unwinding/libunwindstack:libunwindstack clang++ RegsRiscv64.cpp (priority: 15)
-[ 49% 14693/29876] //system/unwinding/libunwindstack:libunwindstack clang++ Symbols.cpp (priority: 15)
-[ 49% 14694/29876] //system/unwinding/libunwindstack:libunwindstack clang++ ThreadUnwinder.cpp (priority: 15)
-[ 49% 14695/29876] //system/unwinding/libunwindstack:libunwindstack clang++ ThreadEntry.cpp (priority: 15)
-[ 49% 14696/29876] //system/unwinding/libunwindstack:libunwindstack clang++ Unwinder.cpp (priority: 15)
-[ 49% 14697/29876] //system/unwinding/libunwindstack:libunwindstack clang++ DexFile.cpp (priority: 15)
-[ 49% 14698/29876] //system/unwinding/libunwindstack:libunwindstack clang++ LogAndroid.cpp (priority: 15)
-[ 49% 14699/29876] //system/unwinding/libunwindstack:libunwindstack rustc generated_rust_staticlib/librustlibs.rs [arm] (priority: 15)
-[ 49% 14700/29876] //system/unwinding/libunwindstack:libunwindstack clang++ AndroidUnwinder.cpp [arm] (priority: 15)
-[ 49% 14701/29876] //system/unwinding/libunwindstack:libunwindstack clang++ Demangle.cpp [arm] (priority: 15)
-[ 49% 14702/29876] //system/unwinding/libunwindstack:libunwindstack clang++ ArmExidx.cpp [arm] (priority: 15)
-[ 49% 14703/29876] //system/unwinding/libunwindstack:libunwindstack clang++ DexFiles.cpp [arm] (priority: 15)
-[ 49% 14704/29876] //system/unwinding/libunwindstack:libunwindstack clang++ DwarfCfa.cpp [arm] (priority: 15)
-[ 49% 14705/29876] //system/unwinding/libunwindstack:libunwindstack clang++ DwarfMemory.cpp [arm] (priority: 15)
-[ 49% 14706/29876] //system/unwinding/libunwindstack:libunwindstack clang++ DwarfEhFrameWithHdr.cpp [arm] (priority: 15)
-[ 49% 14707/29876] //system/unwinding/libunwindstack:libunwindstack clang++ DwarfOp.cpp [arm] (priority: 15)
-[ 49% 14708/29876] //system/unwinding/libunwindstack:libunwindstack clang++ DwarfSection.cpp [arm] (priority: 15)
-[ 49% 14709/29876] //system/unwinding/libunwindstack:libunwindstack clang++ Elf.cpp [arm] (priority: 15)
-[ 49% 14710/29876] //system/unwinding/libunwindstack:libunwindstack clang++ ElfInterfaceArm.cpp [arm] (priority: 15)
-[ 49% 14711/29876] //system/unwinding/libunwindstack:libunwindstack clang++ ElfInterface.cpp [arm] (priority: 15)
-[ 49% 14712/29876] //system/unwinding/libunwindstack:libunwindstack clang++ Global.cpp [arm] (priority: 15)
-[ 49% 14713/29876] //system/unwinding/libunwindstack:libunwindstack clang++ JitDebug.cpp [arm] (priority: 15)
-[ 49% 14714/29876] //system/unwinding/libunwindstack:libunwindstack clang++ MapInfo.cpp [arm] (priority: 15)
-[ 49% 14715/29876] //system/unwinding/libunwindstack:libunwindstack clang++ Maps.cpp [arm] (priority: 15)
-[ 49% 14716/29876] //system/unwinding/libunwindstack:libunwindstack clang++ Memory.cpp [arm] (priority: 15)
-[ 49% 14717/29876] //system/unwinding/libunwindstack:libunwindstack clang++ MemoryMte.cpp [arm] (priority: 15)
-[ 49% 14718/29876] //system/unwinding/libunwindstack:libunwindstack clang++ MemoryXz.cpp [arm] (priority: 15)
-[ 49% 14719/29876] //system/unwinding/libunwindstack:libunwindstack clang++ Regs.cpp [arm] (priority: 15)
-[ 49% 14720/29876] //system/unwinding/libunwindstack:libunwindstack clang++ RegsArm.cpp [arm] (priority: 15)
-[ 49% 14721/29876] //system/unwinding/libunwindstack:libunwindstack clang++ RegsArm64.cpp [arm] (priority: 15)
-[ 49% 14722/29876] //system/unwinding/libunwindstack:libunwindstack clang++ RegsX86.cpp [arm] (priority: 15)
+[ 51% 15256/29876] //frameworks/base/libs/androidfw:libandroidfw clang++ AssetsProvider.cpp (priority: 14)
+[ 51% 15257/29876] //frameworks/base/libs/androidfw:libandroidfw clang++ AssetManager2.cpp (priority: 14)
+In file included from frameworks/base/libs/androidfw/AssetManager2.cpp:19:
+In file included from frameworks/base/libs/androidfw/include/androidfw/AssetManager2.h:36:
+In file included from frameworks/native/include/ftl/small_vector.h:20:
+frameworks/native/include/ftl/static_vector.h:371:8: warning: 'aligned_storage_t' is deprecated [-Wdeprecated-declarations]
+  371 |   std::aligned_storage_t<sizeof(value_type), alignof(value_type)> data_[N];
+      |        ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__type_traits/aligned_storage.h:102:25: note: 'aligned_storage_t' has been explicitly marked deprecated here
+  102 | using aligned_storage_t _LIBCPP_DEPRECATED_IN_CXX23 = typename aligned_storage<_Len, _Align>::type;
+      |                         ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:727:41: note: expanded from macro '_LIBCPP_DEPRECATED_IN_CXX23'
+  727 | #    define _LIBCPP_DEPRECATED_IN_CXX23 _LIBCPP_DEPRECATED
+      |                                         ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:688:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  688 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+In file included from frameworks/base/libs/androidfw/AssetManager2.cpp:19:
+In file included from frameworks/base/libs/androidfw/include/androidfw/AssetManager2.h:36:
+In file included from frameworks/native/include/ftl/small_vector.h:20:
+frameworks/native/include/ftl/static_vector.h:371:8: warning: 'aligned_storage_t' is deprecated [-Wdeprecated-declarations]
+  371 |   std::aligned_storage_t<sizeof(value_type), alignof(value_type)> data_[N];
+      |        ^
+frameworks/native/include/ftl/static_vector.h:371:8: note: in instantiation of template type alias 'aligned_storage_t' requested here
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__type_traits/is_constructible.h:33:38: note: in instantiation of template class 'android::ftl::StaticVector<android::ResTable_config, 1>' requested here
+   33 |     : public integral_constant<bool, __is_constructible(_Tp, __add_lvalue_reference_t<const _Tp>)> {};
+      |                                      ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__type_traits/is_constructible.h:37:49: note: in instantiation of template class 'std::is_copy_constructible<android::ftl::StaticVector<android::ResTable_config, 1>>' requested here
+   37 | inline constexpr bool is_copy_constructible_v = is_copy_constructible<_Tp>::value;
+      |                                                 ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/variant:1168:41: note: in instantiation of variable template specialization 'std::is_copy_constructible_v<android::ftl::StaticVector<android::ResTable_config, 1>>' requested here
+ 1168 |     : private __sfinae_ctor_base< __all<is_copy_constructible_v<_Types>...>::value,
+      |                                         ^
+frameworks/native/include/ftl/small_vector.h:285:33: note: in instantiation of template class 'std::variant<android::ftl::StaticVector<android::ResTable_config, 1>, android::ftl::SmallVector<android::ResTable_config, 0>>' requested here
+  285 |   std::variant<Static, Dynamic> vector_;
+      |                                 ^
+frameworks/base/libs/androidfw/include/androidfw/AssetManager2.h:492:40: note: in instantiation of template class 'android::ftl::SmallVector<android::ResTable_config, 1>' requested here
+  492 |   ftl::SmallVector<ResTable_config, 1> configurations_;
+      |                                        ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__type_traits/aligned_storage.h:102:25: note: 'aligned_storage_t' has been explicitly marked deprecated here
+  102 | using aligned_storage_t _LIBCPP_DEPRECATED_IN_CXX23 = typename aligned_storage<_Len, _Align>::type;
+      |                         ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:727:41: note: expanded from macro '_LIBCPP_DEPRECATED_IN_CXX23'
+  727 | #    define _LIBCPP_DEPRECATED_IN_CXX23 _LIBCPP_DEPRECATED
+      |                                         ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:688:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  688 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+2 warnings generated.
+[ 51% 15258/29876] //frameworks/base/libs/androidfw:libandroidfw clang++ AttributeResolution.cpp (priority: 14)
+In file included from frameworks/base/libs/androidfw/AttributeResolution.cpp:17:
+In file included from frameworks/base/libs/androidfw/include/androidfw/AttributeResolution.h:20:
+In file included from frameworks/base/libs/androidfw/include/androidfw/AssetManager2.h:36:
+In file included from frameworks/native/include/ftl/small_vector.h:20:
+frameworks/native/include/ftl/static_vector.h:371:8: warning: 'aligned_storage_t' is deprecated [-Wdeprecated-declarations]
+  371 |   std::aligned_storage_t<sizeof(value_type), alignof(value_type)> data_[N];
+      |        ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__type_traits/aligned_storage.h:102:25: note: 'aligned_storage_t' has been explicitly marked deprecated here
+  102 | using aligned_storage_t _LIBCPP_DEPRECATED_IN_CXX23 = typename aligned_storage<_Len, _Align>::type;
+      |                         ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:727:41: note: expanded from macro '_LIBCPP_DEPRECATED_IN_CXX23'
+  727 | #    define _LIBCPP_DEPRECATED_IN_CXX23 _LIBCPP_DEPRECATED
+      |                                         ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:688:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  688 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+In file included from frameworks/base/libs/androidfw/AttributeResolution.cpp:17:
+In file included from frameworks/base/libs/androidfw/include/androidfw/AttributeResolution.h:20:
+In file included from frameworks/base/libs/androidfw/include/androidfw/AssetManager2.h:36:
+In file included from frameworks/native/include/ftl/small_vector.h:20:
+frameworks/native/include/ftl/static_vector.h:371:8: warning: 'aligned_storage_t' is deprecated [-Wdeprecated-declarations]
+  371 |   std::aligned_storage_t<sizeof(value_type), alignof(value_type)> data_[N];
+      |        ^
+frameworks/native/include/ftl/static_vector.h:371:8: note: in instantiation of template type alias 'aligned_storage_t' requested here
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__type_traits/is_constructible.h:33:38: note: in instantiation of template class 'android::ftl::StaticVector<android::ResTable_config, 1>' requested here
+   33 |     : public integral_constant<bool, __is_constructible(_Tp, __add_lvalue_reference_t<const _Tp>)> {};
+      |                                      ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__type_traits/is_constructible.h:37:49: note: in instantiation of template class 'std::is_copy_constructible<android::ftl::StaticVector<android::ResTable_config, 1>>' requested here
+   37 | inline constexpr bool is_copy_constructible_v = is_copy_constructible<_Tp>::value;
+      |                                                 ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/variant:1168:41: note: in instantiation of variable template specialization 'std::is_copy_constructible_v<android::ftl::StaticVector<android::ResTable_config, 1>>' requested here
+ 1168 |     : private __sfinae_ctor_base< __all<is_copy_constructible_v<_Types>...>::value,
+      |                                         ^
+frameworks/native/include/ftl/small_vector.h:285:33: note: in instantiation of template class 'std::variant<android::ftl::StaticVector<android::ResTable_config, 1>, android::ftl::SmallVector<android::ResTable_config, 0>>' requested here
+  285 |   std::variant<Static, Dynamic> vector_;
+      |                                 ^
+frameworks/base/libs/androidfw/include/androidfw/AssetManager2.h:492:40: note: in instantiation of template class 'android::ftl::SmallVector<android::ResTable_config, 1>' requested here
+  492 |   ftl::SmallVector<ResTable_config, 1> configurations_;
+      |                                        ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__type_traits/aligned_storage.h:102:25: note: 'aligned_storage_t' has been explicitly marked deprecated here
+  102 | using aligned_storage_t _LIBCPP_DEPRECATED_IN_CXX23 = typename aligned_storage<_Len, _Align>::type;
+      |                         ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:727:41: note: expanded from macro '_LIBCPP_DEPRECATED_IN_CXX23'
+  727 | #    define _LIBCPP_DEPRECATED_IN_CXX23 _LIBCPP_DEPRECATED
+      |                                         ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:688:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  688 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+2 warnings generated.
+[ 51% 15259/29876] //frameworks/base/libs/androidfw:libandroidfw clang++ BigBuffer.cpp (priority: 14)
+[ 51% 15260/29876] //frameworks/base/libs/androidfw:libandroidfw clang++ BigBufferStream.cpp (priority: 14)
+[ 51% 15261/29876] //frameworks/base/libs/androidfw:libandroidfw clang++ ChunkIterator.cpp (priority: 14)
+[ 51% 15262/29876] //frameworks/base/libs/androidfw:libandroidfw clang++ ConfigDescription.cpp (priority: 14)
+[ 51% 15263/29876] //frameworks/base/libs/androidfw:libandroidfw clang++ FileStream.cpp (priority: 14)
+[ 51% 15264/29876] //frameworks/base/libs/androidfw:libandroidfw clang++ Idmap.cpp (priority: 14)
+[ 51% 15265/29876] //frameworks/base/libs/androidfw:libandroidfw clang++ LoadedArsc.cpp (priority: 14)
+In file included from frameworks/base/libs/androidfw/LoadedArsc.cpp:38:
+In file included from frameworks/base/libs/androidfw/include/androidfw/ResourceUtils.h:20:
+In file included from frameworks/base/libs/androidfw/include/androidfw/AssetManager2.h:36:
+In file included from frameworks/native/include/ftl/small_vector.h:20:
+frameworks/native/include/ftl/static_vector.h:371:8: warning: 'aligned_storage_t' is deprecated [-Wdeprecated-declarations]
+  371 |   std::aligned_storage_t<sizeof(value_type), alignof(value_type)> data_[N];
+      |        ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__type_traits/aligned_storage.h:102:25: note: 'aligned_storage_t' has been explicitly marked deprecated here
+  102 | using aligned_storage_t _LIBCPP_DEPRECATED_IN_CXX23 = typename aligned_storage<_Len, _Align>::type;
+      |                         ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:727:41: note: expanded from macro '_LIBCPP_DEPRECATED_IN_CXX23'
+  727 | #    define _LIBCPP_DEPRECATED_IN_CXX23 _LIBCPP_DEPRECATED
+      |                                         ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:688:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  688 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+In file included from frameworks/base/libs/androidfw/LoadedArsc.cpp:38:
+In file included from frameworks/base/libs/androidfw/include/androidfw/ResourceUtils.h:20:
+In file included from frameworks/base/libs/androidfw/include/androidfw/AssetManager2.h:36:
+In file included from frameworks/native/include/ftl/small_vector.h:20:
+frameworks/native/include/ftl/static_vector.h:371:8: warning: 'aligned_storage_t' is deprecated [-Wdeprecated-declarations]
+  371 |   std::aligned_storage_t<sizeof(value_type), alignof(value_type)> data_[N];
+      |        ^
+frameworks/native/include/ftl/static_vector.h:371:8: note: in instantiation of template type alias 'aligned_storage_t' requested here
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__type_traits/is_constructible.h:33:38: note: in instantiation of template class 'android::ftl::StaticVector<android::ResTable_config, 1>' requested here
+   33 |     : public integral_constant<bool, __is_constructible(_Tp, __add_lvalue_reference_t<const _Tp>)> {};
+      |                                      ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__type_traits/is_constructible.h:37:49: note: in instantiation of template class 'std::is_copy_constructible<android::ftl::StaticVector<android::ResTable_config, 1>>' requested here
+   37 | inline constexpr bool is_copy_constructible_v = is_copy_constructible<_Tp>::value;
+      |                                                 ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/variant:1168:41: note: in instantiation of variable template specialization 'std::is_copy_constructible_v<android::ftl::StaticVector<android::ResTable_config, 1>>' requested here
+ 1168 |     : private __sfinae_ctor_base< __all<is_copy_constructible_v<_Types>...>::value,
+      |                                         ^
+frameworks/native/include/ftl/small_vector.h:285:33: note: in instantiation of template class 'std::variant<android::ftl::StaticVector<android::ResTable_config, 1>, android::ftl::SmallVector<android::ResTable_config, 0>>' requested here
+  285 |   std::variant<Static, Dynamic> vector_;
+      |                                 ^
+frameworks/base/libs/androidfw/include/androidfw/AssetManager2.h:492:40: note: in instantiation of template class 'android::ftl::SmallVector<android::ResTable_config, 1>' requested here
+  492 |   ftl::SmallVector<ResTable_config, 1> configurations_;
+      |                                        ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__type_traits/aligned_storage.h:102:25: note: 'aligned_storage_t' has been explicitly marked deprecated here
+  102 | using aligned_storage_t _LIBCPP_DEPRECATED_IN_CXX23 = typename aligned_storage<_Len, _Align>::type;
+      |                         ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:727:41: note: expanded from macro '_LIBCPP_DEPRECATED_IN_CXX23'
+  727 | #    define _LIBCPP_DEPRECATED_IN_CXX23 _LIBCPP_DEPRECATED
+      |                                         ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:688:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  688 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+2 warnings generated.
+[ 51% 15266/29876] //frameworks/base/libs/androidfw:libandroidfw clang++ Locale.cpp (priority: 14)
+[ 51% 15267/29876] //frameworks/base/libs/androidfw:libandroidfw clang++ LocaleDataLookup.cpp (priority: 14)
+[ 51% 15268/29876] //frameworks/base/libs/androidfw:libandroidfw clang++ LocaleData.cpp (priority: 14)
+[ 51% 15269/29876] //frameworks/base/libs/androidfw:libandroidfw clang++ misc.cpp (priority: 14)
+[ 51% 15270/29876] //frameworks/base/libs/androidfw:libandroidfw clang++ ObbFile.cpp (priority: 14)
+[ 51% 15271/29876] //frameworks/base/libs/androidfw:libandroidfw clang++ NinePatch.cpp (priority: 14)
+[ 51% 15272/29876] //frameworks/base/libs/androidfw:libandroidfw clang++ PosixUtils.cpp (priority: 14)
+[ 51% 15273/29876] //frameworks/base/libs/androidfw:libandroidfw clang++ PngChunkFilter.cpp (priority: 14)
+[ 51% 15274/29876] //frameworks/base/libs/androidfw:libandroidfw clang++ Png.cpp (priority: 14)
+[ 51% 15275/29876] //frameworks/base/libs/androidfw:libandroidfw clang++ PngCrunch.cpp (priority: 14)
+[ 51% 15276/29876] //frameworks/base/libs/androidfw:libandroidfw clang++ ResourceTimer.cpp (priority: 14)
+[ 51% 15277/29876] //frameworks/base/libs/androidfw:libandroidfw clang++ ResourceUtils.cpp (priority: 14)
+In file included from frameworks/base/libs/androidfw/ResourceUtils.cpp:17:
+In file included from frameworks/base/libs/androidfw/include/androidfw/ResourceUtils.h:20:
+In file included from frameworks/base/libs/androidfw/include/androidfw/AssetManager2.h:36:
+In file included from frameworks/native/include/ftl/small_vector.h:20:
+frameworks/native/include/ftl/static_vector.h:371:8: warning: 'aligned_storage_t' is deprecated [-Wdeprecated-declarations]
+  371 |   std::aligned_storage_t<sizeof(value_type), alignof(value_type)> data_[N];
+      |        ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__type_traits/aligned_storage.h:102:25: note: 'aligned_storage_t' has been explicitly marked deprecated here
+  102 | using aligned_storage_t _LIBCPP_DEPRECATED_IN_CXX23 = typename aligned_storage<_Len, _Align>::type;
+      |                         ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:727:41: note: expanded from macro '_LIBCPP_DEPRECATED_IN_CXX23'
+  727 | #    define _LIBCPP_DEPRECATED_IN_CXX23 _LIBCPP_DEPRECATED
+      |                                         ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:688:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  688 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+In file included from frameworks/base/libs/androidfw/ResourceUtils.cpp:17:
+In file included from frameworks/base/libs/androidfw/include/androidfw/ResourceUtils.h:20:
+In file included from frameworks/base/libs/androidfw/include/androidfw/AssetManager2.h:36:
+In file included from frameworks/native/include/ftl/small_vector.h:20:
+frameworks/native/include/ftl/static_vector.h:371:8: warning: 'aligned_storage_t' is deprecated [-Wdeprecated-declarations]
+  371 |   std::aligned_storage_t<sizeof(value_type), alignof(value_type)> data_[N];
+      |        ^
+frameworks/native/include/ftl/static_vector.h:371:8: note: in instantiation of template type alias 'aligned_storage_t' requested here
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__type_traits/is_constructible.h:33:38: note: in instantiation of template class 'android::ftl::StaticVector<android::ResTable_config, 1>' requested here
+   33 |     : public integral_constant<bool, __is_constructible(_Tp, __add_lvalue_reference_t<const _Tp>)> {};
+      |                                      ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__type_traits/is_constructible.h:37:49: note: in instantiation of template class 'std::is_copy_constructible<android::ftl::StaticVector<android::ResTable_config, 1>>' requested here
+   37 | inline constexpr bool is_copy_constructible_v = is_copy_constructible<_Tp>::value;
+      |                                                 ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/variant:1168:41: note: in instantiation of variable template specialization 'std::is_copy_constructible_v<android::ftl::StaticVector<android::ResTable_config, 1>>' requested here
+ 1168 |     : private __sfinae_ctor_base< __all<is_copy_constructible_v<_Types>...>::value,
+      |                                         ^
+frameworks/native/include/ftl/small_vector.h:285:33: note: in instantiation of template class 'std::variant<android::ftl::StaticVector<android::ResTable_config, 1>, android::ftl::SmallVector<android::ResTable_config, 0>>' requested here
+  285 |   std::variant<Static, Dynamic> vector_;
+      |                                 ^
+frameworks/base/libs/androidfw/include/androidfw/AssetManager2.h:492:40: note: in instantiation of template class 'android::ftl::SmallVector<android::ResTable_config, 1>' requested here
+  492 |   ftl::SmallVector<ResTable_config, 1> configurations_;
+      |                                        ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__type_traits/aligned_storage.h:102:25: note: 'aligned_storage_t' has been explicitly marked deprecated here
+  102 | using aligned_storage_t _LIBCPP_DEPRECATED_IN_CXX23 = typename aligned_storage<_Len, _Align>::type;
+      |                         ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:727:41: note: expanded from macro '_LIBCPP_DEPRECATED_IN_CXX23'
+  727 | #    define _LIBCPP_DEPRECATED_IN_CXX23 _LIBCPP_DEPRECATED
+      |                                         ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:688:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  688 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+2 warnings generated.
+[ 51% 15278/29876] //frameworks/base/libs/androidfw:libandroidfw clang++ ResourceTypes.cpp (priority: 14)
+[ 51% 15279/29876] //frameworks/base/libs/androidfw:libandroidfw clang++ StreamingZipInflater.cpp (priority: 14)
+[ 51% 15280/29876] //frameworks/base/libs/androidfw:libandroidfw clang++ TypeWrappers.cpp (priority: 14)
+[ 51% 15281/29876] //frameworks/base/libs/androidfw:libandroidfw clang++ StringPool.cpp (priority: 14)
+[ 51% 15282/29876] //frameworks/base/libs/androidfw:libandroidfw clang++ ZipFileRO.cpp (priority: 14)
+[ 51% 15283/29876] //frameworks/base/libs/androidfw:libandroidfw clang++ Util.cpp (priority: 14)
+[ 51% 15284/29876] //frameworks/base/libs/androidfw:libandroidfw clang++ BackupData.cpp (priority: 14)
+[ 51% 15285/29876] //frameworks/base/libs/androidfw:libandroidfw clang++ ZipUtils.cpp (priority: 14)
+[ 51% 15286/29876] //frameworks/base/libs/androidfw:libandroidfw clang++ BackupHelpers.cpp (priority: 14)
+[ 51% 15287/29876] //frameworks/base/libs/androidfw:libandroidfw_pathutils static link libandroidfw_pathutils.a (priority: 14)
+[ 51% 15288/29876] //external/icu/libandroidicu/static_shim:libandroidicu_static static link libandroidicu_static.a (priority: 14)
+[ 51% 15289/29876] //frameworks/base/libs/androidfw:libandroidfw clang++ CursorWindow.cpp (priority: 14)
+[ 51% 15290/29876] //bootable/recovery:libaosprecovery clang++ install/get_args.cpp (priority: 14)
+[ 51% 15291/29876] //bootable/recovery:libaosprecovery clang++ install/adb_install.cpp (priority: 14)
+[ 51% 15292/29876] //bootable/recovery:libaosprecovery clang++ install/spl_check.cpp (priority: 14)
+[ 51% 15293/29876] //bootable/recovery:libaosprecovery clang++ install/install.cpp (priority: 14)
+[ 51% 15294/29876] //bootable/recovery:libaosprecovery clang++ install/wipe_data.cpp (priority: 14)
+[ 51% 15295/29876] //bootable/recovery:libaosprecovery clang++ install/wipe_device.cpp (priority: 14)
+[ 51% 15296/29876] //bootable/recovery:libaosprecovery clang++ install/set_metadata.cpp (priority: 14)
+bootable/recovery/install/set_metadata.cpp:40:8: warning: 'security_context_t' is deprecated [-Wdeprecated-declarations]
+   40 | static security_context_t selinux_context;
+      |        ^
+external/selinux/libselinux/include/selinux/selinux.h:19:17: note: 'security_context_t' has been explicitly marked deprecated here
+   19 | __attribute__ ((deprecated))
+      |                 ^
+1 warning generated.
+[ 51% 15297/29876] //packages/modules/adb/proto:libapp_processes_protos_lite static link libapp_processes_protos_lite.a (priority: 14)
+[ 51% 15298/29876] //system/core/libasyncio:libasyncio strip libasyncio.so [arm] (priority: 14)
+[ 51% 15299/29876] //system/core/libasyncio:libasyncio clang++ AsyncIO.cpp (priority: 14)
+[ 51% 15300/29876] //system/libbase:libbase clang++ abi_compatibility.cpp [apex31] (priority: 14)
+[ 51% 15301/29876] //system/libbase:libbase clang++ chrono_utils.cpp [apex31] (priority: 14)
+[ 51% 15302/29876] //system/libbase:libbase clang++ cmsg.cpp [apex31] (priority: 14)
+[ 51% 15303/29876] //bootable/recovery:libaosprecovery clang++ install/ZipUtil.cpp (priority: 14)
+[ 51% 15304/29876] //system/libbase:libbase clang++ file.cpp [apex31] (priority: 14)
 == out/error.log
