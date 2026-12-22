@@ -4,6 +4,12 @@
 # class early_hal); keystore2's km_compat layer enumerates the HIDL
 # keymaster 3.0 service registered by the trustonic blob below and wraps
 # it as an AIDL KeyMint device. vold then reaches it through keystore2.
+#
+# The generic etc/init.rc imports only init.recovery.${ro.hardware}.rc
+# from the ramdisk root; the Wi-Fi bring-up lives in its own file so it
+# stays diffable between the F11 and CPH1989 trees, so import it here.
+
+import /init.recovery.wifi.rc
 
 on init
     # persist mount is needed by mobicore (mcRegistry) and keymaster blobs

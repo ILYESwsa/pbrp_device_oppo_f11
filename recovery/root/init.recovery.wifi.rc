@@ -21,7 +21,13 @@ on property:sys.aera.wlan.up=1
     setprop sys.aera.wlan.up 0
     mkdir /tmp/recovery 0777 root root
     mkdir /tmp/recovery/sockets 0777 root root
+    # /dev/kmsg markers land in dmesg + logcat so a single log grab
+    # after the test proves the rc was imported, the trigger fired and
+    # the supplicant launch was attempted. wlan 0/1 = wlan0 registered.
+    write /dev/kmsg "AERA-WIFI: trigger fired; starting supplicant"
+    exec - root root -- /sbin/busybox sh -c "ls /sys/class/net > /dev/kmsg"
     start wpa_supplicant
+    write /dev/kmsg "AERA-WIFI: supplicant start issued"
 
 service wpa_supplicant /system/bin/wpa_supplicant -Dnl80211 -iwlan0 -dd -O/tmp/recovery/sockets -c/vendor/etc/wifi/wpa_supplicant.conf
     user root
