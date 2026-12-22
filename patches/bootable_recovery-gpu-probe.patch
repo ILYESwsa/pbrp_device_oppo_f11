@@ -1,0 +1,181 @@
+diff --git a/aeraui/core/engine.cpp b/aeraui/core/engine.cpp
+index 38134f1..dc79d44 100644
+--- a/aeraui/core/engine.cpp
++++ b/aeraui/core/engine.cpp
+@@ -36,6 +36,13 @@
+ #include "design.hpp"
+ #include "edge_swipe.hpp"
+ #include "gpu_renderer.hpp"
++#include <android/hardware_buffer.h>
++#include <cerrno>
++#include <dirent.h>
++#include <dlfcn.h>
++#include <signal.h>
++#include <sys/wait.h>
++#include <unistd.h>
+ #include "picture_decode.hpp"
+ #include "picture_viewer.hpp"
+ #include "recorder/service.hpp"
+@@ -72,6 +79,154 @@ constexpr uint32_t kTargetRefreshHz = 120;
+ constexpr uint32_t kFrameIntervalMs = 2;
+ constexpr uint32_t kBufferAlignment = 64;
+ 
++// ---- GPU stack probe (diagnostic) -----------------------------------------
++// GpuRenderer is only tried with DRM scanout, so on fbdev devices nothing about
++// the vendor EGL / gralloc stack is ever logged. Try the same bring-up in a
++// throw-away child process (a crash or hang in the vendor driver must not take
++// the UI down) and log how far it gets. Tag: AeraGpu, lines start "probe:".
++constexpr char kProbeTag[] = "AeraGpu";
++
++bool ProbeContains(const char *haystack, const char *needle) {
++  const std::string h = haystack;
++  const std::string n = needle;
++  auto lower = [](unsigned char c) { return static_cast<char>(std::tolower(c)); };
++  return std::search(h.begin(), h.end(), n.begin(), n.end(),
++                     [&](char a, char b) {
++                       return lower(static_cast<unsigned char>(a)) ==
++                              lower(static_cast<unsigned char>(b));
++                     }) != h.end();
++}
++
++void ProbeLogDir(const char *dir, std::initializer_list<const char *> needles) {
++  DIR *handle = opendir(dir);
++  if (handle == nullptr) {
++    __android_log_print(ANDROID_LOG_WARN, kProbeTag, "probe: %s: %s", dir,
++                        strerror(errno));
++    return;
++  }
++  std::string found;
++  while (const dirent *entry = readdir(handle)) {
++    for (const char *needle : needles) {
++      if (ProbeContains(entry->d_name, needle)) {
++        found += entry->d_name;
++        found += ' ';
++        break;
++      }
++    }
++  }
++  closedir(handle);
++  __android_log_print(ANDROID_LOG_WARN, kProbeTag, "probe: %s: %s", dir,
++                      found.empty() ? "(no matches)" : found.c_str());
++}
++
++void ProbeGpuChild(int32_t width, int32_t height) {
++  using Allocate = int (*)(const AHardwareBuffer_Desc *, AHardwareBuffer **);
++  using Release = void (*)(AHardwareBuffer *);
++  using Describe = void (*)(const AHardwareBuffer *, AHardwareBuffer_Desc *);
++  using Lock = int (*)(AHardwareBuffer *, uint64_t, int32_t, const ARect *,
++                       void **);
++  using Unlock = int (*)(AHardwareBuffer *, int32_t *);
++
++  void *native = dlopen("/vendor/lib64/libnativewindow.so", RTLD_NOW | RTLD_GLOBAL);
++  if (native == nullptr) native = dlopen("/system/lib64/libnativewindow.so", RTLD_NOW | RTLD_GLOBAL);
++  if (native == nullptr) {
++    __android_log_print(ANDROID_LOG_WARN, kProbeTag,
++                        "probe: libnativewindow unavailable: %s", dlerror());
++  } else {
++    auto allocate = reinterpret_cast<Allocate>(dlsym(native, "AHardwareBuffer_allocate"));
++    auto release = reinterpret_cast<Release>(dlsym(native, "AHardwareBuffer_release"));
++    auto describe = reinterpret_cast<Describe>(dlsym(native, "AHardwareBuffer_describe"));
++    auto lock = reinterpret_cast<Lock>(dlsym(native, "AHardwareBuffer_lock"));
++    auto unlock = reinterpret_cast<Unlock>(dlsym(native, "AHardwareBuffer_unlock"));
++    if (!allocate || !release || !describe || !lock || !unlock) {
++      __android_log_print(ANDROID_LOG_WARN, kProbeTag,
++                          "probe: AHardwareBuffer symbols missing");
++    } else {
++      // The buffer a GPU-drawn frame would live in: GPU-renderable and CPU
++      // readable, so it can be copied into the fbdev framebuffer.
++      AHardwareBuffer_Desc request{};
++      request.width = static_cast<uint32_t>(width);
++      request.height = static_cast<uint32_t>(height);
++      request.layers = 1;
++      request.format = AHARDWAREBUFFER_FORMAT_R8G8B8A8_UNORM;
++      request.usage = AHARDWAREBUFFER_USAGE_GPU_FRAMEBUFFER |
++                      AHARDWAREBUFFER_USAGE_CPU_READ_OFTEN |
++                      AHARDWAREBUFFER_USAGE_CPU_WRITE_OFTEN;
++      AHardwareBuffer *buffer = nullptr;
++      const int rc = allocate(&request, &buffer);
++      __android_log_print(ANDROID_LOG_WARN, kProbeTag,
++                          "probe: AHardwareBuffer_allocate %dx%d rc=%d buffer=%p",
++                          width, height, rc, static_cast<void *>(buffer));
++      if (rc == 0 && buffer != nullptr) {
++        AHardwareBuffer_Desc actual{};
++        describe(buffer, &actual);
++        void *mapped = nullptr;
++        const int lock_rc = lock(buffer, AHARDWAREBUFFER_USAGE_CPU_WRITE_OFTEN, -1,
++                                 nullptr, &mapped);
++        __android_log_print(ANDROID_LOG_WARN, kProbeTag,
++                            "probe: stride=%u lock rc=%d mapped=%p", actual.stride,
++                            lock_rc, mapped);
++        if (lock_rc == 0 && mapped != nullptr) {
++          static_cast<volatile uint8_t *>(mapped)[0] = 0x5a;
++          unlock(buffer, nullptr);
++        }
++        release(buffer);
++      }
++    }
++  }
++
++  GpuRenderer renderer;
++  const bool ok = renderer.Initialize(width, height);
++  __android_log_print(ANDROID_LOG_WARN, kProbeTag,
++                      "probe: GpuRenderer::Initialize -> %s (the AeraGpu lines "
++                      "above say where it stopped; the DRM scanout import at the "
++                      "end is expected to fail on fbdev)",
++                      ok ? "true" : "false");
++}
++
++void ProbeGpuStack(int32_t width, int32_t height) {
++  __android_log_print(ANDROID_LOG_WARN, kProbeTag,
++                      "probe: no DRM scanout; trying the vendor GPU stack in a child");
++  ProbeLogDir("/vendor/bin/hw", {"allocator", "composer", "gralloc"});
++  ProbeLogDir("/vendor/lib64/hw", {"gralloc", "mapper", "allocator", "vulkan"});
++  ProbeLogDir("/vendor/lib64/egl", {"mali", "gles", "egl"});
++  for (const char *node : {"/dev/mali0", "/dev/ion", "/dev/dma_heap",
++                           "/dev/dri/card0", "/dev/graphics/fb0"}) {
++    __android_log_print(ANDROID_LOG_WARN, kProbeTag, "probe: %s %s", node,
++                        access(node, F_OK) == 0 ? "present" : "missing");
++  }
++  const pid_t child = fork();
++  if (child < 0) {
++    __android_log_print(ANDROID_LOG_WARN, kProbeTag, "probe: fork failed: %s",
++                        strerror(errno));
++    return;
++  }
++  if (child == 0) {
++    alarm(10);
++    ProbeGpuChild(width, height);
++    _exit(0);
++  }
++  int status = 0;
++  for (int i = 0; i < 120; ++i) {
++    if (waitpid(child, &status, WNOHANG) == child) {
++      if (WIFSIGNALED(status)) {
++        __android_log_print(ANDROID_LOG_WARN, kProbeTag,
++                            "probe: child killed by signal %d (vendor driver "
++                            "crashed or hung)", WTERMSIG(status));
++      } else {
++        __android_log_print(ANDROID_LOG_WARN, kProbeTag,
++                            "probe: child finished, exit code %d", WEXITSTATUS(status));
++      }
++      return;
++    }
++    usleep(100000);
++  }
++  kill(child, SIGKILL);
++  waitpid(child, &status, 0);
++  __android_log_print(ANDROID_LOG_WARN, kProbeTag, "probe: child timed out and was killed");
++}
++// ---------------------------------------------------------------------------
++
+ enum class UpdateTask {
+   kNone,
+   kCheck,
+@@ -272,6 +427,7 @@ public:
+     }
+ 
+     direct_scanout_ = ConfigureDirectScanout();
++    if (!direct_scanout_) ProbeGpuStack(physical_width_, physical_height_);
+     const size_t pixel_count = static_cast<size_t>(width_) * height_;
+     if (pixel_count > SIZE_MAX / kBytesPerPixel)
+       return false;

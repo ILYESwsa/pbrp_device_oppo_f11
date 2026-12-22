@@ -300,6 +300,9 @@ jobs:
           # the real path; power actions refused by CanReboot() get a toast
           # naming the busy operation instead of silently doing nothing.
           apply_one "$DEV/patches/bootable_recovery-action-feedback.patch" bootable/recovery
+          # Diagnostic only (this branch): try the vendor EGL/gralloc stack in a
+          # forked child on fbdev devices and log the result under tag AeraGpu.
+          apply_one "$DEV/patches/bootable_recovery-gpu-probe.patch" bootable/recovery
 
       - name: Prepare ci-logs branch
         shell: bash
