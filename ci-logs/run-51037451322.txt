@@ -1,258 +1,258 @@
-== Tue Dec 22 13:03:33 UTC 2026 run=51037451322 sha=92165656f8ca184dbdc22f7cc30debc943cd8eb2
+== Tue Dec 22 13:05:35 UTC 2026 run=51037451322 sha=92165656f8ca184dbdc22f7cc30debc943cd8eb2
                total        used        free      shared  buff/cache   available
-Mem:           15988        6405         367          30        9215        9205
-Swap:          28671         189       28482
+Mem:           15988        6404         468          30        9116        9206
+Swap:          28671         188       28483
 /dev/root       146G  117G   29G  81% /
 == oom/kill messages
 == last 250 lines of build.log
-[ 60% 18193/29876] //external/toybox:toybox clang toys/posix/xargs.c (priority: 13)
-[ 60% 18194/29876] //external/toybox:toybox clang toys/lsb/mount.c (priority: 13)
-[ 60% 18195/29876] //external/toybox:toybox clang toys/lsb/umount.c (priority: 13)
-[ 60% 18196/29876] //external/toybox:toybox clang toys/other/flock.c (priority: 13)
-[ 60% 18197/29876] //external/toybox:toybox clang toys/posix/ps.c (priority: 13)
-[ 60% 18198/29876] //external/toybox:toybox clang toys/other/nsenter.c (priority: 13)
-[ 60% 18199/29876] //external/toybox:toybox clang toys/android/getenforce.c (priority: 13)
-[ 60% 18200/29876] //external/toybox:toybox clang toys/other/taskset.c (priority: 13)
-[ 60% 18201/29876] //external/toybox:toybox clang toys/android/load_policy.c (priority: 13)
-[ 60% 18202/29876] //external/toybox:toybox clang toys/android/log.c (priority: 13)
-[ 60% 18203/29876] //external/toybox:toybox clang toys/android/runcon.c (priority: 13)
-[ 60% 18204/29876] //external/toybox:toybox clang toys/android/restorecon.c (priority: 13)
-[ 60% 18205/29876] //external/toybox:toybox clang toys/android/setenforce.c (priority: 13)
-[ 60% 18206/29876] //external/toybox:toybox clang toys/android/sendevent.c (priority: 13)
-[ 60% 18207/29876] //external/toybox:toybox clang toys/lsb/killall.c (priority: 13)
-[ 60% 18208/29876] //external/toybox:toybox clang toys/lsb/dmesg.c (priority: 13)
-[ 60% 18209/29876] //external/toybox:toybox clang toys/lsb/mknod.c (priority: 13)
-[ 60% 18210/29876] //external/toybox:toybox clang toys/lsb/pidof.c (priority: 13)
-[ 60% 18211/29876] //external/toybox:toybox clang toys/lsb/sync.c (priority: 13)
-[ 60% 18212/29876] //external/toybox:toybox clang toys/net/ifconfig.c (priority: 13)
-[ 60% 18213/29876] //external/toybox:toybox clang toys/net/netcat.c (priority: 13)
-[ 60% 18214/29876] //external/toybox:toybox clang toys/net/netstat.c (priority: 13)
-[ 60% 18215/29876] //external/toybox:toybox clang toys/net/ping.c (priority: 13)
-[ 60% 18216/29876] //external/toybox:toybox clang toys/net/rfkill.c (priority: 13)
-[ 60% 18217/29876] //external/toybox:toybox clang toys/net/tunctl.c (priority: 13)
-[ 60% 18218/29876] //external/toybox:toybox clang toys/other/acpi.c (priority: 13)
-[ 60% 18219/29876] //external/toybox:toybox clang toys/other/base64.c (priority: 13)
-[ 60% 18220/29876] //external/toybox:toybox clang toys/other/blkdiscard.c (priority: 13)
-[ 60% 18221/29876] //external/toybox:toybox clang toys/other/blkid.c (priority: 13)
-[ 60% 18222/29876] //external/toybox:toybox clang toys/other/blockdev.c (priority: 13)
-[ 60% 18223/29876] //external/toybox:toybox clang toys/other/chcon.c (priority: 13)
-[ 60% 18224/29876] //external/toybox:toybox clang toys/other/chroot.c (priority: 13)
-[ 61% 18225/29876] //external/toybox:toybox clang toys/other/chrt.c (priority: 13)
-[ 61% 18226/29876] //external/toybox:toybox clang toys/other/clear.c (priority: 13)
-[ 61% 18227/29876] //external/toybox:toybox clang toys/other/devmem.c (priority: 13)
-[ 61% 18228/29876] //external/toybox:toybox clang toys/other/fallocate.c (priority: 13)
-[ 61% 18229/29876] //external/toybox:toybox clang toys/other/fmt.c (priority: 13)
-[ 61% 18230/29876] //external/toybox:toybox clang toys/other/freeramdisk.c (priority: 13)
-[ 61% 18231/29876] //external/toybox:toybox clang toys/other/free.c (priority: 13)
-[ 61% 18232/29876] //external/toybox:toybox clang toys/other/fsync.c (priority: 13)
-[ 61% 18233/29876] //external/toybox:toybox clang toys/other/fsfreeze.c (priority: 13)
-[ 61% 18234/29876] //external/toybox:toybox clang toys/other/help.c (priority: 13)
-[ 61% 18235/29876] //external/toybox:toybox clang toys/other/gpiod.c (priority: 13)
-[ 61% 18236/29876] //external/toybox:toybox clang toys/other/hwclock.c (priority: 13)
-[ 61% 18237/29876] //external/toybox:toybox clang toys/other/i2ctools.c (priority: 13)
-[ 61% 18238/29876] //external/toybox:toybox clang toys/other/inotifyd.c (priority: 13)
-[ 61% 18239/29876] //external/toybox:toybox clang toys/other/insmod.c (priority: 13)
-[ 61% 18240/29876] //external/toybox:toybox clang toys/other/ionice.c (priority: 13)
-[ 61% 18241/29876] //external/toybox:toybox clang toys/other/losetup.c (priority: 13)
-[ 61% 18242/29876] //external/toybox:toybox clang toys/other/lsattr.c (priority: 13)
-[ 61% 18243/29876] //external/toybox:toybox clang toys/other/lsmod.c (priority: 13)
-[ 61% 18244/29876] //external/toybox:toybox clang toys/other/lsusb.c (priority: 13)
-[ 61% 18245/29876] //external/toybox:toybox clang toys/other/makedevs.c (priority: 13)
-[ 61% 18246/29876] //external/toybox:toybox clang toys/other/memeater.c (priority: 13)
-[ 61% 18247/29876] //external/toybox:toybox clang toys/other/mkswap.c (priority: 13)
-[ 61% 18248/29876] //external/toybox:toybox clang toys/other/modinfo.c (priority: 13)
-[ 61% 18249/29876] //external/toybox:toybox clang toys/other/mountpoint.c (priority: 13)
-[ 61% 18250/29876] //external/toybox:toybox clang toys/other/nbd_client.c (priority: 13)
-[ 61% 18251/29876] //external/toybox:toybox clang toys/other/partprobe.c (priority: 13)
-[ 61% 18252/29876] //external/toybox:toybox clang toys/other/pivot_root.c (priority: 13)
-[ 61% 18253/29876] //external/toybox:toybox clang toys/other/pmap.c (priority: 13)
-[ 61% 18254/29876] //external/toybox:toybox clang toys/other/printenv.c (priority: 13)
-[ 61% 18255/29876] //external/toybox:toybox clang toys/other/pwdx.c (priority: 13)
-[ 61% 18256/29876] //external/toybox:toybox clang toys/other/rev.c (priority: 13)
-[ 61% 18257/29876] //external/toybox:toybox clang toys/other/readelf.c (priority: 13)
-[ 61% 18258/29876] //external/toybox:toybox clang toys/other/rmmod.c (priority: 13)
-[ 61% 18259/29876] //external/toybox:toybox clang toys/other/rtcwake.c (priority: 13)
-[ 61% 18260/29876] //external/toybox:toybox clang toys/other/setfattr.c (priority: 13)
-[ 61% 18261/29876] //external/toybox:toybox clang toys/other/swapoff.c (priority: 13)
-[ 61% 18262/29876] //external/toybox:toybox clang toys/other/swapon.c (priority: 13)
-[ 61% 18263/29876] //external/toybox:toybox clang toys/other/sysctl.c (priority: 13)
-[ 61% 18264/29876] //external/toybox:toybox clang toys/other/tac.c (priority: 13)
-[ 61% 18265/29876] //external/toybox:toybox clang toys/other/uclampset.c (priority: 13)
-[ 61% 18266/29876] //external/toybox:toybox clang toys/other/uptime.c (priority: 13)
-[ 61% 18267/29876] //external/toybox:toybox clang toys/other/usleep.c (priority: 13)
-[ 61% 18268/29876] //external/toybox:toybox clang toys/other/uuidgen.c (priority: 13)
-[ 61% 18269/29876] //external/toybox:toybox clang toys/other/vconfig.c (priority: 13)
-[ 61% 18270/29876] //external/toybox:toybox clang toys/other/vmstat.c (priority: 13)
-[ 61% 18271/29876] //external/toybox:toybox clang toys/other/watch.c (priority: 13)
-[ 61% 18272/29876] //external/toybox:toybox clang toys/pending/brctl.c (priority: 13)
-[ 61% 18273/29876] //external/toybox:toybox clang toys/pending/getfattr.c (priority: 13)
-[ 61% 18274/29876] //external/toybox:toybox clang toys/pending/dhcp.c (priority: 13)
-[ 61% 18275/29876] //external/toybox:toybox clang toys/pending/lsof.c (priority: 13)
-[ 61% 18276/29876] //external/toybox:toybox clang toys/pending/modprobe.c (priority: 13)
-[ 61% 18277/29876] //external/toybox:toybox clang toys/pending/more.c (priority: 13)
-[ 61% 18278/29876] //external/toybox:toybox clang toys/pending/stty.c (priority: 13)
-[ 61% 18279/29876] //external/toybox:toybox clang toys/pending/traceroute.c (priority: 13)
-[ 61% 18280/29876] //external/toybox:toybox clang toys/posix/cal.c (priority: 13)
-[ 61% 18281/29876] //external/toybox:toybox clang toys/pending/vi.c (priority: 13)
-[ 61% 18282/29876] //external/toybox:toybox clang toys/posix/chgrp.c (priority: 13)
-[ 61% 18283/29876] //external/toybox:toybox clang toys/posix/cksum.c (priority: 13)
-[ 61% 18284/29876] //external/toybox:toybox clang toys/posix/df.c (priority: 13)
-[ 61% 18285/29876] //external/toybox:toybox clang toys/posix/expand.c (priority: 13)
-[ 61% 18286/29876] //external/toybox:toybox clang toys/posix/false.c (priority: 13)
-[ 61% 18287/29876] //external/toybox:toybox clang toys/posix/iconv.c (priority: 13)
-[ 61% 18288/29876] //external/toybox:toybox clang toys/posix/kill.c (priority: 13)
-[ 61% 18289/29876] //external/toybox:toybox clang toys/posix/logger.c (priority: 13)
-[ 61% 18290/29876] //external/toybox:toybox clang toys/posix/mkfifo.c (priority: 13)
-[ 61% 18291/29876] //external/toybox:toybox clang toys/posix/nice.c (priority: 13)
-[ 61% 18292/29876] //external/toybox:toybox clang toys/posix/nohup.c (priority: 13)
-[ 61% 18293/29876] //external/toybox:toybox clang toys/posix/renice.c (priority: 13)
-[ 61% 18294/29876] //external/toybox:toybox clang toys/posix/split.c (priority: 13)
-[ 61% 18295/29876] //external/toybox:toybox clang toys/posix/strings.c (priority: 13)
-[ 61% 18296/29876] //external/toybox:toybox clang toys/posix/time.c (priority: 13)
-[ 61% 18297/29876] //external/toybox:toybox clang toys/posix/tty.c (priority: 13)
-[ 61% 18298/29876] //external/toybox:toybox clang toys/posix/ulimit.c (priority: 13)
-[ 61% 18299/29876] //external/toybox:toybox clang toys/posix/unlink.c (priority: 13)
-[ 61% 18300/29876] //external/toybox:toybox clang toys/posix/uudecode.c (priority: 13)
-[ 61% 18301/29876] //external/toybox:toybox clang toys/posix/uuencode.c (priority: 13)
-[ 61% 18302/29876] //build/soong/scripts:uffd_gc_utils Precompile the python sources of uffd_gc_utils [linux_glibc] (priority: 13)
-[ 61% 18303/29876] //system/update_engine:update_metadata-protos clang++ proto/update_engine/update_metadata.pb.cc (priority: 13)
-[ 61% 18304/29876] //system/update_engine:update_metadata-protos static link update_metadata-protos.a (priority: 13)
-[ 61% 18305/29876] //system/sepolicy/contexts:vendor_property_contexts building contexts: vendor_property_contexts [common] (priority: 13)
-[ 61% 18306/29876] //system/update_engine:update_metadata-protos clang++ proto/update_engine/update_metadata.pb.cc [arm] (priority: 13)
-[ 61% 18307/29876] //system/libziparchive:ziptool.recovery link ziptool (priority: 13)
-[ 61% 18308/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/vendor/lib64/android.hardware.health@2.0.so (priority: 12)
-[ 61% 18309/29876] target Prebuilt: android.hardware.health@1.0.vendor (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/android.hardware.health@1.0.vendor_intermediates/android.hardware.health@1.0.vendor.so) (priority: 12)
-[ 61% 18310/29876] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/vendor/lib64/libhidlbase.so (priority: 12)
-[ 61% 18311/29876] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/assemble_vintf (priority: 12)
-[ 61% 18312/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib64/libpng.so (priority: 12)
-[ 61% 18313/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib64/android.hardware.health@2.1.so (priority: 12)
-[ 61% 18314/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib64/android.hardware.health@2.0.so (priority: 12)
-[ 61% 18315/29876] target Prebuilt: android.hardware.health@1.0 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/android.hardware.health@1.0_intermediates/android.hardware.health@1.0.so) (priority: 12)
-[ 61% 18316/29876] target  C: dump_image <= bootable/recovery/flashutils/dump_image.c (priority: 12)
-[ 61% 18317/29876] build /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libflashutils_intermediates/libflashutils.so.toc (priority: 12)
-[ 61% 18318/29876] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/system/lib64/libext2_quota.so (priority: 12)
-[ 61% 18319/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib64/libext2_e2p.so (priority: 12)
-[ 61% 18320/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/bin/e2fsdroid (priority: 12)
-[ 61% 18321/29876] target Prebuilt: libext2_misc (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libext2_misc_intermediates/libext2_misc.so) (priority: 12)
-[ 61% 18322/29876] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/system/lib64/libpcre2.so (priority: 12)
-[ 61% 18323/29876] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/system/lib64/libpackagelistparser.so (priority: 12)
-[ 61% 18324/29876] target  C: erase_image <= bootable/recovery/flashutils/erase_image.c (priority: 12)
-[ 61% 18325/29876] target  C: flash_image <= bootable/recovery/flashutils/flash_image.c (priority: 12)
-[ 61% 18326/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib64/android.hardware.boot@1.2.so (priority: 12)
-[ 61% 18327/29876] target Prebuilt: android.hardware.boot@1.1 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/android.hardware.boot@1.1_intermediates/android.hardware.boot@1.1.so) (priority: 12)
-[ 61% 18328/29876] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/system/lib64/android.hardware.boot@1.0.so (priority: 12)
-[ 61% 18329/29876] target Prebuilt: libcrypto_utils (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libcrypto_utils_intermediates/libcrypto_utils.so) (priority: 12)
-[ 61% 18330/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib64/libaconfig_storage_read_api_cc.so (priority: 12)
-[ 61% 18331/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib64/server_configurable_flags.so (priority: 12)
-[ 61% 18332/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib64/android.system.suspend-V1-ndk.so (priority: 12)
-[ 61% 18333/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib64/liblogwrap.so (priority: 12)
-[ 61% 18334/29876] target Prebuilt: android.system.keystore2-V5-ndk (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/android.system.keystore2-V5-ndk_intermediates/android.system.keystore2-V5-ndk.so) (priority: 12)
-[ 61% 18335/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib64/libtinyxml2.so (priority: 12)
-[ 61% 18336/29876] target Prebuilt: android.security.aaid_aidl-cpp (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/android.security.aaid_aidl-cpp_intermediates/android.security.aaid_aidl-cpp.so) (priority: 12)
-[ 61% 18337/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib64/android.hardware.confirmationui-V1-ndk.so (priority: 12)
-[ 61% 18338/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib64/libkm_compat.so (priority: 12)
-[ 61% 18339/29876] target Prebuilt: android.security.compat-ndk (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/android.security.compat-ndk_intermediates/android.security.compat-ndk.so) (priority: 12)
-[ 61% 18340/29876] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/system/lib64/android.hardware.security.sharedsecret-V1-ndk.so (priority: 12)
-[ 61% 18341/29876] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/system/lib64/android.hardware.keymaster@4.1.so (priority: 12)
-[ 61% 18342/29876] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/system/lib64/libkeymaster4support.so (priority: 12)
-[ 61% 18343/29876] target Prebuilt: libkeymint (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libkeymint_intermediates/libkeymint.so) (priority: 12)
-[ 61% 18344/29876] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/system/lib64/android.hardware.security.rkp-V3-ndk.so (priority: 12)
-[ 61% 18345/29876] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/system/lib64/lib_android_keymaster_keymint_utils.so (priority: 12)
-[ 61% 18346/29876] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/system/lib64/libpuresoftkeymasterdevice.so (priority: 12)
-[ 61% 18347/29876] target Prebuilt: libkeystore2_crypto (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libkeystore2_crypto_intermediates/libkeystore2_crypto.so) (priority: 12)
-[ 61% 18348/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib64/libsqlite.so (priority: 12)
-[ 61% 18349/29876] target Prebuilt: libevent (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libevent_intermediates/libevent.so) (priority: 12)
-[ 61% 18350/29876] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/check_elf_file (priority: 12)
-[ 61% 18351/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/recovery/root/system/lib64/android.hardware.health@1.0.so (priority: 12)
-[ 61% 18352/29876] target Prebuilt: libhidlbase.recovery (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libhidlbase.recovery_intermediates/libhidlbase.recovery.so) (priority: 12)
-[ 61% 18353/29876] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/lib64/libutils.so (priority: 12)
-[ 61% 18354/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/recovery/root/system/lib64/libfs_mgr.so (priority: 12)
-[ 61% 18355/29876] target Prebuilt: libfec.recovery (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libfec.recovery_intermediates/libfec.recovery.so) (priority: 12)
-[ 61% 18356/29876] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/lib64/libcrypto_utils.so (priority: 12)
-[ 61% 18357/29876] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/lib64/libext4_utils.so (priority: 12)
-[ 61% 18358/29876] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/lib64/libsquashfs_utils.so (priority: 12)
-[ 61% 18359/29876] target Prebuilt: liblp.recovery (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/liblp.recovery_intermediates/liblp.recovery.so) (priority: 12)
-[ 61% 18360/29876] target Prebuilt: e2fsdroid.recovery (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/EXECUTABLES/e2fsdroid.recovery_intermediates/e2fsdroid) (priority: 12)
-[ 61% 18361/29876] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/lib64/libext2_misc.so (priority: 12)
-[ 61% 18362/29876] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/lib64/libselinux.so (priority: 12)
-[ 61% 18363/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/recovery/root/system/lib64/libadbd_auth.so (priority: 12)
-[ 61% 18364/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/recovery/root/system/lib64/libadbd_fs.so (priority: 12)
-[ 61% 18365/29876] //frameworks/native/cmds/service:vndservice clang++ service.cpp (priority: 13)
-[ 61% 18366/29876] target Prebuilt: libprocessgroup.recovery (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libprocessgroup.recovery_intermediates/libprocessgroup.recovery.so) (priority: 12)
-[ 61% 18367/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/recovery/root/system/lib64/libbinder_ndk.so (priority: 12)
-[ 61% 18368/29876] target Prebuilt: libbinder.recovery (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libbinder.recovery_intermediates/libbinder.recovery.so) (priority: 12)
-[ 61% 18369/29876] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/system/etc/mke2fs.conf (priority: 12)
-[ 61% 18370/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/recovery/root/system/bin/reboot (priority: 12)
-[ 61% 18371/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/vendor/lib64/libbinder.so (priority: 12)
-[ 61% 18372/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib64/android.frameworks.stats@1.0.so (priority: 12)
-[ 61% 18373/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib64/android.hardware.authsecret@1.0.so (priority: 12)
-[ 61% 18374/29876] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/system/lib/android.hardware.boot@1.0.so (priority: 12)
-[ 61% 18375/29876] target Prebuilt: android.hardware.boot@1.1_32 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj_arm/SHARED_LIBRARIES/android.hardware.boot@1.1_intermediates/android.hardware.boot@1.1.so) (priority: 12)
-[ 61% 18376/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib/android.hardware.boot@1.2.so (priority: 12)
-[ 61% 18377/29876] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/system/lib/android.hardware.security.keymint-V4-ndk.so (priority: 12)
-[ 61% 18378/29876] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/system/lib/android.hardware.keymaster@4.0.so (priority: 12)
-[ 61% 18379/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib64/android.hardware.health-V3-ndk.so (priority: 12)
-[ 61% 18380/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib64/android.hardware.health-translate-ndk.so (priority: 12)
-[ 61% 18381/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib/android.hardware.health@2.0.so (priority: 12)
-[ 61% 18382/29876] target Prebuilt: android.hardware.health@1.0_32 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj_arm/SHARED_LIBRARIES/android.hardware.health@1.0_intermediates/android.hardware.health@1.0.so) (priority: 12)
-[ 61% 18383/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib64/android.hardware.oemlock@1.0.so (priority: 12)
-[ 61% 18384/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib64/android.hardware.security.keymint-V3-ndk.so (priority: 12)
-[ 61% 18385/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib/android.hardware.security.keymint-V3-ndk.so (priority: 12)
-[ 61% 18386/29876] target Prebuilt: android.hardware.security.rkp-V3-ndk_32 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj_arm/SHARED_LIBRARIES/android.hardware.security.rkp-V3-ndk_intermediates/android.hardware.security.rkp-V3-ndk.so) (priority: 12)
-[ 61% 18387/29876] target Prebuilt: android.hardware.security.sharedsecret-V1-ndk_32 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj_arm/SHARED_LIBRARIES/android.hardware.security.sharedsecret-V1-ndk_intermediates/android.hardware.security.sharedsecret-V1-ndk.so) (priority: 12)
-[ 61% 18388/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib64/android.hardware.vibrator@1.0.so (priority: 12)
-[ 61% 18389/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib/android.hardware.vibrator@1.0.so (priority: 12)
-[ 61% 18390/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib/android.security.aaid_aidl-cpp.so (priority: 12)
-[ 61% 18391/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib/android.security.compat-ndk.so (priority: 12)
-[ 61% 18392/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib/android.system.keystore2-V5-ndk.so (priority: 12)
-[ 61% 18393/29876] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/system/lib/libhardware.so (priority: 12)
-[ 61% 18394/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib64/libandroidfw.so (priority: 12)
-[ 61% 18395/29876] target Prebuilt: libpcre2_32 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj_arm/SHARED_LIBRARIES/libpcre2_intermediates/libpcre2.so) (priority: 12)
-[ 61% 18396/29876] target Prebuilt: libpackagelistparser_32 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj_arm/SHARED_LIBRARIES/libpackagelistparser_intermediates/libpackagelistparser.so) (priority: 12)
-[ 61% 18397/29876] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/system/lib/libz.so (priority: 12)
-[ 61% 18398/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib64/libaosprecovery.so (priority: 12)
-[ 61% 18399/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib64/libfec.so (priority: 12)
-[ 61% 18400/29876] target Prebuilt: libsquashfs_utils (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libsquashfs_utils_intermediates/libsquashfs_utils.so) (priority: 12)
-[ 61% 18401/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib64/liblp.so (priority: 12)
-[ 61% 18402/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/bin/e2freefrag (priority: 12)
-[ 61% 18403/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib64/libziparchive.so (priority: 12)
-[ 61% 18404/29876] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/host_init_verifier (priority: 12)
-[ 61% 18405/29876] target Prebuilt: passwd_system (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/ETC/passwd_system_intermediates/passwd_system) (priority: 12)
-[ 61% 18406/29876] target Prebuilt: passwd_system_ext (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/ETC/passwd_system_ext_intermediates/passwd_system_ext) (priority: 12)
-[ 61% 18407/29876] target Prebuilt: passwd_vendor (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/ETC/passwd_vendor_intermediates/passwd_vendor) (priority: 12)
-[ 61% 18408/29876] target Prebuilt: passwd_odm (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/ETC/passwd_odm_intermediates/passwd_odm) (priority: 12)
-[ 61% 18409/29876] target Prebuilt: passwd_product (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/ETC/passwd_product_intermediates/passwd_product) (priority: 12)
-[ 61% 18410/29876] target Prebuilt: plat_property_contexts (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/ETC/plat_property_contexts_intermediates/plat_property_contexts) (priority: 12)
-[ 61% 18411/29876] target Prebuilt: system_ext_property_contexts (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/ETC/system_ext_property_contexts_intermediates/system_ext_property_contexts) (priority: 12)
-[ 61% 18412/29876] target Prebuilt: product_property_contexts (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/ETC/product_property_contexts_intermediates/product_property_contexts) (priority: 12)
-[ 61% 18413/29876] target Prebuilt: vendor_property_contexts (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/ETC/vendor_property_contexts_intermediates/vendor_property_contexts) (priority: 12)
-[ 61% 18414/29876] target Prebuilt: odm_property_contexts (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/ETC/odm_property_contexts_intermediates/odm_property_contexts) (priority: 12)
-[ 61% 18415/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/recovery/root/system/bin/ziptool (priority: 12)
-[ 61% 18416/29876] target Prebuilt: libziparchive.recovery (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libziparchive.recovery_intermediates/libziparchive.recovery.so) (priority: 12)
-[ 61% 18417/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib/libfec.so (priority: 12)
-[ 61% 18418/29876] target Prebuilt: libcrypto_utils_32 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj_arm/SHARED_LIBRARIES/libcrypto_utils_intermediates/libcrypto_utils.so) (priority: 12)
-[ 61% 18419/29876] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/system/lib/libext2_uuid.so (priority: 12)
-[ 61% 18420/29876] target Prebuilt: libsquashfs_utils_32 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj_arm/SHARED_LIBRARIES/libsquashfs_utils_intermediates/libsquashfs_utils.so) (priority: 12)
-[ 61% 18421/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib/liblp.so (priority: 12)
-[ 61% 18422/29876] target Prebuilt: libsparse_32 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj_arm/SHARED_LIBRARIES/libsparse_intermediates/libsparse.so) (priority: 12)
-[ 61% 18423/29876] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib64/libblkid.so (priority: 12)
-[ 61% 18424/29876] target thumb C: libblkid_32 <= bootable/recovery/libblkid/src/cache.c (priority: 12)
-[ 61% 18425/29876] target thumb C: libblkid_32 <= bootable/recovery/libblkid/src/config.c (priority: 12)
-[ 61% 18426/29876] target thumb C: libblkid_32 <= bootable/recovery/libblkid/src/dev.c (priority: 12)
-[ 61% 18427/29876] target thumb C: libblkid_32 <= bootable/recovery/libblkid/src/devname.c (priority: 12)
-[ 61% 18428/29876] target thumb C: libblkid_32 <= bootable/recovery/libblkid/src/devno.c (priority: 12)
-[ 61% 18429/29876] target thumb C: libblkid_32 <= bootable/recovery/libblkid/src/encode.c (priority: 12)
-[ 61% 18430/29876] target thumb C: libblkid_32 <= bootable/recovery/libblkid/src/evaluate.c (priority: 12)
-[ 61% 18431/29876] target thumb C: libblkid_32 <= bootable/recovery/libblkid/src/getsize.c (priority: 12)
-[ 61% 18432/29876] target  C++: ozip_decrypt <= bootable/recovery/ozip_decrypt/ozip_decrypt.cpp (priority: 12)
-[ 61% 18433/29876] target thumb C: libblkid_32 <= bootable/recovery/libblkid/src/init.c (priority: 12)
-[ 61% 18434/29876] target thumb C: libblkid_32 <= bootable/recovery/libblkid/src/llseek.c (priority: 12)
-[ 61% 18435/29876] target thumb C: libblkid_32 <= bootable/recovery/libblkid/src/read.c (priority: 12)
-[ 61% 18436/29876] target thumb C: libblkid_32 <= bootable/recovery/libblkid/src/probe.c (priority: 12)
-[ 61% 18437/29876] target thumb C: libblkid_32 <= bootable/recovery/libblkid/src/resolve.c (priority: 12)
-[ 61% 18438/29876] target thumb C: libblkid_32 <= bootable/recovery/libblkid/src/save.c (priority: 12)
-[ 61% 18439/29876] target thumb C: libblkid_32 <= bootable/recovery/libblkid/src/tag.c (priority: 12)
-[ 61% 18440/29876] target thumb C: libblkid_32 <= bootable/recovery/libblkid/src/verify.c (priority: 12)
-[ 61% 18441/29876] target thumb C: libblkid_32 <= bootable/recovery/libblkid/src/version.c (priority: 12)
-[ 61% 18442/29876] target thumb C: libblkid_32 <= bootable/recovery/libblkid/src/partitions/aix.c (priority: 12)
+[ 63% 19034/29876] //external/bash:bash clang dispose_cmd.c (priority: 12)
+[ 63% 19035/29876] //external/bash:bash clang error.c (priority: 12)
+external/bash/error.c:513:10: warning: returning 'const char *' from a function with result type 'char *' discards qualifiers [-Wincompatible-pointer-types-discards-qualifiers]
+  513 |   return (_(cmd_error_table[code]));
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~
+1 warning generated.
+[ 63% 19036/29876] //external/bash:bash clang eval.c (priority: 12)
+external/bash/eval.c:147:29: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+  147 |           else if (current_command = global_command)
+      |                    ~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~
+external/bash/eval.c:147:29: note: place parentheses around the assignment to silence this warning
+  147 |           else if (current_command = global_command)
+      |                                    ^               
+      |                    (                               )
+external/bash/eval.c:147:29: note: use '==' to turn this assignment into an equality comparison
+  147 |           else if (current_command = global_command)
+      |                                    ^
+      |                                    ==
+external/bash/eval.c:243:7: warning: assigning to 'char *' from 'const char *' discards qualifiers [-Wincompatible-pointer-types-discards-qualifiers]
+  243 |   msg = _("\007timed out waiting for input: auto-logout\n");
+      |       ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+2 warnings generated.
+[ 63% 19037/29876] //external/bash:bash clang expr.c (priority: 12)
+[ 63% 19038/29876] //external/bash:bash clang findcmd.c (priority: 12)
+external/bash/findcmd.c:269:11: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+  269 |   if (var = find_variable_tempenv ("PATH"))     /* XXX could be array? */
+      |       ~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+external/bash/findcmd.c:269:11: note: place parentheses around the assignment to silence this warning
+  269 |   if (var = find_variable_tempenv ("PATH"))     /* XXX could be array? */
+      |           ^                               
+      |       (                                   )
+external/bash/findcmd.c:269:11: note: use '==' to turn this assignment into an equality comparison
+  269 |   if (var = find_variable_tempenv ("PATH"))     /* XXX could be array? */
+      |           ^
+      |           ==
+1 warning generated.
+[ 63% 19039/29876] //external/bash:bash clang execute_cmd.c (priority: 12)
+[ 63% 19040/29876] //external/bash:bash clang flags.c (priority: 12)
+[ 63% 19041/29876] //external/bash:bash clang hashcmd.c (priority: 12)
+[ 63% 19042/29876] //external/bash:bash clang general.c (priority: 12)
+external/bash/general.c:92:3: warning: suggest braces around initialization of subobject [-Wmissing-braces]
+   92 |   &interactive_comments,
+      |   ^~~~~~~~~~~~~~~~~~~~~
+      |   {                    }
+external/bash/general.c:93:3: warning: suggest braces around initialization of subobject [-Wmissing-braces]
+   93 |   &source_uses_path,
+      |   ^~~~~~~~~~~~~~~~~
+      |   {                }
+external/bash/general.c:94:3: warning: suggest braces around initialization of subobject [-Wmissing-braces]
+   94 |   &expand_aliases,
+      |   ^~~~~~~~~~~~~~~
+      |   {              }
+external/bash/general.c:95:3: warning: suggest braces around initialization of subobject [-Wmissing-braces]
+   95 |   &inherit_errexit,
+      |   ^~~~~~~~~~~~~~~~
+      |   {               }
+external/bash/general.c:96:3: warning: suggest braces around initialization of subobject [-Wmissing-braces]
+   96 |   &print_shift_error,
+      |   ^~~~~~~~~~~~~~~~~~
+      |   {                 }
+external/bash/general.c:97:3: warning: suggest braces around initialization of subobject [-Wmissing-braces]
+   97 |   0
+      |   ^
+      |   {}
+external/bash/general.c:457:12: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+  457 |   while (c = string[indx])
+      |          ~~^~~~~~~~~~~~~~
+external/bash/general.c:457:12: note: place parentheses around the assignment to silence this warning
+  457 |   while (c = string[indx])
+      |            ^             
+      |          (               )
+external/bash/general.c:457:12: note: use '==' to turn this assignment into an equality comparison
+  457 |   while (c = string[indx])
+      |            ^
+      |            ==
+7 warnings generated.
+[ 63% 19043/29876] //external/bash:bash clang hashlib.c (priority: 12)
+[ 63% 19044/29876] //external/bash:bash clang input.c (priority: 12)
+[ 63% 19045/29876] //external/bash:bash clang list.c (priority: 12)
+[ 63% 19046/29876] //external/bash:bash clang locale.c (priority: 12)
+external/bash/locale.c:442:16: warning: assigning to 'char *' from 'const char *' discards qualifiers [-Wincompatible-pointer-types-discards-qualifiers]
+  442 |     translated = dgettext (default_domain, string);
+      |                ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1 warning generated.
+[ 63% 19047/29876] //external/bash:bash clang mailcheck.c (priority: 12)
+external/bash/mailcheck.c:394:19: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+  394 |   while (mailfile = extract_colon_unit (mailpaths, &i))
+      |          ~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+external/bash/mailcheck.c:394:19: note: place parentheses around the assignment to silence this warning
+  394 |   while (mailfile = extract_colon_unit (mailpaths, &i))
+      |                   ^                                   
+      |          (                                            )
+external/bash/mailcheck.c:394:19: note: use '==' to turn this assignment into an equality comparison
+  394 |   while (mailfile = extract_colon_unit (mailpaths, &i))
+      |                   ^
+      |                   ==
+external/bash/mailcheck.c:439:12: warning: assigning to 'char *' from 'const char *' discards qualifiers [-Wincompatible-pointer-types-discards-qualifiers]
+  439 |           message = mailfiles[i]->msg ? mailfiles[i]->msg : _("You have mail in $_");
+      |                   ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+external/bash/mailcheck.c:464:14: warning: assigning to 'char *' from 'const char *' discards qualifiers [-Wincompatible-pointer-types-discards-qualifiers]
+  464 |             message = _("You have new mail in $_");
+      |                     ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+external/bash/mailcheck.c:468:13: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+  468 |           if (temp = expand_string_to_string (message, Q_DOUBLE_QUOTES))
+      |               ~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+external/bash/mailcheck.c:468:13: note: place parentheses around the assignment to silence this warning
+  468 |           if (temp = expand_string_to_string (message, Q_DOUBLE_QUOTES))
+      |                    ^                                                   
+      |               (                                                        )
+external/bash/mailcheck.c:468:13: note: use '==' to turn this assignment into an equality comparison
+  468 |           if (temp = expand_string_to_string (message, Q_DOUBLE_QUOTES))
+      |                    ^
+      |                    ==
+4 warnings generated.
+[ 63% 19048/29876] //external/bash:bash clang jobs.c (priority: 12)
+external/bash/jobs.c:1457:12: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+ 1457 |   if (temp = jobs[job_index])
+      |       ~~~~~^~~~~~~~~~~~~~~~~
+external/bash/jobs.c:1457:12: note: place parentheses around the assignment to silence this warning
+ 1457 |   if (temp = jobs[job_index])
+      |            ^                
+      |       (                     )
+external/bash/jobs.c:1457:12: note: use '==' to turn this assignment into an equality comparison
+ 1457 |   if (temp = jobs[job_index])
+      |            ^
+      |            ==
+external/bash/jobs.c:1868:8: warning: assigning to 'char *' from 'const char *' discards qualifiers [-Wincompatible-pointer-types-discards-qualifiers]
+ 1868 |   temp = _("Done");
+      |        ^ ~~~~~~~~~
+external/bash/jobs.c:1873:7: warning: assigning to 'char *' from 'const char *' discards qualifiers [-Wincompatible-pointer-types-discards-qualifiers]
+ 1873 |         temp = _("Stopped");
+      |              ^ ~~~~~~~~~~~~
+external/bash/jobs.c:1881:10: warning: assigning to 'char *' from 'const char *' discards qualifiers [-Wincompatible-pointer-types-discards-qualifiers]
+ 1881 |     temp = _("Running");
+      |          ^ ~~~~~~~~~~~~
+external/bash/jobs.c:1903:7: warning: assigning to 'char *' from 'const char *' discards qualifiers [-Wincompatible-pointer-types-discards-qualifiers]
+ 1903 |         temp = _("Unknown status");
+      |              ^ ~~~~~~~~~~~~~~~~~~~
+5 warnings generated.
+[ 63% 19049/29876] //external/bash:bash clang pathexp.c (priority: 12)
+external/bash/pathexp.c:73:12: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+   73 |   while (c = *string++)
+      |          ~~^~~~~~~~~~~
+external/bash/pathexp.c:73:12: note: place parentheses around the assignment to silence this warning
+   73 |   while (c = *string++)
+      |            ^          
+      |          (            )
+external/bash/pathexp.c:73:12: note: use '==' to turn this assignment into an equality comparison
+   73 |   while (c = *string++)
+      |            ^
+      |            ==
+external/bash/pathexp.c:620:20: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+  620 |   while (colon_bit = split_ignorespec (this_ignoreval, &ptr))
+      |          ~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+external/bash/pathexp.c:620:20: note: place parentheses around the assignment to silence this warning
+  620 |   while (colon_bit = split_ignorespec (this_ignoreval, &ptr))
+      |                    ^                                        
+      |          (                                                  )
+external/bash/pathexp.c:620:20: note: use '==' to turn this assignment into an equality comparison
+  620 |   while (colon_bit = split_ignorespec (this_ignoreval, &ptr))
+      |                    ^
+      |                    ==
+2 warnings generated.
+[ 63% 19050/29876] //external/bash:bash clang make_cmd.c (priority: 12)
+external/bash/make_cmd.c:614:20: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+  614 |   while (full_line = read_secondary_line (delim_unquoted))
+      |          ~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+external/bash/make_cmd.c:614:20: note: place parentheses around the assignment to silence this warning
+  614 |   while (full_line = read_secondary_line (delim_unquoted))
+      |                    ^                                     
+      |          (                                               )
+external/bash/make_cmd.c:614:20: note: use '==' to turn this assignment into an equality comparison
+  614 |   while (full_line = read_secondary_line (delim_unquoted))
+      |                    ^
+      |                    ==
+1 warning generated.
+[ 63% 19051/29876] //external/bash:bash clang pcomplib.c (priority: 12)
+[ 63% 19052/29876] //external/bash:bash clang pcomplete.c (priority: 12)
+[ 63% 19053/29876] //external/bash:bash clang print_cmd.c (priority: 12)
+[ 63% 19054/29876] //external/bash:bash clang redir.c (priority: 12)
+external/bash/redir.c:150:14: warning: assigning to 'char *' from 'const char *' discards qualifiers [-Wincompatible-pointer-types-discards-qualifiers]
+  150 |     filename = _("file descriptor out of range");
+      |              ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+external/bash/redir.c:198:14: warning: assigning to 'char *' from 'const char *' discards qualifiers [-Wincompatible-pointer-types-discards-qualifiers]
+  198 |     filename = _("file descriptor out of range");
+      |              ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+external/bash/redir.c:536:48: warning: 'open' has superfluous mode bits; missing O_CREAT or O_TMPFILE? [-Wuser-defined-warnings]
+  536 |   fd2 = open (filename, O_RDONLY|O_BINARY, 0600);
+      |                                                ^
+bionic/libc/include/bits/fortify/fcntl.h:72:9: note: from 'diagnose_if' attribute on 'open':
+   72 |         __clang_warning_if(!__open_modes_useful(flags) && modes,
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   73 |                            "'open' " __open_useless_modes_warning) {
+      |                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+bionic/libc/include/sys/cdefs.h:151:54: note: expanded from macro '__clang_warning_if'
+  151 | #define __clang_warning_if(cond, msg) __attribute__((__diagnose_if__(cond, msg, "warning")))
+      |                                                      ^               ~~~~
+external/bash/redir.c:852:6: warning: variable 'new_redirect' is used uninitialized whenever switch default is taken [-Wsometimes-uninitialized]
+  852 |             default:
+      |             ^~~~~~~
+external/bash/redir.c:872:11: note: uninitialized use occurs here
+  872 |       if (new_redirect->instruction == r_err_and_out)
+      |           ^~~~~~~~~~~~
+external/bash/redir.c:797:25: note: initialize the variable 'new_redirect' to silence this warning
+  797 |   REDIRECT *new_redirect;
+      |                         ^
+      |                          = NULL
+external/bash/redir.c:1485:10: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+ 1485 |   if (vr = valid_array_reference (w, 0))
+      |       ~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+external/bash/redir.c:1485:10: note: place parentheses around the assignment to silence this warning
+ 1485 |   if (vr = valid_array_reference (w, 0))
+      |          ^                             
+      |       (                                )
+external/bash/redir.c:1485:10: note: use '==' to turn this assignment into an equality comparison
+ 1485 |   if (vr = valid_array_reference (w, 0))
+      |          ^
+      |          ==
+external/bash/redir.c:1500:15: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+ 1500 |               if (vr = valid_array_reference (w, 0))
+      |                   ~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+external/bash/redir.c:1500:15: note: place parentheses around the assignment to silence this warning
+ 1500 |               if (vr = valid_array_reference (w, 0))
+      |                      ^                             
+      |                   (                                )
+external/bash/redir.c:1500:15: note: use '==' to turn this assignment into an equality comparison
+ 1500 |               if (vr = valid_array_reference (w, 0))
+      |                      ^
+      |                      ==
+6 warnings generated.
+[ 63% 19055/29876] //external/bash:bash clang shell.c (priority: 12)
+external/bash/shell.c:918:28: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+  918 |       while (arg_character = arg_string[i++])
+      |              ~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~
+external/bash/shell.c:918:28: note: place parentheses around the assignment to silence this warning
+  918 |       while (arg_character = arg_string[i++])
+      |                            ^                
+      |              (                              )
+external/bash/shell.c:918:28: note: use '==' to turn this assignment into an equality comparison
+  918 |       while (arg_character = arg_string[i++])
+      |                            ^
+      |                            ==
+external/bash/shell.c:1914:27: warning: assigning to 'char *' from 'const char *' discards qualifiers [-Wincompatible-pointer-types-discards-qualifiers]
+ 1914 |           current_user.user_name = _("I have no name!");
+      |                                  ^ ~~~~~~~~~~~~~~~~~~~~
+2 warnings generated.
+[ 63% 19056/29876] //external/bash:bash clang sig.c (priority: 12)
+[ 63% 19057/29876] //external/bash:bash clang siglist.c (priority: 12)
+[ 63% 19058/29876] //external/bash:bash clang stringlib.c (priority: 12)
+[ 63% 19059/29876] //external/bash:bash clang syntax.c (priority: 12)
 == out/error.log
