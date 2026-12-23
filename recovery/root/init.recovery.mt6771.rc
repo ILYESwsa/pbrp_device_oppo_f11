@@ -65,8 +65,10 @@ service aera_dbglog /system/bin/sh /system/bin/aera_dbglog.sh
     oneshot
     seclabel u:r:recovery:s0
 
-on fs
-    start aera_dbglog
+# Not started at boot: the script mounts the cache partition a second time at
+# /mnt/dbg and keeps writing to it for ~30 min, so TWRP's "Format Cache" fails
+# ("/dev/block/mmcblk0p41 is mounted; will not make a filesystem here!").
+# For debugging: setprop ctl.start aera_dbglog   (umount /mnt/dbg before wiping)
 
 # --- Trustonic TEE + OPPO cryptoeng stack (from the android-12.1 tree).
 # Binaries live in the ramdisk under /system and /vendor (the recovery root
