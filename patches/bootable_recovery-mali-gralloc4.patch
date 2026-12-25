@@ -1,39 +1,5 @@
-From 90d3c08e9e781a289ddb6ff5e151804d87bfe05d Mon Sep 17 00:00:00 2001
-From: ILYESwsa <ILYESwsa@users.noreply.github.com>
-Date: Fri, 25 Dec 2026 06:29:09 +0000
-Subject: [PATCH] aeraui: add a gralloc4 Mali backend for stock MediaTek
- graphics stacks
-
-Port apkreader's mali-testing approach from gralloc1/HWC2 to the gralloc4
-stack (Android 10+ vendor): load the stock EGL/GLES driver in a linker
-namespace, allocate AHardwareBuffer render targets through the vendor
-libnativewindow/libui gralloc4 client, and present with a CPU-lock fbdev
-blit so fbdev-only kernels (MT6771/MT6765, no DRM/KMS) can still render
-with GPU compositing. The upstream Adreno/DRM zero-copy path is kept.
-Failed initialization falls back to the software renderer.
-
-Host tests: aeraui/tests/gpu_backends_test.py.
----
- aeraui/Android.bp                  |   3 +
- aeraui/MALI_TESTING.md             |  79 +++++++++
- aeraui/README.md                   |  24 +++
- aeraui/core/engine.cpp             |   9 +-
- aeraui/core/gpu_renderer.cpp       | 167 ++++++++++++++----
- aeraui/core/gpu_renderer.hpp       |  22 ++-
- aeraui/core/mali_display.cpp       | 251 ++++++++++++++++++++++++++
- aeraui/core/mali_display.hpp       |  42 +++++
- aeraui/tests/CMakeLists.txt        |   8 +
- aeraui/tests/gpu_backends_test.py  |  87 +++++++++
- aeraui/tests/mali_display_test.cpp | 275 +++++++++++++++++++++++++++++
- 11 files changed, 917 insertions(+), 50 deletions(-)
- create mode 100644 aeraui/MALI_TESTING.md
- create mode 100644 aeraui/core/mali_display.cpp
- create mode 100644 aeraui/core/mali_display.hpp
- create mode 100644 aeraui/tests/gpu_backends_test.py
- create mode 100644 aeraui/tests/mali_display_test.cpp
-
 diff --git a/aeraui/Android.bp b/aeraui/Android.bp
-index f875084b..5b94cd03 100644
+index f875084..5b94cd0 100644
 --- a/aeraui/Android.bp
 +++ b/aeraui/Android.bp
 @@ -85,6 +85,7 @@ cc_library_static {
@@ -55,14 +21,16 @@ index f875084b..5b94cd03 100644
          "libaera_webp_decoder",
 diff --git a/aeraui/MALI_TESTING.md b/aeraui/MALI_TESTING.md
 new file mode 100644
-index 00000000..644281a0
+index 0000000..1ee3232
 --- /dev/null
 +++ b/aeraui/MALI_TESTING.md
-@@ -0,0 +1,79 @@
+@@ -0,0 +1,81 @@
 +# Mali testing (gralloc4)
 +
 +This patch adds a stock-driver Mali gralloc4 backend to AERA `aera-16.0`.
-+The base is upstream `1cabc509`.
++The base is the fork branch `aera-16.0-gpu`: upstream `1cabc509` plus PR #43 (the
++multi-vendor driver probe table), with the fast-frame present patch applied
++first. `gpu_renderer.{cpp,hpp}` are a merge with PR #43.
 +
 +Tested on: OPPO F11 (CPH1911, MT6771 / Helio P70, Mali-G72 MP3), ColorOS
 +vendor (Android 11 / API 30) graphics libraries with the stock 4.14 kernel.
@@ -82,7 +50,7 @@ index 00000000..644281a0
 +renderer, but the composition (scaling, rotation, blending, animations)
 +happens on the GPU into an AHardwareBuffer render target, and only the final
 +copy is a CPU blit. Devices with a DRM/KMS kernel keep the upstream zero-copy
-+Adreno path.
++DRM scanout path for any driver from the vendor probe table.
 +
 +## Device setup
 +
@@ -139,7 +107,7 @@ index 00000000..644281a0
 +graphics path. Failed Mali initialization falls back to software rendering. A
 +booting UI alone does not confirm acceleration.
 diff --git a/aeraui/README.md b/aeraui/README.md
-index c0bf16ca..be32acd6 100644
+index c0bf16c..0730e55 100644
 --- a/aeraui/README.md
 +++ b/aeraui/README.md
 @@ -34,6 +34,30 @@ Keep the width and height in the same proportion as the panel, otherwise the
@@ -167,14 +135,14 @@ index c0bf16ca..be32acd6 100644
 +The GPU composites each frame into an AHardwareBuffer render target; the final
 +present is a CPU blit into the minui framebuffer, which also works on
 +fbdev-only kernels. Failed backend initialization leaves the software renderer
-+active. Devices without `ro.aera.gpu.mali_driver` retain the existing
-+DRM/Adreno path.
++active. Devices without `ro.aera.gpu.mali_driver` retain the existing DRM
++scanout path with the vendor driver probe table (PR #43).
 +
  For bring-up, create `/tmp/aeraui-capture` over ADB. The runner removes
  the request and writes the current framebuffer to `/tmp/aeraui.png`.
  
 diff --git a/aeraui/core/engine.cpp b/aeraui/core/engine.cpp
-index 01dd21ed..b4674474 100644
+index 361f9ab..656da8f 100644
 --- a/aeraui/core/engine.cpp
 +++ b/aeraui/core/engine.cpp
 @@ -14,6 +14,8 @@
@@ -215,7 +183,7 @@ index 01dd21ed..b4674474 100644
            self->TrackSubmittedFrame();
            recorder::CapturePresentedFrame();
 diff --git a/aeraui/core/gpu_renderer.cpp b/aeraui/core/gpu_renderer.cpp
-index 8481d6c0..5c4d70c5 100644
+index 9d397df..92e6e01 100644
 --- a/aeraui/core/gpu_renderer.cpp
 +++ b/aeraui/core/gpu_renderer.cpp
 @@ -4,7 +4,9 @@
@@ -228,7 +196,19 @@ index 8481d6c0..5c4d70c5 100644
  #include <android/log.h>
  #include <android/hardware_buffer.h>
  #include <vndk/hardware_buffer.h>
-@@ -112,36 +114,47 @@ GpuRenderer::~GpuRenderer() {
+@@ -51,6 +53,11 @@ constexpr VendorDriver kVendorDrivers[] = {
+     {"generic", "/vendor/lib64/egl/libEGL.so",
+      "/vendor/lib64/egl/libGLESv2.so"},
+ };
++
++// Stand-in for the property-selected driver (ro.aera.gpu.mali_driver, opened
++// through MaliDisplay): it is not probed, but the shared failure paths in
++// Initialize() can name it like a table entry.
++constexpr VendorDriver kMaliGralloc4Driver = {"Mali gralloc4", "", ""};
+ constexpr uint32_t Fourcc(char a, char b, char c, char d) {
+   return static_cast<uint32_t>(a) | (static_cast<uint32_t>(b) << 8) |
+          (static_cast<uint32_t>(c) << 16) | (static_cast<uint32_t>(d) << 24);
+@@ -137,56 +144,70 @@ GpuRenderer::~GpuRenderer() {
  
  bool GpuRenderer::Initialize(int32_t width, int32_t height) {
    Shutdown();
@@ -236,17 +216,91 @@ index 8481d6c0..5c4d70c5 100644
    width_ = width;
    height_ = height;
  
--  egl_library_ = dlopen(kEglDriver, RTLD_NOW | RTLD_GLOBAL);
--  if (egl_library_ == nullptr) {
--    __android_log_print(ANDROID_LOG_WARN, kLogTag,
--                        "Adreno EGL unavailable: %s", dlerror());
--    return false;
+   const VendorDriver* selected_driver = nullptr;
+-  for (const auto& candidate : kVendorDrivers) {
+-    if (access(candidate.egl_path, R_OK) != 0 ||
+-        access(candidate.gles_path, R_OK) != 0) {
+-      continue;
++  if (!android::base::GetProperty("ro.aera.gpu.mali_driver", "").empty()) {
++    mali_display_ = new MaliDisplay();
++    egl_library_ = mali_display_->OpenDriver();
++    if (egl_library_ == nullptr) {
++      Shutdown();
++      return false;
++    }
++    gles_library_ = egl_library_;
++    // Not a table entry: MaliDisplay opens the driver named by the
++    // property; the stand-in lets the failure paths below name it.
++    selected_driver = &kMaliGralloc4Driver;
++  } else {
++    for (const auto& candidate : kVendorDrivers) {
++      if (access(candidate.egl_path, R_OK) != 0 ||
++          access(candidate.gles_path, R_OK) != 0) {
++        continue;
++      }
++      void* egl = dlopen(candidate.egl_path, RTLD_NOW | RTLD_GLOBAL);
++      if (egl == nullptr) {
++        __android_log_print(ANDROID_LOG_WARN, kLogTag,
++                            "%s EGL unavailable (%s): %s", candidate.name,
++                            candidate.egl_path, dlerror());
++        continue;
++      }
++      void* gles = std::strcmp(candidate.egl_path, candidate.gles_path) == 0
++                       ? egl
++                       : dlopen(candidate.gles_path, RTLD_NOW | RTLD_GLOBAL);
++      if (gles == nullptr) {
++        __android_log_print(ANDROID_LOG_WARN, kLogTag,
++                            "%s GLES unavailable (%s): %s", candidate.name,
++                            candidate.gles_path, dlerror());
++        dlclose(egl);
++        continue;
++      }
++      egl_library_ = egl;
++      gles_library_ = gles;
++      selected_driver = &candidate;
++      break;
+     }
+-    void* egl = dlopen(candidate.egl_path, RTLD_NOW | RTLD_GLOBAL);
+-    if (egl == nullptr) {
++    if (selected_driver == nullptr) {
+       __android_log_print(ANDROID_LOG_WARN, kLogTag,
+-                          "%s EGL unavailable (%s): %s", candidate.name,
+-                          candidate.egl_path, dlerror());
+-      continue;
++                          "no compatible vendor EGL/GLES driver found");
++      return false;
++    }
++    nativewindow_library_ = dlopen(kNativeWindowLibrary, RTLD_NOW | RTLD_GLOBAL);
++    // Some recovery device trees package the matching native-window runtime in
++    // /system as well: inspecting Android's vendor partition temporarily hides
++    // the ramdisk copy. Keep the existing vendor runtime as the first choice.
++    if (nativewindow_library_ == nullptr) {
++      nativewindow_library_ = dlopen("/system/lib64/libnativewindow.so",
++                                   RTLD_NOW | RTLD_GLOBAL);
+     }
+-    void* gles = std::strcmp(candidate.egl_path, candidate.gles_path) == 0
+-                     ? egl
+-                     : dlopen(candidate.gles_path, RTLD_NOW | RTLD_GLOBAL);
+-    if (gles == nullptr) {
++    if (nativewindow_library_ == nullptr) {
+       __android_log_print(ANDROID_LOG_WARN, kLogTag,
+-                          "%s GLES unavailable (%s): %s", candidate.name,
+-                          candidate.gles_path, dlerror());
+-      dlclose(egl);
+-      continue;
++                          "Android native-buffer runtime unavailable: %s",
++                          dlerror());
++      Shutdown();
++      return false;
+     }
+-    egl_library_ = egl;
+-    gles_library_ = gles;
+-    selected_driver = &candidate;
+-    break;
 -  }
--  gles_library_ = dlopen(kGlesDriver, RTLD_NOW | RTLD_GLOBAL);
--  if (gles_library_ == nullptr) {
+-  if (selected_driver == nullptr) {
 -    __android_log_print(ANDROID_LOG_WARN, kLogTag,
--                        "Adreno GLES unavailable: %s", dlerror());
--    Shutdown();
+-                        "no compatible vendor EGL/GLES driver found");
 -    return false;
 -  }
 -  nativewindow_library_ = dlopen(kNativeWindowLibrary, RTLD_NOW | RTLD_GLOBAL);
@@ -263,53 +317,10 @@ index 8481d6c0..5c4d70c5 100644
 -                        dlerror());
 -    Shutdown();
 -    return false;
-+  if (!android::base::GetProperty("ro.aera.gpu.mali_driver", "").empty()) {
-+    mali_display_ = new MaliDisplay();
-+    egl_library_ = mali_display_->OpenDriver();
-+    if (egl_library_ == nullptr) {
-+      Shutdown();
-+      return false;
-+    }
-+    gles_library_ = egl_library_;
-+  } else {
-+    egl_library_ = dlopen(kEglDriver, RTLD_NOW | RTLD_GLOBAL);
-+    if (egl_library_ == nullptr) {
-+      __android_log_print(ANDROID_LOG_WARN, kLogTag,
-+                          "Adreno EGL unavailable: %s", dlerror());
-+      return false;
-+    }
-+    gles_library_ = dlopen(kGlesDriver, RTLD_NOW | RTLD_GLOBAL);
-+    if (gles_library_ == nullptr) {
-+      __android_log_print(ANDROID_LOG_WARN, kLogTag,
-+                          "Adreno GLES unavailable: %s", dlerror());
-+      Shutdown();
-+      return false;
-+    }
-+    nativewindow_library_ = dlopen(kNativeWindowLibrary, RTLD_NOW | RTLD_GLOBAL);
-+    // Some recovery device trees package the matching native-window runtime in
-+    // /system as well: inspecting Android's vendor partition temporarily hides
-+    // the ramdisk copy. Keep the existing vendor runtime as the first choice.
-+    if (nativewindow_library_ == nullptr) {
-+      nativewindow_library_ = dlopen("/system/lib64/libnativewindow.so",
-+                                   RTLD_NOW | RTLD_GLOBAL);
-+    }
-+    if (nativewindow_library_ == nullptr) {
-+      __android_log_print(ANDROID_LOG_WARN, kLogTag,
-+                          "Android native-buffer runtime unavailable: %s",
-+                          dlerror());
-+      Shutdown();
-+      return false;
-+    }
    }
  
    PFNEGLGETDISPLAYPROC get_display = nullptr;
-@@ -239,11 +252,55 @@ bool GpuRenderer::Initialize(int32_t width, int32_t height) {
-       eglCreateImageKHR == nullptr || eglDestroyImageKHR == nullptr ||
-       image_target == nullptr) {
-     __android_log_print(ANDROID_LOG_WARN, kLogTag,
--                        "Adreno native-buffer image import is unavailable");
-+                        "native-buffer image import is unavailable");
-     Shutdown();
+@@ -293,6 +314,50 @@ bool GpuRenderer::Initialize(int32_t width, int32_t height) {
      return false;
    }
  
@@ -360,7 +371,7 @@ index 8481d6c0..5c4d70c5 100644
    auto allocate_buffer = reinterpret_cast<AllocateHardwareBuffer>(
        dlsym(nativewindow_library_, "AHardwareBuffer_allocate"));
    auto release_buffer = reinterpret_cast<ReleaseHardwareBuffer>(
-@@ -412,6 +469,12 @@ bool GpuRenderer::Present(lv_display_t* display) {
+@@ -461,6 +526,12 @@ bool GpuRenderer::Present(lv_display_t* display) {
  
    const unsigned int index = next_buffer_;
    glBindFramebuffer(GL_FRAMEBUFFER, framebuffers_[index]);
@@ -373,7 +384,7 @@ index 8481d6c0..5c4d70c5 100644
    glViewport(0, 0, width_, height_);
    glDisable(GL_SCISSOR_TEST);
    glClearColor(0.0f, 0.0f, 0.0f, 1.0f);
-@@ -419,6 +482,23 @@ bool GpuRenderer::Present(lv_display_t* display) {
+@@ -468,6 +539,23 @@ bool GpuRenderer::Present(lv_display_t* display) {
    // The native scanout and LVGL texture share the panel's portrait orientation.
    // No additional axis mirroring is required for the final composition.
    lv_opengles_render_display_texture(display, false, false);
@@ -397,7 +408,7 @@ index 8481d6c0..5c4d70c5 100644
    glFinish();
    const GLenum present_error = glGetError();
    if (present_error != GL_NO_ERROR) {
-@@ -446,10 +526,10 @@ void GpuRenderer::Shutdown() {
+@@ -495,10 +583,10 @@ void GpuRenderer::Shutdown() {
      if (driver_initialized_)
        lv_opengles_deinit();
      if (glDeleteFramebuffers != nullptr)
@@ -411,7 +422,7 @@ index 8481d6c0..5c4d70c5 100644
        if (egl_images_[i] != nullptr && eglDestroyImageKHR != nullptr)
          eglDestroyImageKHR(static_cast<EGLDisplay>(egl_display_),
                             static_cast<EGLImageKHR>(egl_images_[i]));
-@@ -474,19 +554,27 @@ void GpuRenderer::Shutdown() {
+@@ -523,19 +611,27 @@ void GpuRenderer::Shutdown() {
        ? nullptr
        : reinterpret_cast<ReleaseHardwareBuffer>(
              dlsym(nativewindow_library_, "AHardwareBuffer_release"));
@@ -423,7 +434,7 @@ index 8481d6c0..5c4d70c5 100644
        release_buffer(hardware_buffers_[i]);
      hardware_buffers_[i] = nullptr;
    }
--  if (gles_library_ != nullptr)
+-  if (gles_library_ != nullptr && gles_library_ != egl_library_)
 -    dlclose(gles_library_);
 -  if (egl_library_ != nullptr)
 -    dlclose(egl_library_);
@@ -436,7 +447,7 @@ index 8481d6c0..5c4d70c5 100644
 +    mali_display_ = nullptr;
 +    gles_library_ = nullptr;  // owned by MaliDisplay's namespace
 +  } else {
-+    if (gles_library_ != nullptr)
++    if (gles_library_ != nullptr && gles_library_ != egl_library_)
 +      dlclose(gles_library_);
 +    if (egl_library_ != nullptr)
 +      dlclose(egl_library_);
@@ -446,7 +457,7 @@ index 8481d6c0..5c4d70c5 100644
  
    egl_library_ = nullptr;
    gles_library_ = nullptr;
-@@ -494,7 +582,7 @@ void GpuRenderer::Shutdown() {
+@@ -543,7 +639,7 @@ void GpuRenderer::Shutdown() {
    egl_display_ = nullptr;
    egl_surface_ = nullptr;
    egl_context_ = nullptr;
@@ -455,7 +466,7 @@ index 8481d6c0..5c4d70c5 100644
      egl_images_[i] = nullptr;
      textures_[i] = 0;
      framebuffers_[i] = 0;
-@@ -505,6 +593,7 @@ void GpuRenderer::Shutdown() {
+@@ -554,6 +650,7 @@ void GpuRenderer::Shutdown() {
    logical_width_ = 0;
    logical_height_ = 0;
    next_buffer_ = 0;
@@ -464,26 +475,27 @@ index 8481d6c0..5c4d70c5 100644
  }
  
 diff --git a/aeraui/core/gpu_renderer.hpp b/aeraui/core/gpu_renderer.hpp
-index 9a6bc496..d79f2f18 100644
+index fa1839b..0117d80 100644
 --- a/aeraui/core/gpu_renderer.hpp
 +++ b/aeraui/core/gpu_renderer.hpp
-@@ -13,10 +13,12 @@
+@@ -13,10 +13,13 @@
  struct AHardwareBuffer;
  
  namespace aeraui {
 +class MaliDisplay;
  
--// Owns the recovery-local Adreno EGL context and imports minui's two DRM
+-// Owns the recovery-local vendor EGL context and imports minui's two DRM
 -// scanout buffers. Nothing is linked against the vendor driver: every entry
 -// point is resolved at runtime so the software renderer remains bootable.
-+// Loads the vendor EGL (Adreno with DRM scanout, or the stock Mali driver
-+// behind a gralloc4 AHardwareBuffer path) at runtime and imports the scanout
-+// targets. Nothing is linked against the vendor driver: every entry point is
-+// resolved at runtime so the software renderer remains bootable.
++// Loads a vendor EGL driver at runtime (any driver from the probe table
++// with DRM scanout, or the stock Mali driver behind a gralloc4 AHardwareBuffer
++// path) and imports the scanout targets. Nothing is linked against the
++// vendor driver: every entry point is resolved at runtime so the software
++// renderer remains bootable.
  class GpuRenderer final {
   public:
    GpuRenderer() = default;
-@@ -32,17 +34,20 @@ class GpuRenderer final {
+@@ -32,17 +35,20 @@ class GpuRenderer final {
    bool IsReady() const { return ready_; }
  
   private:
@@ -509,7 +521,7 @@ index 9a6bc496..d79f2f18 100644
    int32_t width_ = 0;
    int32_t height_ = 0;
    int32_t logical_width_ = 0;
-@@ -50,6 +55,7 @@ class GpuRenderer final {
+@@ -50,6 +56,7 @@ class GpuRenderer final {
    unsigned int next_buffer_ = 0;
    bool driver_initialized_ = false;
    bool ready_ = false;
@@ -519,7 +531,7 @@ index 9a6bc496..d79f2f18 100644
  }  // namespace aeraui
 diff --git a/aeraui/core/mali_display.cpp b/aeraui/core/mali_display.cpp
 new file mode 100644
-index 00000000..f3f8701a
+index 0000000..f3f8701
 --- /dev/null
 +++ b/aeraui/core/mali_display.cpp
 @@ -0,0 +1,251 @@
@@ -776,7 +788,7 @@ index 00000000..f3f8701a
 +}  // namespace aeraui
 diff --git a/aeraui/core/mali_display.hpp b/aeraui/core/mali_display.hpp
 new file mode 100644
-index 00000000..c9f0b7f2
+index 0000000..c9f0b7f
 --- /dev/null
 +++ b/aeraui/core/mali_display.hpp
 @@ -0,0 +1,42 @@
@@ -823,7 +835,7 @@ index 00000000..c9f0b7f2
 +
 +}  // namespace aeraui
 diff --git a/aeraui/tests/CMakeLists.txt b/aeraui/tests/CMakeLists.txt
-index 22ad5988..40d77c0d 100644
+index 22ad598..40d77c0 100644
 --- a/aeraui/tests/CMakeLists.txt
 +++ b/aeraui/tests/CMakeLists.txt
 @@ -586,3 +586,11 @@ target_link_libraries(unlock_touch_gate_test PRIVATE lvgl)
@@ -840,7 +852,7 @@ index 22ad5988..40d77c0d 100644
 +endif()
 diff --git a/aeraui/tests/gpu_backends_test.py b/aeraui/tests/gpu_backends_test.py
 new file mode 100644
-index 00000000..bc89a761
+index 0000000..bc89a76
 --- /dev/null
 +++ b/aeraui/tests/gpu_backends_test.py
 @@ -0,0 +1,87 @@
@@ -933,7 +945,7 @@ index 00000000..bc89a761
 +    print('gralloc4 MaliDisplay failure, fence, present and cleanup checks passed', flush=True)
 diff --git a/aeraui/tests/mali_display_test.cpp b/aeraui/tests/mali_display_test.cpp
 new file mode 100644
-index 00000000..5abcbb2a
+index 0000000..5abcbb2
 --- /dev/null
 +++ b/aeraui/tests/mali_display_test.cpp
 @@ -0,0 +1,275 @@
@@ -1212,6 +1224,3 @@ index 00000000..5abcbb2a
 +    assert(!display.Present(0)); }
 +  return 0;
 +}
--- 
-2.47.3
-

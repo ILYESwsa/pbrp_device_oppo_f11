@@ -14,7 +14,7 @@ PRODUCT_COPY_FILES += \
 # Stock Mali GPU bring-up: sets the ro.aera.gpu.* properties before exec'ing
 # recovery (the init rc starts the stock allocator@4.0 service).
 PRODUCT_COPY_FILES += \
-    $(DEVICE_PATH)/recovery/root/system/bin/cph1911-gpu-launch.sh:recovery/root/system/bin/cph1911-gpu-launch.sh
+    $(LOCAL_PATH)/recovery/root/system/bin/cph1911-gpu-launch.sh:recovery/root/system/bin/cph1911-gpu-launch.sh
 
 $(call inherit-product, $(SRC_TARGET_DIR)/product/updatable_apex.mk)
 

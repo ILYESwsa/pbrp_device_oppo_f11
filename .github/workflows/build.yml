@@ -272,12 +272,13 @@ jobs:
         # Tree-local patches against the AERA source repos, applied after every
         # sync (the trees come out of .repo pristine, so this never double-
         # applies) and before the build. A patch that no longer applies must
-        # not brick the build: warn loudly and continue without it.
+        # not brick the build: warn loudly and continue without it - unless
+        # it is marked required, because the build exists for that patch.
         shell: bash
         run: |
           AERA="$GITHUB_WORKSPACE/aera"
           DEV="$AERA/device/oppo/CPH1911"
-          apply_one() {  # $1 = patch file, $2 = repo dir under $AERA
+          apply_one() {  # $1 = patch file, $2 = repo dir, $3 = "required"
             echo "== applying $(basename "$1") to $2"
             if git -C "$AERA/$2" apply --check "$1" 2>/dev/null; then
               git -C "$AERA/$2" apply "$1" && echo "applied cleanly"
@@ -285,6 +286,12 @@ jobs:
               echo "applied with patch(1)"
             else
               echo "::warning::$(basename "$1") failed to apply to $2 - building WITHOUT it"
+              if [ "${3:-}" != required ]; then
+                return 0
+              fi
+              echo "::error::$(basename "$1") is required, failing the build. Reason:"
+              git -C "$AERA/$2" apply --check "$1" || true
+              exit 1
             fi
           }
           apply_one "$DEV/patches/system_vold-tolerant-user0-bindmount.patch" system/vold
@@ -299,8 +306,10 @@ jobs:
           # Stock Mali gralloc4 backend: EGL driver + mapper blob dlopen'd
           # in-process from the fstab-mounted /vendor, AHardwareBuffer render
           # targets through the stock allocator@4.0 service, present via the
-          # same fbdev blit (GPU composition, CPU final copy).
-          apply_one "$DEV/patches/bootable_recovery-mali-gralloc4.patch" bootable/recovery
+          # same fbdev blit (GPU composition, CPU final copy). Rebased on the
+          # fork tip the local manifest pins (PR #43 driver probe table) after
+          # the fast-frame patch, and required: without it this is not a GPU build.
+          apply_one "$DEV/patches/bootable_recovery-mali-gralloc4.patch" bootable/recovery required
           # Screenshots: fall back /sdcard -> /external_sd -> /tmp and report
           # the real path; power actions refused by CanReboot() get a toast
           # naming the busy operation instead of silently doing nothing.
