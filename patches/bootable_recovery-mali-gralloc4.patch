@@ -1,5 +1,5 @@
 diff --git a/aeraui/Android.bp b/aeraui/Android.bp
-index f875084..5b94cd0 100644
+index f875084b..5b94cd03 100644
 --- a/aeraui/Android.bp
 +++ b/aeraui/Android.bp
 @@ -85,6 +85,7 @@ cc_library_static {
@@ -21,7 +21,7 @@ index f875084..5b94cd0 100644
          "libaera_webp_decoder",
 diff --git a/aeraui/MALI_TESTING.md b/aeraui/MALI_TESTING.md
 new file mode 100644
-index 0000000..1ee3232
+index 00000000..1ee32327
 --- /dev/null
 +++ b/aeraui/MALI_TESTING.md
 @@ -0,0 +1,81 @@
@@ -107,7 +107,7 @@ index 0000000..1ee3232
 +graphics path. Failed Mali initialization falls back to software rendering. A
 +booting UI alone does not confirm acceleration.
 diff --git a/aeraui/README.md b/aeraui/README.md
-index c0bf16c..0730e55 100644
+index c0bf16ca..0730e557 100644
 --- a/aeraui/README.md
 +++ b/aeraui/README.md
 @@ -34,6 +34,30 @@ Keep the width and height in the same proportion as the panel, otherwise the
@@ -142,7 +142,7 @@ index c0bf16c..0730e55 100644
  the request and writes the current framebuffer to `/tmp/aeraui.png`.
  
 diff --git a/aeraui/core/engine.cpp b/aeraui/core/engine.cpp
-index 361f9ab..656da8f 100644
+index 361f9ab4..656da8f9 100644
 --- a/aeraui/core/engine.cpp
 +++ b/aeraui/core/engine.cpp
 @@ -14,6 +14,8 @@
@@ -183,7 +183,7 @@ index 361f9ab..656da8f 100644
            self->TrackSubmittedFrame();
            recorder::CapturePresentedFrame();
 diff --git a/aeraui/core/gpu_renderer.cpp b/aeraui/core/gpu_renderer.cpp
-index 9d397df..92e6e01 100644
+index 9d397dfa..92e6e014 100644
 --- a/aeraui/core/gpu_renderer.cpp
 +++ b/aeraui/core/gpu_renderer.cpp
 @@ -4,7 +4,9 @@
@@ -475,7 +475,7 @@ index 9d397df..92e6e01 100644
  }
  
 diff --git a/aeraui/core/gpu_renderer.hpp b/aeraui/core/gpu_renderer.hpp
-index fa1839b..0117d80 100644
+index fa1839b8..0117d80b 100644
 --- a/aeraui/core/gpu_renderer.hpp
 +++ b/aeraui/core/gpu_renderer.hpp
 @@ -13,10 +13,13 @@
@@ -531,10 +531,10 @@ index fa1839b..0117d80 100644
  }  // namespace aeraui
 diff --git a/aeraui/core/mali_display.cpp b/aeraui/core/mali_display.cpp
 new file mode 100644
-index 0000000..f3f8701
+index 00000000..e7bda6c2
 --- /dev/null
 +++ b/aeraui/core/mali_display.cpp
-@@ -0,0 +1,251 @@
+@@ -0,0 +1,252 @@
 +/*
 + * Copyright (C) 2026 AERA Recovery Project contributors
 + * SPDX-License-Identifier: Apache-2.0
@@ -557,6 +557,7 @@ index 0000000..f3f8701
 +// minui types stay outside the driver namespace: presentation goes through
 +// the fbdev blit exactly like the software renderer.
 +#include <minuitwrp/minui.h>
++#include <pixelflinger/pixelflinger.h>
 +
 +namespace aeraui {
 +namespace {
@@ -705,7 +706,7 @@ index 0000000..f3f8701
 +        state.buffers[i] == nullptr) {
 +      __android_log_print(ANDROID_LOG_WARN, kLogTag,
 +                          "Mali: AHardwareBuffer %u unavailable (allocator "
-+                          "service or mapper blob missing)");
++                          "service or mapper blob missing)", i);
 +      return Fail("scanout allocation");
 +    }
 +    state.describe_buffer(state.buffers[i], &actual);
@@ -765,10 +766,10 @@ index 0000000..f3f8701
 +
 +  GGLSurface surface{};
 +  surface.version = sizeof(surface);
-+  surface.width = state.width;
-+  surface.height = state.height;
-+  surface.row_bytes = static_cast<int>(desc.stride) * 4;
-+  surface.data = static_cast<unsigned char*>(pixels);
++  surface.width = static_cast<GGLuint>(state.width);
++  surface.height = static_cast<GGLuint>(state.height);
++  surface.stride = static_cast<GGLint>(desc.stride);
++  surface.data = static_cast<GGLubyte*>(pixels);
 +  surface.format = GGL_PIXEL_FORMAT_RGBX_8888;
 +  gr_blit(static_cast<gr_surface>(&surface), 0, 0, state.width, state.height, 0, 0);
 +  gr_flip();
@@ -788,7 +789,7 @@ index 0000000..f3f8701
 +}  // namespace aeraui
 diff --git a/aeraui/core/mali_display.hpp b/aeraui/core/mali_display.hpp
 new file mode 100644
-index 0000000..c9f0b7f
+index 00000000..c9f0b7f2
 --- /dev/null
 +++ b/aeraui/core/mali_display.hpp
 @@ -0,0 +1,42 @@
@@ -835,7 +836,7 @@ index 0000000..c9f0b7f
 +
 +}  // namespace aeraui
 diff --git a/aeraui/tests/CMakeLists.txt b/aeraui/tests/CMakeLists.txt
-index 22ad598..40d77c0 100644
+index 22ad5988..40d77c0d 100644
 --- a/aeraui/tests/CMakeLists.txt
 +++ b/aeraui/tests/CMakeLists.txt
 @@ -586,3 +586,11 @@ target_link_libraries(unlock_touch_gate_test PRIVATE lvgl)
@@ -852,10 +853,10 @@ index 22ad598..40d77c0 100644
 +endif()
 diff --git a/aeraui/tests/gpu_backends_test.py b/aeraui/tests/gpu_backends_test.py
 new file mode 100644
-index 0000000..bc89a76
+index 00000000..cb022fb8
 --- /dev/null
 +++ b/aeraui/tests/gpu_backends_test.py
-@@ -0,0 +1,87 @@
+@@ -0,0 +1,101 @@
 +#!/usr/bin/env python3
 +# Copyright (C) 2026 AERA Recovery Project contributors
 +# SPDX-License-Identifier: Apache-2.0
@@ -907,25 +908,39 @@ index 0000000..bc89a76
 +        'minuitwrp/minui.h': '''#pragma once
 +#include <stdint.h>
 +#include <linux/types.h>
-+#define GGL_PIXEL_FORMAT_RGBX_8888 2
-+#define GGL_PIXEL_FORMAT_BGRA_8888 5
-+struct GGLSurface {
-+  int version;
++struct GRSurface {
 +  int width;
 +  int height;
-+  int stride;
 +  int row_bytes;
 +  int pixel_bytes;
 +  unsigned char* data;
 +  __u32 format;
 +};
-+typedef struct GGLSurface GGLSurface;
-+typedef struct GGLSurface GRSurface;
-+typedef struct GGLSurface* gr_surface;
-+extern "C" void gr_blit(const GRSurface*, int, int, int, int, int, int);
++typedef void* gr_surface;
++extern "C" void gr_blit(gr_surface, int, int, int, int, int, int);
 +extern "C" void gr_flip();
 +''',
-+        'pixelflinger/pixelflinger.h': '#pragma once\n',
++        'pixelflinger/pixelflinger.h': '''#pragma once
++#include <stdint.h>
++#include <sys/types.h>
++typedef int32_t GGLint;
++typedef ssize_t GGLsizei;
++typedef uint32_t GGLuint;
++typedef unsigned char GGLubyte;
++#define GGL_PIXEL_FORMAT_RGBX_8888 2
++#define GGL_PIXEL_FORMAT_BGRA_8888 5
++typedef struct {
++  GGLsizei version;
++  GGLuint width;
++  GGLuint height;
++  GGLint stride;
++  GGLubyte* data;
++  GGLubyte format;
++  GGLubyte rfu[3];
++  union { GGLint compressedFormat; GGLint vstride; };
++  void* reserved;
++} GGLSurface;
++''',
 +    }.items():
 +        path = stubs / name
 +        path.parent.mkdir(parents=True, exist_ok=True)
@@ -945,10 +960,10 @@ index 0000000..bc89a76
 +    print('gralloc4 MaliDisplay failure, fence, present and cleanup checks passed', flush=True)
 diff --git a/aeraui/tests/mali_display_test.cpp b/aeraui/tests/mali_display_test.cpp
 new file mode 100644
-index 0000000..5abcbb2
+index 00000000..55e537d8
 --- /dev/null
 +++ b/aeraui/tests/mali_display_test.cpp
-@@ -0,0 +1,275 @@
+@@ -0,0 +1,277 @@
 +/*
 + * Copyright (C) 2026 AERA Recovery Project contributors
 + * SPDX-License-Identifier: Apache-2.0
@@ -961,6 +976,7 @@ index 0000000..5abcbb2
 +#include <android/dlext.h>
 +#include <android/hardware_buffer.h>
 +#include <minuitwrp/minui.h>
++#include <pixelflinger/pixelflinger.h>
 +#include <fcntl.h>
 +#include <sys/eventfd.h>
 +#include <unistd.h>
@@ -972,7 +988,8 @@ index 0000000..5abcbb2
 +#include <string>
 +
 +// Stubs supplied by gpu_backends_test.py (android/hardware_buffer.h) and the
-+// test runner itself (minuitwrp/minui.h with GGLSurface/gr_blit/gr_flip).
++// test runner itself (minuitwrp/minui.h with GRSurface/gr_blit/gr_flip and
++// pixelflinger/pixelflinger.h with GGLSurface, mirroring the real headers).
 +
 +namespace {
 +std::map<std::string, std::string> properties;
@@ -1048,7 +1065,7 @@ index 0000000..5abcbb2
 +
 +// minui present path.
 +static GGLSurface last_blit{};
-+extern "C" void gr_blit(const GRSurface* source, int sx, int sy, int w, int h,
++extern "C" void gr_blit(gr_surface source, int sx, int sy, int w, int h,
 +                    int dx, int dy) {
 +  ++blits;
 +  last_blit = *reinterpret_cast<const GGLSurface*>(source);
@@ -1181,7 +1198,7 @@ index 0000000..5abcbb2
 +    assert(lock_usage == AHARDWAREBUFFER_USAGE_CPU_READ_OFTEN);
 +    assert(blits == 1 && flips == 1 && locks == 1 && unlocks == 1);
 +    assert(last_blit.width == 1080 && last_blit.height == 2312);
-+    assert(last_blit.row_bytes == 1088 * 4);
++    assert(last_blit.stride == 1088);
 +    assert(last_blit.format == GGL_PIXEL_FORMAT_RGBX_8888);
 +    // Alternation: same buffer twice in a row is rejected without a blit.
 +    assert(!display.Present(0));
