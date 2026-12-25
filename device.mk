@@ -11,6 +11,11 @@ PRODUCT_CHECK_PREBUILT_MAX_PAGE_SIZE := false
 PRODUCT_COPY_FILES += \
     system/core/libprocessgroup/profiles/task_profiles.json:recovery/root/system/etc/task_profiles.json
 
+# Stock Mali GPU bring-up: sets the ro.aera.gpu.* properties before exec'ing
+# recovery (the init rc starts the stock allocator@4.0 service).
+PRODUCT_COPY_FILES += \
+    $(DEVICE_PATH)/recovery/root/system/bin/cph1911-gpu-launch.sh:recovery/root/system/bin/cph1911-gpu-launch.sh
+
 $(call inherit-product, $(SRC_TARGET_DIR)/product/updatable_apex.mk)
 
 PRODUCT_SOONG_NAMESPACES += $(LOCAL_PATH)

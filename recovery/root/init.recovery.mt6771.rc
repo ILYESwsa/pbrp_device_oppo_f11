@@ -151,3 +151,26 @@ on property:enable.fbe.service=0
     stop mobicore
     stop keymaster-3-0
     stop gatekeeper-1-0
+
+# --- Stock Mali GPU stack (AERA Mali gralloc4 backend).
+# Binaries run from the fstab-mounted stock /vendor (hwbinder allocator
+# service), same pattern as the TEE stack below. The EGL driver, mapper
+# passthrough blob and gralloc4 client libraries are dlopen'd in-process
+# from /vendor by the recovery binary itself.
+service allocator-4-0 /vendor/bin/hw/android.hardware.graphics.allocator@4.0-service
+    user root
+    group root graphics
+    disabled
+    seclabel u:r:recovery:s0
+
+on property:hwservicemanager.ready=true
+    start allocator-4-0
+
+# Run recovery through the GPU bring-up wrapper so the ro.aera.gpu.*
+# properties are set before the recovery binary starts (the stock vendor
+# /vendor is mounted by then; exec chains into recovery unchanged).
+service recovery /system/bin/sh /system/bin/cph1911-gpu-launch.sh
+    override
+    socket recovery stream 422 system system
+    seclabel u:r:recovery:s0
+    user root

@@ -1,0 +1,1217 @@
+From 90d3c08e9e781a289ddb6ff5e151804d87bfe05d Mon Sep 17 00:00:00 2001
+From: ILYESwsa <ILYESwsa@users.noreply.github.com>
+Date: Fri, 25 Dec 2026 06:29:09 +0000
+Subject: [PATCH] aeraui: add a gralloc4 Mali backend for stock MediaTek
+ graphics stacks
+
+Port apkreader's mali-testing approach from gralloc1/HWC2 to the gralloc4
+stack (Android 10+ vendor): load the stock EGL/GLES driver in a linker
+namespace, allocate AHardwareBuffer render targets through the vendor
+libnativewindow/libui gralloc4 client, and present with a CPU-lock fbdev
+blit so fbdev-only kernels (MT6771/MT6765, no DRM/KMS) can still render
+with GPU compositing. The upstream Adreno/DRM zero-copy path is kept.
+Failed initialization falls back to the software renderer.
+
+Host tests: aeraui/tests/gpu_backends_test.py.
+---
+ aeraui/Android.bp                  |   3 +
+ aeraui/MALI_TESTING.md             |  79 +++++++++
+ aeraui/README.md                   |  24 +++
+ aeraui/core/engine.cpp             |   9 +-
+ aeraui/core/gpu_renderer.cpp       | 167 ++++++++++++++----
+ aeraui/core/gpu_renderer.hpp       |  22 ++-
+ aeraui/core/mali_display.cpp       | 251 ++++++++++++++++++++++++++
+ aeraui/core/mali_display.hpp       |  42 +++++
+ aeraui/tests/CMakeLists.txt        |   8 +
+ aeraui/tests/gpu_backends_test.py  |  87 +++++++++
+ aeraui/tests/mali_display_test.cpp | 275 +++++++++++++++++++++++++++++
+ 11 files changed, 917 insertions(+), 50 deletions(-)
+ create mode 100644 aeraui/MALI_TESTING.md
+ create mode 100644 aeraui/core/mali_display.cpp
+ create mode 100644 aeraui/core/mali_display.hpp
+ create mode 100644 aeraui/tests/gpu_backends_test.py
+ create mode 100644 aeraui/tests/mali_display_test.cpp
+
+diff --git a/aeraui/Android.bp b/aeraui/Android.bp
+index f875084b..5b94cd03 100644
+--- a/aeraui/Android.bp
++++ b/aeraui/Android.bp
+@@ -85,6 +85,7 @@ cc_library_static {
+         "features/developer/kernel_settings.cpp",
+         "core/engine.cpp",
+         "core/gpu_renderer.cpp",
++        "core/mali_display.cpp",
+         "core/runner.cpp",
+         "core/status_bar.cpp",
+         "scenes/mobile_data_scene.cpp",
+@@ -198,6 +199,8 @@ cc_library_static {
+     header_libs: [
+         "libarect_headers",
+         "libnativewindow_headers",
++        "libnativebase_headers",
++        "libhardware_headers",
+     ],
+     static_libs: [
+         "libaera_webp_decoder",
+diff --git a/aeraui/MALI_TESTING.md b/aeraui/MALI_TESTING.md
+new file mode 100644
+index 00000000..644281a0
+--- /dev/null
++++ b/aeraui/MALI_TESTING.md
+@@ -0,0 +1,79 @@
++# Mali testing (gralloc4)
++
++This patch adds a stock-driver Mali gralloc4 backend to AERA `aera-16.0`.
++The base is upstream `1cabc509`.
++
++Tested on: OPPO F11 (CPH1911, MT6771 / Helio P70, Mali-G72 MP3), ColorOS
++vendor (Android 11 / API 30) graphics libraries with the stock 4.14 kernel.
++MediaTek MT6765-class SoCs ship the same vendor graphics stack layout.
++
++The backend needs **the stock gralloc4 stack**: `/vendor/lib64/`
++`libnativewindow.so` with `libui`/`libgralloctypes` and the
++`android.hardware.graphics.mapper@4.0-impl-mediatek.so` passthrough blob, plus
++the `android.hardware.graphics.allocator@4.0-service` (hwbinder) for
++allocation. The mapper import path is fully in-process, like the EGL driver
++itself. Older gralloc1/HWC2 devices need the original mali-testing branch.
++
++## Present path
++
++The F11 kernel is fbdev-only (no DRM/KMS), so this backend presents through
++`gr_blit`/`gr_flip` on the minui framebuffer — the same path as the software
++renderer, but the composition (scaling, rotation, blending, animations)
++happens on the GPU into an AHardwareBuffer render target, and only the final
++copy is a CPU blit. Devices with a DRM/KMS kernel keep the upstream zero-copy
++Adreno path.
++
++## Device setup
++
++Make the matching stock EGL/GLES driver, the gralloc4 client runtime and the
++allocator service available before AERA starts. Set these properties through
++your device's recovery properties or startup script:
++
++```text
++ro.aera.gpu.mali_driver=<absolute path to the stock EGL/GLES library>
++ro.aera.gpu.mali_libraries=<colon-separated dependency directories>
++ro.aera.gpu.nativewindow=<path to the vendor libnativewindow.so> (default /vendor/lib64/libnativewindow.so)
++ro.aera.gpu.mali_buffers=2 or 3
++```
++
++The allocator service must be started from the mounted stock vendor (e.g. an
++init rc entry starting `android.hardware.graphics.allocator@4.0-service`
++after `hwservicemanager.ready`). The device tree reference wiring is
++`cph1911-gpu-launch.sh` in the F11 AERA tree.
++
++## Build
++
++Start with an Android 16 AERA checkout and a booting device tree. Apply this
++patch to `bootable/recovery` (the device CI does this with
++`git apply device/oppo/CPH1911/patches/bootable_recovery-mali-gralloc4.patch`),
++then use your device's normal lunch target and build command:
++
++```sh
++source build/envsetup.sh
++lunch <your-device-target>
++m recoveryimage
++```
++
++Host tests (no device needed):
++
++```sh
++python3 bootable/recovery/aeraui/tests/gpu_backends_test.py --android-root <android source root>
++```
++
++## Test and report
++
++Look for `Mali gralloc4 display ready` and `Mali gralloc4 GPU ready`:
++
++```sh
++adb logcat -d -b all -s AeraGpu > aera-gpu.txt
++adb pull /tmp/recovery.log aera-recovery.log
++```
++
++Check colors, orientation, touch, Settings scrolling, tab changes and
++sleep/wake. Report the model, SoC/GPU, Android/vendor version, driver and HAL
++paths, and whether the GPU-ready lines appear. Attach the logs and describe
++the first visible problem.
++
++Without the `ro.aera.gpu.mali_driver` property, AERA keeps its existing
++graphics path. Failed Mali initialization falls back to software rendering. A
++booting UI alone does not confirm acceleration.
+diff --git a/aeraui/README.md b/aeraui/README.md
+index c0bf16ca..be32acd6 100644
+--- a/aeraui/README.md
++++ b/aeraui/README.md
+@@ -34,6 +34,30 @@ Keep the width and height in the same proportion as the panel, otherwise the
+ picture is stretched. `AERA_SCREEN_W` is optional: without it the UI is the
+ usual 1440 px wide.
+ 
++### Legacy Mali (gralloc4)
++
++Setup and test instructions are in [MALI_TESTING.md](MALI_TESTING.md).
++
++Mali devices with the Android 10+ gralloc4 stack can use the stock EGL/GLES
++driver. The device must make the matching driver libraries and the gralloc4
++client runtime available before starting recovery, and run the allocator@4.0
++service. Set these properties in the device startup configuration:
++
++| Property | Value |
++| --- | --- |
++| `ro.aera.gpu.mali_driver` | Absolute path to the combined EGL/GLES library; enables the Mali backend. |
++| `ro.aera.gpu.mali_libraries` | Library search paths for its stock dependencies, separated by colons. |
++| `ro.aera.gpu.nativewindow` | Path to the vendor native-buffer runtime; defaults to `/vendor/lib64/libnativewindow.so`. |
++| `ro.aera.gpu.mali_permitted_paths` | Paths allowed in the driver namespace; defaults to `/vendor`. |
++| `ro.aera.gpu.mali_linker` | Library exporting the Android linker namespace API; defaults to `libdl_android.so`. |
++| `ro.aera.gpu.mali_buffers` | Number of render targets: `2` by default, or `3`. |
++
++The GPU composites each frame into an AHardwareBuffer render target; the final
++present is a CPU blit into the minui framebuffer, which also works on
++fbdev-only kernels. Failed backend initialization leaves the software renderer
++active. Devices without `ro.aera.gpu.mali_driver` retain the existing
++DRM/Adreno path.
++
+ For bring-up, create `/tmp/aeraui-capture` over ADB. The runner removes
+ the request and writes the current framebuffer to `/tmp/aeraui.png`.
+ 
+diff --git a/aeraui/core/engine.cpp b/aeraui/core/engine.cpp
+index 01dd21ed..b4674474 100644
+--- a/aeraui/core/engine.cpp
++++ b/aeraui/core/engine.cpp
+@@ -14,6 +14,8 @@
+ #include "unlock_touch_gate.hpp"
+ #include "src/misc/cache/instance/lv_image_cache.h"
+ 
++#include <android-base/properties.h>
++
+ #include <algorithm>
+ #include <array>
+ #include <atomic>
+@@ -289,7 +291,8 @@ public:
+     }
+ 
+     gpu_accelerated_ =
+-        direct_scanout_ &&
++        (direct_scanout_ ||
++         !android::base::GetProperty("ro.aera.gpu.mali_driver", "").empty()) &&
+         gpu_renderer_.Initialize(physical_width_, physical_height_);
+     lv_draw_opengles_set_enabled(gpu_accelerated_);
+     lv_init();
+@@ -388,7 +391,7 @@ public:
+         "rendering (%.2f MiB); "
+         "%u Hz scheduler",
+         width_, height_, physical_width_, physical_height_,
+-        gpu_accelerated_ ? "zero-copy Adreno/LVGL"
++        gpu_accelerated_ ? "zero-copy EGL/LVGL"
+                          : (direct_scanout_ ? "software DRM scanout"
+                                             : "minui fallback"),
+         static_cast<double>(buffer_size_) / (1024.0 * 1024.0),
+@@ -3903,7 +3906,7 @@ private:
+       if (lv_display_flush_is_last(display)) {
+         if (!self->gpu_renderer_.Present(display)) {
+           __android_log_print(ANDROID_LOG_ERROR, kLogTag,
+-                              "Adreno rejected the LVGL frame");
++                              "GPU rejected the LVGL frame");
+         } else {
+           self->TrackSubmittedFrame();
+           recorder::CapturePresentedFrame();
+diff --git a/aeraui/core/gpu_renderer.cpp b/aeraui/core/gpu_renderer.cpp
+index 8481d6c0..5c4d70c5 100644
+--- a/aeraui/core/gpu_renderer.cpp
++++ b/aeraui/core/gpu_renderer.cpp
+@@ -4,7 +4,9 @@
+  */
+ 
+ #include "gpu_renderer.hpp"
++#include "mali_display.hpp"
+ 
++#include <android-base/properties.h>
+ #include <android/log.h>
+ #include <android/hardware_buffer.h>
+ #include <vndk/hardware_buffer.h>
+@@ -112,36 +114,47 @@ GpuRenderer::~GpuRenderer() {
+ 
+ bool GpuRenderer::Initialize(int32_t width, int32_t height) {
+   Shutdown();
++  if (width <= 0 || height <= 0) return false;
+   width_ = width;
+   height_ = height;
+ 
+-  egl_library_ = dlopen(kEglDriver, RTLD_NOW | RTLD_GLOBAL);
+-  if (egl_library_ == nullptr) {
+-    __android_log_print(ANDROID_LOG_WARN, kLogTag,
+-                        "Adreno EGL unavailable: %s", dlerror());
+-    return false;
+-  }
+-  gles_library_ = dlopen(kGlesDriver, RTLD_NOW | RTLD_GLOBAL);
+-  if (gles_library_ == nullptr) {
+-    __android_log_print(ANDROID_LOG_WARN, kLogTag,
+-                        "Adreno GLES unavailable: %s", dlerror());
+-    Shutdown();
+-    return false;
+-  }
+-  nativewindow_library_ = dlopen(kNativeWindowLibrary, RTLD_NOW | RTLD_GLOBAL);
+-  // Some recovery device trees package the matching native-window runtime in
+-  // /system as well: inspecting Android's vendor partition temporarily hides
+-  // the ramdisk copy. Keep the existing vendor runtime as the first choice.
+-  if (nativewindow_library_ == nullptr) {
+-    nativewindow_library_ = dlopen("/system/lib64/libnativewindow.so",
+-                                 RTLD_NOW | RTLD_GLOBAL);
+-  }
+-  if (nativewindow_library_ == nullptr) {
+-    __android_log_print(ANDROID_LOG_WARN, kLogTag,
+-                        "Android native-buffer runtime unavailable: %s",
+-                        dlerror());
+-    Shutdown();
+-    return false;
++  if (!android::base::GetProperty("ro.aera.gpu.mali_driver", "").empty()) {
++    mali_display_ = new MaliDisplay();
++    egl_library_ = mali_display_->OpenDriver();
++    if (egl_library_ == nullptr) {
++      Shutdown();
++      return false;
++    }
++    gles_library_ = egl_library_;
++  } else {
++    egl_library_ = dlopen(kEglDriver, RTLD_NOW | RTLD_GLOBAL);
++    if (egl_library_ == nullptr) {
++      __android_log_print(ANDROID_LOG_WARN, kLogTag,
++                          "Adreno EGL unavailable: %s", dlerror());
++      return false;
++    }
++    gles_library_ = dlopen(kGlesDriver, RTLD_NOW | RTLD_GLOBAL);
++    if (gles_library_ == nullptr) {
++      __android_log_print(ANDROID_LOG_WARN, kLogTag,
++                          "Adreno GLES unavailable: %s", dlerror());
++      Shutdown();
++      return false;
++    }
++    nativewindow_library_ = dlopen(kNativeWindowLibrary, RTLD_NOW | RTLD_GLOBAL);
++    // Some recovery device trees package the matching native-window runtime in
++    // /system as well: inspecting Android's vendor partition temporarily hides
++    // the ramdisk copy. Keep the existing vendor runtime as the first choice.
++    if (nativewindow_library_ == nullptr) {
++      nativewindow_library_ = dlopen("/system/lib64/libnativewindow.so",
++                                   RTLD_NOW | RTLD_GLOBAL);
++    }
++    if (nativewindow_library_ == nullptr) {
++      __android_log_print(ANDROID_LOG_WARN, kLogTag,
++                          "Android native-buffer runtime unavailable: %s",
++                          dlerror());
++      Shutdown();
++      return false;
++    }
+   }
+ 
+   PFNEGLGETDISPLAYPROC get_display = nullptr;
+@@ -239,11 +252,55 @@ bool GpuRenderer::Initialize(int32_t width, int32_t height) {
+       eglCreateImageKHR == nullptr || eglDestroyImageKHR == nullptr ||
+       image_target == nullptr) {
+     __android_log_print(ANDROID_LOG_WARN, kLogTag,
+-                        "Adreno native-buffer image import is unavailable");
++                        "native-buffer image import is unavailable");
+     Shutdown();
+     return false;
+   }
+ 
++  if (mali_display_ != nullptr) {
++    if (!mali_display_->Initialize(width_, height_)) {
++      Shutdown();
++      return false;
++    }
++    buffer_count_ = mali_display_->BufferCount();
++    for (unsigned i = 0; i < buffer_count_; ++i) {
++      const EGLint image_attributes[] = {
++          EGL_IMAGE_PRESERVED_KHR, EGL_TRUE, EGL_NONE,
++      };
++      egl_images_[i] = eglCreateImageKHR(
++          display, EGL_NO_CONTEXT, kEglNativeBufferAndroid,
++          reinterpret_cast<EGLClientBuffer>(mali_display_->Buffer(i)),
++          image_attributes);
++      if (egl_images_[i] == EGL_NO_IMAGE_KHR) {
++        Shutdown();
++        return false;
++      }
++      glGenTextures(1, &textures_[i]);
++      glBindTexture(GL_TEXTURE_2D, textures_[i]);
++      glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MIN_FILTER, GL_NEAREST);
++      glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MAG_FILTER, GL_NEAREST);
++      glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_WRAP_S, GL_CLAMP_TO_EDGE);
++      glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_WRAP_T, GL_CLAMP_TO_EDGE);
++      image_target(GL_TEXTURE_2D, egl_images_[i]);
++      glGenFramebuffers(1, &framebuffers_[i]);
++      glBindFramebuffer(GL_FRAMEBUFFER, framebuffers_[i]);
++      glFramebufferTexture2D(GL_FRAMEBUFFER, GL_COLOR_ATTACHMENT0,
++                             GL_TEXTURE_2D, textures_[i], 0);
++      if (glCheckFramebufferStatus(GL_FRAMEBUFFER) != GL_FRAMEBUFFER_COMPLETE) {
++        Shutdown();
++        return false;
++      }
++    }
++    glBindFramebuffer(GL_FRAMEBUFFER, 0);
++    ready_ = true;
++    __android_log_print(ANDROID_LOG_INFO, kLogTag,
++                        "Mali gralloc4 GPU ready: %s; %u shared buffers; "
++                        "present via fbdev readback",
++                        reinterpret_cast<const char*>(glGetString(GL_RENDERER)),
++                        buffer_count_);
++    return true;
++  }
++
+   auto allocate_buffer = reinterpret_cast<AllocateHardwareBuffer>(
+       dlsym(nativewindow_library_, "AHardwareBuffer_allocate"));
+   auto release_buffer = reinterpret_cast<ReleaseHardwareBuffer>(
+@@ -412,6 +469,12 @@ bool GpuRenderer::Present(lv_display_t* display) {
+ 
+   const unsigned int index = next_buffer_;
+   glBindFramebuffer(GL_FRAMEBUFFER, framebuffers_[index]);
++  if (mali_display_ != nullptr) {
++    // Submit the GL work before waiting on the previous fbdev readback of
++    // this buffer, then keep the GPU busy across the CPU copy.
++    glFlush();
++    if (!mali_display_->Wait(index)) return false;
++  }
+   glViewport(0, 0, width_, height_);
+   glDisable(GL_SCISSOR_TEST);
+   glClearColor(0.0f, 0.0f, 0.0f, 1.0f);
+@@ -419,6 +482,23 @@ bool GpuRenderer::Present(lv_display_t* display) {
+   // The native scanout and LVGL texture share the panel's portrait orientation.
+   // No additional axis mirroring is required for the final composition.
+   lv_opengles_render_display_texture(display, false, false);
++  if (mali_display_ != nullptr) {
++    // The fbdev present path CPU-locks the buffer, so the GPU must finish
++    // before the readback blit starts.
++    glFinish();
++    const GLenum present_error = glGetError();
++    if (present_error != GL_NO_ERROR) {
++      static unsigned int failures = 0;
++      if (++failures == 1 || failures % 120 == 0)
++        __android_log_print(ANDROID_LOG_ERROR, kLogTag,
++                            "scanout composition error: %#x", present_error);
++      return false;
++    }
++    if (!mali_display_->Present(index))
++      return false;
++    next_buffer_ = (index + 1U) % buffer_count_;
++    return true;
++  }
+   glFinish();
+   const GLenum present_error = glGetError();
+   if (present_error != GL_NO_ERROR) {
+@@ -446,10 +526,10 @@ void GpuRenderer::Shutdown() {
+     if (driver_initialized_)
+       lv_opengles_deinit();
+     if (glDeleteFramebuffers != nullptr)
+-      glDeleteFramebuffers(2, framebuffers_);
++      glDeleteFramebuffers(buffer_count_, framebuffers_);
+     if (glDeleteTextures != nullptr)
+-      glDeleteTextures(2, textures_);
+-    for (unsigned int i = 0; i < 2; ++i) {
++      glDeleteTextures(buffer_count_, textures_);
++    for (unsigned int i = 0; i < buffer_count_; ++i) {
+       if (egl_images_[i] != nullptr && eglDestroyImageKHR != nullptr)
+         eglDestroyImageKHR(static_cast<EGLDisplay>(egl_display_),
+                            static_cast<EGLImageKHR>(egl_images_[i]));
+@@ -474,19 +554,27 @@ void GpuRenderer::Shutdown() {
+       ? nullptr
+       : reinterpret_cast<ReleaseHardwareBuffer>(
+             dlsym(nativewindow_library_, "AHardwareBuffer_release"));
+-  for (unsigned int i = 0; i < 2; ++i) {
++  for (unsigned int i = 0; i < buffer_count_; ++i) {
+     if (scanouts_[i] != nullptr && release_scanout != nullptr)
+       release_scanout(scanouts_[i]);
+     if (hardware_buffers_[i] != nullptr && release_buffer != nullptr)
+       release_buffer(hardware_buffers_[i]);
+     hardware_buffers_[i] = nullptr;
+   }
+-  if (gles_library_ != nullptr)
+-    dlclose(gles_library_);
+-  if (egl_library_ != nullptr)
+-    dlclose(egl_library_);
+-  if (nativewindow_library_ != nullptr)
+-    dlclose(nativewindow_library_);
++  if (mali_display_ != nullptr) {
++    // The MaliDisplay destructor releases its own scanout buffers and the
++    // namespace-loaded libraries.
++    delete mali_display_;
++    mali_display_ = nullptr;
++    gles_library_ = nullptr;  // owned by MaliDisplay's namespace
++  } else {
++    if (gles_library_ != nullptr)
++      dlclose(gles_library_);
++    if (egl_library_ != nullptr)
++      dlclose(egl_library_);
++    if (nativewindow_library_ != nullptr)
++      dlclose(nativewindow_library_);
++  }
+ 
+   egl_library_ = nullptr;
+   gles_library_ = nullptr;
+@@ -494,7 +582,7 @@ void GpuRenderer::Shutdown() {
+   egl_display_ = nullptr;
+   egl_surface_ = nullptr;
+   egl_context_ = nullptr;
+-  for (unsigned int i = 0; i < 2; ++i) {
++  for (unsigned int i = 0; i < kMaxGpuBuffers; ++i) {
+     egl_images_[i] = nullptr;
+     textures_[i] = 0;
+     framebuffers_[i] = 0;
+@@ -505,6 +593,7 @@ void GpuRenderer::Shutdown() {
+   logical_width_ = 0;
+   logical_height_ = 0;
+   next_buffer_ = 0;
++  buffer_count_ = 2;
+   driver_initialized_ = false;
+ }
+ 
+diff --git a/aeraui/core/gpu_renderer.hpp b/aeraui/core/gpu_renderer.hpp
+index 9a6bc496..d79f2f18 100644
+--- a/aeraui/core/gpu_renderer.hpp
++++ b/aeraui/core/gpu_renderer.hpp
+@@ -13,10 +13,12 @@
+ struct AHardwareBuffer;
+ 
+ namespace aeraui {
++class MaliDisplay;
+ 
+-// Owns the recovery-local Adreno EGL context and imports minui's two DRM
+-// scanout buffers. Nothing is linked against the vendor driver: every entry
+-// point is resolved at runtime so the software renderer remains bootable.
++// Loads the vendor EGL (Adreno with DRM scanout, or the stock Mali driver
++// behind a gralloc4 AHardwareBuffer path) at runtime and imports the scanout
++// targets. Nothing is linked against the vendor driver: every entry point is
++// resolved at runtime so the software renderer remains bootable.
+ class GpuRenderer final {
+  public:
+   GpuRenderer() = default;
+@@ -32,17 +34,20 @@ class GpuRenderer final {
+   bool IsReady() const { return ready_; }
+ 
+  private:
++  static constexpr unsigned kMaxGpuBuffers = 3;
++
+   void* egl_library_ = nullptr;
+   void* gles_library_ = nullptr;
+   void* nativewindow_library_ = nullptr;
+   void* egl_display_ = nullptr;
+   void* egl_surface_ = nullptr;
+   void* egl_context_ = nullptr;
+-  void* egl_images_[2] = {nullptr, nullptr};
+-  unsigned int textures_[2] = {0, 0};
+-  unsigned int framebuffers_[2] = {0, 0};
+-  AHardwareBuffer* hardware_buffers_[2] = {nullptr, nullptr};
+-  gr_surface scanouts_[2] = {nullptr, nullptr};
++  void* egl_images_[kMaxGpuBuffers] = {nullptr, nullptr, nullptr};
++  unsigned int textures_[kMaxGpuBuffers] = {0, 0, 0};
++  unsigned int framebuffers_[kMaxGpuBuffers] = {0, 0, 0};
++  AHardwareBuffer* hardware_buffers_[kMaxGpuBuffers] = {nullptr, nullptr, nullptr};
++  gr_surface scanouts_[kMaxGpuBuffers] = {nullptr, nullptr, nullptr};
++  unsigned int buffer_count_ = 2;
+   int32_t width_ = 0;
+   int32_t height_ = 0;
+   int32_t logical_width_ = 0;
+@@ -50,6 +55,7 @@ class GpuRenderer final {
+   unsigned int next_buffer_ = 0;
+   bool driver_initialized_ = false;
+   bool ready_ = false;
++  MaliDisplay* mali_display_ = nullptr;
+ };
+ 
+ }  // namespace aeraui
+diff --git a/aeraui/core/mali_display.cpp b/aeraui/core/mali_display.cpp
+new file mode 100644
+index 00000000..f3f8701a
+--- /dev/null
++++ b/aeraui/core/mali_display.cpp
+@@ -0,0 +1,251 @@
++/*
++ * Copyright (C) 2026 AERA Recovery Project contributors
++ * SPDX-License-Identifier: Apache-2.0
++ */
++#include "mali_display.hpp"
++
++#include <android-base/properties.h>
++#include <android/dlext.h>
++#include <android/hardware_buffer.h>
++#include <android/log.h>
++#include <dlfcn.h>
++#include <poll.h>
++#include <unistd.h>
++
++#include <atomic>
++#include <cerrno>
++#include <cstring>
++#include <limits>
++
++// minui types stay outside the driver namespace: presentation goes through
++// the fbdev blit exactly like the software renderer.
++#include <minuitwrp/minui.h>
++
++namespace aeraui {
++namespace {
++constexpr char kLogTag[] = "AeraGpu";
++constexpr unsigned kMaxBufferCount = 3;
++
++bool Fail(const char* operation) {
++  __android_log_print(ANDROID_LOG_WARN, kLogTag, "Mali: %s failed", operation);
++  return false;
++}
++}  // namespace
++
++struct MaliDisplay::Impl {
++  void* linker_library = nullptr;
++  void* driver_library = nullptr;
++  void* nativewindow_library = nullptr;
++  android_namespace_t* driver_namespace = nullptr;
++
++  // AHardwareBuffer entry points resolved from the namespace-loaded
++  // /vendor/lib64/libnativewindow.so. Allocation goes through libui's
++  // gralloc4 client (IAllocator@4.0 service; the mapper@4.0 passthrough blob
++  // in /vendor/lib64/hw is loaded in-process by libui itself).
++  int (*allocate_buffer)(const AHardwareBuffer_Desc*, AHardwareBuffer**) = nullptr;
++  void (*release_buffer)(AHardwareBuffer*) = nullptr;
++  void (*describe_buffer)(const AHardwareBuffer*, AHardwareBuffer_Desc*) = nullptr;
++  int (*lock_buffer)(const AHardwareBuffer*, uint64_t usage,
++                     const ARect rect, void** out) = nullptr;
++  int (*unlock_buffer)(AHardwareBuffer*, int* fence) = nullptr;
++  // Converts an AHardwareBuffer to the ANativeWindowBuffer (EGLClientBuffer)
++  // form the DDK's eglCreateImageKHR(EGL_NATIVE_BUFFER_ANDROID) expects.
++  void* (*to_window_buffer)(const AHardwareBuffer*) = nullptr;
++
++  AHardwareBuffer* buffers[kMaxBufferCount] = {};
++  int fences[kMaxBufferCount] = {-1, -1, -1};
++  unsigned buffer_count = 2;
++  int last_buffer = -1;
++  int width = 0;
++  int height = 0;
++  bool ready = false;
++
++  void* Load(const std::string& path) {
++    android_dlextinfo info{};
++    info.flags = ANDROID_DLEXT_USE_NAMESPACE;
++    info.library_namespace = driver_namespace;
++    return android_dlopen_ext(path.c_str(), RTLD_NOW, &info);
++  }
++
++  ~Impl() {
++    for (unsigned i = 0; i < buffer_count; ++i) {
++      if (fences[i] >= 0) close(fences[i]);
++      if (buffers[i] && release_buffer) release_buffer(buffers[i]);
++    }
++    if (nativewindow_library) dlclose(nativewindow_library);
++    if (driver_library) dlclose(driver_library);
++    if (linker_library) dlclose(linker_library);
++  }
++};
++
++MaliDisplay::MaliDisplay() : impl_(new Impl) {}
++MaliDisplay::~MaliDisplay() = default;
++
++void* MaliDisplay::OpenDriver() {
++  auto& state = *impl_;
++  if (state.driver_library) return state.driver_library;
++  const auto driver = android::base::GetProperty("ro.aera.gpu.mali_driver", "");
++  const auto libraries = android::base::GetProperty("ro.aera.gpu.mali_libraries", "");
++  if (driver.empty() || libraries.empty()) {
++    Fail("driver configuration");
++    return nullptr;
++  }
++  const auto linker = android::base::GetProperty("ro.aera.gpu.mali_linker", "libdl_android.so");
++  const auto permitted = android::base::GetProperty("ro.aera.gpu.mali_permitted_paths", "/vendor");
++  state.linker_library = dlopen(linker.c_str(), RTLD_NOW);
++  using CreateNamespace = android_namespace_t* (*)(const char*, const char*,
++      const char*, uint64_t, const char*, android_namespace_t*);
++  using LinkNamespace = bool (*)(android_namespace_t*, android_namespace_t*, const char*);
++  auto create = state.linker_library ? reinterpret_cast<CreateNamespace>(
++      dlsym(state.linker_library, "android_create_namespace")) : nullptr;
++  auto link = state.linker_library ? reinterpret_cast<LinkNamespace>(
++      dlsym(state.linker_library, "android_link_namespaces")) : nullptr;
++  if (!create || !link) {
++    Fail("linker namespace API");
++    return nullptr;
++  }
++  state.driver_namespace = create("aera_mali", libraries.c_str(), libraries.c_str(),
++                                  1, permitted.c_str(), nullptr);
++  if (!state.driver_namespace ||
++      !link(state.driver_namespace, nullptr, "libc.so:libm.so:libdl.so")) {
++    Fail("driver namespace");
++    return nullptr;
++  }
++  state.driver_library = state.Load(driver);
++  if (!state.driver_library) Fail("EGL driver loading");
++  return state.driver_library;
++}
++
++bool MaliDisplay::Initialize(int width, int height) {
++  auto& state = *impl_;
++  if (!state.driver_library || state.nativewindow_library || state.ready ||
++      width <= 0 || height <= 0)
++    return false;
++  state.width = width;
++  state.height = height;
++  state.buffer_count = android::base::GetProperty(
++      "ro.aera.gpu.mali_buffers", "2") == "3" ? 3 : 2;
++
++  // The gralloc4 client runtime must come from the same vendor stack as the
++  // driver: libnativewindow pulls in libui, libgralloctypes and the
++  // mapper@4.0 passthrough blob on demand.
++  state.nativewindow_library = state.Load(
++      android::base::GetProperty("ro.aera.gpu.nativewindow",
++                                 "/vendor/lib64/libnativewindow.so"));
++  if (state.nativewindow_library == nullptr)
++    return Fail("gralloc4 client runtime loading");
++  state.allocate_buffer = reinterpret_cast<decltype(state.allocate_buffer)>(
++      dlsym(state.nativewindow_library, "AHardwareBuffer_allocate"));
++  state.release_buffer = reinterpret_cast<decltype(state.release_buffer)>(
++      dlsym(state.nativewindow_library, "AHardwareBuffer_release"));
++  state.describe_buffer = reinterpret_cast<decltype(state.describe_buffer)>(
++      dlsym(state.nativewindow_library, "AHardwareBuffer_describe"));
++  state.lock_buffer = reinterpret_cast<decltype(state.lock_buffer)>(
++      dlsym(state.nativewindow_library, "AHardwareBuffer_lock"));
++  state.unlock_buffer = reinterpret_cast<decltype(state.unlock_buffer)>(
++      dlsym(state.nativewindow_library, "AHardwareBuffer_unlock"));
++  state.to_window_buffer = reinterpret_cast<decltype(state.to_window_buffer)>(
++      dlsym(state.nativewindow_library,
++            "_ZN7android38AHardwareBuffer_to_ANativeWindowBufferEPK15AHardwareBuffer"));
++  if (!state.allocate_buffer || !state.release_buffer || !state.describe_buffer ||
++      !state.lock_buffer || !state.unlock_buffer || !state.to_window_buffer)
++    return Fail("AHardwareBuffer API");
++
++  AHardwareBuffer_Desc requested{};
++  requested.width = static_cast<uint32_t>(width);
++  requested.height = static_cast<uint32_t>(height);
++  requested.layers = 1;
++  requested.format = AHARDWAREBUFFER_FORMAT_R8G8B8X8_UNORM;
++  // GPU_FRAMEBUFFER makes it a render target for the EGL import; CPU access
++  // keeps the allocation linear so the fbdev readback can blit it.
++  requested.usage = AHARDWAREBUFFER_USAGE_GPU_FRAMEBUFFER |
++                    AHARDWAREBUFFER_USAGE_CPU_READ_OFTEN |
++                    AHARDWAREBUFFER_USAGE_CPU_WRITE_OFTEN;
++
++  AHardwareBuffer_Desc actual{};
++  for (unsigned i = 0; i < state.buffer_count; ++i) {
++    if (state.allocate_buffer(&requested, &state.buffers[i]) != 0 ||
++        state.buffers[i] == nullptr) {
++      __android_log_print(ANDROID_LOG_WARN, kLogTag,
++                          "Mali: AHardwareBuffer %u unavailable (allocator "
++                          "service or mapper blob missing)");
++      return Fail("scanout allocation");
++    }
++    state.describe_buffer(state.buffers[i], &actual);
++    if (actual.width < static_cast<uint32_t>(width) || actual.stride == 0) {
++      Fail("scanout geometry");
++      return false;
++    }
++  }
++
++  state.ready = true;
++  __android_log_print(ANDROID_LOG_INFO, kLogTag,
++                      "Mali gralloc4 display ready: %dx%d (stride %u), %u "
++                      "AHardwareBuffers; present via fbdev blit",
++                      width, height, actual.stride, state.buffer_count);
++  return true;
++}
++
++void* MaliDisplay::Buffer(unsigned index) {
++  auto& state = *impl_;
++  if (!state.ready || index >= state.buffer_count) return nullptr;
++  return state.to_window_buffer(state.buffers[index]);
++}
++
++unsigned MaliDisplay::BufferCount() const { return impl_->buffer_count; }
++
++bool MaliDisplay::Wait(unsigned index) {
++  auto& state = *impl_;
++  if (!state.ready || index >= state.buffer_count) return false;
++  if (state.fences[index] < 0) return true;
++  pollfd fence{state.fences[index], POLLIN, 0};
++  int result;
++  do { result = poll(&fence, 1, 1000); } while (result < 0 && errno == EINTR);
++  if (result <= 0 || !(fence.revents & POLLIN) ||
++      (fence.revents & (POLLERR | POLLNVAL))) return Fail("release fence");
++  close(state.fences[index]);
++  state.fences[index] = -1;
++  return true;
++}
++
++bool MaliDisplay::Present(unsigned index) {
++  auto& state = *impl_;
++  if (!state.ready || index >= state.buffer_count ||
++      state.last_buffer == static_cast<int>(index))
++    return false;
++
++  // CPU readback mapping of the GPU-composited buffer, blitted into the
++  // fbdev framebuffer exactly like the software renderer's flush.
++  const ARect region{0, 0, state.width, state.height};
++  void* pixels = nullptr;
++  if (state.lock_buffer(state.buffers[index],
++                        AHARDWAREBUFFER_USAGE_CPU_READ_OFTEN, region,
++                        &pixels) != 0 || pixels == nullptr)
++    return Fail("scanout lock");
++
++  AHardwareBuffer_Desc desc{};
++  state.describe_buffer(state.buffers[index], &desc);
++
++  GGLSurface surface{};
++  surface.version = sizeof(surface);
++  surface.width = state.width;
++  surface.height = state.height;
++  surface.row_bytes = static_cast<int>(desc.stride) * 4;
++  surface.data = static_cast<unsigned char*>(pixels);
++  surface.format = GGL_PIXEL_FORMAT_RGBX_8888;
++  gr_blit(static_cast<gr_surface>(&surface), 0, 0, state.width, state.height, 0, 0);
++  gr_flip();
++
++  int fence = -1;
++  if (state.unlock_buffer(state.buffers[index], &fence) != 0)
++    return Fail("scanout unlock");
++  // The unlock fence gates reuse of this buffer: the CPU readback is still
++  // in flight until Wait(index) polls it, so the fence stays pending here
++  // (unlike an HWC present, which retires the previous target immediately).
++  if (state.fences[index] >= 0) close(state.fences[index]);
++  state.fences[index] = fence;
++  state.last_buffer = static_cast<int>(index);
++  return true;
++}
++
++}  // namespace aeraui
+diff --git a/aeraui/core/mali_display.hpp b/aeraui/core/mali_display.hpp
+new file mode 100644
+index 00000000..c9f0b7f2
+--- /dev/null
++++ b/aeraui/core/mali_display.hpp
+@@ -0,0 +1,42 @@
++/*
++ * Copyright (C) 2026 AERA Recovery Project contributors
++ * SPDX-License-Identifier: Apache-2.0
++ */
++#pragma once
++
++#include <memory>
++
++namespace aeraui {
++
++// Stock Mali EGL with gralloc4 (Android 10+) graphics stacks.
++//
++// The vendor EGL/GLES driver, its gralloc4 client runtime (libnativewindow/
++// libui/libgralloctypes plus the passthrough mapper blob) and the MTK mapper
++// blob's in-process allocator are loaded inside a dedicated linker namespace
++// that only sees the stock vendor libraries. Allocation tries the standard
++// AHardwareBuffer path first (IAllocator@4.0 service when it runs) and falls
++// back to the mapper blob's exported in-process allocator; presentation is a
++// CPU lock + minui blit into the fbdev framebuffer, which works on kernels
++// without DRM/KMS. Failed initialization leaves the software renderer active.
++class MaliDisplay final {
++ public:
++  MaliDisplay();
++  ~MaliDisplay();
++  MaliDisplay(const MaliDisplay&) = delete;
++  MaliDisplay& operator=(const MaliDisplay&) = delete;
++
++  void* OpenDriver();
++  bool Initialize(int width, int height);
++  unsigned BufferCount() const;
++  void* Buffer(unsigned index);
++  bool Wait(unsigned index);
++  // Presents through the fbdev framebuffer; takes ownership of the CPU
++  // mapping established by the matching Wait()/lock.
++  bool Present(unsigned index);
++
++ private:
++  struct Impl;
++  std::unique_ptr<Impl> impl_;
++};
++
++}  // namespace aeraui
+diff --git a/aeraui/tests/CMakeLists.txt b/aeraui/tests/CMakeLists.txt
+index 22ad5988..40d77c0d 100644
+--- a/aeraui/tests/CMakeLists.txt
++++ b/aeraui/tests/CMakeLists.txt
+@@ -586,3 +586,11 @@ target_link_libraries(unlock_touch_gate_test PRIVATE lvgl)
+ add_test(NAME unlock_requires_fresh_touch COMMAND unlock_touch_gate_test)
+ 
+ add_test(NAME lock_behavior_cards COMMAND ui_check --lock-behavior)
++
++get_filename_component(AERA_ANDROID_SOURCE_ROOT "${LVGL_DIR}/../.." ABSOLUTE)
++if(EXISTS "${AERA_ANDROID_SOURCE_ROOT}/bootable/recovery/aeraui/core/mali_display.cpp")
++  find_package(Python3 COMPONENTS Interpreter REQUIRED)
++  add_test(NAME gpu_backend_lifecycle COMMAND "${Python3_EXECUTABLE}"
++    "${CMAKE_CURRENT_SOURCE_DIR}/gpu_backends_test.py"
++    --android-root "${AERA_ANDROID_SOURCE_ROOT}")
++endif()
+diff --git a/aeraui/tests/gpu_backends_test.py b/aeraui/tests/gpu_backends_test.py
+new file mode 100644
+index 00000000..bc89a761
+--- /dev/null
++++ b/aeraui/tests/gpu_backends_test.py
+@@ -0,0 +1,87 @@
++#!/usr/bin/env python3
++# Copyright (C) 2026 AERA Recovery Project contributors
++# SPDX-License-Identifier: Apache-2.0
++"""Host build-and-run of the gralloc4 MaliDisplay unit test.
++
++Compiles aeraui/core/mali_display.cpp against stub headers with the whole
++vendor surface mocked, links the --wrap'd dlopen/dlsym/dlclose chain and
++runs mali_display_test.cpp. The recovery tree (bootable/recovery) must be
++passed as --android-root.
++"""
++import argparse
++from pathlib import Path
++import subprocess
++import tempfile
++
++parser = argparse.ArgumentParser()
++parser.add_argument('--android-root', type=Path, required=True)
++args = parser.parse_args()
++root = args.android_root.resolve()
++source = Path(__file__).resolve().parents[2]
++assert (root / 'bootable/recovery/aeraui/core/mali_display.cpp').is_file()
++with tempfile.TemporaryDirectory(prefix='aera-gpu-backends-') as temporary:
++    build = Path(temporary)
++    stubs = build / 'stubs'
++    for name, content in {
++        'android-base/properties.h': '#pragma once\n#include <string>\nnamespace android::base { std::string GetProperty(const std::string&, const std::string&); }\n',
++        'android/dlext.h': '#pragma once\n#include <stdint.h>\nstruct android_namespace_t;\nstruct android_dlextinfo { uint64_t flags; android_namespace_t* library_namespace; };\n#define ANDROID_DLEXT_USE_NAMESPACE 0x200\nextern "C" void* android_dlopen_ext(const char*, int, const android_dlextinfo*);\n',
++        'android/log.h': '#pragma once\n#define ANDROID_LOG_WARN 5\n#define ANDROID_LOG_INFO 4\nextern "C" int __android_log_print(int, const char*, const char*, ...);\n',
++        'android/hardware_buffer.h': '''#pragma once
++#include <stdint.h>
++struct native_handle { int version; int numFds; int numInts; int data[1]; };
++struct AHardwareBuffer;
++struct AHardwareBuffer_Desc { uint32_t width, height, layers, format; uint64_t usage; uint32_t stride, rfu0; uint64_t rfu1; };
++struct ARect { int32_t left, top, right, bottom; };
++#define AHARDWAREBUFFER_FORMAT_R8G8B8A8_UNORM 1
++#define AHARDWAREBUFFER_FORMAT_R8G8B8X8_UNORM 2
++#define AHARDWAREBUFFER_USAGE_GPU_FRAMEBUFFER (1ULL << 9)
++#define AHARDWAREBUFFER_USAGE_COMPOSER_OVERLAY (1ULL << 11)
++#define AHARDWAREBUFFER_USAGE_CPU_READ_OFTEN 3
++#define AHARDWAREBUFFER_USAGE_CPU_WRITE_OFTEN (3ULL << 4)
++extern "C" int AHardwareBuffer_allocate(const AHardwareBuffer_Desc*, AHardwareBuffer**);
++extern "C" void AHardwareBuffer_release(AHardwareBuffer*);
++extern "C" void AHardwareBuffer_describe(const AHardwareBuffer*, AHardwareBuffer_Desc*);
++extern "C" int AHardwareBuffer_lock(const AHardwareBuffer*, uint64_t, const ARect, void**);
++extern "C" int AHardwareBuffer_unlock(AHardwareBuffer*, int*);
++extern "C" void* AHardwareBuffer_to_ANativeWindowBuffer(const AHardwareBuffer*);
++''',
++        'vndk/hardware_buffer.h': '#pragma once\n#include <android/hardware_buffer.h>\n',
++        'minuitwrp/minui.h': '''#pragma once
++#include <stdint.h>
++#include <linux/types.h>
++#define GGL_PIXEL_FORMAT_RGBX_8888 2
++#define GGL_PIXEL_FORMAT_BGRA_8888 5
++struct GGLSurface {
++  int version;
++  int width;
++  int height;
++  int stride;
++  int row_bytes;
++  int pixel_bytes;
++  unsigned char* data;
++  __u32 format;
++};
++typedef struct GGLSurface GGLSurface;
++typedef struct GGLSurface GRSurface;
++typedef struct GGLSurface* gr_surface;
++extern "C" void gr_blit(const GRSurface*, int, int, int, int, int, int);
++extern "C" void gr_flip();
++''',
++        'pixelflinger/pixelflinger.h': '#pragma once\n',
++    }.items():
++        path = stubs / name
++        path.parent.mkdir(parents=True, exist_ok=True)
++        path.write_text(content)
++
++    host_args = ['c++', '-std=c++17', '-Wall', '-Wextra', '-Werror', '-UNDEBUG',
++                 '-I' + str(stubs),
++                 '-I' + str(root / 'bootable/recovery'),
++                 '-I' + str(root / 'bootable/recovery/minuitwrp/include'),
++                 '-I' + str(root / 'system/core/libcutils/include'),
++                 '-Wl,--wrap=dlopen,--wrap=dlsym,--wrap=dlclose',
++                 str(source / 'aeraui/core/mali_display.cpp'),
++                 str(source / 'aeraui/tests/mali_display_test.cpp'),
++                 '-o', str(build / 'mali-display-test')]
++    subprocess.run(host_args, cwd=root, check=True)
++    subprocess.run([str(build / 'mali-display-test')], check=True, timeout=60)
++    print('gralloc4 MaliDisplay failure, fence, present and cleanup checks passed', flush=True)
+diff --git a/aeraui/tests/mali_display_test.cpp b/aeraui/tests/mali_display_test.cpp
+new file mode 100644
+index 00000000..5abcbb2a
+--- /dev/null
++++ b/aeraui/tests/mali_display_test.cpp
+@@ -0,0 +1,275 @@
++/*
++ * Copyright (C) 2026 AERA Recovery Project contributors
++ * SPDX-License-Identifier: Apache-2.0
++ *
++ * Host tests for the gralloc4 MaliDisplay: the whole vendor surface is
++ * property-gated and dlsym'd, so a plain host binary can drive every branch.
++ */
++#include "../core/mali_display.hpp"
++
++#include <android/dlext.h>
++#include <android/hardware_buffer.h>
++#include <minuitwrp/minui.h>
++#include <fcntl.h>
++#include <sys/eventfd.h>
++#include <unistd.h>
++
++#include <cassert>
++#include <cstdarg>
++#include <cstring>
++#include <map>
++#include <string>
++
++// Stubs supplied by gpu_backends_test.py (android/hardware_buffer.h) and the
++// test runner itself (minuitwrp/minui.h with GGLSurface/gr_blit/gr_flip).
++
++namespace {
++std::map<std::string, std::string> properties;
++bool fail_namespace = false;
++bool fail_driver = false;
++bool fail_nativewindow = false;
++bool fail_allocate = false;
++bool fail_lock = false;
++bool fail_unlock = false;
++bool missing_ahb_api = false;
++int libraries = 0;
++int allocations = 0, releases = 0;
++int locks = 0, unlocks = 0, blits = 0, flips = 0;
++int pending_fence = -1;
++int unlock_fences[3] = {-1, -1, -1};
++uint64_t lock_usage = 0;
++AHardwareBuffer_Desc requested_desc{};
++AHardwareBuffer_Desc actual_desc{};
++
++struct FakeBuffer {
++  int id;
++};
++FakeBuffer buffers[3];
++
++int DescriptorCount() {
++  int count = 0;
++  for (int fd = 0; fd < 1024; ++fd) {
++    const int flags = fcntl(fd, F_GETFD);
++    if (flags >= 0) ++count;
++  }
++  return count;
++}
++int baseline_descriptors = DescriptorCount();
++
++void Reset() {
++  assert(libraries == 0);
++  assert(allocations == releases);
++  assert(locks == unlocks);
++  properties = {{"ro.aera.gpu.mali_driver", "/mali.so"},
++                {"ro.aera.gpu.mali_libraries", "/libraries"}};
++  fail_namespace = fail_driver = fail_nativewindow = false;
++  fail_allocate = fail_lock = fail_unlock = missing_ahb_api = false;
++  allocations = releases = locks = unlocks = blits = flips = 0;
++  pending_fence = -1;
++  unlock_fences[0] = unlock_fences[1] = unlock_fences[2] = -1;
++  lock_usage = 0;
++  actual_desc.width = 1080;
++  actual_desc.height = 2312;
++  actual_desc.stride = 1088;
++  actual_desc.format = AHARDWAREBUFFER_FORMAT_R8G8B8X8_UNORM;
++}
++}  // namespace
++
++namespace android::base {
++std::string GetProperty(const std::string& key, const std::string& fallback) {
++  const auto found = properties.find(key);
++  return found == properties.end() ? fallback : found->second;
++}
++}  // namespace android::base
++
++extern "C" int __android_log_print(int, const char*, const char*, ...) {
++  return 0;
++}
++
++// Linker-namespace API.
++android_namespace_t* CreateNamespace(const char*, const char*, const char*,
++                                     uint64_t, const char*, android_namespace_t*) {
++  return fail_namespace ? nullptr : reinterpret_cast<android_namespace_t*>(1);
++}
++bool LinkNamespace(android_namespace_t*, android_namespace_t*, const char*) {
++  return true;
++}
++
++// minui present path.
++static GGLSurface last_blit{};
++extern "C" void gr_blit(const GRSurface* source, int sx, int sy, int w, int h,
++                    int dx, int dy) {
++  ++blits;
++  last_blit = *reinterpret_cast<const GGLSurface*>(source);
++  (void)sx; (void)sy; (void)w; (void)h; (void)dx; (void)dy;
++}
++extern "C" void gr_flip() { ++flips; }
++
++// AHardwareBuffer mock surface.
++extern "C" int AHardwareBuffer_allocate(const AHardwareBuffer_Desc* desc,
++                                        AHardwareBuffer** out) {
++  requested_desc = *desc;
++  if (fail_allocate) return -1;
++  buffers[allocations].id = allocations;
++  *out = reinterpret_cast<AHardwareBuffer*>(&buffers[allocations]);
++  ++allocations;
++  return 0;
++}
++extern "C" void AHardwareBuffer_release(AHardwareBuffer*) { ++releases; }
++extern "C" void AHardwareBuffer_describe(const AHardwareBuffer*,
++                                         AHardwareBuffer_Desc* out) {
++  *out = actual_desc;
++}
++extern "C" int AHardwareBuffer_lock(const AHardwareBuffer*, uint64_t usage,
++                                    const ARect, void** out) {
++  if (fail_lock) return -1;
++  lock_usage = usage;
++  *out = reinterpret_cast<void*>(0x1000);
++  ++locks;
++  return 0;
++}
++extern "C" int AHardwareBuffer_unlock(AHardwareBuffer* buffer, int* fence) {
++  if (fail_unlock) return -1;
++  *fence = eventfd(0, EFD_CLOEXEC | EFD_NONBLOCK);
++  assert(*fence >= 0);
++  const auto* fake = reinterpret_cast<const FakeBuffer*>(buffer);
++  unlock_fences[fake->id] = *fence;
++  pending_fence = *fence;
++  ++unlocks;
++  return 0;
++}
++extern "C" void* AHardwareBuffer_to_ANativeWindowBuffer(const AHardwareBuffer* buffer) {
++  return const_cast<AHardwareBuffer*>(buffer);
++}
++
++// Loader mocks: dlopen for the linker library, android_dlopen_ext for the
++// namespace loads (driver, nativewindow).
++extern "C" void* __wrap_dlopen(const char*, int) {
++  ++libraries;
++  return reinterpret_cast<void*>(1);
++}
++extern "C" int __wrap_dlclose(void*) {
++  --libraries;
++  return 0;
++}
++extern "C" void* android_dlopen_ext(const char* name, int,
++                                    const android_dlextinfo*) {
++  if (!std::strcmp(name, "/mali.so") && fail_driver) return nullptr;
++  if (!std::strcmp(name, "/vendor/lib64/libnativewindow.so") && fail_nativewindow)
++    return nullptr;
++  ++libraries;
++  return reinterpret_cast<void*>(!std::strcmp(name, "/mali.so") ? 2 : 3);
++}
++extern "C" void* __wrap_dlsym(void* library, const char* name) {
++  if (!std::strcmp(name, "android_create_namespace"))
++    return reinterpret_cast<void*>(CreateNamespace);
++  if (!std::strcmp(name, "android_link_namespaces"))
++    return reinterpret_cast<void*>(LinkNamespace);
++  if (library != reinterpret_cast<void*>(3)) return nullptr;  // nativewindow only
++  if (missing_ahb_api && !std::strcmp(name, "AHardwareBuffer_unlock")) return nullptr;
++  if (!std::strcmp(name, "AHardwareBuffer_allocate"))
++    return reinterpret_cast<void*>(AHardwareBuffer_allocate);
++  if (!std::strcmp(name, "AHardwareBuffer_release"))
++    return reinterpret_cast<void*>(AHardwareBuffer_release);
++  if (!std::strcmp(name, "AHardwareBuffer_describe"))
++    return reinterpret_cast<void*>(AHardwareBuffer_describe);
++  if (!std::strcmp(name, "AHardwareBuffer_lock"))
++    return reinterpret_cast<void*>(AHardwareBuffer_lock);
++  if (!std::strcmp(name, "AHardwareBuffer_unlock"))
++    return reinterpret_cast<void*>(AHardwareBuffer_unlock);
++  if (!std::strcmp(name,
++                  "_ZN7android38AHardwareBuffer_to_ANativeWindowBufferEPK15AHardwareBuffer"))
++    return reinterpret_cast<void*>(AHardwareBuffer_to_ANativeWindowBuffer);
++  return nullptr;
++}
++
++int main() {
++  Reset();
++  {
++    aeraui::MaliDisplay display;
++    properties.erase("ro.aera.gpu.mali_driver");
++    assert(!display.OpenDriver());
++    assert(!display.Buffer(0) && !display.Wait(0) && !display.Present(0));
++  }
++  Reset();
++  { aeraui::MaliDisplay display; fail_namespace = true; assert(!display.OpenDriver()); }
++  Reset();
++  { aeraui::MaliDisplay display; fail_driver = true; assert(!display.OpenDriver()); }
++  Reset();
++  { aeraui::MaliDisplay display; fail_nativewindow = true;
++    assert(display.OpenDriver()); assert(!display.Initialize(1080, 2312)); }
++  Reset();
++  { aeraui::MaliDisplay display; missing_ahb_api = true;
++    assert(display.OpenDriver()); assert(!display.Initialize(1080, 2312)); }
++  Reset();
++  { aeraui::MaliDisplay display; fail_allocate = true;
++    assert(display.OpenDriver()); assert(!display.Initialize(1080, 2312)); }
++  Reset();
++  { aeraui::MaliDisplay display; fail_lock = true;
++    assert(display.OpenDriver() && display.Initialize(1080, 2312));
++    assert(!display.Present(0));
++    assert(blits == 0 && flips == 0); }
++
++  Reset();
++  {
++    aeraui::MaliDisplay display;
++    assert(display.OpenDriver());
++    assert(!display.Initialize(0, 2312));
++    assert(display.Initialize(1080, 2312));
++    assert(!display.Initialize(1080, 2312));  // double init refused
++    assert(display.BufferCount() == 2);
++    assert(display.Buffer(0) && display.Buffer(1) && !display.Buffer(2));
++    // Allocation contract: RGBX scanout buffer, GPU render target, CPU-mapped.
++    assert(requested_desc.format == AHARDWAREBUFFER_FORMAT_R8G8B8X8_UNORM);
++    assert(requested_desc.usage == (AHARDWAREBUFFER_USAGE_GPU_FRAMEBUFFER |
++                                     AHARDWAREBUFFER_USAGE_CPU_READ_OFTEN |
++                                     AHARDWAREBUFFER_USAGE_CPU_WRITE_OFTEN));
++    assert(requested_desc.width == 1080 && requested_desc.height == 2312);
++    // Present contract: lock for CPU read, blit full frame, flip, unlock fence.
++    assert(display.Present(0));
++    assert(lock_usage == AHARDWAREBUFFER_USAGE_CPU_READ_OFTEN);
++    assert(blits == 1 && flips == 1 && locks == 1 && unlocks == 1);
++    assert(last_blit.width == 1080 && last_blit.height == 2312);
++    assert(last_blit.row_bytes == 1088 * 4);
++    assert(last_blit.format == GGL_PIXEL_FORMAT_RGBX_8888);
++    // Alternation: same buffer twice in a row is rejected without a blit.
++    assert(!display.Present(0));
++    assert(blits == 1);
++    assert(display.Present(1));
++    // Each buffer's unlock fence gates reuse of that buffer until Wait.
++    const int fence0 = unlock_fences[0];
++    assert(!display.Wait(0));  // 1 s timeout, unsignalled
++    const uint64_t signal = 1;
++    assert(write(fence0, &signal, sizeof(signal)) == sizeof(signal));
++    assert(display.Wait(0));
++    assert(fcntl(fence0, F_GETFD) == -1);  // closed after the wait
++    assert(fcntl(unlock_fences[1], F_GETFD) >= 0);  // buffer 1's fence still open
++    const int fence1 = unlock_fences[1];
++    assert(write(fence1, &signal, sizeof(signal)) == sizeof(signal));
++    assert(display.Wait(1));
++    assert(display.Present(0));  // buffer 0 reusable once its fence was drained
++    assert(DescriptorCount() == baseline_descriptors + 1);  // + new fence
++  }
++  Reset();
++  {
++    properties["ro.aera.gpu.mali_buffers"] = "3";
++    aeraui::MaliDisplay display;
++    assert(display.OpenDriver() && display.Initialize(1080, 2312));
++    assert(display.BufferCount() == 3);
++    assert(display.Buffer(2) && !display.Buffer(3));
++    for (unsigned frame = 0; frame < 300; ++frame) {
++      const unsigned index = frame % 3;
++      assert(display.Wait(index));
++      assert(display.Present(index));
++      if (pending_fence >= 0 && fcntl(pending_fence, F_GETFD) >= 0) {
++        const uint64_t signal = 1;
++        assert(write(pending_fence, &signal, sizeof(signal)) == sizeof(signal));
++      }
++    }
++  }
++  Reset();
++  { aeraui::MaliDisplay display; fail_unlock = true;
++    assert(display.OpenDriver() && display.Initialize(1080, 2312));
++    assert(!display.Present(0)); }
++  return 0;
++}
+-- 
+2.47.3
+

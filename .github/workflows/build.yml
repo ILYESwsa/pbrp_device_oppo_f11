@@ -296,6 +296,11 @@ jobs:
           # it onto the panel; any overscan or format mismatch falls back to
           # the legacy path.
           apply_one "$DEV/patches/bootable_recovery-fast-frame-present.patch" bootable/recovery
+          # Stock Mali gralloc4 backend: EGL driver + mapper blob dlopen'd
+          # in-process from the fstab-mounted /vendor, AHardwareBuffer render
+          # targets through the stock allocator@4.0 service, present via the
+          # same fbdev blit (GPU composition, CPU final copy).
+          apply_one "$DEV/patches/bootable_recovery-mali-gralloc4.patch" bootable/recovery
           # Screenshots: fall back /sdcard -> /external_sd -> /tmp and report
           # the real path; power actions refused by CanReboot() get a toast
           # naming the busy operation instead of silently doing nothing.
