@@ -1,258 +1,258 @@
-== Mon Dec 28 16:35:11 UTC 2026 run=52313573577 sha=d70c4fd0028035a0a86ce3a85a293dfbe110d827
+== Mon Dec 28 16:37:13 UTC 2026 run=52313573577 sha=d70c4fd0028035a0a86ce3a85a293dfbe110d827
                total        used        free      shared  buff/cache   available
-Mem:           15988        7808         298          23        7881        7809
-Swap:          28671         206       28465
-/dev/root       146G  119G   27G  82% /
+Mem:           15988        6870         622          23        8495        8748
+Swap:          28671         205       28466
+/dev/root       146G  120G   26G  83% /
 == oom/kill messages
 == last 250 lines of build.log
-[ 73% 22511/30695] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/lib64/libjsoncpp.so
-[ 73% 22512/30695] target Prebuilt: libunwindstack.recovery (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libunwindstack.recovery_intermediates/libunwindstack.recovery.so)
-[ 73% 22513/30695] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/lib64/liblzma.so
-[ 73% 22514/30695] target Prebuilt: libvendorsupport.recovery (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libvendorsupport.recovery_intermediates/libvendorsupport.recovery.so)
-[ 73% 22515/30695] target Prebuilt: make_f2fs.recovery (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/EXECUTABLES/make_f2fs.recovery_intermediates/make_f2fs)
-[ 73% 22516/30695] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/mke2fs
-[ 73% 22517/30695] target Prebuilt: sload_f2fs.recovery (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/EXECUTABLES/sload_f2fs.recovery_intermediates/sload_f2fs)
-[ 73% 22518/30695] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/lib64/liblz4.so
-[ 73% 22519/30695] target  C: mkexfatfs <= bootable/recovery/exfat/mkfs/cbm.c
-[ 73% 22520/30695] target  C: mkexfatfs <= bootable/recovery/exfat/mkfs/fat.c
-[ 73% 22521/30695] target  C: mkexfatfs <= bootable/recovery/exfat/mkfs/mkexfat.c
-[ 73% 22522/30695] target  C: mkexfatfs <= bootable/recovery/exfat/mkfs/main.c
-[ 73% 22523/30695] target  C: mkexfatfs <= bootable/recovery/exfat/mkfs/rootdir.c
-[ 73% 22524/30695] target  C: mkexfatfs <= bootable/recovery/exfat/mkfs/uct.c
-[ 73% 22525/30695] target  C: mkexfatfs <= bootable/recovery/exfat/mkfs/uctc.c
-[ 73% 22526/30695] target  C: mkexfatfs <= bootable/recovery/exfat/mkfs/vbr.c
-[ 73% 22527/30695] target  C: mkfs.fat <= bootable/recovery/dosfstools/src/mkfs.fat.c
-[ 73% 22528/30695] target  C: pigz <= bootable/recovery/pigz/pigz.c
-bootable/recovery/pigz/pigz.c:1176:9: warning: variable 'caught' set but not used [-Wunused-but-set-variable]
- 1176 |     int caught;
-      |         ^
-1 warning generated.
-[ 73% 22529/30695] target Prebuilt: liblz4 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/liblz4_intermediates/liblz4.so)
-[ 73% 22530/30695] target  C: pigz <= bootable/recovery/pigz/yarn.c
-[ 73% 22531/30695] target Prebuilt: libandroidicu.recovery (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libandroidicu.recovery_intermediates/libandroidicu.recovery.so)
-[ 73% 22532/30695] target Prebuilt: libsqlite.recovery (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libsqlite.recovery_intermediates/libsqlite.recovery.so)
-[ 73% 22533/30695] target Prebuilt: libkeystoreinfo.recovery (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libkeystoreinfo.recovery_intermediates/libkeystoreinfo.recovery.so)
-[ 73% 22534/30695] target Prebuilt: libresetprop (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libresetprop_intermediates/libresetprop.so)
-[ 73% 22535/30695] target Prebuilt: librecovery_utils (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/STATIC_LIBRARIES/librecovery_utils_intermediates/librecovery_utils.a)
-[ 73% 22536/30695] target Prebuilt: libprotobuf-cpp-lite.recovery (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libprotobuf-cpp-lite.recovery_intermediates/libprotobuf-cpp-lite.recovery.so)
-[ 73% 22537/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/recovery/root/system/lib64/libadb_protos.so
-[ 73% 22538/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/recovery/root/system/lib64/libadb_sysdeps.so
-[ 73% 22539/30695] target Prebuilt: libicui18n.recovery (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libicui18n.recovery_intermediates/libicui18n.recovery.so)
-[ 73% 22540/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/recovery/root/system/lib64/libssl.so
-[ 73% 22541/30695] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/lib64/libicuuc.so
-[ 73% 22542/30695] target  C++: orscmd <= bootable/recovery/orscmd/orscmd.cpp
-[ 73% 22543/30695] target Prebuilt: libotautil (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/STATIC_LIBRARIES/libotautil_intermediates/libotautil.a)
-[ 73% 22544/30695] target  C++: recovery-persist <= bootable/recovery/recovery-persist.cpp
-[ 73% 22545/30695] target  C++: simg2img_twrp <= system/core/libsparse/simg2img.cpp
-[ 73% 22546/30695] target  C++: recovery-refresh <= bootable/recovery/recovery-refresh.cpp
-[ 73% 22547/30695] target  C++: simg2img_twrp <= system/core/libsparse/sparse_crc32.cpp
-[ 73% 22548/30695] Copy: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libsparse_intermediates/libsparse.so.toc
-[ 73% 22549/30695] host Prebuilt: post_process_props (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/obj/EXECUTABLES/post_process_props_intermediates/post_process_props)
-[ 73% 22550/30695] host Prebuilt: check_radio_versions (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/obj/EXECUTABLES/check_radio_versions_intermediates/check_radio_versions)
-[ 73% 22551/30695] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/merge_json
-[ 73% 22552/30695] host Prebuilt: gen_build_prop (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/obj/EXECUTABLES/gen_build_prop_intermediates/gen_build_prop)
-[ 73% 22553/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/core/rootdir/adb_debug.prop/android_debug_ramdisk_arm64_armv8-a/adb_debug.prop
-[ 73% 22554/30695] //bootable/recovery/aeraui:aera-artillery-audio clang++ features/artillery/audio_main.cpp
-[ 73% 22555/30695] //bootable/recovery/aeraui:aera-audio-null-bridge link aera-audio-null-bridge
-[ 73% 22556/30695] //bootable/recovery/tools/image_generator:RecoveryImageGenerator javac [linux_glibc common]
-[ 73% 22557/30695] //bootable/recovery/aeraui:aera-browser-jail clang++ features/browser/jail_main.cpp
-[ 73% 22558/30695] //bootable/recovery/nas/native:aera-netfs clang main.c
-[ 73% 22559/30695] //bootable/recovery/nas/native:aera-netfs clang smb.c
-[ 73% 22560/30695] //bootable/recovery/nas/native:aera-netfs clang sftp.c
-[ 73% 22561/30695] //bootable/recovery/nas/native:aera-netfs clang filesystem.c
-[ 73% 22562/30695] //bootable/recovery/nas/native:aera-netfs clang deadline.c
-[ 73% 22563/30695] //bootable/recovery/third_party/htop:aera_htop clang generic/gettime.c
-[ 73% 22564/30695] //bootable/recovery/third_party/htop:aera_htop clang generic/hostname.c
-[ 73% 22565/30695] //bootable/recovery/third_party/htop:aera_htop clang generic/uname.c
-[ 73% 22566/30695] //bootable/recovery/third_party/htop:aera_htop clang linux/CGroupUtils.c
-[ 73% 22567/30695] //bootable/recovery/third_party/htop:aera_htop clang linux/GPU.c
-[ 73% 22568/30695] //bootable/recovery/third_party/htop:aera_htop clang linux/GPUMeter.c
-[ 73% 22569/30695] //bootable/recovery/third_party/htop:aera_htop clang linux/HugePageMeter.c
-[ 73% 22570/30695] //bootable/recovery/third_party/htop:aera_htop clang linux/IOPriorityPanel.c
-[ 73% 22571/30695] //bootable/recovery/third_party/htop:aera_htop clang linux/LibSensors.c
-[ 73% 22572/30695] //bootable/recovery/third_party/htop:aera_htop clang linux/LinuxMachine.c
-[ 73% 22573/30695] //bootable/recovery/third_party/htop:aera_htop clang linux/LinuxProcess.c
-[ 73% 22574/30695] //bootable/recovery/third_party/htop:aera_htop clang linux/LinuxProcessTable.c
-[ 73% 22575/30695] //bootable/recovery/third_party/htop:aera_htop clang linux/Platform.c
-[ 73% 22576/30695] //bootable/recovery/third_party/htop:aera_htop clang linux/PressureStallMeter.c
-[ 73% 22577/30695] //bootable/recovery/third_party/htop:aera_htop clang linux/SELinuxMeter.c
-[ 73% 22578/30695] //bootable/recovery/third_party/htop:aera_htop clang linux/SystemdMeter.c
-[ 73% 22579/30695] //bootable/recovery/third_party/htop:aera_htop clang linux/ZramMeter.c
-[ 73% 22580/30695] //bootable/recovery/third_party/htop:aera_htop clang zfs/ZfsArcMeter.c
-[ 73% 22581/30695] //bootable/recovery/third_party/htop:aera_htop clang zfs/ZfsCompressedArcMeter.c
-[ 73% 22582/30695] //bootable/recovery/third_party/htop:aera_htop clang Action.c
-[ 73% 22583/30695] //bootable/recovery/third_party/htop:aera_htop clang Affinity.c
-[ 73% 22584/30695] //bootable/recovery/third_party/htop:aera_htop clang AffinityPanel.c
-[ 73% 22585/30695] //bootable/recovery/third_party/htop:aera_htop clang AvailableColumnsPanel.c
-[ 73% 22586/30695] //bootable/recovery/third_party/htop:aera_htop clang AvailableMetersPanel.c
-[ 73% 22587/30695] //bootable/recovery/third_party/htop:aera_htop clang BatteryMeter.c
-[ 73% 22588/30695] //bootable/recovery/third_party/htop:aera_htop clang CategoriesPanel.c
-[ 73% 22589/30695] //bootable/recovery/third_party/htop:aera_htop clang ClockMeter.c
-[ 73% 22590/30695] //bootable/recovery/third_party/htop:aera_htop clang ColorsPanel.c
-[ 73% 22591/30695] //bootable/recovery/third_party/htop:aera_htop clang ColumnsPanel.c
-[ 73% 22592/30695] //bootable/recovery/third_party/htop:aera_htop clang CommandLine.c
-[ 73% 22593/30695] //bootable/recovery/third_party/htop:aera_htop clang CommandScreen.c
-[ 73% 22594/30695] //bootable/recovery/third_party/htop:aera_htop clang Compat.c
-[ 73% 22595/30695] //bootable/recovery/third_party/htop:aera_htop clang CPUMeter.c
-[ 73% 22596/30695] //bootable/recovery/third_party/htop:aera_htop clang CRT.c
-[ 73% 22597/30695] //bootable/recovery/third_party/htop:aera_htop clang DateMeter.c
-[ 73% 22598/30695] //bootable/recovery/third_party/htop:aera_htop clang DateTimeMeter.c
-[ 73% 22599/30695] //bootable/recovery/third_party/htop:aera_htop clang DiskIOMeter.c
-[ 73% 22600/30695] //bootable/recovery/third_party/htop:aera_htop clang DisplayOptionsPanel.c
-[ 73% 22601/30695] //bootable/recovery/third_party/htop:aera_htop clang DynamicColumn.c
-[ 73% 22602/30695] //bootable/recovery/third_party/htop:aera_htop clang DynamicMeter.c
-[ 73% 22603/30695] //bootable/recovery/third_party/htop:aera_htop clang DynamicScreen.c
-[ 73% 22604/30695] //bootable/recovery/third_party/htop:aera_htop clang EnvScreen.c
-[ 73% 22605/30695] //bootable/recovery/aeraui:aera-browser-jail rustc generated_rust_staticlib/librustlibs.rs
-[ 73% 22606/30695] //bootable/recovery/third_party/htop:aera_htop clang FileDescriptorMeter.c
-[ 73% 22607/30695] //bootable/recovery/third_party/htop:aera_htop clang FunctionBar.c
-[ 73% 22608/30695] //bootable/recovery/third_party/htop:aera_htop clang Hashtable.c
-[ 73% 22609/30695] //bootable/recovery/third_party/htop:aera_htop clang Header.c
-[ 73% 22610/30695] //bootable/recovery/third_party/htop:aera_htop clang HeaderOptionsPanel.c
-[ 73% 22611/30695] //bootable/recovery/third_party/htop:aera_htop clang HostnameMeter.c
-[ 73% 22612/30695] //bootable/recovery/third_party/htop:aera_htop clang htop.c
-[ 73% 22613/30695] //bootable/recovery/third_party/htop:aera_htop clang IncSet.c
-[ 73% 22614/30695] //bootable/recovery/third_party/htop:aera_htop clang InfoScreen.c
-[ 73% 22615/30695] //bootable/recovery/third_party/htop:aera_htop clang ListItem.c
-[ 73% 22616/30695] //bootable/recovery/third_party/htop:aera_htop clang LoadAverageMeter.c
-[ 73% 22617/30695] //bootable/recovery/third_party/htop:aera_htop clang Machine.c
-[ 73% 22618/30695] //bootable/recovery/third_party/htop:aera_htop clang MainPanel.c
-[ 73% 22619/30695] //bootable/recovery/third_party/htop:aera_htop clang MemoryMeter.c
-[ 73% 22620/30695] //bootable/recovery/third_party/htop:aera_htop clang MemorySwapMeter.c
-[ 73% 22621/30695] //bootable/recovery/third_party/htop:aera_htop clang Meter.c
-[ 73% 22622/30695] //bootable/recovery/third_party/htop:aera_htop clang MetersPanel.c
-[ 73% 22623/30695] //bootable/recovery/third_party/htop:aera_htop clang NetworkIOMeter.c
-[ 73% 22624/30695] //bootable/recovery/third_party/htop:aera_htop clang Object.c
-[ 73% 22625/30695] //bootable/recovery/third_party/htop:aera_htop clang OpenFilesScreen.c
-[ 73% 22626/30695] //bootable/recovery/third_party/htop:aera_htop clang OptionItem.c
-[ 73% 22627/30695] //bootable/recovery/third_party/htop:aera_htop clang Panel.c
-[ 73% 22628/30695] //bootable/recovery/third_party/htop:aera_htop clang Process.c
-[ 73% 22629/30695] //bootable/recovery/third_party/htop:aera_htop clang ProcessLocksScreen.c
-[ 73% 22630/30695] //bootable/recovery/third_party/htop:aera_htop clang ProcessTable.c
-[ 73% 22631/30695] //bootable/recovery/third_party/htop:aera_htop clang RichString.c
-[ 73% 22632/30695] //bootable/recovery/third_party/htop:aera_htop clang Row.c
-[ 73% 22633/30695] //bootable/recovery/third_party/htop:aera_htop clang Scheduling.c
-[ 73% 22634/30695] //bootable/recovery/third_party/htop:aera_htop clang ScreenManager.c
-[ 73% 22635/30695] //bootable/recovery/third_party/htop:aera_htop clang ScreensPanel.c
-[ 73% 22636/30695] //bootable/recovery/third_party/htop:aera_htop clang ScreenTabsPanel.c
-[ 73% 22637/30695] //bootable/recovery/third_party/htop:aera_htop clang SignalsPanel.c
-[ 73% 22638/30695] //bootable/recovery/third_party/htop:aera_htop clang Settings.c
-[ 73% 22639/30695] //bootable/recovery/third_party/htop:aera_htop clang SwapMeter.c
-[ 73% 22640/30695] //bootable/recovery/third_party/htop:aera_htop clang SysArchMeter.c
-[ 73% 22641/30695] //bootable/recovery/third_party/htop:aera_htop clang Table.c
-[ 73% 22642/30695] //bootable/recovery/third_party/htop:aera_htop clang TasksMeter.c
-[ 73% 22643/30695] //bootable/recovery/third_party/htop:aera_htop clang TraceScreen.c
-[ 73% 22644/30695] //bootable/recovery/third_party/htop:aera_htop clang UptimeMeter.c
-[ 73% 22645/30695] //bootable/recovery/third_party/htop:aera_htop clang UsersTable.c
-[ 73% 22646/30695] //bootable/recovery/third_party/htop:aera_htop clang Vector.c
-[ 73% 22647/30695] //bootable/recovery/third_party/htop:aera_htop clang XUtils.c
-[ 73% 22648/30695] //external/aeracli:aeracli clang++ src/main.cpp
-[ 73% 22649/30695] //frameworks/hardware/interfaces/stats/aidl:android.frameworks.stats-V1-ndk link android.frameworks.stats-V1-ndk.so [arm]
-[ 73% 22650/30695] //frameworks/hardware/interfaces/stats/1.0:android.frameworks.stats@1.0 generate toc android.frameworks.stats@1.0.so
-[ 73% 22651/30695] //frameworks/hardware/interfaces/stats/1.0:android.frameworks.stats@1.0 link android.frameworks.stats@1.0.so [arm]
-[ 73% 22652/30695] //frameworks/hardware/interfaces/stats/aidl:android.frameworks.stats-V1-ndk link android.frameworks.stats-V1-ndk.so
-[ 73% 22653/30695] //hardware/interfaces/authsecret/1.0:android.hardware.authsecret@1.0 generate toc android.hardware.authsecret@1.0.so
-[ 73% 22654/30695] //hardware/interfaces/health/aidl:android.hardware.health-V3-ndk generate toc android.hardware.health-V3-ndk.so
-[ 73% 22655/30695] //hardware/interfaces/authsecret/1.0:android.hardware.authsecret@1.0 link android.hardware.authsecret@1.0.so [arm]
-[ 73% 22656/30695] //hardware/interfaces/health/aidl:android.hardware.health-translate-ndk generate toc android.hardware.health-translate-ndk.so
-[ 73% 22657/30695] //hardware/interfaces/health/aidl:android.hardware.health-V3-ndk link android.hardware.health-V3-ndk.so [arm]
-[ 73% 22658/30695] //hardware/interfaces/health/aidl:android.hardware.health-translate-ndk link android.hardware.health-translate-ndk.so [arm]
-[ 73% 22659/30695] //hardware/interfaces/health/storage/aidl:android.hardware.health.storage-V1-ndk link android.hardware.health.storage-V1-ndk.so [arm]
-[ 73% 22660/30695] //hardware/interfaces/health/1.0/default:android.hardware.health@1.0-convert static link android.hardware.health@1.0-convert.a
-[ 73% 22661/30695] //hardware/interfaces/health/storage/1.0:android.hardware.health.storage@1.0 link android.hardware.health.storage@1.0.so [arm]
-[ 73% 22662/30695] //hardware/interfaces/health/2.1:android.hardware.health@2.1 generate toc android.hardware.health@2.1.so
-[ 73% 22663/30695] //hardware/interfaces/health/2.1/default:android.hardware.health@2.1-impl clang++ impl.cpp
-[ 73% 22664/30695] //hardware/interfaces/oemlock/1.0:android.hardware.oemlock@1.0 generate toc android.hardware.oemlock@1.0.so
-[ 73% 22665/30695] //hardware/interfaces/oemlock/1.0:android.hardware.oemlock@1.0 link android.hardware.oemlock@1.0.so [arm]
-[ 73% 22666/30695] //hardware/interfaces/health/2.1/default:android.hardware.health@2.1-service link android.hardware.health@2.1-service
-[ 73% 22667/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-cpp link android.hardware.vibrator-V1-cpp.so [arm]
-[ 73% 22668/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-cpp link android.hardware.vibrator-V1-cpp.so
-[ 73% 22669/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-ndk link android.hardware.vibrator-V1-ndk.so [arm]
-[ 73% 22670/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-ndk link android.hardware.vibrator-V1-ndk.so
-[ 73% 22671/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp link android.hardware.vibrator-V2-cpp.so [arm]
-[ 73% 22672/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp link android.hardware.vibrator-V2-cpp.so
-[ 73% 22673/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk link android.hardware.vibrator-V2-ndk.so [arm]
-[ 73% 22674/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk link android.hardware.vibrator-V2-ndk.so
-[ 73% 22675/30695] //hardware/interfaces/vibrator/1.2:android.hardware.vibrator@1.2 link android.hardware.vibrator@1.2.so [arm]
-[ 73% 22676/30695] //hardware/interfaces/vibrator/1.2:android.hardware.vibrator@1.2 link android.hardware.vibrator@1.2.so
-[ 73% 22677/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk link android.hardware.wifi.supplicant-V4-ndk.so [arm]
-[ 73% 22678/30695] //external/wpa_supplicant_8/wpa_supplicant/aidl/vendor:android.hardware.wifi.supplicant.xml Process vintf fragment /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/wpa_supplicant_8/wpa_supplicant/aidl/vendor/android.hardware.wifi.supplicant.xml/android_common/android.hardware.wifi.supplicant.xml [common]
-[ 73% 22679/30695] //system/libhidl/transport/token/1.0:android.hidl.token@1.0 link android.hidl.token@1.0.so [arm]
-[ 73% 22680/30695] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk link android.system.keystore2-V1-ndk.so
-[ 73% 22681/30695] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk link android.system.keystore2-V1-ndk.so [arm]
-[ 73% 22682/30695] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk link android.system.keystore2-V3-ndk.so
-[ 73% 22683/30695] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk link android.system.keystore2-V3-ndk.so [arm]
-[ 73% 22684/30695] //system/security/keystore2:android.system.keystore2-service.xml Process vintf fragment /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/security/keystore2/android.system.keystore2-service.xml/android_common/android.system.keystore2-service.xml [common]
-[ 73% 22685/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk link android.hardware.wifi.supplicant-V4-ndk.so
-[ 73% 22686/30695] //system/hardware/interfaces/suspend/1.0:android.system.suspend@1.0 link android.system.suspend@1.0.so [arm]
-[ 73% 22687/30695] //system/hardware/interfaces/suspend/1.0:android.system.suspend@1.0 link android.system.suspend@1.0.so
-[ 73% 22688/30695] //system/hardware/interfaces/wifi/keystore/1.0:android.system.wifi.keystore@1.0 link android.system.wifi.keystore@1.0.so [arm]
-[ 73% 22689/30695] //frameworks/base:android_trade_in_mode_flags_cc_lib cc_aconfig_library [apex31]
-[ 73% 22690/30695] //build/make/backported_fixes:applied_backported_fix_binpbs generate 0
-./out/build/make/backported_fixes/applied_fixes/ki350037023.binpb
-./out/build/make/backported_fixes/applied_fixes/ki385124056.binpb
-[ 73% 22691/30695] //build/make/backported_fixes:applied_backported_fixes raw genrule.sbox.textproto
-[ 73% 22692/30695] //build/make/backported_fixes:applied_backported_fixes_property_writer for javac [linux_glibc common]
-[ 73% 22693/30695] //system/hardware/interfaces/wifi/keystore/1.0:android.system.wifi.keystore@1.0 link android.system.wifi.keystore@1.0.so
-[ 73% 22694/30695] //external/one-true-awk:awk link awk
-[ 73% 22695/30695] //external/avb:avbctl link avbctl
-[ 73% 22696/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/bash/bash-etc/android_arm64_armv8-a/bash_logout
-[ 73% 22697/30695] //external/bc:bc link bc
-[ 73% 22698/30695] //system/core/healthd:charger link charger
-[ 73% 22699/30695] //system/core/libnetutils:dhcptool clang dhcptool.c
-[ 73% 22700/30695] //external/e2fsprogs/e2fsck:e2fsck link e2fsck
-[ 73% 22701/30695] //system/sepolicy:file_contexts_bin_gen generate file_contexts.bin [common]
-[ 73% 22702/30695] compile /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/go/fileslist/linux_glibc_x86_64/obj/fileslist.a
-[ 73% 22703/30695] //system/vold:fscryptpolicyget link fscryptpolicyget
-[ 73% 22704/30695] //external/libfuse:fusermount3 link fusermount3
-[ 73% 22705/30695] //system/hwservicemanager:hwservicemanager link hwservicemanager
-[ 73% 22706/30695] //external/icu/icu4j:icu4j jar [linux_glibc common]
-[ 73% 22707/30695] //system/core/rootdir:init.environ.rc.gen raw genrule.sbox.textproto
-[ 73% 22708/30695] //external/bash:bash link bash
-[ 73% 22709/30695] //system/core/init:init_second_stage.recovery strip init
-[ 73% 22710/30695] //system/core/init:init_first_stage link init
-[ 73% 22711/30695] //system/security/keystore:keystore_cli_v2 strip keystore_cli_v2
-[ 73% 22712/30695] //system/apex/proto:lib_apex_manifest_proto_lite static link lib_apex_manifest_proto_lite.a [linux_glibc]
-[ 73% 22713/30695] //build/soong/linkerconfig/proto:lib_linker_config_proto_lite static link lib_linker_config_proto_lite.a [linux_glibc]
-[ 73% 22714/30695] //packages/modules/adb/crypto:libadb_crypto generate toc libadb_crypto.so
-[ 74% 22715/30695] //packages/modules/adb/crypto:libadb_crypto_static static link libadb_crypto_static.a
-[ 74% 22716/30695] //packages/modules/adb/pairing_auth:libadb_pairing_auth_static static link libadb_pairing_auth_static.a
-[ 74% 22717/30695] //packages/modules/adb/pairing_connection:libadb_pairing_connection_static static link libadb_pairing_connection_static.a
-[ 74% 22718/30695] //packages/modules/adb/pairing_connection:libadb_pairing_server_static static link libadb_pairing_server_static.a
-[ 74% 22719/30695] //packages/modules/adb/proto:libadb_protos protoc adb_known_hosts.proto [apex31]
-[ 74% 22720/30695] //packages/modules/adb/proto:libadb_protos protoc key_type.proto [apex31]
-[ 74% 22721/30695] //packages/modules/adb/proto:libadb_protos protoc pairing.proto [apex31]
-[ 74% 22722/30695] //packages/modules/adb/proto:libadb_protos protoc adb_known_hosts.proto [linux_glibc]
-[ 74% 22723/30695] //packages/modules/adb/proto:libadb_protos protoc key_type.proto [linux_glibc]
-[ 74% 22724/30695] //packages/modules/adb/proto:libadb_protos protoc pairing.proto [linux_glibc]
-[ 74% 22725/30695] //packages/modules/adb/proto:libadb_protos_static static link libadb_protos_static.a
-[ 74% 22726/30695] //packages/modules/adb:libadb_sysdeps static link libadb_sysdeps.a
-[ 74% 22727/30695] //packages/modules/adb/tls:libadb_tls_connection generate toc libadb_tls_connection.so
-[ 74% 22728/30695] //packages/modules/adb/tls:libadb_tls_connection_static static link libadb_tls_connection_static.a
-[ 74% 22729/30695] //packages/modules/adb/libs/adbconnection:libadbconnection_server generate toc libadbconnection_server.so
-[ 74% 22730/30695] //frameworks/native/libs/adbd_auth:libadbd_auth generate stubs libadbd_auth.map.txt
-[ 74% 22731/30695] //packages/modules/adb/libs/libadbd_fs:libadbd_fs generate stubs libadbd_fs.map.txt
-[ 74% 22732/30695] //packages/modules/adb:libadbd_services static link libadbd_services.a
-[ 74% 22733/30695] //external/libfuse:libaera_fuse3 static link libaera_fuse3.a
-[ 74% 22734/30695] //bootable/recovery/aeraui/platform:libaera_recovery_host static link libaera_recovery_host.a
-[ 74% 22735/30695] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder static link libaera_webp_decoder.a
-[ 74% 22736/30695] //bootable/recovery/aeraui:libaeraui static link libaeraui.a
-[ 74% 22737/30695] //frameworks/native/libs/android_runtime_lazy:libandroid_runtime_lazy link libandroid_runtime_lazy.so
-[ 74% 22738/30695] //frameworks/native/libs/android_runtime_lazy:libandroid_runtime_lazy link libandroid_runtime_lazy.so [arm]
-[ 74% 22739/30695] //frameworks/base/libs/androidfw:libandroidfw generate toc libandroidfw.so
-[ 74% 22740/30695] //frameworks/base/libs/androidfw:libandroidfw link libandroidfw.so [arm]
-[ 74% 22741/30695] //external/icu/libandroidicu:libandroidicu generate toc libandroidicu.so
-[ 74% 22742/30695] //bootable/recovery:libaosprecovery generate toc libaosprecovery.so
-[ 74% 22743/30695] //bootable/recovery:libaosprecovery link libaosprecovery.so [arm]
-[ 74% 22744/30695] //system/apex/libs/libapexutil:libapexutil static link libapexutil.a [linux_glibc]
-[ 74% 22745/30695] //packages/modules/adb/proto:libapp_processes_protos_lite protoc app_processes.proto
-[ 74% 22746/30695] //packages/modules/adb/proto:libapp_processes_protos_lite protoc app_processes.proto [apex31]
-[ 74% 22747/30695] //packages/modules/adb/proto:libapp_processes_protos_lite generate toc libapp_processes_protos_lite.so
-[ 74% 22748/30695] //packages/modules/adb/proto:libapp_processes_protos_lite protoc app_processes.proto [linux_glibc]
-[ 74% 22749/30695] //system/core/libasyncio:libasyncio generate toc libasyncio.so
-[ 74% 22750/30695] //system/libbase:libbase generate toc libbase.so [apex31]
-[ 74% 22751/30695] //system/core/healthd:libbatterymonitor static link libbatterymonitor.a
-[ 74% 22752/30695] //external/bzip2:libbz static link libbz.a
-[ 74% 22753/30695] //external/libcap:libcap static link libcap.a
-[ 74% 22754/30695] //system/core/healthd:libcharger_sysprop clang++ sysprop/charger.sysprop.cpp
+[ 94% 28873/30695] //external/boringssl:libcrypto clang++ src/crypto/evp/p_x25519_asn1.cc [linux_glibc x86]
+[ 94% 28874/30695] //external/boringssl:libcrypto clang++ src/crypto/evp/pbkdf.cc [linux_glibc x86]
+[ 94% 28875/30695] //external/boringssl:libcrypto clang++ src/crypto/evp/print.cc [linux_glibc x86]
+[ 94% 28876/30695] //external/boringssl:libcrypto clang++ src/crypto/evp/scrypt.cc [linux_glibc x86]
+[ 94% 28877/30695] //external/boringssl:libcrypto clang++ src/crypto/evp/sign.cc [linux_glibc x86]
+[ 94% 28878/30695] //external/boringssl:libcrypto clang++ src/crypto/ex_data.cc [linux_glibc x86]
+[ 94% 28879/30695] //external/boringssl:libcrypto clang++ src/crypto/fipsmodule/fips_shared_support.cc [linux_glibc x86]
+[ 94% 28880/30695] //external/boringssl:libcrypto clang++ src/crypto/hpke/hpke.cc [linux_glibc x86]
+[ 94% 28881/30695] //external/boringssl:libcrypto clang++ src/crypto/hrss/hrss.cc [linux_glibc x86]
+[ 94% 28882/30695] //external/boringssl:libcrypto clang++ src/crypto/kyber/kyber.cc [linux_glibc x86]
+[ 94% 28883/30695] //external/boringssl:libcrypto clang++ src/crypto/lhash/lhash.cc [linux_glibc x86]
+[ 94% 28884/30695] //external/boringssl:libcrypto clang++ src/crypto/md4/md4.cc [linux_glibc x86]
+[ 94% 28885/30695] //external/boringssl:libcrypto clang++ src/crypto/md5/md5.cc [linux_glibc x86]
+[ 94% 28886/30695] //external/boringssl:libcrypto clang++ src/crypto/mem.cc [linux_glibc x86]
+[ 94% 28887/30695] //external/boringssl:libcrypto clang++ src/crypto/mldsa/mldsa.cc [linux_glibc x86]
+[ 94% 28888/30695] //external/boringssl:libcrypto clang++ src/crypto/mlkem/mlkem.cc [linux_glibc x86]
+[ 94% 28889/30695] //external/boringssl:libcrypto clang++ src/crypto/obj/obj.cc [linux_glibc x86]
+[ 94% 28890/30695] //external/boringssl:libcrypto clang++ src/crypto/obj/obj_xref.cc [linux_glibc x86]
+[ 94% 28891/30695] //external/boringssl:libcrypto clang++ src/crypto/pem/pem_all.cc [linux_glibc x86]
+[ 94% 28892/30695] //external/boringssl:libcrypto clang++ src/crypto/pem/pem_info.cc [linux_glibc x86]
+[ 94% 28893/30695] //external/boringssl:libcrypto clang++ src/crypto/pem/pem_lib.cc [linux_glibc x86]
+[ 94% 28894/30695] //external/boringssl:libcrypto clang++ src/crypto/pem/pem_oth.cc [linux_glibc x86]
+[ 94% 28895/30695] //external/boringssl:libcrypto clang++ src/crypto/pem/pem_pk8.cc [linux_glibc x86]
+[ 94% 28896/30695] //external/boringssl:libcrypto clang++ src/crypto/pem/pem_pkey.cc [linux_glibc x86]
+[ 94% 28897/30695] //external/boringssl:libcrypto clang++ src/crypto/pem/pem_x509.cc [linux_glibc x86]
+[ 94% 28898/30695] //external/boringssl:libcrypto clang++ src/crypto/pem/pem_xaux.cc [linux_glibc x86]
+[ 94% 28899/30695] //external/boringssl:libcrypto clang++ src/crypto/pkcs7/pkcs7.cc [linux_glibc x86]
+[ 94% 28900/30695] //external/boringssl:libcrypto clang++ src/crypto/pkcs7/pkcs7_x509.cc [linux_glibc x86]
+[ 94% 28901/30695] //external/boringssl:libcrypto clang++ src/crypto/pkcs8/p5_pbev2.cc [linux_glibc x86]
+[ 94% 28902/30695] //external/boringssl:libcrypto clang++ src/crypto/pkcs8/pkcs8.cc [linux_glibc x86]
+[ 94% 28903/30695] //external/boringssl:libcrypto clang++ src/crypto/pkcs8/pkcs8_x509.cc [linux_glibc x86]
+[ 94% 28904/30695] //external/boringssl:libcrypto clang++ src/crypto/poly1305/poly1305.cc [linux_glibc x86]
+[ 94% 28905/30695] //external/boringssl:libcrypto clang++ src/crypto/poly1305/poly1305_arm.cc [linux_glibc x86]
+[ 94% 28906/30695] //external/boringssl:libcrypto clang++ src/crypto/poly1305/poly1305_vec.cc [linux_glibc x86]
+[ 94% 28907/30695] //external/boringssl:libcrypto clang++ src/crypto/pool/pool.cc [linux_glibc x86]
+[ 94% 28908/30695] //external/boringssl:libcrypto clang++ src/crypto/rand_extra/deterministic.cc [linux_glibc x86]
+[ 94% 28909/30695] //external/boringssl:libcrypto clang++ src/crypto/rand_extra/fork_detect.cc [linux_glibc x86]
+[ 94% 28910/30695] //external/boringssl:libcrypto clang++ src/crypto/rand_extra/forkunsafe.cc [linux_glibc x86]
+[ 94% 28911/30695] //external/boringssl:libcrypto clang++ src/crypto/rand_extra/getentropy.cc [linux_glibc x86]
+[ 94% 28912/30695] //external/boringssl:libcrypto clang++ src/crypto/rand_extra/ios.cc [linux_glibc x86]
+[ 94% 28913/30695] //external/boringssl:libcrypto clang++ src/crypto/rand_extra/passive.cc [linux_glibc x86]
+[ 94% 28914/30695] //external/boringssl:libcrypto clang++ src/crypto/rand_extra/rand_extra.cc [linux_glibc x86]
+[ 94% 28915/30695] //external/boringssl:libcrypto clang++ src/crypto/rand_extra/trusty.cc [linux_glibc x86]
+[ 94% 28916/30695] //external/boringssl:libcrypto clang++ src/crypto/rand_extra/urandom.cc [linux_glibc x86]
+[ 94% 28917/30695] //external/boringssl:libcrypto clang++ src/crypto/rand_extra/windows.cc [linux_glibc x86]
+[ 94% 28918/30695] //external/boringssl:libcrypto clang++ src/crypto/rc4/rc4.cc [linux_glibc x86]
+[ 94% 28919/30695] //external/boringssl:libcrypto clang++ src/crypto/refcount.cc [linux_glibc x86]
+[ 94% 28920/30695] //external/boringssl:libcrypto clang++ src/crypto/rsa_extra/rsa_asn1.cc [linux_glibc x86]
+[ 94% 28921/30695] //external/boringssl:libcrypto clang++ src/crypto/rsa_extra/rsa_crypt.cc [linux_glibc x86]
+[ 94% 28922/30695] //external/boringssl:libcrypto clang++ src/crypto/rsa_extra/rsa_extra.cc [linux_glibc x86]
+[ 94% 28923/30695] //external/boringssl:libcrypto clang++ src/crypto/rsa_extra/rsa_print.cc [linux_glibc x86]
+[ 94% 28924/30695] //external/boringssl:libcrypto clang++ src/crypto/sha/sha1.cc [linux_glibc x86]
+[ 94% 28925/30695] //external/boringssl:libcrypto clang++ src/crypto/sha/sha256.cc [linux_glibc x86]
+[ 94% 28926/30695] //external/boringssl:libcrypto clang++ src/crypto/sha/sha512.cc [linux_glibc x86]
+[ 94% 28927/30695] //external/boringssl:libcrypto clang++ src/crypto/siphash/siphash.cc [linux_glibc x86]
+[ 94% 28928/30695] //external/boringssl:libcrypto clang++ src/crypto/slhdsa/slhdsa.cc [linux_glibc x86]
+[ 94% 28929/30695] //external/boringssl:libcrypto clang++ src/crypto/spake2plus/spake2plus.cc [linux_glibc x86]
+[ 94% 28930/30695] //external/boringssl:libcrypto clang++ src/crypto/stack/stack.cc [linux_glibc x86]
+[ 94% 28931/30695] //external/boringssl:libcrypto clang++ src/crypto/thread.cc [linux_glibc x86]
+[ 94% 28932/30695] //external/boringssl:libcrypto clang++ src/crypto/thread_none.cc [linux_glibc x86]
+[ 94% 28933/30695] //external/boringssl:libcrypto clang++ src/crypto/thread_pthread.cc [linux_glibc x86]
+[ 94% 28934/30695] //external/boringssl:libcrypto clang++ src/crypto/thread_win.cc [linux_glibc x86]
+[ 94% 28935/30695] //external/boringssl:libcrypto clang++ src/crypto/trust_token/pmbtoken.cc [linux_glibc x86]
+[ 94% 28936/30695] //external/boringssl:libcrypto clang++ src/crypto/trust_token/trust_token.cc [linux_glibc x86]
+[ 94% 28937/30695] //external/boringssl:libcrypto clang++ src/crypto/trust_token/voprf.cc [linux_glibc x86]
+[ 94% 28938/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/a_digest.cc [linux_glibc x86]
+[ 94% 28939/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/a_sign.cc [linux_glibc x86]
+[ 94% 28940/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/a_verify.cc [linux_glibc x86]
+[ 94% 28941/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/algorithm.cc [linux_glibc x86]
+[ 94% 28942/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/asn1_gen.cc [linux_glibc x86]
+[ 94% 28943/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/by_dir.cc [linux_glibc x86]
+[ 94% 28944/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/by_file.cc [linux_glibc x86]
+[ 94% 28945/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/i2d_pr.cc [linux_glibc x86]
+[ 94% 28946/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/name_print.cc [linux_glibc x86]
+[ 94% 28947/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/policy.cc [linux_glibc x86]
+[ 94% 28948/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/rsa_pss.cc [linux_glibc x86]
+[ 94% 28949/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/t_crl.cc [linux_glibc x86]
+[ 94% 28950/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/t_req.cc [linux_glibc x86]
+[ 94% 28951/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/t_x509.cc [linux_glibc x86]
+[ 94% 28952/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/t_x509a.cc [linux_glibc x86]
+[ 94% 28953/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/v3_akey.cc [linux_glibc x86]
+[ 94% 28954/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/v3_akeya.cc [linux_glibc x86]
+[ 94% 28955/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/v3_alt.cc [linux_glibc x86]
+[ 94% 28956/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/v3_bcons.cc [linux_glibc x86]
+[ 94% 28957/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/v3_bitst.cc [linux_glibc x86]
+[ 94% 28958/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/v3_conf.cc [linux_glibc x86]
+[ 94% 28959/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/v3_cpols.cc [linux_glibc x86]
+[ 94% 28960/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/v3_crld.cc [linux_glibc x86]
+[ 94% 28961/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/v3_enum.cc [linux_glibc x86]
+[ 94% 28962/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/v3_extku.cc [linux_glibc x86]
+[ 94% 28963/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/v3_genn.cc [linux_glibc x86]
+[ 94% 28964/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/v3_ia5.cc [linux_glibc x86]
+[ 94% 28965/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/v3_info.cc [linux_glibc x86]
+[ 94% 28966/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/v3_int.cc [linux_glibc x86]
+[ 94% 28967/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/v3_lib.cc [linux_glibc x86]
+[ 94% 28968/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/v3_ncons.cc [linux_glibc x86]
+[ 94% 28969/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/v3_ocsp.cc [linux_glibc x86]
+[ 94% 28970/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/v3_pcons.cc [linux_glibc x86]
+[ 94% 28971/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/v3_pmaps.cc [linux_glibc x86]
+[ 94% 28972/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/v3_prn.cc [linux_glibc x86]
+[ 94% 28973/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/v3_purp.cc [linux_glibc x86]
+[ 94% 28974/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/v3_skey.cc [linux_glibc x86]
+[ 94% 28975/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/v3_utl.cc [linux_glibc x86]
+[ 94% 28976/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x509.cc [linux_glibc x86]
+[ 94% 28977/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x509_att.cc [linux_glibc x86]
+[ 94% 28978/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x509_cmp.cc [linux_glibc x86]
+[ 94% 28979/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x509_d2.cc [linux_glibc x86]
+[ 94% 28980/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x509_def.cc [linux_glibc x86]
+[ 94% 28981/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x509_ext.cc [linux_glibc x86]
+[ 94% 28982/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x509_lu.cc [linux_glibc x86]
+[ 94% 28983/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x509_obj.cc [linux_glibc x86]
+[ 94% 28984/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x509_req.cc [linux_glibc x86]
+[ 94% 28985/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x509_set.cc [linux_glibc x86]
+[ 94% 28986/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x509_trs.cc [linux_glibc x86]
+[ 94% 28987/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x509_txt.cc [linux_glibc x86]
+[ 94% 28988/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x509_v3.cc [linux_glibc x86]
+[ 94% 28989/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x509_vfy.cc [linux_glibc x86]
+[ 94% 28990/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x509_vpm.cc [linux_glibc x86]
+[ 94% 28991/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x509cset.cc [linux_glibc x86]
+[ 94% 28992/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x509name.cc [linux_glibc x86]
+[ 94% 28993/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x509rset.cc [linux_glibc x86]
+[ 94% 28994/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x509spki.cc [linux_glibc x86]
+[ 94% 28995/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x_algor.cc [linux_glibc x86]
+[ 94% 28996/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x_all.cc [linux_glibc x86]
+[ 94% 28997/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x_attrib.cc [linux_glibc x86]
+[ 94% 28998/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x_crl.cc [linux_glibc x86]
+[ 94% 28999/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x_exten.cc [linux_glibc x86]
+[ 94% 29000/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x_name.cc [linux_glibc x86]
+[ 94% 29001/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x_pubkey.cc [linux_glibc x86]
+[ 94% 29002/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x_req.cc [linux_glibc x86]
+[ 94% 29003/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x_sig.cc [linux_glibc x86]
+[ 94% 29004/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x_spki.cc [linux_glibc x86]
+[ 94% 29005/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x_val.cc [linux_glibc x86]
+[ 94% 29006/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x_x509.cc [linux_glibc x86]
+[ 94% 29007/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x_x509a.cc [linux_glibc x86]
+[ 94% 29008/30695] //external/boringssl:libcrypto clang++ src/gen/crypto/err_data.cc [linux_glibc x86]
+[ 94% 29009/30695] //external/boringssl:libcrypto clang src/crypto/curve25519/asm/x25519-asm-arm.S [linux_glibc x86]
+[ 94% 29010/30695] //external/boringssl:libcrypto clang src/crypto/hrss/asm/poly_rq_mul.S [linux_glibc x86]
+[ 94% 29011/30695] //external/boringssl:libcrypto clang src/crypto/poly1305/poly1305_arm_asm.S [linux_glibc x86]
+[ 94% 29012/30695] //external/boringssl:libcrypto clang src/gen/bcm/aes-gcm-avx10-x86_64-apple.S [linux_glibc x86]
+[ 94% 29013/30695] //external/boringssl:libcrypto clang src/gen/bcm/aes-gcm-avx10-x86_64-linux.S [linux_glibc x86]
+[ 94% 29014/30695] //external/boringssl:libcrypto clang src/gen/bcm/aes-gcm-avx2-x86_64-apple.S [linux_glibc x86]
+[ 94% 29015/30695] //external/boringssl:libcrypto clang src/gen/bcm/aes-gcm-avx2-x86_64-linux.S [linux_glibc x86]
+[ 94% 29016/30695] //external/boringssl:libcrypto clang src/gen/bcm/aesni-gcm-x86_64-apple.S [linux_glibc x86]
+[ 94% 29017/30695] //external/boringssl:libcrypto clang src/gen/bcm/aesni-gcm-x86_64-linux.S [linux_glibc x86]
+[ 94% 29018/30695] //external/boringssl:libcrypto clang src/gen/bcm/aesni-x86-apple.S [linux_glibc x86]
+[ 94% 29019/30695] //external/boringssl:libcrypto clang src/gen/bcm/aesni-x86-linux.S [linux_glibc x86]
+[ 94% 29020/30695] //external/boringssl:libcrypto clang src/gen/bcm/aesni-x86_64-apple.S [linux_glibc x86]
+[ 94% 29021/30695] //external/boringssl:libcrypto clang src/gen/bcm/aesni-x86_64-linux.S [linux_glibc x86]
+[ 94% 29022/30695] //external/boringssl:libcrypto clang src/gen/bcm/aesv8-armv7-linux.S [linux_glibc x86]
+[ 94% 29023/30695] //external/boringssl:libcrypto clang src/gen/bcm/aesv8-armv8-apple.S [linux_glibc x86]
+[ 94% 29024/30695] //external/boringssl:libcrypto clang src/gen/bcm/aesv8-armv8-linux.S [linux_glibc x86]
+[ 94% 29025/30695] //external/boringssl:libcrypto clang src/gen/bcm/aesv8-armv8-win.S [linux_glibc x86]
+[ 94% 29026/30695] //external/boringssl:libcrypto clang src/gen/bcm/aesv8-gcm-armv8-apple.S [linux_glibc x86]
+[ 94% 29027/30695] //external/boringssl:libcrypto clang src/gen/bcm/aesv8-gcm-armv8-linux.S [linux_glibc x86]
+[ 94% 29028/30695] //external/boringssl:libcrypto clang src/gen/bcm/aesv8-gcm-armv8-win.S [linux_glibc x86]
+[ 94% 29029/30695] //external/boringssl:libcrypto clang src/gen/bcm/armv4-mont-linux.S [linux_glibc x86]
+[ 94% 29030/30695] //external/boringssl:libcrypto clang src/gen/bcm/armv8-mont-apple.S [linux_glibc x86]
+[ 94% 29031/30695] //external/boringssl:libcrypto clang src/gen/bcm/armv8-mont-linux.S [linux_glibc x86]
+[ 94% 29032/30695] //external/boringssl:libcrypto clang src/gen/bcm/armv8-mont-win.S [linux_glibc x86]
+[ 94% 29033/30695] //external/boringssl:libcrypto clang src/gen/bcm/bn-586-apple.S [linux_glibc x86]
+[ 94% 29034/30695] //external/boringssl:libcrypto clang src/gen/bcm/bn-586-linux.S [linux_glibc x86]
+[ 94% 29035/30695] //external/boringssl:libcrypto clang src/gen/bcm/bn-armv8-apple.S [linux_glibc x86]
+[ 94% 29036/30695] //external/boringssl:libcrypto clang src/gen/bcm/bn-armv8-linux.S [linux_glibc x86]
+[ 94% 29037/30695] //external/boringssl:libcrypto clang src/gen/bcm/bn-armv8-win.S [linux_glibc x86]
+[ 94% 29038/30695] //external/boringssl:libcrypto clang src/gen/bcm/bsaes-armv7-linux.S [linux_glibc x86]
+[ 94% 29039/30695] //external/boringssl:libcrypto clang src/gen/bcm/co-586-apple.S [linux_glibc x86]
+[ 94% 29040/30695] //external/boringssl:libcrypto clang src/gen/bcm/co-586-linux.S [linux_glibc x86]
+[ 94% 29041/30695] //external/boringssl:libcrypto clang src/gen/bcm/ghash-armv4-linux.S [linux_glibc x86]
+[ 94% 29042/30695] //external/boringssl:libcrypto clang src/gen/bcm/ghash-neon-armv8-apple.S [linux_glibc x86]
+[ 94% 29043/30695] //external/boringssl:libcrypto clang src/gen/bcm/ghash-neon-armv8-linux.S [linux_glibc x86]
+[ 94% 29044/30695] //external/boringssl:libcrypto clang src/gen/bcm/ghash-neon-armv8-win.S [linux_glibc x86]
+[ 94% 29045/30695] //external/boringssl:libcrypto clang src/gen/bcm/ghash-ssse3-x86-apple.S [linux_glibc x86]
+[ 94% 29046/30695] //external/boringssl:libcrypto clang src/gen/bcm/ghash-ssse3-x86-linux.S [linux_glibc x86]
+[ 94% 29047/30695] //external/boringssl:libcrypto clang src/gen/bcm/ghash-ssse3-x86_64-apple.S [linux_glibc x86]
+[ 94% 29048/30695] //external/boringssl:libcrypto clang src/gen/bcm/ghash-ssse3-x86_64-linux.S [linux_glibc x86]
+[ 94% 29049/30695] //external/boringssl:libcrypto clang src/gen/bcm/ghash-x86-apple.S [linux_glibc x86]
+[ 94% 29050/30695] //external/boringssl:libcrypto clang src/gen/bcm/ghash-x86-linux.S [linux_glibc x86]
+[ 94% 29051/30695] //external/boringssl:libcrypto clang src/gen/bcm/ghash-x86_64-apple.S [linux_glibc x86]
+[ 94% 29052/30695] //external/boringssl:libcrypto clang src/gen/bcm/ghash-x86_64-linux.S [linux_glibc x86]
+[ 94% 29053/30695] //external/boringssl:libcrypto clang src/gen/bcm/ghashv8-armv7-linux.S [linux_glibc x86]
+[ 94% 29054/30695] //external/boringssl:libcrypto clang src/gen/bcm/ghashv8-armv8-apple.S [linux_glibc x86]
+[ 94% 29055/30695] //external/boringssl:libcrypto clang src/gen/bcm/ghashv8-armv8-linux.S [linux_glibc x86]
+[ 94% 29056/30695] //external/boringssl:libcrypto clang src/gen/bcm/ghashv8-armv8-win.S [linux_glibc x86]
+[ 94% 29057/30695] //external/boringssl:libcrypto clang src/gen/bcm/p256-armv8-asm-apple.S [linux_glibc x86]
+[ 94% 29058/30695] //external/boringssl:libcrypto clang src/gen/bcm/p256-armv8-asm-linux.S [linux_glibc x86]
+[ 94% 29059/30695] //external/boringssl:libcrypto clang src/gen/bcm/p256-armv8-asm-win.S [linux_glibc x86]
+[ 94% 29060/30695] //external/boringssl:libcrypto clang src/gen/bcm/p256-x86_64-asm-apple.S [linux_glibc x86]
+[ 94% 29061/30695] //external/boringssl:libcrypto clang src/gen/bcm/p256-x86_64-asm-linux.S [linux_glibc x86]
+[ 94% 29062/30695] //external/boringssl:libcrypto clang src/gen/bcm/p256_beeu-armv8-asm-apple.S [linux_glibc x86]
+[ 94% 29063/30695] //external/boringssl:libcrypto clang src/gen/bcm/p256_beeu-armv8-asm-linux.S [linux_glibc x86]
+[ 94% 29064/30695] //external/boringssl:libcrypto clang src/gen/bcm/p256_beeu-armv8-asm-win.S [linux_glibc x86]
+[ 94% 29065/30695] //external/boringssl:libcrypto clang src/gen/bcm/p256_beeu-x86_64-asm-apple.S [linux_glibc x86]
+[ 94% 29066/30695] //external/boringssl:libcrypto clang src/gen/bcm/p256_beeu-x86_64-asm-linux.S [linux_glibc x86]
+[ 94% 29067/30695] //external/boringssl:libcrypto clang src/gen/bcm/rdrand-x86_64-apple.S [linux_glibc x86]
+[ 94% 29068/30695] //external/boringssl:libcrypto clang src/gen/bcm/rdrand-x86_64-linux.S [linux_glibc x86]
+[ 94% 29069/30695] //external/boringssl:libcrypto clang src/gen/bcm/rsaz-avx2-apple.S [linux_glibc x86]
+[ 94% 29070/30695] //external/boringssl:libcrypto clang src/gen/bcm/rsaz-avx2-linux.S [linux_glibc x86]
+[ 94% 29071/30695] //external/boringssl:libcrypto clang src/gen/bcm/sha1-586-apple.S [linux_glibc x86]
+[ 94% 29072/30695] //external/boringssl:libcrypto clang src/gen/bcm/sha1-586-linux.S [linux_glibc x86]
+[ 94% 29073/30695] //external/boringssl:libcrypto clang src/gen/bcm/sha1-armv4-large-linux.S [linux_glibc x86]
+[ 94% 29074/30695] //external/boringssl:libcrypto clang src/gen/bcm/sha1-armv8-apple.S [linux_glibc x86]
+[ 94% 29075/30695] //external/boringssl:libcrypto clang src/gen/bcm/sha1-armv8-linux.S [linux_glibc x86]
+[ 94% 29076/30695] //external/boringssl:libcrypto clang src/gen/bcm/sha1-armv8-win.S [linux_glibc x86]
+[ 94% 29077/30695] //external/boringssl:libcrypto clang src/gen/bcm/sha1-x86_64-apple.S [linux_glibc x86]
+[ 94% 29078/30695] //external/boringssl:libcrypto clang src/gen/bcm/sha1-x86_64-linux.S [linux_glibc x86]
+[ 94% 29079/30695] //external/boringssl:libcrypto clang src/gen/bcm/sha256-586-apple.S [linux_glibc x86]
+[ 94% 29080/30695] //external/boringssl:libcrypto clang src/gen/bcm/sha256-586-linux.S [linux_glibc x86]
+[ 94% 29081/30695] //external/boringssl:libcrypto clang src/gen/bcm/sha256-armv4-linux.S [linux_glibc x86]
+[ 94% 29082/30695] //external/boringssl:libcrypto clang src/gen/bcm/sha256-armv8-apple.S [linux_glibc x86]
+[ 94% 29083/30695] //external/boringssl:libcrypto clang src/gen/bcm/sha256-armv8-linux.S [linux_glibc x86]
+[ 94% 29084/30695] //external/boringssl:libcrypto clang src/gen/bcm/sha256-armv8-win.S [linux_glibc x86]
+[ 94% 29085/30695] //external/boringssl:libcrypto clang src/gen/bcm/sha256-x86_64-apple.S [linux_glibc x86]
+[ 94% 29086/30695] //external/boringssl:libcrypto clang src/gen/bcm/sha256-x86_64-linux.S [linux_glibc x86]
+[ 94% 29087/30695] //external/boringssl:libcrypto clang src/gen/bcm/sha512-586-apple.S [linux_glibc x86]
+[ 94% 29088/30695] //external/boringssl:libcrypto clang src/gen/bcm/sha512-586-linux.S [linux_glibc x86]
+[ 94% 29089/30695] //external/boringssl:libcrypto clang src/gen/bcm/sha512-armv4-linux.S [linux_glibc x86]
+[ 94% 29090/30695] //external/boringssl:libcrypto clang src/gen/bcm/sha512-armv8-apple.S [linux_glibc x86]
+[ 94% 29091/30695] //external/boringssl:libcrypto clang src/gen/bcm/sha512-armv8-linux.S [linux_glibc x86]
+[ 94% 29092/30695] //external/boringssl:libcrypto clang src/gen/bcm/sha512-armv8-win.S [linux_glibc x86]
+[ 94% 29093/30695] //external/boringssl:libcrypto clang src/gen/bcm/sha512-x86_64-apple.S [linux_glibc x86]
+[ 94% 29094/30695] //external/boringssl:libcrypto clang src/gen/bcm/sha512-x86_64-linux.S [linux_glibc x86]
+[ 94% 29095/30695] //external/boringssl:libcrypto clang src/gen/bcm/vpaes-armv7-linux.S [linux_glibc x86]
+[ 94% 29096/30695] //external/boringssl:libcrypto clang src/gen/bcm/vpaes-armv8-apple.S [linux_glibc x86]
+[ 94% 29097/30695] //external/boringssl:libcrypto clang src/gen/bcm/vpaes-armv8-linux.S [linux_glibc x86]
+[ 94% 29098/30695] //external/boringssl:libcrypto clang src/gen/bcm/vpaes-armv8-win.S [linux_glibc x86]
+[ 94% 29099/30695] //external/boringssl:libcrypto clang src/gen/bcm/vpaes-x86-apple.S [linux_glibc x86]
+[ 94% 29100/30695] //external/boringssl:libcrypto clang src/gen/bcm/vpaes-x86-linux.S [linux_glibc x86]
+[ 94% 29101/30695] //external/boringssl:libcrypto clang src/gen/bcm/vpaes-x86_64-apple.S [linux_glibc x86]
+[ 94% 29102/30695] //external/boringssl:libcrypto clang src/gen/bcm/vpaes-x86_64-linux.S [linux_glibc x86]
+[ 94% 29103/30695] //external/boringssl:libcrypto clang src/gen/bcm/x86-mont-apple.S [linux_glibc x86]
+[ 94% 29104/30695] //external/boringssl:libcrypto clang src/gen/bcm/x86-mont-linux.S [linux_glibc x86]
+[ 94% 29105/30695] //external/boringssl:libcrypto clang src/gen/bcm/x86_64-mont-apple.S [linux_glibc x86]
+[ 94% 29106/30695] //external/boringssl:libcrypto clang src/gen/bcm/x86_64-mont-linux.S [linux_glibc x86]
+[ 94% 29107/30695] //external/boringssl:libcrypto clang src/gen/bcm/x86_64-mont5-apple.S [linux_glibc x86]
+[ 94% 29108/30695] //external/boringssl:libcrypto clang src/gen/bcm/x86_64-mont5-linux.S [linux_glibc x86]
+[ 94% 29109/30695] //external/boringssl:libcrypto clang src/gen/crypto/aes128gcmsiv-x86_64-apple.S [linux_glibc x86]
+[ 94% 29110/30695] //external/boringssl:libcrypto clang src/gen/crypto/aes128gcmsiv-x86_64-linux.S [linux_glibc x86]
+[ 94% 29111/30695] //external/boringssl:libcrypto clang src/gen/crypto/chacha-armv4-linux.S [linux_glibc x86]
+[ 94% 29112/30695] //external/boringssl:libcrypto clang src/gen/crypto/chacha-armv8-apple.S [linux_glibc x86]
+[ 94% 29113/30695] //external/boringssl:libcrypto clang src/gen/crypto/chacha-armv8-linux.S [linux_glibc x86]
+[ 94% 29114/30695] //external/boringssl:libcrypto clang src/gen/crypto/chacha-armv8-win.S [linux_glibc x86]
+[ 94% 29115/30695] //external/boringssl:libcrypto clang src/gen/crypto/chacha-x86-apple.S [linux_glibc x86]
+[ 94% 29116/30695] //external/boringssl:libcrypto clang src/gen/crypto/chacha-x86-linux.S [linux_glibc x86]
+[ 94% 29117/30695] //external/boringssl:libcrypto clang src/gen/crypto/chacha-x86_64-apple.S [linux_glibc x86]
+[ 94% 29118/30695] //external/boringssl:libcrypto clang src/gen/crypto/chacha-x86_64-linux.S [linux_glibc x86]
+[ 94% 29119/30695] //external/boringssl:libcrypto clang src/gen/crypto/chacha20_poly1305_armv8-apple.S [linux_glibc x86]
+[ 94% 29120/30695] //external/boringssl:libcrypto clang src/gen/crypto/chacha20_poly1305_armv8-linux.S [linux_glibc x86]
+[ 94% 29121/30695] //external/boringssl:libcrypto clang src/gen/crypto/chacha20_poly1305_armv8-win.S [linux_glibc x86]
+[ 94% 29122/30695] //external/boringssl:libcrypto clang src/gen/crypto/chacha20_poly1305_x86_64-apple.S [linux_glibc x86]
 == out/error.log
