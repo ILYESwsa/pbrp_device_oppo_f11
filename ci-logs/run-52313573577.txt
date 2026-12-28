@@ -1,258 +1,258 @@
-== Mon Dec 28 16:31:08 UTC 2026 run=52313573577 sha=d70c4fd0028035a0a86ce3a85a293dfbe110d827
+== Mon Dec 28 16:33:10 UTC 2026 run=52313573577 sha=d70c4fd0028035a0a86ce3a85a293dfbe110d827
                total        used        free      shared  buff/cache   available
-Mem:           15988        6413         904          23        8670        9205
+Mem:           15988        6961         232          23        8793        8656
 Swap:          28671         208       28463
-/dev/root       146G  117G   29G  81% /
+/dev/root       146G  118G   28G  82% /
 == oom/kill messages
 == last 250 lines of build.log
-[ 50% 15571/30695] //bootable/recovery/twrpinstall:libtwrpinstall clang++ adb_install.cpp [arm]
-[ 50% 15572/30695] //bootable/recovery/twrpinstall:libtwrpinstall clang++ asn1_decoder.cpp [arm]
-[ 50% 15573/30695] //bootable/recovery/twrpinstall:libtwrpinstall clang++ install.cpp [arm]
-[ 50% 15574/30695] //bootable/recovery/twrpinstall:libtwrpinstall clang++ installcommand.cpp [arm]
-[ 50% 15575/30695] //bootable/recovery/twrpinstall:libtwrpinstall clang++ package.cpp [arm]
-[ 50% 15576/30695] //bootable/recovery/twrpinstall:libtwrpinstall clang++ tw_atomic.cpp [arm]
-[ 50% 15577/30695] //bootable/recovery/twrpinstall:libtwrpinstall clang++ twinstall.cpp [arm]
-[ 50% 15578/30695] //bootable/recovery/twrpinstall:libtwrpinstall clang++ verifier.cpp [arm]
-[ 50% 15579/30695] //external/boringssl:libssl link libssl.so
-[ 50% 15580/30695] //system/unwinding/libunwindstack:libunwindstack link libunwindstack.so [arm]
-[ 50% 15581/30695] //system/unwinding/libunwindstack:libunwindstack strip libunwindstack.so
-[ 50% 15582/30695] //system/core/libusbhost:libusbhost strip libusbhost.so [arm]
-[ 50% 15583/30695] //system/core/libutils:libutils link libutils.so [arm]
-[ 50% 15584/30695] //system/core/libvendorsupport:libvendorsupport strip libvendorsupport.so
-[ 50% 15585/30695] //system/unwinding/libunwindstack:libunwindstack link libunwindstack.so
-[ 50% 15586/30695] //system/libvintf:libvintf static link libvintf.a
-[ 50% 15587/30695] //system/vold:libvold clang++ AppFuseUtil.cpp [arm]
-[ 50% 15588/30695] //system/vold:libvold clang++ Benchmark.cpp [arm]
-[ 50% 15589/30695] //system/vold:libvold clang++ Checkpoint.cpp [arm]
-[ 50% 15590/30695] //system/vold:libvold clang++ cryptfs.cpp [arm]
-[ 50% 15591/30695] //system/vold:libvold clang++ CryptoType.cpp [arm]
-[ 50% 15592/30695] //system/vold:libvold clang++ Decrypt.cpp [arm]
-[ 50% 15593/30695] //system/vold:libvold clang++ EncryptInplace.cpp [arm]
-[ 50% 15594/30695] //system/vold:libvold clang++ FileDeviceUtils.cpp [arm]
-[ 50% 15595/30695] //system/vold:libvold clang++ FsCrypt.cpp [arm]
-[ 50% 15596/30695] //system/vold:libvold clang++ fscrypt_policy.cpp [arm]
-[ 50% 15597/30695] //system/vold:libvold clang++ HashPassword.cpp [arm]
-[ 50% 15598/30695] //system/vold:libvold clang++ IdleMaint.cpp [arm]
-[ 50% 15599/30695] //system/vold:libvold clang++ KeyBuffer.cpp [arm]
-[ 50% 15600/30695] //system/vold:libvold clang++ KeyStorage.cpp [arm]
-[ 50% 15601/30695] //system/vold:libvold clang++ KeyUtil.cpp [arm]
-[ 50% 15602/30695] //system/vold:libvold clang++ Keystore.cpp [arm]
-[ 50% 15603/30695] //system/vold:libvold clang++ Loop.cpp [arm]
-[ 50% 15604/30695] //system/vold:libvold clang++ MetadataCrypt.cpp [arm]
-[ 50% 15605/30695] //system/vold:libvold clang++ MoveStorage.cpp [arm]
-[ 50% 15606/30695] //system/vold:libvold clang++ NetlinkHandler.cpp [arm]
-[ 50% 15607/30695] //system/vold:libvold clang++ NetlinkManager.cpp [arm]
-[ 50% 15608/30695] //system/vold:libvold clang++ Process.cpp [arm]
-[ 50% 15609/30695] //system/vold:libvold clang++ Utils.cpp [arm]
-[ 50% 15610/30695] //system/vold:libvold clang++ VendorVoldNativeService.cpp [arm]
-[ 50% 15611/30695] //system/vold:libvold clang++ VoldNativeService.cpp [arm]
-[ 50% 15612/30695] //system/vold:libvold clang++ VoldNativeServiceValidation.cpp [arm]
-[ 50% 15613/30695] //system/vold:libvold clang++ VoldUtil.cpp [arm]
-[ 50% 15614/30695] //system/vold:libvold clang++ VolumeManager.cpp [arm]
-[ 50% 15615/30695] //system/vold:libvold clang++ WriteBooster.cpp [arm]
-[ 50% 15616/30695] //system/vold:libvold clang++ Weaver1.cpp [arm]
-[ 50% 15617/30695] //system/vold:libvold clang++ fs/Exfat.cpp [arm]
-[ 50% 15618/30695] //system/vold:libvold clang++ fs/Ext4.cpp [arm]
-[ 50% 15619/30695] //system/vold:libvold clang++ fs/F2fs.cpp [arm]
-[ 50% 15620/30695] //system/libvintf:libvintf link libvintf.so
-[ 50% 15621/30695] //system/vold:libvold clang++ fs/Vfat.cpp [arm]
-[ 50% 15622/30695] //system/vold:libvold clang++ model/Disk.cpp [arm]
-[ 50% 15623/30695] //system/vold:libvold clang++ model/EmulatedVolume.cpp [arm]
-[ 50% 15624/30695] //system/vold:libvold clang++ model/ObbVolume.cpp [arm]
-[ 50% 15625/30695] //system/vold:libvold clang++ model/PrivateVolume.cpp [arm]
-[ 50% 15626/30695] //system/vold:libvold clang++ model/PublicVolume.cpp [arm]
-[ 50% 15627/30695] //system/vold:libvold clang++ model/StubVolume.cpp [arm]
-[ 50% 15628/30695] //system/vold:libvold clang++ model/VolumeBase.cpp [arm]
-[ 50% 15629/30695] //external/zlib:libz header-abi-diff libz.so.apex35.abidiff [arm]
-[ 50% 15630/30695] //system/vold:libvold clang++ model/VolumeEncryption.cpp [arm]
-[ 50% 15631/30695] //external/zlib:libz header-abi-diff libz.so.apex.abidiff [arm]
-[ 50% 15632/30695] //system/libziparchive:libziparchive generate toc libziparchive.so
-[ 50% 15633/30695] //system/libziparchive:libziparchive generate toc libziparchive.so
-[ 50% 15634/30695] //system/libziparchive:libziparchive_for_incfs static link libziparchive_for_incfs.a
-[ 50% 15635/30695] //system/libziparchive:libziparchive link libziparchive.so [arm]
-[ 50% 15636/30695] //system/logging/logcat:logcat protoc logcat.proto
-[ 50% 15637/30695] //external/f2fs-tools:make_f2fs.recovery clang lib/libf2fs_io.c
-[ 50% 15638/30695] //external/f2fs-tools:make_f2fs.recovery clang mkfs/f2fs_format_main.c
-[ 50% 15639/30695] //system/logging/logd:logd gen aidl_library
-[ 50% 15640/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/extras/ext4_utils/mke2fs.conf/android_arm64_armv8-a/mke2fs.conf
-[ 50% 15641/30695] //build/soong/scripts:merge_json Precompile the python sources of merge_json [linux_glibc]
-[ 50% 15642/30695] //build/make/tools/releasetools:ota_metadata_proto_cc static link ota_metadata_proto_cc.a
-[ 50% 15643/30695] //build/make/tools/fs_config:passwd_gen_odm generate passwd
-[ 50% 15644/30695] //build/make/tools/fs_config:passwd_gen_product generate passwd
-[ 50% 15645/30695] //external/e2fsprogs/misc:mke2fs.recovery link mke2fs
-[ 50% 15646/30695] //build/make/tools/fs_config:passwd_gen_system generate passwd
-[ 50% 15647/30695] //build/make/tools/fs_config:passwd_gen_system_ext generate passwd
-[ 50% 15648/30695] //system/sepolicy/contexts:plat_file_contexts building contexts: plat_file_contexts [common]
-[ 50% 15649/30695] //build/make/tools:post_process_props python library archive [linux_glibc]
-[ 50% 15650/30695] //build/make/tools/fs_config:passwd_gen_vendor generate passwd
-[ 50% 15651/30695] //external/one-true-awk:proctab.c raw genrule.sbox.textproto
-[ 50% 15652/30695] //system/sepolicy/contexts:product_file_contexts building contexts: product_file_contexts [common]
-[ 50% 15653/30695] //system/core/reboot:reboot.recovery clang reboot.c
-[ 50% 15654/30695] //system/server_configurable_flags/libflags:server_configurable_flags link server_configurable_flags.so [arm]
-[ 51% 15655/30695] //external/f2fs-tools:sload_f2fs.recovery clang fsck/dict.c
-[ 51% 15656/30695] //external/f2fs-tools:sload_f2fs.recovery clang fsck/dir.c
-[ 51% 15657/30695] //external/f2fs-tools:sload_f2fs.recovery clang fsck/dump.c
-[ 51% 15658/30695] //external/f2fs-tools:sload_f2fs.recovery clang fsck/main.c
-[ 51% 15659/30695] //external/f2fs-tools:sload_f2fs.recovery clang fsck/mkquota.c
-[ 51% 15660/30695] //external/f2fs-tools:sload_f2fs.recovery clang fsck/mount.c
-[ 51% 15661/30695] //external/f2fs-tools:sload_f2fs.recovery clang fsck/node.c
-[ 51% 15662/30695] //external/f2fs-tools:sload_f2fs.recovery clang fsck/quotaio.c
-[ 51% 15663/30695] //external/f2fs-tools:sload_f2fs.recovery clang fsck/quotaio_tree.c
-[ 51% 15664/30695] //external/f2fs-tools:sload_f2fs.recovery clang fsck/quotaio_v2.c
-[ 51% 15665/30695] //external/f2fs-tools:sload_f2fs.recovery clang fsck/segment.c
-[ 51% 15666/30695] //external/f2fs-tools:sload_f2fs.recovery clang fsck/xattr.c
-[ 51% 15667/30695] //external/f2fs-tools:sload_f2fs.recovery clang lib/libf2fs.c
-[ 51% 15668/30695] //external/f2fs-tools:sload_f2fs.recovery clang lib/libf2fs_io.c
-[ 51% 15669/30695] //external/f2fs-tools:sload_f2fs.recovery clang lib/libf2fs_zoned.c
-[ 51% 15670/30695] //external/f2fs-tools:sload_f2fs.recovery clang lib/nls_utf8.c
-[ 51% 15671/30695] //external/f2fs-tools:sload_f2fs.recovery clang fsck/compress.c
-[ 51% 15672/30695] //external/f2fs-tools:sload_f2fs.recovery clang fsck/fsck.c
-[ 51% 15673/30695] //external/f2fs-tools:sload_f2fs.recovery clang fsck/sload.c
-[ 51% 15674/30695] //external/bc:strgen link strgen [linux_glibc]
-[ 51% 15675/30695] //system/sepolicy/contexts:system_ext_file_contexts building contexts: system_ext_file_contexts [common]
-[ 51% 15676/30695] //build/soong/scripts:uffd_gc_utils python library archive [linux_glibc]
-[ 51% 15677/30695] //system/update_engine:update_metadata-protos static link update_metadata-protos.a
-[ 51% 15678/30695] //system/update_engine:update_metadata-protos clang++ proto/update_engine/update_metadata.pb.cc
-[ 51% 15679/30695] //system/core/init:vendor_init clang++ vendor_init.cpp
-[ 51% 15680/30695] //system/libziparchive:ziptool.recovery clang++ ziptool.cpp
-[ 51% 15681/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/vendor/lib64/android.hardware.health@1.0.so
-[ 51% 15682/30695] target Prebuilt: libhidlbase.vendor (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libhidlbase.vendor_intermediates/libhidlbase.vendor.so)
-[ 51% 15683/30695] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/vendor/lib64/libutils.so
-[ 51% 15684/30695] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/lib64/libvintf.so
-[ 51% 15685/30695] host Prebuilt: assemble_vintf (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/obj/EXECUTABLES/assemble_vintf_intermediates/assemble_vintf)
-[ 51% 15686/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib64/android.hardware.health@1.0.so
-[ 51% 15687/30695] target Strip: libflashutils (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libflashutils_intermediates/libflashutils.so)
-[ 51% 15688/30695] target Prebuilt: libext2_quota (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libext2_quota_intermediates/libext2_quota.so)
-[ 51% 15689/30695] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/system/lib64/libext2fs.so
-[ 51% 15690/30695] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/system/lib64/libext2_blkid.so
-[ 51% 15691/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib64/libext2_misc.so
-[ 51% 15692/30695] target Prebuilt: libpcre2 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libpcre2_intermediates/libpcre2.so)
-[ 51% 15693/30695] target Prebuilt: libpackagelistparser (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libpackagelistparser_intermediates/libpackagelistparser.so)
-[ 51% 15694/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib64/android.hardware.boot@1.1.so
-[ 51% 15695/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib64/libcrypto_utils.so
-[ 51% 15696/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib64/android.system.keystore2-V5-ndk.so
-[ 51% 15697/30695] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/system/lib64/android.hardware.security.keymint-V4-ndk.so
-[ 51% 15698/30695] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/system/lib64/libhardware.so
-[ 51% 15699/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib64/android.security.aaid_aidl-cpp.so
-[ 51% 15700/30695] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/system/lib64/android.hardware.keymaster@4.0.so
-[ 51% 15701/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib64/android.security.compat-ndk.so
-[ 51% 15702/30695] target Prebuilt: android.hardware.security.sharedsecret-V1-ndk (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/android.hardware.security.sharedsecret-V1-ndk_intermediates/android.hardware.security.sharedsecret-V1-ndk.so)
-[ 51% 15703/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib64/libkeymint.so
-[ 51% 15704/30695] target Prebuilt: android.hardware.security.rkp-V3-ndk (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/android.hardware.security.rkp-V3-ndk_intermediates/android.hardware.security.rkp-V3-ndk.so)
-[ 51% 15705/30695] target Prebuilt: libpuresoftkeymasterdevice (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libpuresoftkeymasterdevice_intermediates/libpuresoftkeymasterdevice.so)
-[ 51% 15706/30695] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/system/lib64/libkeymaster_messages.so
-[ 51% 15707/30695] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/system/lib64/libsoft_attestation_cert.so
-[ 51% 15708/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib64/libkeystore2_crypto.so
-[ 51% 15709/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib64/libevent.so
-[ 51% 15710/30695] host Prebuilt: check_elf_file (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/obj/EXECUTABLES/check_elf_file_intermediates/check_elf_file)
-[ 51% 15711/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/recovery/root/system/lib64/libhidlbase.so
-[ 51% 15712/30695] target Prebuilt: libutils.recovery (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libutils.recovery_intermediates/libutils.recovery.so)
-[ 51% 15713/30695] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/lib64/libcutils.so
-[ 51% 15714/30695] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/lib64/libvndksupport.so
-[ 51% 15715/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/recovery/root/system/lib64/libfec.so
-[ 51% 15716/30695] target Prebuilt: libcrypto_utils.recovery (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libcrypto_utils.recovery_intermediates/libcrypto_utils.recovery.so)
-[ 51% 15717/30695] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/lib64/libcrypto.so
-[ 51% 15718/30695] target Prebuilt: libext4_utils.recovery (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libext4_utils.recovery_intermediates/libext4_utils.recovery.so)
-[ 51% 15719/30695] target Prebuilt: libsquashfs_utils.recovery (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libsquashfs_utils.recovery_intermediates/libsquashfs_utils.recovery.so)
-[ 51% 15720/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/recovery/root/system/lib64/liblp.so
-[ 51% 15721/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/recovery/root/system/bin/e2fsdroid
-[ 51% 15722/30695] target Prebuilt: libext2_misc.recovery (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libext2_misc.recovery_intermediates/libext2_misc.recovery.so)
-[ 51% 15723/30695] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/lib64/libext2_quota.so
-[ 51% 15724/30695] target Prebuilt: libselinux.recovery (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libselinux.recovery_intermediates/libselinux.recovery.so)
-[ 51% 15725/30695] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/lib64/libpcre2.so
-[ 51% 15726/30695] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/lib64/libpackagelistparser.so
-[ 51% 15727/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/recovery/root/system/lib64/libprocessgroup.so
-[ 51% 15728/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/recovery/root/system/lib64/libbinder.so
-[ 51% 15729/30695] target Prebuilt: mke2fs.conf (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/ETC/mke2fs.conf_intermediates/mke2fs.conf)
-[ 51% 15730/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/vendor/lib64/android.hardware.security.keymint-V1-ndk.so
-[ 51% 15731/30695] target Prebuilt: android.hardware.security.secureclock-V1-ndk.vendor (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/android.hardware.security.secureclock-V1-ndk.vendor_intermediates/android.hardware.security.secureclock-V1-ndk.vendor.so)
-[ 51% 15732/30695] target Prebuilt: android.hardware.boot-V1-ndk_32 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj_arm/SHARED_LIBRARIES/android.hardware.boot-V1-ndk_intermediates/android.hardware.boot-V1-ndk.so)
-[ 51% 15733/30695] target Prebuilt: android.hardware.boot@1.0_32 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj_arm/SHARED_LIBRARIES/android.hardware.boot@1.0_intermediates/android.hardware.boot@1.0.so)
-[ 51% 15734/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib/android.hardware.boot@1.1.so
-[ 51% 15735/30695] target Prebuilt: android.hardware.security.keymint-V4-ndk_32 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj_arm/SHARED_LIBRARIES/android.hardware.security.keymint-V4-ndk_intermediates/android.hardware.security.keymint-V4-ndk.so)
-[ 51% 15736/30695] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/system/lib/android.hardware.security.secureclock-V1-ndk.so
-[ 51% 15737/30695] target Prebuilt: android.hardware.confirmationui@1.0_32 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj_arm/SHARED_LIBRARIES/android.hardware.confirmationui@1.0_intermediates/android.hardware.confirmationui@1.0.so)
-[ 51% 15738/30695] target Prebuilt: android.hardware.keymaster@4.0_32 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj_arm/SHARED_LIBRARIES/android.hardware.keymaster@4.0_intermediates/android.hardware.keymaster@4.0.so)
-[ 51% 15739/30695] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/system/lib/android.hardware.keymaster@3.0.so
-[ 51% 15740/30695] target Prebuilt: android.hardware.gatekeeper-V1-ndk_32 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj_arm/SHARED_LIBRARIES/android.hardware.gatekeeper-V1-ndk_intermediates/android.hardware.gatekeeper-V1-ndk.so)
-[ 51% 15741/30695] target Prebuilt: android.hardware.gatekeeper@1.0_32 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj_arm/SHARED_LIBRARIES/android.hardware.gatekeeper@1.0_intermediates/android.hardware.gatekeeper@1.0.so)
-[ 51% 15742/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib/android.hardware.health@1.0.so
-[ 51% 15743/30695] target Prebuilt: android.hardware.keymaster@4.1_32 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj_arm/SHARED_LIBRARIES/android.hardware.keymaster@4.1_intermediates/android.hardware.keymaster@4.1.so)
-[ 51% 15744/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib/android.hardware.security.rkp-V3-ndk.so
-[ 51% 15745/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib/android.hardware.security.sharedsecret-V1-ndk.so
-[ 51% 15746/30695] target Prebuilt: android.hardware.weaver-V2-ndk_32 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj_arm/SHARED_LIBRARIES/android.hardware.weaver-V2-ndk_intermediates/android.hardware.weaver-V2-ndk.so)
-[ 51% 15747/30695] target Prebuilt: android.hardware.weaver@1.0_32 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj_arm/SHARED_LIBRARIES/android.hardware.weaver@1.0_intermediates/android.hardware.weaver@1.0.so)
-[ 51% 15748/30695] target Prebuilt: android.security.apc-ndk_32 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj_arm/SHARED_LIBRARIES/android.security.apc-ndk_intermediates/android.security.apc-ndk.so)
-[ 51% 15749/30695] target Prebuilt: android.security.authorization-ndk_32 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj_arm/SHARED_LIBRARIES/android.security.authorization-ndk_intermediates/android.security.authorization-ndk.so)
-[ 51% 15750/30695] target Prebuilt: android.security.maintenance-ndk_32 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj_arm/SHARED_LIBRARIES/android.security.maintenance-ndk_intermediates/android.security.maintenance-ndk.so)
-[ 51% 15751/30695] target Prebuilt: android.system.keystore2-V4-ndk_32 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj_arm/SHARED_LIBRARIES/android.system.keystore2-V4-ndk_intermediates/android.system.keystore2-V4-ndk.so)
-[ 51% 15752/30695] target Prebuilt: lib_android_keymaster_keymint_utils_32 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj_arm/SHARED_LIBRARIES/lib_android_keymaster_keymint_utils_intermediates/lib_android_keymaster_keymint_utils.so)
-[ 51% 15753/30695] target Prebuilt: libhardware_32 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj_arm/SHARED_LIBRARIES/libhardware_intermediates/libhardware.so)
-[ 51% 15754/30695] target Prebuilt: libselinux_32 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj_arm/SHARED_LIBRARIES/libselinux_intermediates/libselinux.so)
-[ 51% 15755/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib/libpcre2.so
-[ 51% 15756/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib/libpackagelistparser.so
-[ 51% 15757/30695] target Prebuilt: libz_32 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj_arm/SHARED_LIBRARIES/libz_intermediates/libz.so)
-[ 51% 15758/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib64/libsquashfs_utils.so
-[ 51% 15759/30695] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/lib64/libcutils.so
-[ 51% 15760/30695] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/lib64/libprocessgroup.so
-[ 51% 15761/30695] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/lib64/libprotobuf-cpp-lite.so
-[ 51% 15762/30695] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/lib64/libhidl-gen-utils.so
-[ 51% 15763/30695] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/lib64/libhidlmetadata.so
-[ 51% 15764/30695] host Prebuilt: host_init_verifier (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/obj/EXECUTABLES/host_init_verifier_intermediates/host_init_verifier)
-[ 51% 15765/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/recovery/root/system/lib64/libziparchive.so
-[ 51% 15766/30695] target Prebuilt: libbootloader_message_32 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj_arm/SHARED_LIBRARIES/libbootloader_message_intermediates/libbootloader_message.so)
-[ 51% 15767/30695] target Prebuilt: libfs_mgr_32 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj_arm/SHARED_LIBRARIES/libfs_mgr_intermediates/libfs_mgr.so)
-[ 51% 15768/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib/libcrypto_utils.so
-[ 51% 15769/30695] target Prebuilt: libext4_utils_32 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj_arm/SHARED_LIBRARIES/libext4_utils_intermediates/libext4_utils.so)
-[ 51% 15770/30695] target Prebuilt: libext2_uuid_32 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj_arm/SHARED_LIBRARIES/libext2_uuid_intermediates/libext2_uuid.so)
-[ 51% 15771/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib/libsquashfs_utils.so
-[ 51% 15772/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib/libsparse.so
-[ 51% 15773/30695] target Prebuilt: libasyncio_32 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj_arm/SHARED_LIBRARIES/libasyncio_intermediates/libasyncio.so)
-[ 51% 15774/30695] target SharedLib: libblkid (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libblkid_intermediates/LINKED/libblkid.so)
-[ 51% 15775/30695] target Strip: libutil-linux_32 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj_arm/SHARED_LIBRARIES/libutil-linux_intermediates/libutil-linux.so)
-[ 51% 15776/30695] target Strip: libbmlutils_32 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj_arm/SHARED_LIBRARIES/libbmlutils_intermediates/libbmlutils.so)
-[ 51% 15777/30695] target Prebuilt: libboot_control_client_32 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj_arm/SHARED_LIBRARIES/libboot_control_client_intermediates/libboot_control_client.so)
-[ 51% 15778/30695] target Prebuilt: libchrome_32 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj_arm/SHARED_LIBRARIES/libchrome_intermediates/libchrome.so)
-[ 51% 15779/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib64/libexfat_twrp.so
-[ 51% 15780/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib/libext2_com_err.so
-[ 51% 15781/30695] target Prebuilt: libf2fs_sparseblock_32 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj_arm/SHARED_LIBRARIES/libf2fs_sparseblock_intermediates/libf2fs_sparseblock.so)
-[ 51% 15782/30695] target Strip: libmtdutils_32 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj_arm/SHARED_LIBRARIES/libmtdutils_intermediates/libmtdutils.so)
-[ 51% 15783/30695] target Strip: libmmcutils_32 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj_arm/SHARED_LIBRARIES/libmmcutils_intermediates/libmmcutils.so)
-[ 51% 15784/30695] target Prebuilt: libfscrypt_32 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj_arm/SHARED_LIBRARIES/libfscrypt_intermediates/libfscrypt.so)
-[ 51% 15785/30695] target Prebuilt: libgatekeeper_aidl_32 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj_arm/SHARED_LIBRARIES/libgatekeeper_aidl_intermediates/libgatekeeper_aidl.so)
-[ 51% 15786/30695] target SharedLib: libgpt_twrp (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libgpt_twrp_intermediates/LINKED/libgpt_twrp.so)
-[ 51% 15787/30695] target Prebuilt: libhwbinder_32 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj_arm/SHARED_LIBRARIES/libhwbinder_intermediates/libhwbinder.so)
-[ 51% 15788/30695] target Prebuilt: libkeymaster4_1support_32 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj_arm/SHARED_LIBRARIES/libkeymaster4_1support_intermediates/libkeymaster4_1support.so)
-[ 51% 15789/30695] target Prebuilt: libkeymaster4support_32 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj_arm/SHARED_LIBRARIES/libkeymaster4support_intermediates/libkeymaster4support.so)
-[ 51% 15790/30695] target Prebuilt: libkeymaster_messages_32 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj_arm/SHARED_LIBRARIES/libkeymaster_messages_intermediates/libkeymaster_messages.so)
-[ 51% 15791/30695] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/system/lib/libkeymaster_portable.so
-[ 51% 15792/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib/libpuresoftkeymasterdevice.so
-[ 51% 15793/30695] target Prebuilt: libsoft_attestation_cert_32 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj_arm/SHARED_LIBRARIES/libsoft_attestation_cert_intermediates/libsoft_attestation_cert.so)
-[ 51% 15794/30695] target Prebuilt: libkeymint_support_32 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj_arm/SHARED_LIBRARIES/libkeymint_support_intermediates/libkeymint_support.so)
-[ 51% 15795/30695] target Prebuilt: libkeystore-attestation-application-id_32 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj_arm/SHARED_LIBRARIES/libkeystore-attestation-application-id_intermediates/libkeystore-attestation-application-id.so)
-[ 51% 15796/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/vendor/lib/android.hardware.security.secureclock-V1-ndk.so
-[ 51% 15797/30695] target Prebuilt: libc++.vendor_32 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj_arm/SHARED_LIBRARIES/libc++.vendor_intermediates/libc++.vendor.so)
-[ 51% 15798/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/vendor/lib/libbase.so
-[ 51% 15799/30695] target Prebuilt: libkeyutils_32 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj_arm/SHARED_LIBRARIES/libkeyutils_intermediates/libkeyutils.so)
-[ 51% 15800/30695] target Prebuilt: libprotobuf-cpp-lite_32 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj_arm/SHARED_LIBRARIES/libprotobuf-cpp-lite_intermediates/libprotobuf-cpp-lite.so)
-[ 51% 15801/30695] target Prebuilt: libsysutils_32 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj_arm/SHARED_LIBRARIES/libsysutils_intermediates/libsysutils.so)
-[ 51% 15802/30695] target SharedLib: libtar (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libtar_intermediates/LINKED/libtar.so)
-[ 51% 15803/30695] target Prebuilt: libkeystoreinfo_32 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj_arm/SHARED_LIBRARIES/libkeystoreinfo_intermediates/libkeystoreinfo.so)
-[ 51% 15804/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib64/libtwadbbu.so
-[ 51% 15805/30695] target Strip: libtwrpdigest_32 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj_arm/SHARED_LIBRARIES/libtwrpdigest_intermediates/libtwrpdigest.so)
-[ 51% 15806/30695] target SharedLib: libtwrpmtp-ffs (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libtwrpmtp-ffs_intermediates/LINKED/libtwrpmtp-ffs.so)
-[ 51% 15807/30695] target Prebuilt: libusbhost_32 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj_arm/SHARED_LIBRARIES/libusbhost_intermediates/libusbhost.so)
-[ 51% 15808/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/recovery/root/system/lib64/libjsoncpp.so
-[ 51% 15809/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/recovery/root/system/lib64/liblzma.so
-[ 51% 15810/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/recovery/root/system/bin/mke2fs
-[ 51% 15811/30695] target Prebuilt: libext2_e2p.recovery (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libext2_e2p.recovery_intermediates/libext2_e2p.recovery.so)
-[ 51% 15812/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/recovery/root/system/lib64/liblz4.so
-[ 51% 15813/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/recovery/root/system/lib64/libicuuc.so
-[ 51% 15814/30695] //bootable/recovery/aeraui:aera-audio-null-bridge raw librustlibs.rs
-[ 51% 15815/30695] //frameworks/hardware/interfaces/stats/1.0:android.frameworks.stats@1.0 link android.frameworks.stats@1.0.so
-[ 51% 15816/30695] //hardware/interfaces/authsecret/1.0:android.hardware.authsecret@1.0 link android.hardware.authsecret@1.0.so
-[ 51% 15817/30695] //hardware/interfaces/confirmationui/aidl:android.hardware.confirmationui-V1-ndk strip android.hardware.confirmationui-V1-ndk.so [arm]
-[ 51% 15818/30695] //hardware/interfaces/confirmationui/1.0:android.hardware.confirmationui@1.0 generate toc android.hardware.confirmationui@1.0.so [arm]
-[ 51% 15819/30695] //hardware/interfaces/gatekeeper/aidl:android.hardware.gatekeeper-V1-ndk generate toc android.hardware.gatekeeper-V1-ndk.so [arm]
-[ 51% 15820/30695] //hardware/interfaces/gatekeeper/1.0:android.hardware.gatekeeper@1.0 generate toc android.hardware.gatekeeper@1.0.so [arm]
+[ 62% 19318/30695] //external/e2fsprogs/e2fsck:e2fsck clang pass4.c
+[ 62% 19319/30695] //external/e2fsprogs/e2fsck:e2fsck clang pass5.c
+[ 62% 19320/30695] //external/e2fsprogs/e2fsck:e2fsck clang logfile.c
+[ 62% 19321/30695] //external/e2fsprogs/e2fsck:e2fsck clang journal.c
+[ 62% 19322/30695] //external/e2fsprogs/e2fsck:e2fsck clang recovery.c
+[ 62% 19323/30695] //external/e2fsprogs/e2fsck:e2fsck clang revoke.c
+[ 62% 19324/30695] //external/e2fsprogs/e2fsck:e2fsck clang badblocks.c
+[ 62% 19325/30695] //external/e2fsprogs/e2fsck:e2fsck clang util.c
+[ 62% 19326/30695] //external/e2fsprogs/e2fsck:e2fsck clang unix.c
+[ 62% 19327/30695] //external/e2fsprogs/e2fsck:e2fsck clang dirinfo.c
+[ 62% 19328/30695] //external/e2fsprogs/e2fsck:e2fsck clang dx_dirinfo.c
+[ 62% 19329/30695] //external/e2fsprogs/e2fsck:e2fsck clang ehandler.c
+[ 62% 19330/30695] //external/e2fsprogs/e2fsck:e2fsck clang message.c
+[ 62% 19331/30695] //external/e2fsprogs/e2fsck:e2fsck clang problem.c
+[ 62% 19332/30695] //external/e2fsprogs/e2fsck:e2fsck clang ea_refcount.c
+[ 62% 19333/30695] //external/e2fsprogs/e2fsck:e2fsck clang quota.c
+[ 62% 19334/30695] //external/e2fsprogs/e2fsck:e2fsck clang region.c
+[ 62% 19335/30695] //external/e2fsprogs/e2fsck:e2fsck clang rehash.c
+[ 62% 19336/30695] //external/e2fsprogs/e2fsck:e2fsck clang sigcatcher.c
+[ 62% 19337/30695] //external/e2fsprogs/e2fsck:e2fsck clang readahead.c
+[ 63% 19338/30695] //external/e2fsprogs/e2fsck:e2fsck clang extents.c
+[ 63% 19339/30695] //external/e2fsprogs/e2fsck:e2fsck clang encrypted_files.c
+[ 63% 19340/30695] //system/sepolicy:file_contexts.concat.tmp generate file_contexts.concat.tmp [common]
+[ 63% 19341/30695] //system/sepolicy:file_contexts_bin_gen raw genrule.sbox.textproto [common]
+[ 63% 19342/30695] //external/e2fsprogs/contrib/android:e2fsdroid strip e2fsdroid
+[ 63% 19343/30695] //system/vold:fscryptpolicyget clang++ fscryptpolicyget.cpp
+[ 63% 19344/30695] //external/libfuse:fusermount3 clang util/fusermount.c
+[ 63% 19345/30695] //external/libfuse:fusermount3 clang lib/mount_util.c
+[ 63% 19346/30695] //system/hwservicemanager:hwservicemanager clang++ service.cpp
+[ 63% 19347/30695] //build/soong/scripts:gen_build_prop embedded python archive [linux_glibc]
+[ 63% 19348/30695] /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/zip2zip -i /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/icu/icu4j/icu4j/linux_glibc_common/javac/icu4j.jar -o /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/icu/icu4j/icu4j/linux_glibc_common/local-javac-header/icu4j.jar -x 'META-INF/services/**/*'
+[ 63% 19349/30695] //system/core/init:init_first_stage clang++ block_dev_initializer.cpp
+[ 63% 19350/30695] //system/core/init:init_first_stage clang++ devices.cpp
+[ 63% 19351/30695] //system/core/init:init_first_stage clang++ first_stage_console.cpp
+[ 63% 19352/30695] //system/core/init:init_first_stage clang++ first_stage_init.cpp
+[ 63% 19353/30695] //system/core/init:init_first_stage clang++ first_stage_main.cpp
+[ 63% 19354/30695] //system/core/init:init_first_stage clang++ reboot_utils.cpp
+[ 63% 19355/30695] //system/core/init:init_first_stage clang++ first_stage_mount.cpp
+[ 63% 19356/30695] //system/core/init:init_first_stage clang++ selabel.cpp
+[ 63% 19357/30695] //system/core/init:init_first_stage clang++ service_utils.cpp
+[ 63% 19358/30695] //system/core/init:init_first_stage clang++ snapuserd_transition.cpp
+[ 63% 19359/30695] //system/core/init:init_first_stage clang++ switch_root.cpp
+[ 63% 19360/30695] //system/core/init:init_first_stage clang++ uevent_listener.cpp
+system/core/init/uevent_listener.cpp:196:19: warning: ISO C++ requires field designators to be specified in declaration order; field 'events' will be initialized after field 'fd' [-Wreorder-init-list]
+  196 |             .fd = device_fd_.get(),
+      |             ~~~~~~^~~~~~~~~~~~~~~~
+system/core/init/uevent_listener.cpp:195:23: note: previous initialization for field 'events' is here
+  195 |             .events = POLLIN,
+      |                       ^~~~~~
+bionic/libc/kernel/uapi/asm-generic/poll.h:9:16: note: expanded from macro 'POLLIN'
+    9 | #define POLLIN 0x0001
+      |                ^~~~~~
+1 warning generated.
+[ 63% 19361/30695] //system/core/init:init_first_stage clang++ util.cpp
+[ 63% 19362/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/bootable/recovery/init_recovery.rc/android_recovery_arm64_armv8-a/init.rc
+[ 63% 19363/30695] //system/core/init:init_first_stage rustc generated_rust_staticlib/librustlibs.rs
+[ 63% 19364/30695] //system/security/keystore2:keystore2 clippy src/keystore2_main.rs
+[ 63% 19365/30695] //system/security/keystore:keystore_cli_v2 link keystore_cli_v2
+[ 63% 19366/30695] //system/apex/proto:lib_apex_manifest_proto_lite clang++ proto/system/apex/proto/apex_manifest.pb.cc [linux_glibc]
+[ 63% 19367/30695] //build/soong/linkerconfig/proto:lib_linker_config_proto_lite clang++ proto/build/soong/linkerconfig/proto/linker_config.pb.cc [linux_glibc]
+[ 63% 19368/30695] //build/make/tools/aconfig/aconfig_storage_read_api:libaconfig_storage_read_api_cc generate toc libaconfig_storage_read_api_cc.so [arm]
+[ 63% 19369/30695] //packages/modules/adb/crypto:libadb_crypto strip libadb_crypto.so
+[ 63% 19370/30695] //packages/modules/adb/crypto:libadb_crypto static link libadb_crypto.a
+[ 63% 19371/30695] //packages/modules/adb/crypto:libadb_crypto_static clang++ key.cpp
+[ 63% 19372/30695] //packages/modules/adb/crypto:libadb_crypto_static clang++ rsa_2048_key.cpp
+[ 63% 19373/30695] //packages/modules/adb/crypto:libadb_crypto_static clang++ x509_generator.cpp
+[ 63% 19374/30695] //packages/modules/adb/pairing_auth:libadb_pairing_auth_static clang++ aes_128_gcm.cpp
+[ 63% 19375/30695] //packages/modules/adb/pairing_auth:libadb_pairing_auth_static clang++ pairing_auth.cpp
+[ 63% 19376/30695] //packages/modules/adb/pairing_connection:libadb_pairing_connection_static clang++ pairing_connection.cpp
+[ 63% 19377/30695] //packages/modules/adb/pairing_connection:libadb_pairing_server_static clang++ pairing_server.cpp
+[ 63% 19378/30695] //packages/modules/adb/proto:libadb_protos static link libadb_protos.a
+[ 63% 19379/30695] //packages/modules/adb/proto:libadb_protos_static clang++ proto/packages/modules/adb/proto/adb_known_hosts.pb.cc
+[ 63% 19380/30695] //packages/modules/adb/proto:libadb_protos_static clang++ proto/packages/modules/adb/proto/key_type.pb.cc
+[ 63% 19381/30695] //packages/modules/adb/proto:libadb_protos_static clang++ proto/packages/modules/adb/proto/pairing.pb.cc
+[ 63% 19382/30695] //packages/modules/adb:libadb_sysdeps clang++ sysdeps/env.cpp
+[ 63% 19383/30695] //packages/modules/adb:libadb_sysdeps static link libadb_sysdeps.a
+[ 63% 19384/30695] //packages/modules/adb/tls:libadb_tls_connection strip libadb_tls_connection.so
+[ 63% 19385/30695] //packages/modules/adb/tls:libadb_tls_connection static link libadb_tls_connection.a
+[ 63% 19386/30695] //packages/modules/adb/tls:libadb_tls_connection_static clang++ adb_ca_list.cpp
+[ 63% 19387/30695] //packages/modules/adb/tls:libadb_tls_connection_static clang++ tls_connection.cpp
+[ 63% 19388/30695] //packages/modules/adb/libs/adbconnection:libadbconnection_server strip libadbconnection_server.so
+[ 63% 19389/30695] //packages/modules/adb/libs/adbconnection:libadbconnection_server static link libadbconnection_server.a
+[ 63% 19390/30695] //packages/modules/adb:libadbd static link libadbd.a
+[ 63% 19391/30695] //frameworks/native/libs/adbd_auth:libadbd_auth generate toc libadbd_auth.so
+[ 63% 19392/30695] //packages/modules/adb:libadbd_core static link libadbd_core.a
+[ 63% 19393/30695] //packages/modules/adb/libs/libadbd_fs:libadbd_fs generate toc libadbd_fs.so
+[ 63% 19394/30695] //packages/modules/adb:libadbd_services clang++ daemon/file_sync_service.cpp
+[ 63% 19395/30695] //packages/modules/adb:libadbd_services clang++ daemon/services.cpp
+[ 63% 19396/30695] //packages/modules/adb:libadbd_services clang++ daemon/shell_service.cpp
+[ 63% 19397/30695] //packages/modules/adb:libadbd_services clang++ daemon/tradeinmode.cpp
+[ 63% 19398/30695] //packages/modules/adb:libadbd_services clang++ shell_service_protocol.cpp
+[ 63% 19399/30695] //packages/modules/adb:libadbd_services clang++ daemon/framebuffer_service.cpp
+[ 63% 19400/30695] //packages/modules/adb:libadbd_services clang++ daemon/mdns.cpp
+[ 63% 19401/30695] //packages/modules/adb:libadbd_services clang++ daemon/restart_service.cpp
+[ 63% 19402/30695] //bootable/recovery/aeraui:libaera_android_adb_rescue clang++ features/developer/android_adb_rescue.cpp
+[ 63% 19403/30695] //bootable/recovery/aeraui:libaera_android_adb_rescue clang++ features/backup/android_packages_xml.cpp
+[ 63% 19404/30695] //external/libfuse:libaera_fuse3 clang lib/fuse.c
+[ 63% 19405/30695] //external/libfuse:libaera_fuse3 clang lib/fuse_loop.c
+[ 63% 19406/30695] //external/libfuse:libaera_fuse3 clang lib/aera_loop_single.c
+[ 63% 19407/30695] //external/libfuse:libaera_fuse3 clang lib/fuse_lowlevel.c
+[ 63% 19408/30695] //external/libfuse:libaera_fuse3 clang lib/fuse_opt.c
+[ 63% 19409/30695] //external/libfuse:libaera_fuse3 clang lib/fuse_signals.c
+[ 63% 19410/30695] //external/libfuse:libaera_fuse3 clang lib/buffer.c
+[ 63% 19411/30695] //external/libfuse:libaera_fuse3 clang lib/cuse_lowlevel.c
+[ 63% 19412/30695] //external/libfuse:libaera_fuse3 clang lib/helper.c
+[ 63% 19413/30695] //external/libfuse:libaera_fuse3 clang lib/modules/subdir.c
+[ 63% 19414/30695] //external/libfuse:libaera_fuse3 clang lib/mount_util.c
+[ 63% 19415/30695] //external/libfuse:libaera_fuse3 clang lib/fuse_log.c
+[ 63% 19416/30695] //external/libfuse:libaera_fuse3 clang lib/compat.c
+[ 63% 19417/30695] //external/libfuse:libaera_fuse3 clang lib/util.c
+[ 63% 19418/30695] //external/libfuse:libaera_fuse3 clang lib/mount.c
+[ 63% 19419/30695] //bootable/recovery/aeraui/platform:libaera_recovery_host clang++ aera_backend.cpp
+[ 63% 19420/30695] //bootable/recovery/aeraui/platform:libaera_recovery_host clang++ screen_lock.cpp
+[ 63% 19421/30695] //bootable/recovery/aeraui/platform:libaera_recovery_host clang++ aera_log.cpp
+[ 63% 19422/30695] //system/core/init:init_second_stage.recovery link init
+[ 63% 19423/30695] //bootable/recovery/aeraui/platform:libaera_recovery_host clang++ aera_message.cpp
+[ 63% 19424/30695] //bootable/recovery/aeraui/platform:libaera_recovery_host clang++ aera_terminal.cpp
+[ 63% 19425/30695] //bootable/recovery/aeraui/platform:libaera_recovery_host clang++ aera_screen_timer.cpp
+[ 63% 19426/30695] //bootable/recovery/aeraui/platform:libaera_recovery_host clang++ aera_xml_support.cpp
+[ 63% 19427/30695] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dec/alpha_dec.c
+[ 63% 19428/30695] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dec/buffer_dec.c
+[ 63% 19429/30695] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dec/frame_dec.c
+[ 63% 19430/30695] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dec/idec_dec.c
+[ 63% 19431/30695] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dec/io_dec.c
+[ 63% 19432/30695] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dec/quant_dec.c
+[ 63% 19433/30695] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dec/tree_dec.c
+[ 63% 19434/30695] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dec/vp8_dec.c
+[ 63% 19435/30695] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dec/vp8l_dec.c
+[ 63% 19436/30695] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dec/webp_dec.c
+[ 63% 19437/30695] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dsp/alpha_processing.c
+[ 63% 19438/30695] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dsp/alpha_processing_neon.c
+[ 63% 19439/30695] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dsp/cpu.c
+[ 63% 19440/30695] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dsp/dec.c
+[ 63% 19441/30695] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dsp/dec_clip_tables.c
+[ 63% 19442/30695] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dsp/dec_neon.c
+[ 63% 19443/30695] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dsp/filters.c
+[ 63% 19444/30695] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dsp/filters_neon.c
+[ 63% 19445/30695] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dsp/lossless.c
+[ 63% 19446/30695] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dsp/lossless_neon.c
+[ 63% 19447/30695] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dsp/rescaler.c
+[ 63% 19448/30695] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dsp/upsampling.c
+[ 63% 19449/30695] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dsp/upsampling_neon.c
+[ 63% 19450/30695] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dsp/yuv.c
+[ 63% 19451/30695] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/dsp/yuv_neon.c
+[ 63% 19452/30695] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/utils/bit_reader_utils.c
+[ 63% 19453/30695] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/utils/color_cache_utils.c
+[ 63% 19454/30695] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/utils/filters_utils.c
+[ 63% 19455/30695] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/utils/huffman_utils.c
+[ 63% 19456/30695] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/utils/palette.c
+[ 63% 19457/30695] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/utils/quant_levels_dec_utils.c
+[ 63% 19458/30695] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/utils/random_utils.c
+[ 63% 19459/30695] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/utils/rescaler_utils.c
+[ 63% 19460/30695] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/utils/thread_utils.c
+[ 63% 19461/30695] //bootable/recovery/aeraui/third_party/libwebp:libaera_webp_decoder clang src/utils/utils.c
+[ 63% 19462/30695] //bootable/recovery/aeraui/platform:libaera_recovery_host clang++ aera_ui_host.cpp
+[ 63% 19463/30695] //bootable/recovery/aeraui:libaeraui clang++ components/home_plugin_grid.cpp
+[ 63% 19464/30695] //bootable/recovery/aeraui:libaeraui clang++ components/android_icon.cpp
+[ 63% 19465/30695] //bootable/recovery/aeraui:libaeraui clang++ components/aera_logo.cpp
+[ 63% 19466/30695] //bootable/recovery/aeraui:libaeraui clang++ components/plugin_desktop.cpp
+[ 63% 19467/30695] //bootable/recovery/aeraui:libaeraui clang++ components/picture_decode.cpp
+[ 63% 19468/30695] //bootable/recovery/aeraui:libaeraui clang++ components/matrix_engraving.cpp
+[ 63% 19469/30695] //bootable/recovery/aeraui:libaeraui clang++ components/picture_viewer.cpp
+[ 63% 19470/30695] //bootable/recovery/aeraui:libaeraui clang++ components/power_transition.cpp
+[ 63% 19471/30695] //bootable/recovery/aeraui:libaeraui clang++ components/retroarch_icon.cpp
+[ 63% 19472/30695] //bootable/recovery/aeraui:libaeraui clang++ components/text_edit.cpp
+[ 63% 19473/30695] //bootable/recovery/aeraui:libaeraui clang++ features/security/lock_security.cpp
+[ 63% 19474/30695] //bootable/recovery/aeraui:libaeraui clang++ components/lock_credential.cpp
+[ 63% 19475/30695] //bootable/recovery/aeraui:libaeraui clang++ components/wallpaper.cpp
+[ 63% 19476/30695] //bootable/recovery/aeraui:libaeraui clang++ features/developer/kernel_settings.cpp
+[ 63% 19477/30695] //bootable/recovery/aeraui:libaeraui clang++ components/webkit_icon.cpp
+[ 63% 19478/30695] //bootable/recovery/aeraui:libaeraui clang++ core/gpu_renderer.cpp
+[ 63% 19479/30695] //bootable/recovery/aeraui:libaeraui clang++ core/mali_display.cpp
+[ 63% 19480/30695] //bootable/recovery/aeraui:libaeraui clang++ core/runner.cpp
+[ 63% 19481/30695] //bootable/recovery/aeraui:libaeraui clang++ core/engine.cpp
+[ 63% 19482/30695] //bootable/recovery/aeraui:libaeraui clang++ core/status_bar.cpp
+[ 63% 19483/30695] //bootable/recovery/aeraui:libaeraui clang++ features/artillery/game.cpp
+[ 63% 19484/30695] //bootable/recovery/aeraui:libaeraui clang++ features/backup/app_registration.cpp
+[ 63% 19485/30695] //bootable/recovery/aeraui:libaeraui clang++ features/backup/app_registration_io.cpp
+[ 63% 19486/30695] //bootable/recovery/aeraui:libaeraui clang++ features/backup/incremental_apks.cpp
+[ 63% 19487/30695] //bootable/recovery/aeraui:libaeraui clang++ features/browser/launcher.cpp
+[ 63% 19488/30695] //bootable/recovery/aeraui:libaeraui clang++ scenes/mobile_data_scene.cpp
+[ 63% 19489/30695] //bootable/recovery/aeraui:libaeraui clang++ features/browser/session.cpp
+[ 63% 19490/30695] //bootable/recovery/aeraui:libaeraui clang++ features/browser/runtime.cpp
+[ 63% 19491/30695] //bootable/recovery/aeraui:libaeraui clang++ features/doom/launcher.cpp
+[ 63% 19492/30695] //bootable/recovery/aeraui:libaeraui clang++ features/doom/session.cpp
+[ 63% 19493/30695] //bootable/recovery/aeraui:libaeraui clang++ features/files/file_manager.cpp
+[ 63% 19494/30695] //bootable/recovery/aeraui:libaeraui clang++ features/fonts/fontsource.cpp
+[ 63% 19495/30695] //bootable/recovery/aeraui:libaeraui clang++ features/fonts/font_library.cpp
+[ 63% 19496/30695] //bootable/recovery/aeraui:libaeraui clang++ features/fonts/fontsource_download.cpp
+[ 63% 19497/30695] //bootable/recovery/aeraui:libaeraui clang++ features/media/launcher.cpp
+[ 63% 19498/30695] //bootable/recovery/aeraui:libaeraui clang++ features/media/session.cpp
+[ 63% 19499/30695] //bootable/recovery/aeraui:libaeraui clang++ features/nas/smb_browser.cpp
+[ 63% 19500/30695] //bootable/recovery/aeraui:libaeraui clang++ features/plugin_api/launcher.cpp
+[ 63% 19501/30695] //bootable/recovery/aeraui:libaeraui clang++ features/plugin_api/activity.cpp
+[ 63% 19502/30695] //bootable/recovery/aeraui:libaeraui clang++ features/plugin_api/session.cpp
+[ 63% 19503/30695] //bootable/recovery/aeraui:libaeraui clang++ features/browser/web_scene.cpp
+[ 63% 19504/30695] //bootable/recovery/aeraui:libaeraui clang++ features/plugins/console_commands.cpp
+[ 63% 19505/30695] //bootable/recovery/aeraui:libaeraui clang++ features/plugins/store_metadata.cpp
+[ 63% 19506/30695] //bootable/recovery/aeraui:libaeraui clang++ features/update/payload_inspector.cpp
+bootable/recovery/aeraui/features/update/payload_inspector.cpp:124:28: warning: 'MOVE' is deprecated [-Wdeprecated-declarations]
+  124 |     case InstallOperation::MOVE: return "move";
+      |                            ^
+out/soong/.intermediates/system/update_engine/update_metadata-protos/android_arm64_armv8-a_static/gen/proto/update_engine/update_metadata.pb.h:934:3: note: 'MOVE' has been explicitly marked deprecated here
+  934 |   PROTOBUF_DEPRECATED_ENUM static constexpr Type MOVE =
+      |   ^
+external/protobuf/src/google/protobuf/port_def.inc:354:50: note: expanded from macro 'PROTOBUF_DEPRECATED_ENUM'
+  354 | # define PROTOBUF_DEPRECATED_ENUM __attribute__((deprecated))
+      |                                                  ^
+bootable/recovery/aeraui/features/update/payload_inspector.cpp:125:28: warning: 'BSDIFF' is deprecated [-Wdeprecated-declarations]
+  125 |     case InstallOperation::BSDIFF: return "bsdiff";
+      |                            ^
+out/soong/.intermediates/system/update_engine/update_metadata-protos/android_arm64_armv8-a_static/gen/proto/update_engine/update_metadata.pb.h:936:3: note: 'BSDIFF' has been explicitly marked deprecated here
+  936 |   PROTOBUF_DEPRECATED_ENUM static constexpr Type BSDIFF =
+      |   ^
+external/protobuf/src/google/protobuf/port_def.inc:354:50: note: expanded from macro 'PROTOBUF_DEPRECATED_ENUM'
+  354 | # define PROTOBUF_DEPRECATED_ENUM __attribute__((deprecated))
+      |                                                  ^
+2 warnings generated.
+[ 63% 19507/30695] //bootable/recovery/aeraui:libaeraui clang++ features/update/image_zip.cpp
+[ 63% 19508/30695] //bootable/recovery/aeraui:libaeraui clang++ features/update/payload_arb.cpp
+[ 63% 19509/30695] //bootable/recovery/aeraui:libaeraui clang++ features/update/payload_extract.cpp
+[ 63% 19510/30695] //bootable/recovery/aeraui:libaeraui clang++ features/update/payload_targets.cpp
+[ 63% 19511/30695] //bootable/recovery/aeraui:libaeraui clang++ features/recorder/service.cpp
+[ 63% 19512/30695] //bootable/recovery/aeraui:libaeraui clang++ features/retroarch/launcher.cpp
+[ 63% 19513/30695] //bootable/recovery/aeraui:libaeraui clang++ features/retroarch/session.cpp
+[ 63% 19514/30695] //bootable/recovery/aeraui:libaeraui clang++ features/plugins/plugin_manager.cpp
+[ 63% 19515/30695] //bootable/recovery/aeraui:libaeraui clang++ features/streams/launcher.cpp
+[ 63% 19516/30695] //bootable/recovery/aeraui:libaeraui clang++ features/streams/query.cpp
+[ 63% 19517/30695] //bootable/recovery/aeraui:libaeraui clang++ features/streams/session.cpp
+[ 63% 19518/30695] //bootable/recovery/aeraui:libaeraui clang++ features/telegram/launcher.cpp
+[ 63% 19519/30695] //bootable/recovery/aeraui:libaeraui clang++ features/update/update_manager.cpp
+[ 63% 19520/30695] //bootable/recovery/aeraui:libaeraui clang++ localization/catalog/catalog.cpp
+[ 63% 19521/30695] //bootable/recovery/aeraui:libaeraui clang++ localization/catalog/catalog_generated.cpp
+[ 63% 19522/30695] //bootable/recovery/aeraui:libaeraui clang++ features/root/root_manager.cpp
+[ 63% 19523/30695] //bootable/recovery/aeraui:libaeraui clang++ localization/fonts/aera_fallback.cpp
+[ 63% 19524/30695] //bootable/recovery/aeraui:libaeraui clang++ platform/unencrypted_users.cpp
+[ 63% 19525/30695] //bootable/recovery/aeraui:libaeraui clang++ localization/i18n.cpp
+[ 63% 19526/30695] //bootable/recovery/aeraui:libaeraui clang++ scenes/about_scene.cpp
+[ 63% 19527/30695] //bootable/recovery/aeraui:libaeraui clang++ scenes/artillery_scene.cpp
+[ 63% 19528/30695] //bootable/recovery/aeraui:libaeraui clang++ scenes/boot_scene.cpp
+[ 63% 19529/30695] //bootable/recovery/aeraui:libaeraui clang++ scenes/browser_scene.cpp
+[ 63% 19530/30695] //bootable/recovery/aeraui:libaeraui clang++ scenes/decrypt_scene.cpp
+[ 63% 19531/30695] //bootable/recovery/aeraui:libaeraui clang++ scenes/appvault_scene.cpp
+[ 63% 19532/30695] //bootable/recovery/aeraui:libaeraui clang++ scenes/android_adb_rescue_scene.cpp
+[ 63% 19533/30695] //bootable/recovery/aeraui:libaeraui clang++ scenes/developer_scene.cpp
+[ 63% 19534/30695] //bootable/recovery/aeraui:libaeraui clang++ scenes/doom_scene.cpp
+[ 63% 19535/30695] //bootable/recovery/aeraui:libaeraui clang++ scenes/fastboot_scene.cpp
+[ 63% 19536/30695] //bootable/recovery/aeraui:libaeraui clang++ scenes/gallery_scene.cpp
+[ 63% 19537/30695] //bootable/recovery/aeraui:libaeraui clang++ scenes/font_browser.cpp
+[ 63% 19538/30695] //bootable/recovery/aeraui:libaeraui clang++ scenes/generic_plugin_scene.cpp
 == out/error.log
