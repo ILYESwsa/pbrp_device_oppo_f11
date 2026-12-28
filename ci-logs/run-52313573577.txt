@@ -1,258 +1,258 @@
-== Mon Dec 28 16:18:57 UTC 2026 run=52313573577 sha=d70c4fd0028035a0a86ce3a85a293dfbe110d827
+== Mon Dec 28 16:20:59 UTC 2026 run=52313573577 sha=d70c4fd0028035a0a86ce3a85a293dfbe110d827
                total        used        free      shared  buff/cache   available
-Mem:           15988        8015         167          12        7805        7613
+Mem:           15988        6539        1440          12        8008        9090
 Swap:          28671         223       28448
 /dev/root       146G  115G   31G  79% /
 == oom/kill messages
 == last 250 lines of build.log
-[  8% 2526/30695] //system/core/libcutils:libcutils_sockets clang++ socket_local_server_unix.cpp
-[  8% 2527/30695] //system/core/libcutils:libcutils_sockets clang++ socket_network_client_unix.cpp
-[  8% 2528/30695] //system/core/libcutils:libcutils_sockets clang++ sockets_unix.cpp
-[  8% 2529/30695] //system/core/libcutils:libcutils_sockets static link libcutils_sockets.a
-[  8% 2530/30695] //bionic/libdl:libdl_android link libdl_android.so
-[  8% 2531/30695] //external/rust/android-crates-io/crates/env_logger:libenv_logger rustc src/lib.rs [linux_glibc]
-[  8% 2532/30695] //system/libhidl:libhidlbase clang++ base/HidlInternal.cpp [arm]
-[  8% 2533/30695] //system/libhidl:libhidlbase clang++ base/HidlSupport.cpp [arm]
-[  8% 2534/30695] //system/libhidl:libhidlbase clang++ base/Status.cpp [arm]
-[  8% 2535/30695] //system/libhidl:libhidlbase clang++ base/TaskRunner.cpp [arm]
-[  8% 2536/30695] //system/libhidl:libhidlbase clang++ transport/HidlBinderSupport.cpp [arm]
-[  8% 2537/30695] //system/libhidl:libhidlbase clang++ transport/HidlLazyUtils.cpp [arm]
-[  8% 2538/30695] //system/libhidl:libhidlbase clang++ transport/HidlPassthroughSupport.cpp [arm]
-[  8% 2539/30695] //system/libhidl:libhidlbase clang++ transport/HidlTransportSupport.cpp [arm]
-[  8% 2540/30695] //system/libhidl:libhidlbase clang++ transport/HidlTransportUtils.cpp [arm]
-[  8% 2541/30695] //system/libhidl:libhidlbase clang++ transport/LegacySupport.cpp [arm]
-[  8% 2542/30695] //system/libhidl:libhidlbase clang++ transport/ServiceManagement.cpp [arm]
-[  8% 2543/30695] //system/libhidl:libhidlbase clang++ transport/Static.cpp [arm]
-[  8% 2544/30695] //system/libhidl:libhidlbase clang++ android/hidl/manager/1.0/ServiceManagerAll.cpp [arm]
-[  8% 2545/30695] //system/libhidl:libhidlbase clang++ android/hidl/manager/1.0/ServiceNotificationAll.cpp [arm]
-[  8% 2546/30695] //system/libhidl:libhidlbase clang++ android/hidl/manager/1.1/ServiceManagerAll.cpp [arm]
-[  8% 2547/30695] //system/libhidl:libhidlbase clang++ android/hidl/manager/1.2/ClientCallbackAll.cpp [arm]
-[  8% 2548/30695] //system/libhidl:libhidlbase clang++ android/hidl/manager/1.2/ServiceManagerAll.cpp [arm]
-[  8% 2549/30695] //system/libhidl:libhidlbase clang++ android/hidl/base/1.0/BaseAll.cpp [arm]
-[  8% 2550/30695] //system/libhidl:libhidlbase clang++ android/hidl/base/1.0/types.cpp [arm]
-[  8% 2551/30695] //system/libhwbinder:libhwbinder-impl-internal static link libhwbinder-impl-internal.a [arm]
-[  8% 2552/30695] //external/rust/android-crates-io/crates/icu_casemap_data:libicu_casemap_data rustc src/lib.rs [arm]
-[  8% 2553/30695] //external/rust/android-crates-io/crates/icu_properties:libicu_properties rustc src/lib.rs [arm]
-[  8% 2554/30695] //external/rust/android-crates-io/crates/icu_provider_baked:libicu_provider_baked rustc src/lib.rs
-[  8% 2555/30695] //hardware/interfaces/keymaster/4.0/support:libkeymaster4support link libkeymaster4support.so
-[  8% 2556/30695] //external/rust/android-crates-io/crates/potential_utf:libpotential_utf rustc src/lib.rs
-[  8% 2557/30695] //system/keymaster:libpuresoftkeymasterdevice link libpuresoftkeymasterdevice.so
-[  8% 2558/30695] //external/rust/android-crates-io/crates/tinytemplate:libtinytemplate rustc src/lib.rs [linux_glibc]
-[  8% 2559/30695] //system/core/libvndksupport:libvndksupport generate stubs libvndksupport.map.txt
-[  8% 2560/30695] //external/zlib:libz clang adler32.c
-[  8% 2561/30695] //external/zlib:libz clang adler32_simd.c
-[  8% 2562/30695] //external/zlib:libz clang compress.c
-[  8% 2563/30695] //external/zlib:libz clang cpu_features.c
-[  8% 2564/30695] //external/zlib:libz clang crc32.c
-[  8% 2565/30695] //external/zlib:libz clang crc32_simd.c
-[  8% 2566/30695] //external/zlib:libz clang crc_folding.c
-[  8% 2567/30695] //external/zlib:libz clang deflate.c
-[  8% 2568/30695] //external/zlib:libz clang gzclose.c
-[  8% 2569/30695] //external/zlib:libz clang gzlib.c
-[  8% 2570/30695] //external/zlib:libz clang gzread.c
-[  8% 2571/30695] //external/zlib:libz clang gzwrite.c
-[  8% 2572/30695] //external/zlib:libz clang infback.c
-[  8% 2573/30695] //external/zlib:libz clang inffast.c
-[  8% 2574/30695] //external/zlib:libz clang inflate.c
-[  8% 2575/30695] //external/zlib:libz clang inftrees.c
-[  8% 2576/30695] //external/zlib:libz clang trees.c
-[  8% 2577/30695] //external/zlib:libz clang uncompr.c
-[  8% 2578/30695] //external/zlib:libz clang zutil.c
-[  8% 2579/30695] compile /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/go/soong_javac_wrapper/linux_glibc_x86_64/obj/soong_javac_wrapper.a
-[  8% 2580/30695] compile /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/go/zipsync/linux_glibc_x86_64/obj/zipsync.a
-[  8% 2581/30695] HIDL c++-sources: hardware/interfaces/boot/1.0/types.hal hardware/interfaces/boot/1.0/IBootControl.hal hardware/interfaces/current.txt => '/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/boot/1.0/android.hardware.boot@1.0_genc++/gen/android/hardware/boot/1.0/BootControlAll.cpp'
-[  8% 2582/30695] HIDL c++-headers: hardware/interfaces/boot/1.0/types.hal hardware/interfaces/boot/1.0/IBootControl.hal hardware/interfaces/current.txt => '/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/boot/1.0/android.hardware.boot@1.0_genc++_headers/gen/android/hardware/boot/1.0/IBootControl.h'
-[  8% 2583/30695] rm -rf "/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/confirmationui/aidl/android.hardware.confirmationui_interface/dump" && mkdir -p "/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/confirmationui/aidl/android.hardware.confirmationui_interface/dump" && /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/aidl --dumpapi -Ihardware/interfaces/confirmationui/aidl --structured --stability vintf -p/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/security/keymint/aidl/android.hardware.security.keymint_interface/4/preprocessed.aidl --out /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/confirmationui/aidl/android.hardware.confirmationui_interface/dump hardware/interfaces/confirmationui/aidl/android/hardware/confirmationui/IConfirmationResultCallback.aidl hardware/interfaces/confirmationui/aidl/android/hardware/confirmationui/IConfirmationUI.aidl hardware/interfaces/confirmationui/aidl/android/hardware/confirmationui/TestModeCommands.aidl hardware/interfaces/confirmationui/aidl/android/hardware/confirmationui/UIOption.aidl && /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/aidl_hash_gen /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/confirmationui/aidl/android.hardware.confirmationui_interface/dump 1 /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/confirmationui/aidl/android.hardware.confirmationui_interface/dump/.hash
-[  8% 2584/30695] sed  s/%s/android.hardware.confirmationui/g  system/tools/aidl/build/message_check_equality_frozen.txt  >  /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/confirmationui/aidl/android.hardware.confirmationui_interface/message_check_equality.txt # hash of input list: 59fcdaae73664ad06c5a36cda0085df8a4c845c26f9725096ceee755ca874b26
-[  8% 2585/30695] //hardware/interfaces/keymaster/4.1:android.hardware.keymaster@4.1 strip android.hardware.keymaster@4.1.so
-[  8% 2586/30695] //hardware/interfaces/security/rkp/aidl:android.hardware.security.rkp-V3-ndk strip android.hardware.security.rkp-V3-ndk.so
-[  8% 2587/30695] //hardware/interfaces/security/sharedsecret/aidl:android.hardware.security.sharedsecret-V1-ndk strip android.hardware.security.sharedsecret-V1-ndk.so
-[  8% 2588/30695] link /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/go/find_input_delta/linux_glibc_x86_64/obj/find_input_delta
-[  8% 2589/30695] //bionic/linker:ld-android link ld-android.so [arm]
-[  8% 2590/30695] //system/keymaster:lib_android_keymaster_keymint_utils strip lib_android_keymaster_keymint_utils.so
-[  8% 2591/30695] //bionic/libc/async_safe:libasync_safe static link libasync_safe.a
-[  8% 2592/30695] //system/libbase:libbase generate toc libbase.so
-[  8% 2593/30695] //frameworks/native/libs/binder/ndk:libbinder_ndk link libbinder_ndk.so [arm]
-[  8% 2594/30695] //prebuilts/rust:libcompiler_builtins.rust_sysroot rustc linux-x86/1.83.0/lib/rustlib/src/rust/vendor/compiler_builtins/src/lib.rs
-[  8% 2595/30695] //build/make/tools/aconfig/convert_finalized_flags:libconvert_finalized_flags clippy src/lib.rs [linux_glibc]
-[  8% 2596/30695] //system/keymaster:libcppcose_rkp link libcppcose_rkp.so [arm]
-[  8% 2597/30695] //system/core/libcutils:libcutils clang++ config_utils.cpp
-[  8% 2598/30695] //system/core/libcutils:libcutils clang++ iosched_policy.cpp
-[  8% 2599/30695] //system/core/libcutils:libcutils clang++ load_file.cpp
-[  8% 2600/30695] //system/core/libcutils:libcutils clang++ native_handle.cpp
-[  8% 2601/30695] //system/core/libcutils:libcutils clang++ properties.cpp
-[  8% 2602/30695] //system/core/libcutils:libcutils clang++ record_stream.cpp
-[  8% 2603/30695] //system/core/libcutils:libcutils clang strlcpy.c
-[  8% 2604/30695] //system/core/libcutils:libcutils clang++ canned_fs_config.cpp
-[  8% 2605/30695] //system/core/libcutils:libcutils clang++ fs_config.cpp
-[  8% 2606/30695] //system/core/libcutils:libcutils clang++ fs.cpp
-[  8% 2607/30695] //system/core/libcutils:libcutils clang++ hashmap.cpp
-[  8% 2608/30695] //system/core/libcutils:libcutils clang++ multiuser.cpp
-[  8% 2609/30695] //system/core/libcutils:libcutils clang++ str_parms.cpp
-[  8% 2610/30695] //system/core/libcutils:libcutils clang++ android_reboot.cpp
-[  8% 2611/30695] //system/core/libcutils:libcutils clang++ ashmem-dev.cpp
-[  8% 2612/30695] //system/core/libcutils:libcutils clang++ klog.cpp
-[  8% 2613/30695] //system/core/libcutils:libcutils clang++ partition_utils.cpp
-[  8% 2614/30695] //system/core/libcutils:libcutils clang++ qtaguid.cpp
-[  8% 2615/30695] //system/core/libcutils:libcutils clang++ trace-dev.cpp
-[  8% 2616/30695] //system/core/libcutils:libcutils clang++ uevent.cpp
-[  8% 2617/30695] //system/core/libcutils:libcutils clang arch-arm64/android_memset.S
-[  8% 2618/30695] //system/core/libcutils:libcutils link libcutils.so
-[  8% 2619/30695] //system/core/libcutils:libcutils_sockets static link libcutils_sockets.a
-[  8% 2620/30695] //bionic/libdl:libdl_android generate toc libdl_android.so
-[  8% 2621/30695] //system/libhidl:libhidlbase link libhidlbase.so [arm]
-[  8% 2622/30695] //external/rust/android-crates-io/crates/icu_casemap:libicu_casemap rustc src/lib.rs [arm]
-[  8% 2623/30695] //external/rust/android-crates-io/crates/icu_collections:libicu_collections rustc src/lib.rs
-[  8% 2624/30695] //external/rust/android-crates-io/crates/icu_properties_data:libicu_properties_data rustc src/lib.rs
-[  8% 2625/30695] //hardware/interfaces/keymaster/4.0/support:libkeymaster4support strip libkeymaster4support.so
-[  8% 2626/30695] //system/keymaster:libpuresoftkeymasterdevice strip libpuresoftkeymasterdevice.so
-[  8% 2627/30695] //external/rust/android-crates-io/crates/bindgen:libbindgen rustc lib.rs [linux_glibc]
-[  8% 2628/30695] //external/rust/android-crates-io/crates/unicode-bidi:libunicode_bidi rustc src/lib.rs
-[  8% 2629/30695] //system/core/libvndksupport:libvndksupport clang++ linker.cpp
-[  8% 2630/30695] //system/core/libvndksupport:libvndksupport clang stub.c
-[  8% 2631/30695] //external/zlib:libz clang adler32.c
-[  8% 2632/30695] //external/zlib:libz clang adler32_simd.c
-[  8% 2633/30695] //external/zlib:libz clang compress.c
-[  8% 2634/30695] //external/zlib:libz clang cpu_features.c
-[  8% 2635/30695] //external/zlib:libz clang crc32.c
-[  8% 2636/30695] //external/zlib:libz clang crc32_simd.c
-[  8% 2637/30695] //external/zlib:libz clang crc_folding.c
-[  8% 2638/30695] //external/zlib:libz clang deflate.c
-[  8% 2639/30695] //external/zlib:libz clang gzclose.c
-[  8% 2640/30695] //external/zlib:libz clang gzlib.c
-[  8% 2641/30695] //external/zlib:libz clang gzread.c
-[  8% 2642/30695] //external/zlib:libz clang gzwrite.c
-[  8% 2643/30695] //external/zlib:libz clang infback.c
-[  8% 2644/30695] //external/zlib:libz clang inffast.c
-[  8% 2645/30695] //external/zlib:libz clang inflate.c
-[  8% 2646/30695] //external/zlib:libz clang inftrees.c
-[  8% 2647/30695] //external/zlib:libz clang trees.c
-[  8% 2648/30695] //external/zlib:libz clang uncompr.c
-[  8% 2649/30695] //external/zlib:libz clang zutil.c
-[  8% 2650/30695] //external/zlib:libz link libz.so
-[  8% 2651/30695] link /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/go/soong_javac_wrapper/linux_glibc_x86_64/obj/soong_javac_wrapper
-[  8% 2652/30695] //bionic/libc:syscalls-arm raw genrule.sbox.textproto
-[  8% 2653/30695] compile /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/go/zip2zip/linux_glibc_x86_64/obj/zip2zip.a
-[  8% 2654/30695] link /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/go/zipsync/linux_glibc_x86_64/obj/zipsync
-[  8% 2655/30695] host Prebuilt: find_input_delta (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/obj/EXECUTABLES/find_input_delta_intermediates/find_input_delta)
-[  8% 2656/30695] host Prebuilt: soong_javac_wrapper (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/obj/EXECUTABLES/soong_javac_wrapper_intermediates/soong_javac_wrapper)
-[  8% 2657/30695] host Prebuilt: zipsync (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/obj/EXECUTABLES/zipsync_intermediates/zipsync)
-[  8% 2658/30695] create /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/confirmationui/aidl/android.hardware.confirmationui-V1-ndk-source/gen/timestamp
-[  8% 2659/30695] AIDL CHECK API: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/confirmationui/aidl/android.hardware.confirmationui_interface/dump against hardware/interfaces/confirmationui/aidl/aidl_api/android.hardware.confirmationui/current
-[  8% 2660/30695] Verify hardware/interfaces/confirmationui/aidl/aidl_api/android.hardware.confirmationui/1 files have not been modified
-[  8% 2661/30695] AIDL CHECK API: hardware/interfaces/confirmationui/aidl/aidl_api/android.hardware.confirmationui/current against hardware/interfaces/confirmationui/aidl/aidl_api/android.hardware.confirmationui/1
-[  8% 2662/30695] rm -f /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/confirmationui/aidl/android.hardware.confirmationui_interface/has_development && /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/aidl --checkapi=equal --stability vintf -p/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/security/keymint/aidl/android.hardware.security.keymint_interface/4/preprocessed.aidl hardware/interfaces/confirmationui/aidl/aidl_api/android.hardware.confirmationui/1 /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/confirmationui/aidl/android.hardware.confirmationui_interface/dump 2> /dev/null || ( echo "Interface android.hardware.confirmationui can not be marked \`frozen: true\` because there are changes between the current version and the last frozen version." && exit -1) && echo 0 > /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/confirmationui/aidl/android.hardware.confirmationui_interface/has_development # hash of input list: 6036c3aced748adac825d90d93960305ec4a46b7e10542c80e871047f03b66a6
-[  8% 2663/30695] //hardware/interfaces/keymaster/4.1:android.hardware.keymaster@4.1 generate toc android.hardware.keymaster@4.1.so
-[  8% 2664/30695] //hardware/interfaces/security/rkp/aidl:android.hardware.security.rkp-V3-ndk generate toc android.hardware.security.rkp-V3-ndk.so
-[  8% 2665/30695] //hardware/interfaces/security/sharedsecret/aidl:android.hardware.security.sharedsecret-V1-ndk generate toc android.hardware.security.sharedsecret-V1-ndk.so
-[  8% 2666/30695] //frameworks/base/keystore/aaid/aidl:android.security.aaid_aidl-cpp clang++ android/security/keystore/IKeyAttestationApplicationIdProvider.cpp
-[  8% 2667/30695] //frameworks/base/keystore/aaid/aidl:android.security.aaid_aidl-cpp clang++ android/security/keystore/KeyAttestationApplicationId.cpp
-[  8% 2668/30695] //frameworks/base/keystore/aaid/aidl:android.security.aaid_aidl-cpp clang++ android/security/keystore/KeyAttestationPackageInfo.cpp
-[  8% 2669/30695] //frameworks/base/keystore/aaid/aidl:android.security.aaid_aidl-cpp clang++ android/security/keystore/Signature.cpp
-[  8% 2670/30695] //system/security/keystore2/aidl:android.security.compat-ndk clang++ android/security/compat/IKeystoreCompatService.cpp
-[  8% 2671/30695] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V5-ndk clang++ android/system/keystore2/AuthenticatorSpec.cpp
-[  8% 2672/30695] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V5-ndk clang++ android/system/keystore2/Authorization.cpp
-[  8% 2673/30695] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V5-ndk clang++ android/system/keystore2/CreateOperationResponse.cpp
-[  8% 2674/30695] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V5-ndk clang++ android/system/keystore2/Domain.cpp
-[  8% 2675/30695] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V5-ndk clang++ android/system/keystore2/EphemeralStorageKeyResponse.cpp
-[  8% 2676/30695] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V5-ndk clang++ android/system/keystore2/IKeystoreOperation.cpp
-[  8% 2677/30695] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V5-ndk clang++ android/system/keystore2/IKeystoreSecurityLevel.cpp
-[  8% 2678/30695] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V5-ndk clang++ android/system/keystore2/IKeystoreService.cpp
-[  8% 2679/30695] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V5-ndk clang++ android/system/keystore2/KeyDescriptor.cpp
-[  8% 2680/30695] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V5-ndk clang++ android/system/keystore2/KeyEntryResponse.cpp
-[  8% 2681/30695] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V5-ndk clang++ android/system/keystore2/KeyMetadata.cpp
-[  8% 2682/30695] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V5-ndk clang++ android/system/keystore2/KeyParameters.cpp
-[  8% 2683/30695] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V5-ndk clang++ android/system/keystore2/KeyPermission.cpp
-[  8% 2684/30695] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V5-ndk clang++ android/system/keystore2/OperationChallenge.cpp
-[  8% 2685/30695] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V5-ndk clang++ android/system/keystore2/ResponseCode.cpp
-[  8% 2686/30695] //external/boringssl:bcm_object clang++ src/crypto/fipsmodule/bcm.cc
-[  8% 2687/30695] //bionic/linker:ld-android strip ld-android.so [arm]
-[  8% 2688/30695] //bionic/linker:ld-android clang++ ld_android.cpp
-[  8% 2689/30695] //system/keymaster:lib_android_keymaster_keymint_utils generate toc lib_android_keymaster_keymint_utils.so
-[  8% 2690/30695] //frameworks/native/libs/binder/ndk:libbinder_ndk strip libbinder_ndk.so [arm]
-[  8% 2691/30695] //prebuilts/rust:libcfg_if.rust_sysroot rustc linux-x86/1.83.0/lib/rustlib/src/rust/vendor/cfg-if/src/lib.rs
-[  8% 2692/30695] //build/make/tools/aconfig/convert_finalized_flags:libconvert_finalized_flags rustc src/lib.rs [linux_glibc]
-[  8% 2693/30695] //system/keymaster:libcppcose_rkp strip libcppcose_rkp.so [arm]
-[  8% 2694/30695] //system/core/libcutils:libcutils link libcutils.so
-[  8% 2695/30695] //system/core/libcutils:libcutils strip libcutils.so
-[  8% 2696/30695] //external/rust/cxx:libcxxbridge05 clang++ src/cxx.cc [linux_glibc]
-[  8% 2697/30695] //bionic/libdl:libdl.arm.map raw genrule.sbox.textproto
-[  8% 2698/30695] //bionic/libdl:libdl_static clang++ libdl.cpp [arm]
-[  8% 2699/30695] //bionic/libdl:libdl_static clang++ libdl_cfi.cpp [arm]
-[  8% 2700/30695] //system/libhidl:libhidlbase strip libhidlbase.so [arm]
-[  8% 2701/30695] //bionic/libc:libicu4x_bionic clippy bionic/icu4x.rs [arm]
-[  8% 2702/30695] //external/rust/android-crates-io/crates/icu_casemap_data:libicu_casemap_data rustc src/lib.rs
-[  8% 2703/30695] //external/rust/android-crates-io/crates/icu_properties:libicu_properties rustc src/lib.rs
-[  8% 2704/30695] //hardware/interfaces/keymaster/4.1/support:libkeymaster4_1support clang++ attestation_record.cpp
-[  8% 2705/30695] //hardware/interfaces/keymaster/4.1/support:libkeymaster4_1support clang++ Keymaster.cpp
-[  8% 2706/30695] //hardware/interfaces/keymaster/4.1/support:libkeymaster4_1support clang++ Keymaster3.cpp
-[  8% 2707/30695] //hardware/interfaces/keymaster/4.1/support:libkeymaster4_1support clang++ Keymaster4.cpp
-[  8% 2708/30695] //hardware/interfaces/keymaster/4.0/support:libkeymaster4support generate toc libkeymaster4support.so
-[  8% 2709/30695] //system/keymaster:libkeymint clang++ android_keymaster/keymaster_configuration.cpp
-[  8% 2710/30695] //system/keymaster:libkeymint clang++ legacy_support/keymaster_passthrough_engine.cpp
-[  8% 2711/30695] //system/keymaster:libkeymint clang++ legacy_support/keymaster_passthrough_key.cpp
-[  8% 2712/30695] //system/keymaster:libkeymint clang++ legacy_support/keymaster_passthrough_operation.cpp
-[  8% 2713/30695] //system/keymaster:libkeymint clang++ ng/AndroidKeyMintDevice.cpp
-[  8% 2714/30695] //system/keymaster:libkeymint clang++ ng/AndroidKeyMintOperation.cpp
-[  8% 2715/30695] //system/keymaster:libkeymint clang++ ng/AndroidRemotelyProvisionedComponentDevice.cpp
-[  8% 2716/30695] //system/keymaster:libkeymint clang++ ng/AndroidSharedSecret.cpp
-[  8% 2717/30695] //system/keymaster:libkeymint clang++ ng/AndroidSecureClock.cpp
-[  8% 2718/30695] //hardware/interfaces/security/keymint/support:libkeymint_support clang++ attestation_record.cpp
-[  8% 2719/30695] //hardware/interfaces/security/keymint/support:libkeymint_support clang++ authorization_set.cpp
-[  8% 2720/30695] //hardware/interfaces/security/keymint/support:libkeymint_support clang++ keymint_utils.cpp
-[  8% 2721/30695] //hardware/interfaces/security/keymint/support:libkeymint_support clang++ key_param_output.cpp
-[  8% 2722/30695] //system/security/keystore2/src/crypto:libkeystore2_crypto clang++ certificate_utils.cpp
-[  8% 2723/30695] //system/security/keystore2/src/crypto:libkeystore2_crypto clang++ crypto.cpp
-[  8% 2724/30695] //prebuilts/rust:liblibc.rust_sysroot rustc linux-x86/1.83.0/lib/rustlib/src/rust/vendor/libc/src/lib.rs
-[  8% 2725/30695] //system/keymaster:libpuresoftkeymasterdevice generate toc libpuresoftkeymasterdevice.so
-[  8% 2726/30695] //system/core/libutils/binder:libutils_binder clang++ Errors.cpp
-[  8% 2727/30695] //system/core/libutils/binder:libutils_binder clang++ RefBase.cpp
-[  8% 2728/30695] //system/core/libutils/binder:libutils_binder clang++ SharedBuffer.cpp
-[  8% 2729/30695] //system/core/libutils/binder:libutils_binder clang++ String16.cpp
-[  8% 2730/30695] //system/core/libutils/binder:libutils_binder clang++ String8.cpp
-[  8% 2731/30695] //system/core/libutils/binder:libutils_binder clang++ StrongPointer.cpp
-[  8% 2732/30695] //system/core/libutils/binder:libutils_binder clang++ Unicode.cpp
-[  8% 2733/30695] //system/core/libutils/binder:libutils_binder clang++ VectorImpl.cpp
-[  8% 2734/30695] //system/core/libvndksupport:libvndksupport link libvndksupport.so
-[  8% 2735/30695] //system/core/libvndksupport:libvndksupport link libvndksupport.so
-[  8% 2736/30695] //external/zlib:libz link libz.so
-[  8% 2737/30695] //external/zlib:libz strip libz.so
-[  8% 2738/30695] //bionic/libc:syscalls-arm generate syscalls-arm.S
-[  8% 2739/30695] link /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/go/zip2zip/linux_glibc_x86_64/obj/zip2zip
-[  8% 2740/30695] host Prebuilt: zip2zip (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/obj/EXECUTABLES/zip2zip_intermediates/zip2zip)
-[  8% 2741/30695] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/find_input_delta
-[  8% 2742/30695] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/soong_javac_wrapper
-[  8% 2743/30695] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/zipsync
-[  8% 2744/30695] //hardware/interfaces/boot/1.0:android.hardware.boot@1.0 clang++ android/hardware/boot/1.0/BootControlAll.cpp
-[  8% 2745/30695] //hardware/interfaces/boot/1.0:android.hardware.boot@1.0 clang++ android/hardware/boot/1.0/types.cpp
-[  8% 2746/30695] AIDL ndk hardware/interfaces/confirmationui/aidl/aidl_api/android.hardware.confirmationui/1/android/hardware/confirmationui/IConfirmationResultCallback.aidl
-[  8% 2747/30695] AIDL ndk hardware/interfaces/confirmationui/aidl/aidl_api/android.hardware.confirmationui/1/android/hardware/confirmationui/IConfirmationUI.aidl
-[  8% 2748/30695] AIDL ndk hardware/interfaces/confirmationui/aidl/aidl_api/android.hardware.confirmationui/1/android/hardware/confirmationui/TestModeCommands.aidl
-[  8% 2749/30695] AIDL ndk hardware/interfaces/confirmationui/aidl/aidl_api/android.hardware.confirmationui/1/android/hardware/confirmationui/UIOption.aidl
-[  8% 2750/30695] HIDL c++-sources: hardware/interfaces/confirmationui/1.0/types.hal hardware/interfaces/confirmationui/1.0/IConfirmationResultCallback.hal hardware/interfaces/confirmationui/1.0/IConfirmationUI.hal hardware/interfaces/current.txt => '/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/confirmationui/1.0/android.hardware.confirmationui@1.0_genc++/gen/android/hardware/confirmationui/1.0/ConfirmationResultCallbackAll.cpp'
-[  8% 2751/30695] HIDL c++-headers: hardware/interfaces/confirmationui/1.0/types.hal hardware/interfaces/confirmationui/1.0/IConfirmationResultCallback.hal hardware/interfaces/confirmationui/1.0/IConfirmationUI.hal hardware/interfaces/current.txt => '/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/confirmationui/1.0/android.hardware.confirmationui@1.0_genc++_headers/gen/android/hardware/confirmationui/1.0/IConfirmationResultCallback.h'
-[  8% 2752/30695] //hardware/interfaces/keymaster/3.0:android.hardware.keymaster@3.0 clang++ android/hardware/keymaster/3.0/KeymasterDeviceAll.cpp [arm]
-[  8% 2753/30695] //hardware/interfaces/keymaster/3.0:android.hardware.keymaster@3.0 clang++ android/hardware/keymaster/3.0/types.cpp [arm]
-[  8% 2754/30695] //hardware/interfaces/security/secureclock/aidl:android.hardware.security.secureclock-V1-ndk clang++ android/hardware/security/secureclock/ISecureClock.cpp [arm]
-[  8% 2755/30695] //hardware/interfaces/security/secureclock/aidl:android.hardware.security.secureclock-V1-ndk clang++ android/hardware/security/secureclock/TimeStampToken.cpp [arm]
-[  8% 2756/30695] //hardware/interfaces/security/secureclock/aidl:android.hardware.security.secureclock-V1-ndk clang++ android/hardware/security/secureclock/Timestamp.cpp [arm]
-[  8% 2757/30695] //frameworks/base/keystore/aaid/aidl:android.security.aaid_aidl-cpp link android.security.aaid_aidl-cpp.so
-[  8% 2758/30695] //system/security/keystore2/aidl:android.security.compat-ndk link android.security.compat-ndk.so
-[  8% 2759/30695] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V5-ndk link android.system.keystore2-V5-ndk.so
-[  8% 2760/30695] //external/boringssl:bcm_object link bcm_object.o
-[  8% 2761/30695] //build/make/tools/aconfig/convert_finalized_flags:convert_finalized_flags clippy src/main.rs [linux_glibc]
-[  8% 2762/30695] //external/gwp_asan:gwp_asan clang++ gwp_asan/common.cpp [arm]
-[  9% 2763/30695] //external/gwp_asan:gwp_asan clang++ gwp_asan/crash_handler.cpp [arm]
-[  9% 2764/30695] //external/gwp_asan:gwp_asan clang++ gwp_asan/guarded_pool_allocator.cpp [arm]
-[  9% 2765/30695] //external/gwp_asan:gwp_asan clang++ gwp_asan/platform_specific/common_posix.cpp [arm]
-[  9% 2766/30695] //external/gwp_asan:gwp_asan clang++ gwp_asan/platform_specific/guarded_pool_allocator_posix.cpp [arm]
-[  9% 2767/30695] //external/gwp_asan:gwp_asan clang++ gwp_asan/platform_specific/mutex_posix.cpp [arm]
-[  9% 2768/30695] //external/gwp_asan:gwp_asan clang++ gwp_asan/platform_specific/utilities_posix.cpp [arm]
-[  9% 2769/30695] //external/gwp_asan:gwp_asan clang++ gwp_asan/stack_trace_compressor.cpp [arm]
-[  9% 2770/30695] //bionic/linker:ld-android generate toc ld-android.so [arm]
-[  9% 2771/30695] //bionic/linker:ld-android link ld-android.so
-[  9% 2772/30695] //build/make/tools/aconfig/aconfig_protos:libaconfig_rust_proto protoc [linux_glibc]
-[  9% 2773/30695] //build/make/tools/aconfig/aconfig_protos:libaconfig_rust_proto raw mod_aconfig_rust_proto.rs [linux_glibc]
-[  9% 2774/30695] //build/make/tools/aconfig/aconfig_storage_file:libaconfig_storage_protos protoc [linux_glibc]
-[  9% 2775/30695] //build/make/tools/aconfig/aconfig_storage_file:libaconfig_storage_protos raw mod_aconfig_storage_protos.rs [linux_glibc]
+[ 17% 5246/30695] //hardware/interfaces/camera/metadata/aidl:android.hardware.camera.metadata_interface export types for android.hardware.camera.metadata/3
+[ 17% 5247/30695] rm -rf "/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/common/fmq/aidl/android.hardware.common.fmq_interface/dump" && mkdir -p "/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/common/fmq/aidl/android.hardware.common.fmq_interface/dump" && /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/aidl --dumpapi -Ihardware/interfaces/common/fmq/aidl --structured --stability vintf -p/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/common/aidl/android.hardware.common_interface/2/preprocessed.aidl --out /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/common/fmq/aidl/android.hardware.common.fmq_interface/dump hardware/interfaces/common/fmq/aidl/android/hardware/common/fmq/GrantorDescriptor.aidl hardware/interfaces/common/fmq/aidl/android/hardware/common/fmq/MQDescriptor.aidl hardware/interfaces/common/fmq/aidl/android/hardware/common/fmq/SynchronizedReadWrite.aidl hardware/interfaces/common/fmq/aidl/android/hardware/common/fmq/UnsynchronizedWrite.aidl && /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/aidl_hash_gen /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/common/fmq/aidl/android.hardware.common.fmq_interface/dump 1 /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/common/fmq/aidl/android.hardware.common.fmq_interface/dump/.hash
+[ 17% 5248/30695] sed  s/%s/android.hardware.common.fmq/g  system/tools/aidl/build/message_check_equality_frozen.txt  >  /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/common/fmq/aidl/android.hardware.common.fmq_interface/message_check_equality.txt # hash of input list: 59fcdaae73664ad06c5a36cda0085df8a4c845c26f9725096ceee755ca874b26
+[ 17% 5249/30695] rm -rf "/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/camera/metadata/aidl/android.hardware.camera.metadata_interface/dump" && mkdir -p "/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/camera/metadata/aidl/android.hardware.camera.metadata_interface/dump" && /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/aidl --dumpapi -Ihardware/interfaces/camera/metadata/aidl --structured --stability vintf --out /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/camera/metadata/aidl/android.hardware.camera.metadata_interface/dump hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/AutomotiveLensFacing.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/AutomotiveLocation.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/BlackLevelLock.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/CameraMetadataSection.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/CameraMetadataSectionStart.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/CameraMetadataTag.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/ColorCorrectionAberrationMode.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/ColorCorrectionMode.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/ControlAeAntibandingMode.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/ControlAeLock.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/ControlAeLockAvailable.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/ControlAeMode.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/ControlAePrecaptureTrigger.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/ControlAePriorityMode.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/ControlAeState.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/ControlAfMode.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/ControlAfSceneChange.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/ControlAfState.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/ControlAfTrigger.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/ControlAutoframing.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/ControlAutoframingAvailable.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/ControlAutoframingState.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/ControlAwbLock.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/ControlAwbLockAvailable.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/ControlAwbMode.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/ControlAwbState.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/ControlCaptureIntent.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/ControlEffectMode.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/ControlEnableZsl.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/ControlExtendedSceneMode.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/ControlLowLightBoostState.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/ControlMode.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/ControlSceneMode.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/ControlSettingsOverride.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/ControlVideoStabilizationMode.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/DemosaicMode.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/DepthAvailableDepthStreamConfigurations.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/DepthAvailableDepthStreamConfigurationsMaximumResolution.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/DepthAvailableDynamicDepthStreamConfigurations.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/DepthAvailableDynamicDepthStreamConfigurationsMaximumResolution.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/DepthDepthIsExclusive.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/DesktopEffectsBackgroundBlurMode.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/DesktopEffectsCapabilities.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/DesktopEffectsFaceRetouchMode.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/DesktopEffectsPortraitRelightMode.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/DistortionCorrectionMode.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/EdgeMode.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/ExtensionNightModeIndicator.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/FlashInfoAvailable.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/FlashMode.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/FlashState.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/HeicAvailableHeicStreamConfigurations.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/HeicAvailableHeicStreamConfigurationsMaximumResolution.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/HeicAvailableHeicUltraHdrStreamConfigurations.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/HeicAvailableHeicUltraHdrStreamConfigurationsMaximumResolution.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/HeicInfoSupported.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/HotPixelMode.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/InfoSupportedBufferManagementVersion.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/InfoSupportedHardwareLevel.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/JpegrAvailableJpegRStreamConfigurations.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/JpegrAvailableJpegRStreamConfigurationsMaximumResolution.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/LedAvailableLeds.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/LedTransmit.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/LensFacing.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/LensInfoFocusDistanceCalibration.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/LensOpticalStabilizationMode.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/LensPoseReference.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/LensState.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/LogicalMultiCameraSensorSyncType.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/NoiseReductionMode.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/QuirksPartialResult.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/RequestAvailableCapabilities.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/RequestAvailableColorSpaceProfilesMap.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/RequestAvailableDynamicRangeProfilesMap.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/RequestMetadataMode.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/RequestType.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/ScalerAvailableFormats.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/ScalerAvailableRecommendedStreamConfigurations.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/ScalerAvailableStreamConfigurations.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/ScalerAvailableStreamConfigurationsMaximumResolution.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/ScalerAvailableStreamUseCases.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/ScalerCroppingType.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/ScalerMultiResolutionStreamSupported.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/ScalerPhysicalCameraMultiResolutionStreamConfigurations.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/ScalerRotateAndCrop.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/SensorInfoColorFilterArrangement.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/SensorInfoLensShadingApplied.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/SensorInfoTimestampSource.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/SensorPixelMode.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/SensorRawBinningFactorUsed.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/SensorReadoutTimestamp.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/SensorReferenceIlluminant1.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/SensorTestPatternMode.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/ShadingMode.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/StatisticsFaceDetectMode.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/StatisticsHistogramMode.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/StatisticsHotPixelMapMode.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/StatisticsLensShadingMapMode.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/StatisticsOisDataMode.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/StatisticsSceneFlicker.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/StatisticsSharpnessMapMode.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/SyncFrameNumber.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/SyncMaxLatency.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/TonemapMode.aidl hardware/interfaces/camera/metadata/aidl/android/hardware/camera/metadata/TonemapPresetCurve.aidl && /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/aidl_hash_gen /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/camera/metadata/aidl/android.hardware.camera.metadata_interface/dump 4 /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/camera/metadata/aidl/android.hardware.camera.metadata_interface/dump/.hash
+[ 17% 5250/30695] //hardware/interfaces/common/fmq/aidl:android.hardware.common.fmq_interface export types for android.hardware.common.fmq/1
+[ 17% 5251/30695] AIDL CHECK API: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/common/aidl/android.hardware.common_interface/dump against hardware/interfaces/common/aidl/aidl_api/android.hardware.common/current
+[ 17% 5252/30695] Verify hardware/interfaces/common/aidl/aidl_api/android.hardware.common/1 files have not been modified
+[ 17% 5253/30695] Verify hardware/interfaces/common/aidl/aidl_api/android.hardware.common/2 files have not been modified
+[ 17% 5254/30695] AIDL CHECK API: hardware/interfaces/common/aidl/aidl_api/android.hardware.common/2 against hardware/interfaces/common/aidl/aidl_api/android.hardware.common/1
+[ 17% 5255/30695] AIDL CHECK API: hardware/interfaces/common/aidl/aidl_api/android.hardware.common/current against hardware/interfaces/common/aidl/aidl_api/android.hardware.common/2
+[ 17% 5256/30695] rm -f /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/common/aidl/android.hardware.common_interface/has_development && /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/aidl --checkapi=equal --stability vintf hardware/interfaces/common/aidl/aidl_api/android.hardware.common/2 /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/common/aidl/android.hardware.common_interface/dump 2> /dev/null || ( echo "Interface android.hardware.common can not be marked \`frozen: true\` because there are changes between the current version and the last frozen version." && exit -1) && echo 0 > /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/common/aidl/android.hardware.common_interface/has_development # hash of input list: c4580942e91f872bde0a58cdd15eba722a44644ee7d5eff7f04d8ee5c67f606e
+[ 17% 5257/30695] //hardware/interfaces/confirmationui/aidl:android.hardware.confirmationui-V1-ndk strip android.hardware.confirmationui-V1-ndk.so
+[ 17% 5258/30695] //hardware/interfaces/confirmationui/1.0:android.hardware.confirmationui@1.0 strip android.hardware.confirmationui@1.0.so
+[ 17% 5259/30695] sed  s/%s/android.hardware.graphics.common/g  system/tools/aidl/build/message_check_equality_frozen.txt  >  /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/graphics/common/aidl/android.hardware.graphics.common_interface/message_check_equality.txt # hash of input list: 59fcdaae73664ad06c5a36cda0085df8a4c845c26f9725096ceee755ca874b26
+[ 17% 5260/30695] //hardware/interfaces/graphics/common/aidl:android.hardware.graphics.common_interface export types for android.hardware.graphics.common/6
+[ 17% 5261/30695] //hardware/interfaces/health/1.0:android.hardware.health@1.0 clang++ android/hardware/health/1.0/types.cpp
+[ 17% 5262/30695] rm -rf "/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/graphics/common/aidl/android.hardware.graphics.common_interface/dump" && mkdir -p "/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/graphics/common/aidl/android.hardware.graphics.common_interface/dump" && /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/aidl --dumpapi -Ihardware/interfaces/graphics/common/aidl --structured --stability vintf -p/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/common/aidl/android.hardware.common_interface/2/preprocessed.aidl --out /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/graphics/common/aidl/android.hardware.graphics.common_interface/dump hardware/interfaces/graphics/common/aidl/android/hardware/graphics/common/AlphaInterpretation.aidl hardware/interfaces/graphics/common/aidl/android/hardware/graphics/common/BlendMode.aidl hardware/interfaces/graphics/common/aidl/android/hardware/graphics/common/BufferUsage.aidl hardware/interfaces/graphics/common/aidl/android/hardware/graphics/common/ChromaSiting.aidl hardware/interfaces/graphics/common/aidl/android/hardware/graphics/common/ColorTransform.aidl hardware/interfaces/graphics/common/aidl/android/hardware/graphics/common/Compression.aidl hardware/interfaces/graphics/common/aidl/android/hardware/graphics/common/Cta861_3.aidl hardware/interfaces/graphics/common/aidl/android/hardware/graphics/common/Dataspace.aidl hardware/interfaces/graphics/common/aidl/android/hardware/graphics/common/DisplayDecorationSupport.aidl hardware/interfaces/graphics/common/aidl/android/hardware/graphics/common/DisplayHotplugEvent.aidl hardware/interfaces/graphics/common/aidl/android/hardware/graphics/common/ExtendableType.aidl hardware/interfaces/graphics/common/aidl/android/hardware/graphics/common/FRect.aidl hardware/interfaces/graphics/common/aidl/android/hardware/graphics/common/HardwareBuffer.aidl hardware/interfaces/graphics/common/aidl/android/hardware/graphics/common/HardwareBufferDescription.aidl hardware/interfaces/graphics/common/aidl/android/hardware/graphics/common/Hdr.aidl hardware/interfaces/graphics/common/aidl/android/hardware/graphics/common/HdrConversionCapability.aidl hardware/interfaces/graphics/common/aidl/android/hardware/graphics/common/HdrConversionStrategy.aidl hardware/interfaces/graphics/common/aidl/android/hardware/graphics/common/Interlaced.aidl hardware/interfaces/graphics/common/aidl/android/hardware/graphics/common/PixelFormat.aidl hardware/interfaces/graphics/common/aidl/android/hardware/graphics/common/PlaneLayout.aidl hardware/interfaces/graphics/common/aidl/android/hardware/graphics/common/PlaneLayoutComponent.aidl hardware/interfaces/graphics/common/aidl/android/hardware/graphics/common/PlaneLayoutComponentType.aidl hardware/interfaces/graphics/common/aidl/android/hardware/graphics/common/Point.aidl hardware/interfaces/graphics/common/aidl/android/hardware/graphics/common/Rect.aidl hardware/interfaces/graphics/common/aidl/android/hardware/graphics/common/Smpte2086.aidl hardware/interfaces/graphics/common/aidl/android/hardware/graphics/common/StandardMetadataType.aidl hardware/interfaces/graphics/common/aidl/android/hardware/graphics/common/Transform.aidl hardware/interfaces/graphics/common/aidl/android/hardware/graphics/common/XyColor.aidl && /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/aidl_hash_gen /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/graphics/common/aidl/android.hardware.graphics.common_interface/dump 6 /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/graphics/common/aidl/android.hardware.graphics.common_interface/dump/.hash
+[ 17% 5263/30695] //hardware/interfaces/keymaster/4.0:android.hardware.keymaster@4.0 link android.hardware.keymaster@4.0.so [arm]
+[ 17% 5264/30695] AIDL ndk hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/Algorithm.aidl
+[ 17% 5265/30695] AIDL ndk hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/AttestationKey.aidl
+[ 17% 5266/30695] AIDL ndk hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/BeginResult.aidl
+[ 17% 5267/30695] AIDL ndk hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/BlockMode.aidl
+[ 17% 5268/30695] AIDL ndk hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/Digest.aidl
+[ 17% 5269/30695] AIDL ndk hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/Certificate.aidl
+[ 17% 5270/30695] AIDL ndk hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/EcCurve.aidl
+[ 17% 5271/30695] AIDL ndk hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/ErrorCode.aidl
+[ 17% 5272/30695] AIDL ndk hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/HardwareAuthToken.aidl
+[ 17% 5273/30695] AIDL ndk hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/HardwareAuthenticatorType.aidl
+[ 17% 5274/30695] AIDL ndk hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/IKeyMintDevice.aidl
+[ 17% 5275/30695] AIDL ndk hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/IKeyMintOperation.aidl
+[ 17% 5276/30695] AIDL ndk hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/KeyCharacteristics.aidl
+[ 17% 5277/30695] AIDL ndk hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/KeyCreationResult.aidl
+[ 17% 5278/30695] AIDL ndk hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/KeyFormat.aidl
+[ 17% 5279/30695] AIDL ndk hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/KeyMintHardwareInfo.aidl
+[ 17% 5280/30695] AIDL ndk hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/KeyOrigin.aidl
+[ 17% 5281/30695] AIDL ndk hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/KeyParameter.aidl
+[ 17% 5282/30695] AIDL ndk hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/KeyParameterValue.aidl
+[ 17% 5283/30695] AIDL ndk hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/KeyPurpose.aidl
+[ 17% 5284/30695] AIDL ndk hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/PaddingMode.aidl
+[ 17% 5285/30695] AIDL ndk hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/SecurityLevel.aidl
+[ 17% 5286/30695] AIDL ndk hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/Tag.aidl
+[ 17% 5287/30695] AIDL ndk hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/1/android/hardware/security/keymint/TagType.aidl
+[ 17% 5288/30695] AIDL ndk hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/3/android/hardware/security/keymint/Algorithm.aidl
+[ 17% 5289/30695] AIDL ndk hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/3/android/hardware/security/keymint/AttestationKey.aidl
+[ 17% 5290/30695] AIDL ndk hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/3/android/hardware/security/keymint/BeginResult.aidl
+[ 17% 5291/30695] AIDL ndk hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/3/android/hardware/security/keymint/BlockMode.aidl
+[ 17% 5292/30695] AIDL ndk hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/3/android/hardware/security/keymint/Certificate.aidl
+[ 17% 5293/30695] AIDL ndk hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/3/android/hardware/security/keymint/Digest.aidl
+[ 17% 5294/30695] AIDL ndk hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/3/android/hardware/security/keymint/EcCurve.aidl
+[ 17% 5295/30695] AIDL ndk hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/3/android/hardware/security/keymint/ErrorCode.aidl
+[ 17% 5296/30695] AIDL ndk hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/3/android/hardware/security/keymint/HardwareAuthToken.aidl
+[ 17% 5297/30695] AIDL ndk hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/3/android/hardware/security/keymint/HardwareAuthenticatorType.aidl
+[ 17% 5298/30695] AIDL ndk hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/3/android/hardware/security/keymint/IKeyMintDevice.aidl
+[ 17% 5299/30695] AIDL ndk hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/3/android/hardware/security/keymint/IKeyMintOperation.aidl
+[ 17% 5300/30695] AIDL ndk hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/3/android/hardware/security/keymint/KeyCharacteristics.aidl
+[ 17% 5301/30695] AIDL ndk hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/3/android/hardware/security/keymint/KeyCreationResult.aidl
+[ 17% 5302/30695] AIDL ndk hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/3/android/hardware/security/keymint/KeyFormat.aidl
+[ 17% 5303/30695] AIDL ndk hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/3/android/hardware/security/keymint/KeyMintHardwareInfo.aidl
+[ 17% 5304/30695] AIDL ndk hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/3/android/hardware/security/keymint/KeyOrigin.aidl
+[ 17% 5305/30695] AIDL ndk hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/3/android/hardware/security/keymint/KeyParameter.aidl
+[ 17% 5306/30695] AIDL ndk hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/3/android/hardware/security/keymint/KeyParameterValue.aidl
+[ 17% 5307/30695] AIDL ndk hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/3/android/hardware/security/keymint/KeyPurpose.aidl
+[ 17% 5308/30695] AIDL ndk hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/3/android/hardware/security/keymint/PaddingMode.aidl
+[ 17% 5309/30695] AIDL ndk hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/3/android/hardware/security/keymint/SecurityLevel.aidl
+[ 17% 5310/30695] AIDL ndk hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/3/android/hardware/security/keymint/Tag.aidl
+[ 17% 5311/30695] AIDL ndk hardware/interfaces/security/keymint/aidl/aidl_api/android.hardware.security.keymint/3/android/hardware/security/keymint/TagType.aidl
+[ 17% 5312/30695] create /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/security/keymint/aidl/android.hardware.security.keymint-V4-rust-source/gen/timestamp
+[ 17% 5313/30695] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V4-ndk link android.hardware.security.keymint-V4-ndk.so [arm]
+[ 17% 5314/30695] AIDL Rust hardware/interfaces/security/secureclock/aidl/aidl_api/android.hardware.security.secureclock/1/android/hardware/security/secureclock/ISecureClock.aidl
+[ 17% 5315/30695] AIDL Rust hardware/interfaces/security/secureclock/aidl/aidl_api/android.hardware.security.secureclock/1/android/hardware/security/secureclock/TimeStampToken.aidl
+[ 17% 5316/30695] AIDL Rust hardware/interfaces/security/secureclock/aidl/aidl_api/android.hardware.security.secureclock/1/android/hardware/security/secureclock/Timestamp.aidl
+[ 17% 5317/30695] //hardware/interfaces/security/secureclock/aidl:android.hardware.security.secureclock-V1-ndk link android.hardware.security.secureclock-V1-ndk.so
+[ 17% 5318/30695] create /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/security/sharedsecret/aidl/android.hardware.security.sharedsecret-V1-rust-source/gen/timestamp
+[ 17% 5319/30695] Verify system/hardware/interfaces/media/aidl_api/android.media.audio.common.types/1 files have not been modified
+[ 17% 5320/30695] Verify system/hardware/interfaces/media/aidl_api/android.media.audio.common.types/2 files have not been modified
+[ 17% 5321/30695] AIDL CHECK API: system/hardware/interfaces/media/aidl_api/android.media.audio.common.types/2 against system/hardware/interfaces/media/aidl_api/android.media.audio.common.types/1
+[ 17% 5322/30695] Verify system/hardware/interfaces/media/aidl_api/android.media.audio.common.types/3 files have not been modified
+[ 17% 5323/30695] AIDL CHECK API: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/hardware/interfaces/media/android.media.audio.common.types_interface/dump against system/hardware/interfaces/media/aidl_api/android.media.audio.common.types/current
+[ 17% 5324/30695] Verify system/hardware/interfaces/media/aidl_api/android.media.audio.common.types/4 files have not been modified
+[ 17% 5325/30695] AIDL CHECK API: system/hardware/interfaces/media/aidl_api/android.media.audio.common.types/3 against system/hardware/interfaces/media/aidl_api/android.media.audio.common.types/2
+[ 17% 5326/30695] AIDL CHECK API: system/hardware/interfaces/media/aidl_api/android.media.audio.common.types/4 against system/hardware/interfaces/media/aidl_api/android.media.audio.common.types/3
+[ 17% 5327/30695] AIDL CHECK API: system/hardware/interfaces/media/aidl_api/android.media.audio.common.types/current against system/hardware/interfaces/media/aidl_api/android.media.audio.common.types/4
+[ 17% 5328/30695] //system/hardware/interfaces/media:android.media.audio.common.types_interface export types for android.media.audio.common.types/2
+[ 17% 5329/30695] rm -f /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/hardware/interfaces/media/android.media.audio.common.types_interface/has_development && /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/aidl --checkapi=equal --stability vintf system/hardware/interfaces/media/aidl_api/android.media.audio.common.types/4 /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/hardware/interfaces/media/android.media.audio.common.types_interface/dump 2> /dev/null || ( echo "Interface android.media.audio.common.types can not be marked \`frozen: true\` because there are changes between the current version and the last frozen version." && exit -1) && echo 0 > /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/hardware/interfaces/media/android.media.audio.common.types_interface/has_development # hash of input list: 6369d1ca29fb7219539b11d33ed21b7c10a13e6017378acac70f36de7de62ae3
+[ 17% 5330/30695] //system/hardware/interfaces/media:android.media.audio.common.types_interface export types for android.media.audio.common.types/3
+[ 17% 5331/30695] sed  s/%s/android.media.audio.eraser.types/g  system/tools/aidl/build/message_check_equality_frozen.txt  >  /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/hardware/interfaces/media/android.media.audio.eraser.types_interface/message_check_equality.txt # hash of input list: 59fcdaae73664ad06c5a36cda0085df8a4c845c26f9725096ceee755ca874b26
+[ 17% 5332/30695] //system/hardware/interfaces/media:android.media.audio.eraser.types_interface export types for android.media.audio.eraser.types/1
+[ 17% 5333/30695] //system/sepolicy/build:build_sepolicy python library archive [linux_glibc]
+[ 17% 5334/30695] //external/libcap:cap_names.list.h raw genrule.sbox.textproto
+[ 17% 5335/30695] //external/selinux/checkpolicy:checkpolicy clang yacc/external/selinux/checkpolicy/policy_parse.c [linux_glibc]
+[ 17% 5336/30695] rm -rf "/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/hardware/interfaces/media/android.media.audio.eraser.types_interface/dump" && mkdir -p "/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/hardware/interfaces/media/android.media.audio.eraser.types_interface/dump" && /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/aidl --dumpapi -Isystem/hardware/interfaces/media/aidl --structured --stability vintf -p/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/hardware/interfaces/media/android.media.audio.common.types_interface/4/preprocessed.aidl --out /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/hardware/interfaces/media/android.media.audio.eraser.types_interface/dump system/hardware/interfaces/media/aidl/android/media/audio/eraser/Capability.aidl system/hardware/interfaces/media/aidl/android/media/audio/eraser/Classification.aidl system/hardware/interfaces/media/aidl/android/media/audio/eraser/ClassificationConfig.aidl system/hardware/interfaces/media/aidl/android/media/audio/eraser/ClassificationMetadata.aidl system/hardware/interfaces/media/aidl/android/media/audio/eraser/ClassificationMetadataList.aidl system/hardware/interfaces/media/aidl/android/media/audio/eraser/ClassifierCapability.aidl system/hardware/interfaces/media/aidl/android/media/audio/eraser/Configuration.aidl system/hardware/interfaces/media/aidl/android/media/audio/eraser/IEraserCallback.aidl system/hardware/interfaces/media/aidl/android/media/audio/eraser/Mode.aidl system/hardware/interfaces/media/aidl/android/media/audio/eraser/RemixerCapability.aidl system/hardware/interfaces/media/aidl/android/media/audio/eraser/SeparatorCapability.aidl system/hardware/interfaces/media/aidl/android/media/audio/eraser/SoundClassification.aidl && /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/aidl_hash_gen /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/hardware/interfaces/media/android.media.audio.eraser.types_interface/dump 1 /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/hardware/interfaces/media/android.media.audio.eraser.types_interface/dump/.hash
+[ 17% 5337/30695] //external/selinux/checkpolicy:checkpolicy clang queue.c [linux_glibc]
+[ 17% 5338/30695] //external/selinux/checkpolicy:checkpolicy clang lex/external/selinux/checkpolicy/policy_scan.c [linux_glibc]
+[ 17% 5339/30695] //external/selinux/checkpolicy:checkpolicy clang parse_util.c [linux_glibc]
+[ 17% 5340/30695] //external/selinux/checkpolicy:checkpolicy clang module_compiler.c [linux_glibc]
+[ 17% 5341/30695] //external/selinux/checkpolicy:checkpolicy clang checkpolicy.c [linux_glibc]
+[ 17% 5342/30695] //external/selinux/checkpolicy:checkpolicy clang policy_define.c [linux_glibc]
+[ 17% 5343/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/bionic/libc/crtbrand/android_vendor_arm_armv8-a/crtbrand.o
+[ 17% 5344/30695] //bionic/libc:crtbegin_so clang arch-common/bionic/crtbegin_so.c [arm]
+[ 17% 5345/30695] //external/rust/cxx:cxx-bridge-header raw genrule.sbox.textproto
+[ 17% 5346/30695] /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/zip2zip -i /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/guava/guava-both/linux_glibc_common/javac/guava-both.jar -o /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/guava/guava-both/linux_glibc_common/local-javac-header/guava-both.jar -x 'META-INF/services/**/*'
+[ 17% 5347/30695] //system/security/keystore2/src/hal_instance_names:hal_names_bridge_code raw genrule.sbox.textproto
+[ 17% 5348/30695] //external/libchrome:jni_generator Precompile the python sources of jni_generator [linux_glibc]
+base/android/jni_generator/jni_generator.py:441: SyntaxWarning: invalid escape sequence '\('
+base/android/jni_generator/jni_generator.py:688: SyntaxWarning: invalid escape sequence '\S'
+base/android/jni_generator/jni_generator.py:701: SyntaxWarning: invalid escape sequence '\S'
+base/android/jni_generator/jni_generator.py:702: SyntaxWarning: invalid escape sequence '\('
+base/android/jni_generator/jni_generator.py:719: SyntaxWarning: invalid escape sequence '\('
+build/android/gyp/util/build_utils.py:515: SyntaxWarning: invalid escape sequence '\('
+build/get_syzygy_binaries.py:36: SyntaxWarning: invalid escape sequence '\d'
+build/landmines.py:40: SyntaxWarning: invalid escape sequence '\s'
+build/vs_toolchain.py:226: SyntaxWarning: invalid escape sequence '\.'
+[ 17% 5349/30695] //external/libchrome:jni_registration_generator python library archive [linux_glibc]
+[ 17% 5350/30695] //build/make/tools/aconfig/aconfig_storage_file:libaconfig_storage_protos rustc mod_aconfig_storage_protos.rs
+[ 17% 5351/30695] //external/rust/android-crates-io/crates/aho-corasick:libaho_corasick rustc src/lib.rs
+[ 17% 5352/30695] //external/icu/libandroidicu:libandroidicu link libandroidicu.so
+[ 17% 5353/30695] //external/arm-optimized-routines:libarm-optimized-routines-math static link libarm-optimized-routines-math.a
+[ 17% 5354/30695] //frameworks/native/libs/binder:libbinder gen aidl
+[ 17% 5355/30695] //frameworks/native/libs/binder/ndk:libbinder_ndk clang stub.c [arm]
+[ 17% 5356/30695] //frameworks/native/libs/binder/rust:libbinder_rs clippy src/lib.rs
+[ 17% 5357/30695] //bionic/libc:libc link libc.so
+[ 17% 5358/30695] //bionic/libc:libc clang stub.c [arm]
+[ 17% 5359/30695] //prebuilts/clang/host/linux-x86:libc++ strip libc++.so [arm]
+[ 17% 5360/30695] //external/libchrome:libchrome-include raw genrule_0.sbox.textproto
+[ 17% 5361/30695] //external/libchrome:libchrome-include raw genrule_1.sbox.textproto
+[ 17% 5362/30695] //external/libchrome:libchrome-include raw genrule_2.sbox.textproto
+[ 17% 5363/30695] //external/libchrome:libchrome-include raw genrule_3.sbox.textproto
+[ 17% 5364/30695] //external/libchrome:libchrome-include raw genrule_4.sbox.textproto
+[ 17% 5365/30695] //external/libchrome:libchrome-include raw genrule_5.sbox.textproto
+[ 17% 5366/30695] //external/libchrome:libchrome-include raw genrule_6.sbox.textproto
+[ 17% 5367/30695] //external/libchrome:libchrome-include raw genrule_7.sbox.textproto
+[ 17% 5368/30695] //external/libchrome:libchrome-include raw genrule_8.sbox.textproto
+[ 17% 5369/30695] //external/rust/android-crates-io/crates/clap:libclap rustc src/lib.rs
+[ 17% 5370/30695] //external/boringssl:libcrypto strip libcrypto.so
+[ 17% 5371/30695] //system/core/libcrypto_utils:libcrypto_utils link libcrypto_utils.so
+[ 17% 5372/30695] //external/rust/cxx:libcxx rustc src/lib.rs
+[ 17% 5373/30695] //bionic/libdl:libdl strip libdl.so
+[ 17% 5374/30695] //bionic/libdl:libdl clang stub.c [arm]
+[ 17% 5375/30695] //bionic/libdl:libdl_android clang++ libdl_android.cpp
+[ 17% 5376/30695] //external/e2fsprogs/lib/blkid:libext2_blkid clang cache.c
+[ 17% 5377/30695] //external/e2fsprogs/lib/blkid:libext2_blkid clang dev.c
+[ 17% 5378/30695] //external/e2fsprogs/lib/blkid:libext2_blkid clang devname.c
+[ 17% 5379/30695] //external/e2fsprogs/lib/blkid:libext2_blkid clang devno.c
+[ 17% 5380/30695] //external/e2fsprogs/lib/blkid:libext2_blkid clang getsize.c
+[ 17% 5381/30695] //external/e2fsprogs/lib/blkid:libext2_blkid clang llseek.c
+[ 17% 5382/30695] //external/e2fsprogs/lib/blkid:libext2_blkid clang probe.c
+[ 17% 5383/30695] //external/e2fsprogs/lib/blkid:libext2_blkid clang read.c
+[ 17% 5384/30695] //external/e2fsprogs/lib/blkid:libext2_blkid clang resolve.c
+[ 17% 5385/30695] //external/e2fsprogs/lib/blkid:libext2_blkid clang save.c
+[ 17% 5386/30695] //external/e2fsprogs/lib/blkid:libext2_blkid clang tag.c
+[ 17% 5387/30695] //external/e2fsprogs/lib/blkid:libext2_blkid clang version.c
+[ 17% 5388/30695] //external/e2fsprogs/lib/blkid:libext2_blkid link libext2_blkid.so
+[ 17% 5389/30695] //external/e2fsprogs/lib/et:libext2_com_err generate toc libext2_com_err.so
+[ 17% 5390/30695] //external/e2fsprogs/lib/uuid:libext2_uuid strip libext2_uuid.so [arm]
+[ 17% 5391/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang ext2_err.c
+[ 17% 5392/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang alloc.c
+[ 17% 5393/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang alloc_sb.c
+[ 17% 5394/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang alloc_stats.c
+[ 17% 5395/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang alloc_tables.c
+[ 17% 5396/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang atexit.c
+[ 17% 5397/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang badblocks.c
+[ 17% 5398/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang bb_inode.c
+[ 17% 5399/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang bitmaps.c
+[ 17% 5400/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang bitops.c
+[ 17% 5401/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang blkmap64_ba.c
+[ 17% 5402/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang blkmap64_rb.c
+[ 17% 5403/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang blknum.c
+[ 17% 5404/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang block.c
+[ 17% 5405/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang bmap.c
+[ 17% 5406/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang check_desc.c
+[ 17% 5407/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang crc16.c
+[ 17% 5408/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang crc32c.c
+[ 17% 5409/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang csum.c
+[ 17% 5410/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang closefs.c
+[ 17% 5411/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang dblist.c
+[ 17% 5412/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang dblist_dir.c
+[ 17% 5413/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang digest_encode.c
+[ 17% 5414/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang dirblock.c
+[ 17% 5415/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang dirhash.c
+[ 17% 5416/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang dir_iterate.c
+[ 17% 5417/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang dupfs.c
+[ 17% 5418/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang expanddir.c
+[ 17% 5419/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang ext_attr.c
+[ 17% 5420/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang extent.c
+[ 17% 5421/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang fallocate.c
+[ 17% 5422/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang fileio.c
+[ 17% 5423/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang finddev.c
+[ 17% 5424/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang flushb.c
+[ 17% 5425/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang freefs.c
+[ 17% 5426/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang gen_bitmap.c
+[ 17% 5427/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang gen_bitmap64.c
+[ 17% 5428/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang get_num_dirs.c
+[ 17% 5429/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang get_pathname.c
+[ 17% 5430/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang getsize.c
+[ 17% 5431/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang getsectsize.c
+[ 17% 5432/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang hashmap.c
+[ 17% 5433/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang i_block.c
+[ 17% 5434/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang icount.c
+[ 17% 5435/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang imager.c
+[ 17% 5436/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang ind_block.c
+[ 17% 5437/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang initialize.c
+[ 17% 5438/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang inline.c
+[ 17% 5439/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang inline_data.c
+[ 17% 5440/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang inode.c
+[ 17% 5441/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang io_manager.c
+[ 17% 5442/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang ismounted.c
+[ 17% 5443/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang link.c
+[ 17% 5444/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang llseek.c
+[ 17% 5445/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang lookup.c
+[ 17% 5446/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang mmp.c
+[ 17% 5447/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang mkdir.c
+[ 17% 5448/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang mkjournal.c
+[ 17% 5449/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang namei.c
+[ 17% 5450/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang native.c
+[ 17% 5451/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang newdir.c
+[ 17% 5452/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang nls_utf8.c
+[ 17% 5453/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang openfs.c
+[ 17% 5454/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang progress.c
+[ 17% 5455/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang punch.c
+[ 17% 5456/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang qcow2.c
+[ 17% 5457/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang rbtree.c
+[ 17% 5458/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang read_bb.c
+[ 17% 5459/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang read_bb_file.c
+[ 17% 5460/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang res_gdt.c
+[ 17% 5461/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang rw_bitmaps.c
+[ 17% 5462/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang sha256.c
+[ 17% 5463/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang sha512.c
+[ 17% 5464/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang swapfs.c
+[ 17% 5465/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang symlink.c
+[ 17% 5466/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang undo_io.c
+[ 17% 5467/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang unix_io.c
+[ 17% 5468/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang sparse_io.c
+[ 17% 5469/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang unlink.c
+[ 17% 5470/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang valid_blk.c
+[ 17% 5471/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang version.c
+[ 17% 5472/30695] //external/e2fsprogs/lib/ext2fs:libext2fs clang test_io.c
+[ 17% 5473/30695] //external/e2fsprogs/lib/ext2fs:libext2fs link libext2fs.so
+[ 17% 5474/30695] //system/extras/ext4_utils:libext4_utils link libext4_utils.so
+[ 17% 5475/30695] //hardware/libhardware:libhardware link libhardware.so [arm]
+[ 17% 5476/30695] //system/libhidl:libhidlbase clang++ base/HidlInternal.cpp
+[ 17% 5477/30695] //system/libhidl:libhidlbase clang++ base/HidlSupport.cpp
+[ 17% 5478/30695] //system/libhidl:libhidlbase clang++ base/Status.cpp
+[ 17% 5479/30695] //system/libhidl:libhidlbase clang++ base/TaskRunner.cpp
+[ 17% 5480/30695] //system/libhidl:libhidlbase clang++ transport/HidlBinderSupport.cpp
+[ 17% 5481/30695] //system/libhidl:libhidlbase clang++ transport/HidlLazyUtils.cpp
+[ 17% 5482/30695] //system/libhidl:libhidlbase clang++ transport/HidlPassthroughSupport.cpp
+[ 17% 5483/30695] //system/libhidl:libhidlbase clang++ transport/HidlTransportSupport.cpp
+[ 17% 5484/30695] //system/libhidl:libhidlbase clang++ transport/HidlTransportUtils.cpp
+[ 17% 5485/30695] //system/libhidl:libhidlbase clang++ transport/LegacySupport.cpp
+[ 17% 5486/30695] //system/libhidl:libhidlbase clang++ transport/ServiceManagement.cpp
 == out/error.log
