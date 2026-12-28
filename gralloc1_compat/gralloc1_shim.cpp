@@ -20,7 +20,7 @@
 //   /vendor/lib64/hw/android.hardware.graphics.mapper@4.0-impl-mediatek.so
 //     (uploaded as libss.zip in the gralloc4port work):
 //     _Z28mali_gralloc_buffer_allocatePKmjPPK13native_handlePb
-//     _Z24mali_gralloc_buffer_freePK13native_handleb
+//     _Z24mali_gralloc_buffer_freePK13native_handle
 //     _Z35mali_gralloc_derive_format_and_sizeP19buffer_descriptor_t
 //     mali_gralloc_ion_allocate / ion_map / lock / unlock / ...
 //   /vendor/lib64/hw/android.hardware.graphics.allocator@4.0-impl-mediatek.so
@@ -29,13 +29,13 @@
 //
 // The Android 11 ABI differs from the newer one selene saw (Android 13):
 // allocate takes an ARRAY of descriptor pointers plus a count and a shared
-// out-flag, and free takes a second bool that this build ignores:
+// out-flag, and free takes only the handle:
 //
 //   int mali_gralloc_buffer_allocate(const buffer_descriptor_t* descriptors[],
 //                                    unsigned long count,
 //                                    const native_handle** out,
 //                                    bool* shared);
-//   void mali_gralloc_buffer_free(const native_handle*, bool);
+//   void mali_gralloc_buffer_free(const native_handle*);
 //
 // buffer_allocate (0x1baf0) first runs mali_gralloc_derive_format_and_size()
 // over every descriptor through PLT 0x201c0 (GOT 0x21a28 -> symbol 0x1a798),
@@ -287,7 +287,7 @@ __attribute__((constructor)) void ConfigureHeapTagging() {
 // allocate(descriptors[], count, out[], shared*) — one handle per descriptor.
 using AllocateFn = int (*)(const Descriptor* const*, unsigned long,
                            const void**, bool*);
-using FreeFn = void (*)(const void*, bool);
+using FreeFn = void (*)(const void*);
 
 // The vendor impls sit next to this module in hw/. The allocator service's
 // impl is preferred (it is the library the vendor itself allocates through);
@@ -352,11 +352,25 @@ bool TryAllocate(const Descriptor& source, const void** handle, uint32_t* stride
   return true;
 }
 
+// A library only counts if it exports both entry points; otherwise the next
+// candidate (e.g. the mapper impl) must still be tried.
+void* TryImpl(const char* path) {
+  void* library = dlopen(path, RTLD_NOW | RTLD_LOCAL);
+  if (library == nullptr) return nullptr;
+  if (dlsym(library, "_Z28mali_gralloc_buffer_allocatePKmjPPK13native_handlePb") != nullptr &&
+      dlsym(library, "_Z24mali_gralloc_buffer_freePK13native_handle") != nullptr) {
+    return library;
+  }
+  Log("%s lacks the mali_gralloc entry points, trying next", path);
+  dlclose(library);
+  return nullptr;
+}
+
 void* OpenImpl(const Config& config, const char** used_name) {
   char path[512];
   if (config.impl[0] != '\0') {
     Log("trying %s", config.impl);
-    void* library = dlopen(config.impl, RTLD_NOW | RTLD_LOCAL);
+    void* library = TryImpl(config.impl);
     if (library != nullptr) {
       *used_name = config.impl;
       return library;
@@ -367,7 +381,7 @@ void* OpenImpl(const Config& config, const char** used_name) {
   for (const char* directory : kImplDirs) {
     for (const char* name : kImplNames) {
       snprintf(path, sizeof(path), "%s/%s", directory, name);
-      void* library = dlopen(path, RTLD_NOW | RTLD_LOCAL);
+      void* library = TryImpl(path);
       if (library != nullptr) {
         Log("using %s", path);
         *used_name = name;
@@ -377,7 +391,7 @@ void* OpenImpl(const Config& config, const char** used_name) {
   }
   // Last resort: let the namespace search path resolve the bare sonames.
   for (const char* name : kImplNames) {
-    void* library = dlopen(name, RTLD_NOW | RTLD_LOCAL);
+    void* library = TryImpl(name);
     if (library != nullptr) {
       Log("using %s from the namespace search path", name);
       *used_name = name;
@@ -405,11 +419,11 @@ bool EnsureAllocator() {
   // Android 11 signatures differ from the newer ones selene saw:
   //   allocate(const buffer_descriptor_t*[], unsigned long,
   //            const native_handle**, bool*)
-  //   free(const native_handle*, bool)
+  //   free(const native_handle*)
   g_allocator.allocate = reinterpret_cast<AllocateFn>(dlsym(g_allocator.library,
       "_Z28mali_gralloc_buffer_allocatePKmjPPK13native_handlePb"));
   g_allocator.free_buffer = reinterpret_cast<FreeFn>(dlsym(g_allocator.library,
-      "_Z24mali_gralloc_buffer_freePK13native_handleb"));
+      "_Z24mali_gralloc_buffer_freePK13native_handle"));
   if (g_allocator.allocate == nullptr || g_allocator.free_buffer == nullptr) {
     Log("mali_gralloc entry points missing from %s", g_allocator.name);
     g_allocator.allocate = nullptr;
@@ -586,7 +600,7 @@ gralloc1_error_t Allocate(gralloc1_device_t*, uint32_t count,
     BufferSlot* buffer = ReserveBuffer();
     if (buffer == nullptr) {
       Log("out of buffer slots, freeing %p", handle);
-      g_allocator.free_buffer(handle, false);
+      g_allocator.free_buffer(handle);
       return GRALLOC1_ERROR_NO_RESOURCES;
     }
     buffer->used = true;
@@ -615,7 +629,7 @@ void Release(gralloc1_device_t*, buffer_handle_t handle) {
   }
   if (!EnsureAllocator()) return;
   Log("freeing %p", static_cast<const void*>(handle));
-  g_allocator.free_buffer(static_cast<const void*>(handle), false);
+  g_allocator.free_buffer(static_cast<const void*>(handle));
 }
 
 gralloc1_function_pointer_t GetFunction(gralloc1_device_t*, int32_t descriptor) {
