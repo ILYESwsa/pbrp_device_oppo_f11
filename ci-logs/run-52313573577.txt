@@ -1,258 +1,258 @@
-== Mon Dec 28 16:27:04 UTC 2026 run=52313573577 sha=d70c4fd0028035a0a86ce3a85a293dfbe110d827
+== Mon Dec 28 16:29:06 UTC 2026 run=52313573577 sha=d70c4fd0028035a0a86ce3a85a293dfbe110d827
                total        used        free      shared  buff/cache   available
-Mem:           15988        6406        1663          23        7918        9212
+Mem:           15988        6377         874          23        8737        9241
 Swap:          28671         209       28462
-/dev/root       146G  116G   30G  80% /
+/dev/root       146G  117G   30G  80% /
 == oom/kill messages
 == last 250 lines of build.log
-[ 30% 9414/30695] //external/perfetto:perfetto_protos_perfetto_trace_track_event_cpp_gen_headers raw genrule.sbox.textproto
-[ 30% 9415/30695] //external/perfetto:perfetto_protos_perfetto_trace_track_event_zero_gen_headers raw genrule.sbox.textproto
-[ 30% 9416/30695] //external/perfetto:perfetto_src_protozero_protoc_plugin_cppgen_plugin link perfetto_src_protozero_protoc_plugin_cppgen_plugin [linux_glibc]
-[ 30% 9417/30695] //system/sepolicy:plat_pub_policy.conf Transform policy to conf: plat_pub_policy.conf [common]
-[ 30% 9418/30695] //external/rust/android-crates-io/crates/tokio:libtokio rustc src/lib.rs
-[ 30% 9419/30695] //external/perfetto:protozero_plugin link protozero_plugin [linux_glibc]
-[ 30% 9420/30695] //system/sepolicy:pub_policy.conf Transform policy to conf: pub_policy.conf [common]
-[ 30% 9421/30695] //system/sepolicy:reqd_policy_mask.cil Building cil for reqd_policy_mask.cil [common]
-[ 30% 9422/30695] //system/hardware/interfaces/suspend/1.0/default:suspend_service_flags aconfig_declarations
-[ 30% 9423/30695] //system/sepolicy:system_ext_sepolicy.conf Transform policy to conf: system_ext_sepolicy.conf [common]
-[ 30% 9424/30695] //system/vold:vold_flags aconfig_declarations
-[ 30% 9425/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/vendor/lib64/libc++.so
-[ 30% 9426/30695] target Prebuilt: libutils (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libutils_intermediates/libutils.so)
-[ 30% 9427/30695] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/system/lib64/libcutils.so
-[ 30% 9428/30695] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/system/lib64/libvndksupport.so
-[ 30% 9429/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib64/libmtdutils.so
-[ 30% 9430/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib64/libmmcutils.so
-[ 30% 9431/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib64/libbmlutils.so
-[ 30% 9432/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib64/libbinder.so
-[ 30% 9433/30695] target Prebuilt: libapexsupport (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libapexsupport_intermediates/libapexsupport.so)
-[ 30% 9434/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib64/libcppbor.so
-[ 30% 9435/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/recovery/root/system/lib64/libbase.so
-[ 30% 9436/30695] target Prebuilt: liblog.recovery (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/liblog.recovery_intermediates/liblog.recovery.so)
-[ 30% 9437/30695] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/lib64/libc++.so
-[ 30% 9438/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/recovery/root/system/lib64/libz.so
-[ 30% 9439/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib/libutils.so
-[ 30% 9440/30695] target Prebuilt: libcutils_32 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj_arm/SHARED_LIBRARIES/libcutils_intermediates/libcutils.so)
-[ 30% 9441/30695] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/system/lib/libbase.so
-[ 30% 9442/30695] target Prebuilt: libvndksupport_32 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj_arm/SHARED_LIBRARIES/libvndksupport_intermediates/libvndksupport.so)
-[ 30% 9443/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/system/lib/libdl_android.so
-[ 30% 9444/30695] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/system/lib/bootstrap/libdl_android.so
-[ 30% 9445/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib/libapexsupport.so
-[ 30% 9446/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib/libcrypto.so
-[ 30% 9447/30695] target  C: libutil-linux <= bootable/recovery/libblkid/lib/at.c
-[ 30% 9448/30695] target  C: libutil-linux <= bootable/recovery/libblkid/lib/blkdev.c
-[ 30% 9449/30695] target  C: libutil-linux <= bootable/recovery/libblkid/lib/canonicalize.c
-[ 30% 9450/30695] target  C: libutil-linux <= bootable/recovery/libblkid/lib/colors.c
-[ 30% 9451/30695] target  C: libutil-linux <= bootable/recovery/libblkid/lib/crc32.c
-[ 30% 9452/30695] target  C: libutil-linux <= bootable/recovery/libblkid/lib/crc64.c
-[ 30% 9453/30695] target  C: libutil-linux <= bootable/recovery/libblkid/lib/env.c
-[ 30% 9454/30695] target  C: libutil-linux <= bootable/recovery/libblkid/lib/exec_shell.c
-[ 30% 9455/30695] target  C: libutil-linux <= bootable/recovery/libblkid/lib/fileutils.c
-[ 30% 9456/30695] target  C: libutil-linux <= bootable/recovery/libblkid/lib/ismounted.c
-[ 30% 9457/30695] target  C: libutil-linux <= bootable/recovery/libblkid/lib/langinfo.c
-[ 30% 9458/30695] target  C: libutil-linux <= bootable/recovery/libblkid/lib/linux_version.c
-[ 30% 9459/30695] target  C: libutil-linux <= bootable/recovery/libblkid/lib/loopdev.c
-[ 30% 9460/30695] target  C: libutil-linux <= bootable/recovery/libblkid/lib/mangle.c
-[ 30% 9461/30695] target  C: libutil-linux <= bootable/recovery/libblkid/lib/match.c
-[ 30% 9462/30695] target  C: libutil-linux <= bootable/recovery/libblkid/lib/mbsalign.c
-[ 30% 9463/30695] target  C: libutil-linux <= bootable/recovery/libblkid/lib/md5.c
-[ 30% 9464/30695] target  C: libutil-linux <= bootable/recovery/libblkid/lib/pager.c
-[ 30% 9465/30695] target  C: libutil-linux <= bootable/recovery/libblkid/lib/path.c
-[ 30% 9466/30695] target  C: libutil-linux <= bootable/recovery/libblkid/lib/procutils.c
-[ 30% 9467/30695] target  C: libutil-linux <= bootable/recovery/libblkid/lib/randutils.c
-[ 30% 9468/30695] target  C: libutil-linux <= bootable/recovery/libblkid/lib/setproctitle.c
-[ 30% 9469/30695] target  C: libutil-linux <= bootable/recovery/libblkid/lib/strutils.c
-[ 30% 9470/30695] target  C: libutil-linux <= bootable/recovery/libblkid/lib/sysfs.c
-[ 30% 9471/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib/libcrecovery.so
-[ 30% 9472/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib/libstdc++.so
-[ 30% 9473/30695] target SharedLib: libtwrpdigest (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libtwrpdigest_intermediates/LINKED/libtwrpdigest.so)
-[ 30% 9474/30695] //system/tools/aidl/metadata:aidl_metadata_in_cpp raw genrule.sbox.textproto [linux_glibc]
-[ 30% 9475/30695] Joining JSON objects into array /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/tools/aidl/build/aidl_metadata_json/aidl_metadata.json
-[ 30% 9476/30695] //system/tools/aidl/metadata:aidl_metadata_parser link aidl_metadata_parser [linux_glibc]
-[ 30% 9477/30695] //hardware/interfaces/boot/aidl:android.hardware.boot-V1-ndk generate toc android.hardware.boot-V1-ndk.so
-[ 30% 9478/30695] //hardware/interfaces/boot/aidl:android.hardware.boot-V1-ndk link android.hardware.boot-V1-ndk.so [arm]
-[ 30% 9479/30695] //hardware/interfaces/boot/1.2:android.hardware.boot@1.2 generate toc android.hardware.boot@1.2.so
-[ 30% 9480/30695] //hardware/interfaces/boot/1.2:android.hardware.boot@1.2 link android.hardware.boot@1.2.so [arm]
-[ 30% 9481/30695] //hardware/interfaces/gatekeeper/aidl:android.hardware.gatekeeper-V1-ndk clang++ android/hardware/gatekeeper/GatekeeperEnrollResponse.cpp
-[ 30% 9482/30695] //hardware/interfaces/gatekeeper/aidl:android.hardware.gatekeeper-V1-ndk clang++ android/hardware/gatekeeper/GatekeeperVerifyResponse.cpp
-[ 30% 9483/30695] //hardware/interfaces/gatekeeper/aidl:android.hardware.gatekeeper-V1-ndk clang++ android/hardware/gatekeeper/IGatekeeper.cpp
-[ 30% 9484/30695] //hardware/interfaces/gatekeeper/1.0:android.hardware.gatekeeper@1.0 clang++ android/hardware/gatekeeper/1.0/GatekeeperAll.cpp
-[ 30% 9485/30695] //hardware/interfaces/gatekeeper/1.0:android.hardware.gatekeeper@1.0 clang++ android/hardware/gatekeeper/1.0/types.cpp
-[ 30% 9486/30695] AIDL ndk hardware/interfaces/health/storage/aidl/aidl_api/android.hardware.health.storage/1/android/hardware/health/storage/IGarbageCollectCallback.aidl
-[ 30% 9487/30695] AIDL ndk hardware/interfaces/health/storage/aidl/aidl_api/android.hardware.health.storage/1/android/hardware/health/storage/IStorage.aidl
-[ 30% 9488/30695] AIDL ndk hardware/interfaces/health/storage/aidl/aidl_api/android.hardware.health.storage/1/android/hardware/health/storage/Result.aidl
-[ 30% 9489/30695] HIDL c++-headers: hardware/interfaces/health/storage/1.0/types.hal hardware/interfaces/health/storage/1.0/IGarbageCollectCallback.hal hardware/interfaces/health/storage/1.0/IStorage.hal hardware/interfaces/current.txt => '/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/health/storage/1.0/android.hardware.health.storage@1.0_genc++_headers/gen/android/hardware/health/storage/1.0/IGarbageCollectCallback.h'
-[ 30% 9490/30695] //hardware/interfaces/health/1.0:android.hardware.health@1.0 generate toc android.hardware.health@1.0.so [arm]
-[ 30% 9491/30695] //hardware/interfaces/health/1.0:android.hardware.health@1.0 strip android.hardware.health@1.0.so
-[ 30% 9492/30695] //hardware/interfaces/health/1.0:android.hardware.health@1.0 generate toc android.hardware.health@1.0.so
-[ 30% 9493/30695] //hardware/interfaces/health/2.0:android.hardware.health@2.0 strip android.hardware.health@2.0.so
-[ 30% 9494/30695] //hardware/interfaces/health/2.0:android.hardware.health@2.0 clang++ android/hardware/health/2.0/HealthAll.cpp [arm]
-[ 30% 9495/30695] //hardware/interfaces/health/2.0:android.hardware.health@2.0 clang++ android/hardware/health/2.0/HealthInfoCallbackAll.cpp [arm]
-[ 30% 9496/30695] //hardware/interfaces/health/2.0:android.hardware.health@2.0 clang++ android/hardware/health/2.0/types.cpp [arm]
-[ 30% 9497/30695] //hardware/interfaces/health/2.0:android.hardware.health@2.0 clang++ android/hardware/health/2.0/HealthAll.cpp
-[ 30% 9498/30695] //hardware/interfaces/health/2.0:android.hardware.health@2.0 clang++ android/hardware/health/2.0/HealthInfoCallbackAll.cpp
-[ 30% 9499/30695] //hardware/interfaces/health/2.0:android.hardware.health@2.0 clang++ android/hardware/health/2.0/types.cpp
-[ 30% 9500/30695] //hardware/interfaces/keymaster/4.1:android.hardware.keymaster@4.1 generate toc android.hardware.keymaster@4.1.so [arm]
-[ 30% 9501/30695] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk generate toc android.hardware.security.keymint-V1-ndk.so
-[ 30% 9502/30695] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/Algorithm.cpp [arm]
-[ 30% 9503/30695] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/AttestationKey.cpp [arm]
-[ 30% 9504/30695] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/BeginResult.cpp [arm]
-[ 30% 9505/30695] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/BlockMode.cpp [arm]
-[ 30% 9506/30695] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/Certificate.cpp [arm]
-[ 30% 9507/30695] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/Digest.cpp [arm]
-[ 30% 9508/30695] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/EcCurve.cpp [arm]
-[ 30% 9509/30695] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/ErrorCode.cpp [arm]
-[ 30% 9510/30695] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/HardwareAuthToken.cpp [arm]
-[ 30% 9511/30695] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/HardwareAuthenticatorType.cpp [arm]
-[ 30% 9512/30695] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/IKeyMintDevice.cpp [arm]
-[ 30% 9513/30695] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/IKeyMintOperation.cpp [arm]
-[ 30% 9514/30695] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/KeyCharacteristics.cpp [arm]
-[ 30% 9515/30695] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/KeyCreationResult.cpp [arm]
-[ 31% 9516/30695] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/KeyFormat.cpp [arm]
-[ 31% 9517/30695] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/KeyMintHardwareInfo.cpp [arm]
-[ 31% 9518/30695] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/KeyOrigin.cpp [arm]
-[ 31% 9519/30695] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/KeyParameter.cpp [arm]
-[ 31% 9520/30695] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/KeyParameterValue.cpp [arm]
-[ 31% 9521/30695] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/KeyPurpose.cpp [arm]
-[ 31% 9522/30695] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/PaddingMode.cpp [arm]
-[ 31% 9523/30695] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/SecurityLevel.cpp [arm]
-[ 31% 9524/30695] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/Tag.cpp [arm]
-[ 31% 9525/30695] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk clang++ android/hardware/security/keymint/TagType.cpp [arm]
-[ 31% 9526/30695] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V3-ndk generate toc android.hardware.security.keymint-V3-ndk.so
-[ 31% 9527/30695] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V3-ndk link android.hardware.security.keymint-V3-ndk.so [arm]
-[ 31% 9528/30695] //hardware/interfaces/security/rkp/aidl:android.hardware.security.rkp-V3-ndk generate toc android.hardware.security.rkp-V3-ndk.so [arm]
-[ 31% 9529/30695] system/tools/aidl/build/aidl_rust_glue.py /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/security/rkp/aidl/android.hardware.security.rkp-V3-rust/android_arm64_armv8-a_source/android_hardware_security_rkp_V3.rs /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/security/rkp/aidl/android.hardware.security.rkp-V3-rust-source/gen /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/security/rkp/aidl/android.hardware.security.rkp-V3-rust-source/gen/android/hardware/security/keymint/DeviceInfo.rs /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/security/rkp/aidl/android.hardware.security.rkp-V3-rust-source/gen/android/hardware/security/keymint/IRemotelyProvisionedComponent.rs /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/security/rkp/aidl/android.hardware.security.rkp-V3-rust-source/gen/android/hardware/security/keymint/MacedPublicKey.rs /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/security/rkp/aidl/android.hardware.security.rkp-V3-rust-source/gen/android/hardware/security/keymint/ProtectedData.rs /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/security/rkp/aidl/android.hardware.security.rkp-V3-rust-source/gen/android/hardware/security/keymint/RpcHardwareInfo.rs 
-[ 31% 9530/30695] //hardware/interfaces/security/secureclock/aidl:android.hardware.security.secureclock-V1-ndk generate toc android.hardware.security.secureclock-V1-ndk.so [arm]
-[ 31% 9531/30695] //hardware/interfaces/security/sharedsecret/aidl:android.hardware.security.sharedsecret-V1-ndk generate toc android.hardware.security.sharedsecret-V1-ndk.so [arm]
-[ 31% 9532/30695] //hardware/interfaces/vibrator/1.0:android.hardware.vibrator@1.0 clang++ android/hardware/vibrator/1.0/VibratorAll.cpp
-[ 31% 9533/30695] //hardware/interfaces/vibrator/1.0:android.hardware.vibrator@1.0 clang++ android/hardware/vibrator/1.0/types.cpp
-[ 31% 9534/30695] //hardware/interfaces/vibrator/1.0:android.hardware.vibrator@1.0 clang++ android/hardware/vibrator/1.0/VibratorAll.cpp [arm]
-[ 31% 9535/30695] //hardware/interfaces/vibrator/1.0:android.hardware.vibrator@1.0 clang++ android/hardware/vibrator/1.0/types.cpp [arm]
-[ 31% 9536/30695] //hardware/interfaces/weaver/aidl:android.hardware.weaver-V2-ndk clang++ android/hardware/weaver/IWeaver.cpp
-[ 31% 9537/30695] //hardware/interfaces/weaver/aidl:android.hardware.weaver-V2-ndk clang++ android/hardware/weaver/WeaverConfig.cpp
-[ 31% 9538/30695] //hardware/interfaces/weaver/aidl:android.hardware.weaver-V2-ndk clang++ android/hardware/weaver/WeaverReadResponse.cpp
-[ 31% 9539/30695] //hardware/interfaces/weaver/aidl:android.hardware.weaver-V2-ndk clang++ android/hardware/weaver/WeaverReadStatus.cpp
-[ 31% 9540/30695] //hardware/interfaces/weaver/1.0:android.hardware.weaver@1.0 clang++ android/hardware/weaver/1.0/WeaverAll.cpp
-[ 31% 9541/30695] //hardware/interfaces/weaver/1.0:android.hardware.weaver@1.0 clang++ android/hardware/weaver/1.0/types.cpp
-[ 31% 9542/30695] //hardware/interfaces/wifi/common/aidl:android.hardware.wifi.common-V2-ndk clang++ android/hardware/wifi/common/DeauthenticationReasonCode.cpp
-[ 31% 9543/30695] //hardware/interfaces/wifi/common/aidl:android.hardware.wifi.common-V2-ndk clang++ android/hardware/wifi/common/OuiKeyedData.cpp
-[ 31% 9544/30695] create /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/wifi/supplicant/aidl/android.hardware.wifi.supplicant-V4-ndk-source/gen/timestamp
-[ 31% 9545/30695] AIDL CHECK API: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/wifi/supplicant/aidl/android.hardware.wifi.supplicant_interface/dump against hardware/interfaces/wifi/supplicant/aidl/aidl_api/android.hardware.wifi.supplicant/current
-[ 31% 9546/30695] Verify hardware/interfaces/wifi/supplicant/aidl/aidl_api/android.hardware.wifi.supplicant/1 files have not been modified
-[ 31% 9547/30695] Verify hardware/interfaces/wifi/supplicant/aidl/aidl_api/android.hardware.wifi.supplicant/2 files have not been modified
-[ 31% 9548/30695] AIDL CHECK API: hardware/interfaces/wifi/supplicant/aidl/aidl_api/android.hardware.wifi.supplicant/2 against hardware/interfaces/wifi/supplicant/aidl/aidl_api/android.hardware.wifi.supplicant/1
-[ 31% 9549/30695] Verify hardware/interfaces/wifi/supplicant/aidl/aidl_api/android.hardware.wifi.supplicant/3 files have not been modified
-[ 31% 9550/30695] AIDL CHECK API: hardware/interfaces/wifi/supplicant/aidl/aidl_api/android.hardware.wifi.supplicant/3 against hardware/interfaces/wifi/supplicant/aidl/aidl_api/android.hardware.wifi.supplicant/2
-[ 31% 9551/30695] Verify hardware/interfaces/wifi/supplicant/aidl/aidl_api/android.hardware.wifi.supplicant/4 files have not been modified
-[ 31% 9552/30695] AIDL CHECK API: hardware/interfaces/wifi/supplicant/aidl/aidl_api/android.hardware.wifi.supplicant/4 against hardware/interfaces/wifi/supplicant/aidl/aidl_api/android.hardware.wifi.supplicant/3
-[ 31% 9553/30695] AIDL CHECK API: hardware/interfaces/wifi/supplicant/aidl/aidl_api/android.hardware.wifi.supplicant/current against hardware/interfaces/wifi/supplicant/aidl/aidl_api/android.hardware.wifi.supplicant/4
-[ 31% 9554/30695] system/tools/aidl/build/aidl_rust_glue.py /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/frameworks/base/core/java/android.os.permissions_aidl-rust/android_arm64_armv8-a_source/android_os_permissions_aidl.rs /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/frameworks/base/core/java/android.os.permissions_aidl-rust-source/gen /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/frameworks/base/core/java/android.os.permissions_aidl-rust-source/gen/android/os/IPermissionController.rs 
-[ 31% 9555/30695] //frameworks/base/keystore/aaid/aidl:android.security.aaid_aidl-cpp link android.security.aaid_aidl-cpp.so [arm]
-[ 31% 9556/30695] //system/security/keystore2/aidl:android.security.apc-ndk clang++ android/security/apc/IConfirmationCallback.cpp
-[ 31% 9557/30695] //system/security/keystore2/aidl:android.security.apc-ndk clang++ android/security/apc/IProtectedConfirmation.cpp
-[ 31% 9558/30695] //system/security/keystore2/aidl:android.security.apc-ndk clang++ android/security/apc/ResponseCode.cpp
-[ 31% 9559/30695] system/tools/aidl/build/aidl_rust_glue.py /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/security/keystore2/aidl/android.security.apc-rust/android_arm64_armv8-a_source/android_security_apc.rs /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/security/keystore2/aidl/android.security.apc-rust-source/gen /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/security/keystore2/aidl/android.security.apc-rust-source/gen/android/security/apc/IConfirmationCallback.rs /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/security/keystore2/aidl/android.security.apc-rust-source/gen/android/security/apc/IProtectedConfirmation.rs /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/security/keystore2/aidl/android.security.apc-rust-source/gen/android/security/apc/ResponseCode.rs 
-[ 31% 9560/30695] //system/security/keystore2/aidl:android.security.authorization-ndk clang++ android/security/authorization/AuthorizationTokens.cpp
-[ 31% 9561/30695] //system/security/keystore2/aidl:android.security.authorization-ndk clang++ android/security/authorization/IKeystoreAuthorization.cpp
-[ 31% 9562/30695] //system/security/keystore2/aidl:android.security.authorization-ndk clang++ android/security/authorization/ResponseCode.cpp
-[ 31% 9563/30695] system/tools/aidl/build/aidl_rust_glue.py /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/security/keystore2/aidl/android.security.authorization-rust/android_arm64_armv8-a_source/android_security_authorization.rs /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/security/keystore2/aidl/android.security.authorization-rust-source/gen /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/security/keystore2/aidl/android.security.authorization-rust-source/gen/android/security/authorization/AuthorizationTokens.rs /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/security/keystore2/aidl/android.security.authorization-rust-source/gen/android/security/authorization/IKeystoreAuthorization.rs /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/security/keystore2/aidl/android.security.authorization-rust-source/gen/android/security/authorization/ResponseCode.rs -Iandroid_hardware_security_keymint -Iandroid_hardware_security_secureclock
-[ 31% 9564/30695] //system/security/keystore2/aidl:android.security.compat-ndk clang++ android/security/compat/IKeystoreCompatService.cpp [arm]
-[ 31% 9565/30695] create /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/security/keystore2/aidl/android.security.legacykeystore-rust-source/gen/timestamp
-[ 31% 9566/30695] //system/security/keystore2/aidl:android.security.maintenance-ndk clang++ android/security/maintenance/IKeystoreMaintenance.cpp
-[ 31% 9567/30695] system/tools/aidl/build/aidl_rust_glue.py /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/security/keystore2/aidl/android.security.maintenance-rust/android_arm64_armv8-a_source/android_security_maintenance.rs /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/security/keystore2/aidl/android.security.maintenance-rust-source/gen /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/security/keystore2/aidl/android.security.maintenance-rust-source/gen/android/security/maintenance/IKeystoreMaintenance.rs -Iandroid_system_keystore2
-[ 31% 9568/30695] system/tools/aidl/build/aidl_rust_glue.py /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/security/keystore2/aidl/android.security.metrics-rust/android_arm64_armv8-a_source/android_security_metrics.rs /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/security/keystore2/aidl/android.security.metrics-rust-source/gen /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/security/keystore2/aidl/android.security.metrics-rust-source/gen/android/security/metrics/Algorithm.rs /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/security/keystore2/aidl/android.security.metrics-rust-source/gen/android/security/metrics/AtomID.rs /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/security/keystore2/aidl/android.security.metrics-rust-source/gen/android/security/metrics/CrashStats.rs /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/security/keystore2/aidl/android.security.metrics-rust-source/gen/android/security/metrics/EcCurve.rs /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/security/keystore2/aidl/android.security.metrics-rust-source/gen/android/security/metrics/HardwareAuthenticatorType.rs /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/security/keystore2/aidl/android.security.metrics-rust-source/gen/android/security/metrics/IKeystoreMetrics.rs /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/security/keystore2/aidl/android.security.metrics-rust-source/gen/android/security/metrics/KeyCreationWithAuthInfo.rs /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/security/keystore2/aidl/android.security.metrics-rust-source/gen/android/security/metrics/KeyCreationWithGeneralInfo.rs /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/security/keystore2/aidl/android.security.metrics-rust-source/gen/android/security/metrics/KeyCreationWithPurposeAndModesInfo.rs /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/security/keystore2/aidl/android.security.metrics-rust-source/gen/android/security/metrics/KeyOperationWithGeneralInfo.rs /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/security/keystore2/aidl/android.security.metrics-rust-source/gen/android/security/metrics/KeyOperationWithPurposeAndModesInfo.rs /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/security/keystore2/aidl/android.security.metrics-rust-source/gen/android/security/metrics/KeyOrigin.rs /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/security/keystore2/aidl/android.security.metrics-rust-source/gen/android/security/metrics/Keystore2AtomWithOverflow.rs /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/security/keystore2/aidl/android.security.metrics-rust-source/gen/android/security/metrics/KeystoreAtom.rs /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/security/keystore2/aidl/android.security.metrics-rust-source/gen/android/security/metrics/KeystoreAtomPayload.rs /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/security/keystore2/aidl/android.security.metrics-rust-source/gen/android/security/metrics/Outcome.rs /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/security/keystore2/aidl/android.security.metrics-rust-source/gen/android/security/metrics/Purpose.rs /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/security/keystore2/aidl/android.security.metrics-rust-source/gen/android/security/metrics/RkpError.rs /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/security/keystore2/aidl/android.security.metrics-rust-source/gen/android/security/metrics/RkpErrorStats.rs /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/security/keystore2/aidl/android.security.metrics-rust-source/gen/android/security/metrics/SecurityLevel.rs /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/security/keystore2/aidl/android.security.metrics-rust-source/gen/android/security/metrics/Storage.rs /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/security/keystore2/aidl/android.security.metrics-rust-source/gen/android/security/metrics/StorageStats.rs -Iandroid_system_keystore2
-[ 31% 9569/30695] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/AuthenticatorSpec.cpp
-[ 31% 9570/30695] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/Authorization.cpp
-[ 31% 9571/30695] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/CreateOperationResponse.cpp
-[ 31% 9572/30695] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/Domain.cpp
-[ 31% 9573/30695] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/EphemeralStorageKeyResponse.cpp
-[ 31% 9574/30695] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/IKeystoreOperation.cpp
-[ 31% 9575/30695] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/IKeystoreSecurityLevel.cpp
-[ 31% 9576/30695] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/IKeystoreService.cpp
-[ 31% 9577/30695] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/KeyDescriptor.cpp
-[ 31% 9578/30695] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/KeyEntryResponse.cpp
-[ 31% 9579/30695] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/KeyMetadata.cpp
-[ 31% 9580/30695] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/KeyParameters.cpp
-[ 31% 9581/30695] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/KeyPermission.cpp
-[ 31% 9582/30695] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/OperationChallenge.cpp
-[ 31% 9583/30695] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V1-ndk clang++ android/system/keystore2/ResponseCode.cpp
-[ 31% 9584/30695] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V4-ndk clang++ android/system/keystore2/AuthenticatorSpec.cpp
-[ 31% 9585/30695] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V4-ndk clang++ android/system/keystore2/Authorization.cpp
-[ 31% 9586/30695] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V4-ndk clang++ android/system/keystore2/CreateOperationResponse.cpp
-[ 31% 9587/30695] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V4-ndk clang++ android/system/keystore2/Domain.cpp
-[ 31% 9588/30695] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V4-ndk clang++ android/system/keystore2/EphemeralStorageKeyResponse.cpp
-[ 31% 9589/30695] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V4-ndk clang++ android/system/keystore2/IKeystoreOperation.cpp
-[ 31% 9590/30695] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V4-ndk clang++ android/system/keystore2/IKeystoreSecurityLevel.cpp
-[ 31% 9591/30695] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V4-ndk clang++ android/system/keystore2/IKeystoreService.cpp
-[ 31% 9592/30695] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V4-ndk clang++ android/system/keystore2/KeyDescriptor.cpp
-[ 31% 9593/30695] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V4-ndk clang++ android/system/keystore2/KeyEntryResponse.cpp
-[ 31% 9594/30695] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V4-ndk clang++ android/system/keystore2/KeyMetadata.cpp
-[ 31% 9595/30695] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V4-ndk clang++ android/system/keystore2/KeyParameters.cpp
-[ 31% 9596/30695] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V4-ndk clang++ android/system/keystore2/KeyPermission.cpp
-[ 31% 9597/30695] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V4-ndk clang++ android/system/keystore2/OperationChallenge.cpp
-[ 31% 9598/30695] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V4-ndk clang++ android/system/keystore2/ResponseCode.cpp
-[ 31% 9599/30695] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V5-ndk link android.system.keystore2-V5-ndk.so [arm]
-[ 31% 9600/30695] //system/sepolicy:plat_sepolicy.cil Building cil for plat_sepolicy.cil [common]
-[ 31% 9601/30695] //system/hardware/interfaces/suspend/aidl:android.system.suspend-V1-ndk clang++ android/system/suspend/ISystemSuspend.cpp
-[ 31% 9602/30695] //system/hardware/interfaces/suspend/aidl:android.system.suspend-V1-ndk clang++ android/system/suspend/IWakeLock.cpp
-[ 31% 9603/30695] //system/hardware/interfaces/suspend/aidl:android.system.suspend-V1-ndk clang++ android/system/suspend/WakeLockType.cpp
-[ 31% 9604/30695] AIDL cpp system/hardware/interfaces/vold/aidl_api/android.system.vold/1/android/system/vold/CheckpointingState.aidl
-[ 31% 9605/30695] AIDL cpp system/hardware/interfaces/vold/aidl_api/android.system.vold/1/android/system/vold/IVold.aidl
-[ 31% 9606/30695] AIDL cpp system/hardware/interfaces/vold/aidl_api/android.system.vold/1/android/system/vold/IVoldCheckpointListener.aidl
-[ 31% 9607/30695] system/tools/aidl/build/aidl_rust_glue.py /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/apex/apexd/apex_aidl_interface-rust/android_arm64_armv8-a_source/apex_aidl_interface.rs /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/apex/apexd/apex_aidl_interface-rust-source/gen /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/apex/apexd/apex_aidl_interface-rust-source/gen/android/apex/ApexInfo.rs /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/apex/apexd/apex_aidl_interface-rust-source/gen/android/apex/ApexInfoList.rs /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/apex/apexd/apex_aidl_interface-rust-source/gen/android/apex/ApexSessionInfo.rs /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/apex/apexd/apex_aidl_interface-rust-source/gen/android/apex/ApexSessionParams.rs /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/apex/apexd/apex_aidl_interface-rust-source/gen/android/apex/CompressedApexInfo.rs /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/apex/apexd/apex_aidl_interface-rust-source/gen/android/apex/CompressedApexInfoList.rs /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/apex/apexd/apex_aidl_interface-rust-source/gen/android/apex/IApexService.rs 
-[ 31% 9608/30695] //external/one-true-awk:awkgram.tab.h raw genrule.sbox.textproto
-[ 31% 9609/30695] //frameworks/base/services/backup:backup_flags aconfig_declarations
-[ 31% 9610/30695] //external/boringssl:bcm_object clang++ src/crypto/fipsmodule/bcm.cc [arm]
-[ 31% 9611/30695] //external/libcap:cap_names.h generate cap_names.h
-[ 31% 9612/30695] /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/zip2zip -i /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/tools/platform-compat/java/android/processor/compat/compat-processor/linux_glibc_common/javac/compat-processor.jar -o /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/tools/platform-compat/java/android/processor/compat/compat-processor/linux_glibc_common/local-javac-header/compat-processor.jar -x 'META-INF/services/**/*'
-[ 31% 9613/30695] //system/sepolicy/tests:fc_sort embedded python archive [linux_glibc]
-[ 31% 9614/30695] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V5-rust rustc android_system_keystore2_V5.rs
-[ 31% 9615/30695] //external/libdrm:generated_static_table_fourcc_h raw genrule.sbox.textproto
-[ 31% 9616/30695] //system/core/init:generated_stub_builtin_function_map raw genrule.sbox.textproto
-[ 31% 9617/30695] //system/tools/hidl/metadata:hidl_metadata_in_cpp generate metadata.cpp [linux_glibc]
-[ 31% 9618/30695] //external/perfetto:ipc_plugin link ipc_plugin [linux_glibc]
-[ 31% 9619/30695] //system/keymaster:lib_android_keymaster_keymint_utils generate toc lib_android_keymaster_keymint_utils.so [arm]
-[ 31% 9620/30695] //system/security/keystore2:libaconfig_android_hardware_biometrics_rust rust_aconfig_library
-[ 31% 9621/30695] //external/fmtlib:fmtlib header-abi-dumper src/format.cc [arm]
-[ 31% 9622/30695] //build/make/tools/aconfig/aconfig_storage_read_api:libaconfig_storage_read_api rustc src/lib.rs
-[ 31% 9623/30695] //build/make/tools/aconfig/aconfig_storage_file:libaconfig_storage_file rustc src/lib.rs [arm]
-[ 31% 9624/30695] //build/make/tools/aconfig/aconfig_storage_read_api:libaconfig_storage_read_api_cc clang++ aconfig_storage_read_api.cpp
-[ 31% 9625/30695] //build/make/tools/aconfig/aconfig_storage_read_api:libaconfig_storage_read_api_cc clang++ aconfig_storage/lib.rs.cc
-[ 31% 9626/30695] //frameworks/native/libs/android_runtime_lazy:libandroid_runtime_lazy header-abi-dumper android_runtime_lazy.cpp [arm]
-[ 31% 9627/30695] //frameworks/native/libs/android_runtime_lazy:libandroid_runtime_lazy static link libandroid_runtime_lazy.a
-[ 31% 9628/30695] //frameworks/base:libandroid_security_flags_rust rust_aconfig_library
-[ 31% 9629/30695] //external/icu/libandroidicu:libandroidicu link libandroidicu.so
-[ 31% 9630/30695] //system/apex/libs/libapexsupport:libapexsupport header-abi-diff libapexsupport.so.llndk202404.abidiff [arm]
-[ 31% 9631/30695] //system/apex/libs/libapexsupport:libapexsupport header-abi-diff libapexsupport.so.llndk.abidiff [arm]
-[ 31% 9632/30695] //system/apex/libs/libapexsupport:libapexsupport clang stub.c
-[ 31% 9633/30695] //bionic/libc/async_safe:libasync_safe header-abi-dumper async_safe_log.cpp
-[ 31% 9634/30695] //bionic/libc/async_safe:libasync_safe static link libasync_safe.a [arm]
-[ 31% 9635/30695] //system/core/libasyncio:libasyncio clang++ AsyncIO.cpp
-[ 31% 9636/30695] //system/libbase:libbase header-abi-dumper abi_compatibility.cpp [arm]
-[ 31% 9637/30695] //system/libbase:libbase header-abi-dumper chrono_utils.cpp [arm]
-[ 31% 9638/30695] //build/make/tools/aconfig/aconfig_storage_read_api:libaconfig_storage_read_api_cc rustc generated_rust_staticlib/librustlibs.rs
-[ 31% 9639/30695] //system/libbase:libbase header-abi-dumper cmsg.cpp [arm]
-[ 31% 9640/30695] //system/libbase:libbase header-abi-dumper file.cpp [arm]
-[ 31% 9641/30695] //system/libbase:libbase header-abi-dumper hex.cpp [arm]
-[ 31% 9642/30695] //system/libbase:libbase header-abi-dumper logging.cpp [arm]
-[ 31% 9643/30695] //system/libbase:libbase header-abi-dumper mapped_file.cpp [arm]
-[ 31% 9644/30695] //system/libbase:libbase header-abi-dumper parsebool.cpp [arm]
-[ 31% 9645/30695] //system/libbase:libbase header-abi-dumper posix_strerror_r.cpp [arm]
-[ 31% 9646/30695] //system/libbase:libbase header-abi-dumper parsenetaddress.cpp [arm]
-[ 31% 9647/30695] //system/libbase:libbase header-abi-dumper process.cpp [arm]
-[ 31% 9648/30695] //system/libbase:libbase header-abi-dumper properties.cpp [arm]
-[ 31% 9649/30695] //system/libbase:libbase header-abi-dumper stringprintf.cpp [arm]
-[ 31% 9650/30695] //system/libbase:libbase header-abi-dumper result.cpp [arm]
-[ 31% 9651/30695] //system/libbase:libbase header-abi-dumper threads.cpp [arm]
-[ 31% 9652/30695] //system/libbase:libbase header-abi-dumper strings.cpp [arm]
-[ 31% 9653/30695] //system/libbase:libbase header-abi-dumper test_utils.cpp [arm]
-[ 31% 9654/30695] //system/libbase:libbase generate toc libbase.so [arm]
-[ 31% 9655/30695] //frameworks/native/libs/binder:libbinder generate toc libbinder.so
-[ 31% 9656/30695] //frameworks/native/libs/binder:libbinder gen aidl
-[ 31% 9657/30695] //frameworks/native/libs/binder/ndk:libbinder_ndk header-abi-linker libbinder_ndk.so.llndk.lsdump
-[ 31% 9658/30695] //system/libbase:libbase header-abi-dumper errors_unix.cpp [arm]
-[ 31% 9659/30695] //frameworks/native/libs/binder/ndk:libbinder_ndk header-abi-linker libbinder_ndk.so.apex.lsdump
-[ 31% 9660/30695] //frameworks/native/libs/binder/ndk:libbinder_ndk header-abi-dumper libbinder.cpp [arm]
-[ 31% 9661/30695] //frameworks/native/libs/binder/ndk:libbinder_ndk header-abi-dumper ibinder.cpp [arm]
-[ 31% 9662/30695] //frameworks/native/libs/binder/ndk:libbinder_ndk header-abi-dumper parcel.cpp [arm]
-[ 31% 9663/30695] //frameworks/native/libs/binder/ndk:libbinder_ndk header-abi-dumper stability.cpp [arm]
+[ 39% 12239/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x509_vfy.cc [arm]
+[ 39% 12240/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x509_vpm.cc [arm]
+[ 39% 12241/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x509cset.cc [arm]
+[ 39% 12242/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x509name.cc [arm]
+[ 39% 12243/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x509rset.cc [arm]
+[ 39% 12244/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x509spki.cc [arm]
+[ 39% 12245/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x_algor.cc [arm]
+[ 39% 12246/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x_all.cc [arm]
+[ 39% 12247/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x_attrib.cc [arm]
+[ 39% 12248/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x_crl.cc [arm]
+[ 39% 12249/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x_exten.cc [arm]
+[ 39% 12250/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x_name.cc [arm]
+[ 39% 12251/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x_pubkey.cc [arm]
+[ 39% 12252/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x_req.cc [arm]
+[ 39% 12253/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x_sig.cc [arm]
+[ 39% 12254/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x_spki.cc [arm]
+[ 39% 12255/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x_val.cc [arm]
+[ 39% 12256/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x_x509.cc [arm]
+[ 39% 12257/30695] //external/boringssl:libcrypto clang++ src/gen/crypto/err_data.cc [arm]
+[ 39% 12258/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x_x509a.cc [arm]
+[ 39% 12259/30695] //external/boringssl:libcrypto clang src/crypto/curve25519/asm/x25519-asm-arm.S [arm]
+[ 39% 12260/30695] //external/boringssl:libcrypto clang src/crypto/hrss/asm/poly_rq_mul.S [arm]
+[ 39% 12261/30695] //external/boringssl:libcrypto clang src/crypto/poly1305/poly1305_arm_asm.S [arm]
+[ 39% 12262/30695] //external/boringssl:libcrypto clang src/gen/bcm/aes-gcm-avx10-x86_64-apple.S [arm]
+[ 39% 12263/30695] //external/boringssl:libcrypto clang src/gen/bcm/aes-gcm-avx10-x86_64-linux.S [arm]
+[ 39% 12264/30695] //external/boringssl:libcrypto clang src/gen/bcm/aes-gcm-avx2-x86_64-apple.S [arm]
+[ 39% 12265/30695] //external/boringssl:libcrypto clang src/gen/bcm/aes-gcm-avx2-x86_64-linux.S [arm]
+[ 39% 12266/30695] //external/boringssl:libcrypto clang src/gen/bcm/aesni-gcm-x86_64-apple.S [arm]
+[ 39% 12267/30695] //external/boringssl:libcrypto clang src/gen/bcm/aesni-gcm-x86_64-linux.S [arm]
+[ 39% 12268/30695] //external/boringssl:libcrypto clang src/gen/bcm/aesni-x86-apple.S [arm]
+[ 39% 12269/30695] //external/boringssl:libcrypto clang src/gen/bcm/aesni-x86-linux.S [arm]
+[ 39% 12270/30695] //external/boringssl:libcrypto clang src/gen/bcm/aesni-x86_64-apple.S [arm]
+[ 39% 12271/30695] //external/boringssl:libcrypto clang src/gen/bcm/aesni-x86_64-linux.S [arm]
+[ 39% 12272/30695] //external/boringssl:libcrypto clang src/gen/bcm/aesv8-armv7-linux.S [arm]
+[ 39% 12273/30695] //external/boringssl:libcrypto clang src/gen/bcm/aesv8-armv8-apple.S [arm]
+[ 39% 12274/30695] //external/boringssl:libcrypto clang src/gen/bcm/aesv8-armv8-linux.S [arm]
+[ 39% 12275/30695] //external/boringssl:libcrypto clang src/gen/bcm/aesv8-armv8-win.S [arm]
+[ 39% 12276/30695] //external/boringssl:libcrypto clang src/gen/bcm/aesv8-gcm-armv8-apple.S [arm]
+[ 39% 12277/30695] //external/boringssl:libcrypto clang src/gen/bcm/aesv8-gcm-armv8-linux.S [arm]
+[ 40% 12278/30695] //external/boringssl:libcrypto clang src/gen/bcm/aesv8-gcm-armv8-win.S [arm]
+[ 40% 12279/30695] //external/boringssl:libcrypto clang src/gen/bcm/armv4-mont-linux.S [arm]
+[ 40% 12280/30695] //external/boringssl:libcrypto clang src/gen/bcm/armv8-mont-apple.S [arm]
+[ 40% 12281/30695] //external/boringssl:libcrypto clang src/gen/bcm/armv8-mont-linux.S [arm]
+[ 40% 12282/30695] //external/boringssl:libcrypto clang src/gen/bcm/armv8-mont-win.S [arm]
+[ 40% 12283/30695] //external/boringssl:libcrypto clang src/gen/bcm/bn-586-apple.S [arm]
+[ 40% 12284/30695] //external/boringssl:libcrypto clang src/gen/bcm/bn-586-linux.S [arm]
+[ 40% 12285/30695] //external/boringssl:libcrypto clang src/gen/bcm/bn-armv8-apple.S [arm]
+[ 40% 12286/30695] //external/boringssl:libcrypto clang src/gen/bcm/bn-armv8-linux.S [arm]
+[ 40% 12287/30695] //external/boringssl:libcrypto clang src/gen/bcm/bn-armv8-win.S [arm]
+[ 40% 12288/30695] //external/boringssl:libcrypto clang src/gen/bcm/bsaes-armv7-linux.S [arm]
+[ 40% 12289/30695] //external/boringssl:libcrypto clang src/gen/bcm/co-586-apple.S [arm]
+[ 40% 12290/30695] //external/boringssl:libcrypto clang src/gen/bcm/co-586-linux.S [arm]
+[ 40% 12291/30695] //external/boringssl:libcrypto clang src/gen/bcm/ghash-armv4-linux.S [arm]
+[ 40% 12292/30695] //external/boringssl:libcrypto clang src/gen/bcm/ghash-neon-armv8-apple.S [arm]
+[ 40% 12293/30695] //external/boringssl:libcrypto clang src/gen/bcm/ghash-neon-armv8-linux.S [arm]
+[ 40% 12294/30695] //external/boringssl:libcrypto clang src/gen/bcm/ghash-neon-armv8-win.S [arm]
+[ 40% 12295/30695] //external/boringssl:libcrypto clang src/gen/bcm/ghash-ssse3-x86-apple.S [arm]
+[ 40% 12296/30695] //external/boringssl:libcrypto clang src/gen/bcm/ghash-ssse3-x86-linux.S [arm]
+[ 40% 12297/30695] //external/boringssl:libcrypto clang src/gen/bcm/ghash-ssse3-x86_64-apple.S [arm]
+[ 40% 12298/30695] //external/boringssl:libcrypto clang src/gen/bcm/ghash-ssse3-x86_64-linux.S [arm]
+[ 40% 12299/30695] //external/boringssl:libcrypto clang src/gen/bcm/ghash-x86-apple.S [arm]
+[ 40% 12300/30695] //external/boringssl:libcrypto clang src/gen/bcm/ghash-x86-linux.S [arm]
+[ 40% 12301/30695] //external/boringssl:libcrypto clang src/gen/bcm/ghash-x86_64-apple.S [arm]
+[ 40% 12302/30695] //external/boringssl:libcrypto clang src/gen/bcm/ghash-x86_64-linux.S [arm]
+[ 40% 12303/30695] //external/boringssl:libcrypto clang src/gen/bcm/ghashv8-armv7-linux.S [arm]
+[ 40% 12304/30695] //external/boringssl:libcrypto clang src/gen/bcm/ghashv8-armv8-apple.S [arm]
+[ 40% 12305/30695] //external/boringssl:libcrypto clang src/gen/bcm/ghashv8-armv8-linux.S [arm]
+[ 40% 12306/30695] //external/boringssl:libcrypto clang src/gen/bcm/ghashv8-armv8-win.S [arm]
+[ 40% 12307/30695] //external/boringssl:libcrypto clang src/gen/bcm/p256-armv8-asm-apple.S [arm]
+[ 40% 12308/30695] //external/boringssl:libcrypto clang src/gen/bcm/p256-armv8-asm-linux.S [arm]
+[ 40% 12309/30695] //external/boringssl:libcrypto clang src/gen/bcm/p256-armv8-asm-win.S [arm]
+[ 40% 12310/30695] //external/boringssl:libcrypto clang src/gen/bcm/p256-x86_64-asm-apple.S [arm]
+[ 40% 12311/30695] //external/boringssl:libcrypto clang src/gen/bcm/p256-x86_64-asm-linux.S [arm]
+[ 40% 12312/30695] //external/boringssl:libcrypto clang src/gen/bcm/p256_beeu-armv8-asm-apple.S [arm]
+[ 40% 12313/30695] //external/boringssl:libcrypto clang src/gen/bcm/p256_beeu-armv8-asm-linux.S [arm]
+[ 40% 12314/30695] //external/boringssl:libcrypto clang src/gen/bcm/p256_beeu-armv8-asm-win.S [arm]
+[ 40% 12315/30695] //external/boringssl:libcrypto clang src/gen/bcm/p256_beeu-x86_64-asm-apple.S [arm]
+[ 40% 12316/30695] //external/boringssl:libcrypto clang src/gen/bcm/p256_beeu-x86_64-asm-linux.S [arm]
+[ 40% 12317/30695] //external/boringssl:libcrypto clang src/gen/bcm/rdrand-x86_64-apple.S [arm]
+[ 40% 12318/30695] //external/boringssl:libcrypto clang src/gen/bcm/rsaz-avx2-apple.S [arm]
+[ 40% 12319/30695] //external/boringssl:libcrypto clang src/gen/bcm/rdrand-x86_64-linux.S [arm]
+[ 40% 12320/30695] //external/boringssl:libcrypto clang src/gen/bcm/rsaz-avx2-linux.S [arm]
+[ 40% 12321/30695] //external/boringssl:libcrypto clang src/gen/bcm/sha1-586-apple.S [arm]
+[ 40% 12322/30695] //external/boringssl:libcrypto clang src/gen/bcm/sha1-586-linux.S [arm]
+[ 40% 12323/30695] //external/boringssl:libcrypto clang src/gen/bcm/sha1-armv4-large-linux.S [arm]
+[ 40% 12324/30695] //external/boringssl:libcrypto clang src/gen/bcm/sha1-armv8-apple.S [arm]
+[ 40% 12325/30695] //external/boringssl:libcrypto clang src/gen/bcm/sha1-armv8-linux.S [arm]
+[ 40% 12326/30695] //external/boringssl:libcrypto clang src/gen/bcm/sha1-armv8-win.S [arm]
+[ 40% 12327/30695] //external/boringssl:libcrypto clang src/gen/bcm/sha1-x86_64-apple.S [arm]
+[ 40% 12328/30695] //external/boringssl:libcrypto clang src/gen/bcm/sha1-x86_64-linux.S [arm]
+[ 40% 12329/30695] //external/boringssl:libcrypto clang src/gen/bcm/sha256-586-apple.S [arm]
+[ 40% 12330/30695] //external/boringssl:libcrypto clang src/gen/bcm/sha256-586-linux.S [arm]
+[ 40% 12331/30695] //external/boringssl:libcrypto clang src/gen/bcm/sha256-armv4-linux.S [arm]
+[ 40% 12332/30695] //external/boringssl:libcrypto clang src/gen/bcm/sha256-armv8-apple.S [arm]
+[ 40% 12333/30695] //external/boringssl:libcrypto clang src/gen/bcm/sha256-armv8-linux.S [arm]
+[ 40% 12334/30695] //external/boringssl:libcrypto clang src/gen/bcm/sha256-armv8-win.S [arm]
+[ 40% 12335/30695] //external/boringssl:libcrypto clang src/gen/bcm/sha256-x86_64-apple.S [arm]
+[ 40% 12336/30695] //external/boringssl:libcrypto clang src/gen/bcm/sha256-x86_64-linux.S [arm]
+[ 40% 12337/30695] //external/boringssl:libcrypto clang src/gen/bcm/sha512-586-apple.S [arm]
+[ 40% 12338/30695] //external/boringssl:libcrypto clang src/gen/bcm/sha512-586-linux.S [arm]
+[ 40% 12339/30695] //external/boringssl:libcrypto clang src/gen/bcm/sha512-armv4-linux.S [arm]
+[ 40% 12340/30695] //external/boringssl:libcrypto clang src/gen/bcm/sha512-armv8-apple.S [arm]
+[ 40% 12341/30695] //external/boringssl:libcrypto clang src/gen/bcm/sha512-armv8-linux.S [arm]
+[ 40% 12342/30695] //external/boringssl:libcrypto clang src/gen/bcm/sha512-armv8-win.S [arm]
+[ 40% 12343/30695] //external/boringssl:libcrypto clang src/gen/bcm/sha512-x86_64-apple.S [arm]
+[ 40% 12344/30695] //external/boringssl:libcrypto clang src/gen/bcm/sha512-x86_64-linux.S [arm]
+[ 40% 12345/30695] //external/boringssl:libcrypto clang src/gen/bcm/vpaes-armv7-linux.S [arm]
+[ 40% 12346/30695] //external/boringssl:libcrypto clang src/gen/bcm/vpaes-armv8-apple.S [arm]
+[ 40% 12347/30695] //external/boringssl:libcrypto clang src/gen/bcm/vpaes-armv8-linux.S [arm]
+[ 40% 12348/30695] //external/boringssl:libcrypto clang src/gen/bcm/vpaes-armv8-win.S [arm]
+[ 40% 12349/30695] //external/boringssl:libcrypto clang src/gen/bcm/vpaes-x86-apple.S [arm]
+[ 40% 12350/30695] //external/boringssl:libcrypto clang src/gen/bcm/vpaes-x86-linux.S [arm]
+[ 40% 12351/30695] //external/boringssl:libcrypto clang src/gen/bcm/vpaes-x86_64-apple.S [arm]
+[ 40% 12352/30695] //external/boringssl:libcrypto clang src/gen/bcm/vpaes-x86_64-linux.S [arm]
+[ 40% 12353/30695] //external/boringssl:libcrypto clang src/gen/bcm/x86-mont-apple.S [arm]
+[ 40% 12354/30695] //external/boringssl:libcrypto clang src/gen/bcm/x86-mont-linux.S [arm]
+[ 40% 12355/30695] //external/boringssl:libcrypto clang src/gen/bcm/x86_64-mont-apple.S [arm]
+[ 40% 12356/30695] //external/boringssl:libcrypto clang src/gen/bcm/x86_64-mont-linux.S [arm]
+[ 40% 12357/30695] //external/boringssl:libcrypto clang src/gen/bcm/x86_64-mont5-apple.S [arm]
+[ 40% 12358/30695] //external/boringssl:libcrypto clang src/gen/bcm/x86_64-mont5-linux.S [arm]
+[ 40% 12359/30695] //external/boringssl:libcrypto clang src/gen/crypto/aes128gcmsiv-x86_64-apple.S [arm]
+[ 40% 12360/30695] //external/boringssl:libcrypto clang src/gen/crypto/aes128gcmsiv-x86_64-linux.S [arm]
+[ 40% 12361/30695] //external/boringssl:libcrypto clang src/gen/crypto/chacha-armv4-linux.S [arm]
+[ 40% 12362/30695] //external/boringssl:libcrypto clang src/gen/crypto/chacha-armv8-apple.S [arm]
+[ 40% 12363/30695] //external/boringssl:libcrypto clang src/gen/crypto/chacha-armv8-linux.S [arm]
+[ 40% 12364/30695] //external/boringssl:libcrypto clang src/gen/crypto/chacha-armv8-win.S [arm]
+[ 40% 12365/30695] //external/boringssl:libcrypto clang src/gen/crypto/chacha-x86-apple.S [arm]
+[ 40% 12366/30695] //external/boringssl:libcrypto clang src/gen/crypto/chacha-x86-linux.S [arm]
+[ 40% 12367/30695] //external/boringssl:libcrypto clang src/gen/crypto/chacha-x86_64-apple.S [arm]
+[ 40% 12368/30695] //external/boringssl:libcrypto clang src/gen/crypto/chacha-x86_64-linux.S [arm]
+[ 40% 12369/30695] //external/boringssl:libcrypto clang src/gen/crypto/chacha20_poly1305_armv8-apple.S [arm]
+[ 40% 12370/30695] //external/boringssl:libcrypto clang src/gen/crypto/chacha20_poly1305_armv8-linux.S [arm]
+[ 40% 12371/30695] //external/boringssl:libcrypto clang src/gen/crypto/chacha20_poly1305_armv8-win.S [arm]
+[ 40% 12372/30695] //external/boringssl:libcrypto clang src/gen/crypto/chacha20_poly1305_x86_64-apple.S [arm]
+[ 40% 12373/30695] //external/boringssl:libcrypto clang src/gen/crypto/chacha20_poly1305_x86_64-linux.S [arm]
+[ 40% 12374/30695] //external/boringssl:libcrypto clang src/gen/crypto/md5-586-apple.S [arm]
+[ 40% 12375/30695] //external/boringssl:libcrypto clang src/gen/crypto/md5-586-linux.S [arm]
+[ 40% 12376/30695] //external/boringssl:libcrypto clang src/gen/crypto/md5-x86_64-apple.S [arm]
+[ 40% 12377/30695] //external/boringssl:libcrypto clang src/gen/crypto/md5-x86_64-linux.S [arm]
+[ 40% 12378/30695] //external/boringssl:libcrypto clang src/gen/test_support/trampoline-armv4-linux.S [arm]
+[ 40% 12379/30695] //external/boringssl:libcrypto clang src/gen/test_support/trampoline-armv8-apple.S [arm]
+[ 40% 12380/30695] //external/boringssl:libcrypto clang src/gen/test_support/trampoline-armv8-linux.S [arm]
+[ 40% 12381/30695] //external/boringssl:libcrypto clang src/gen/test_support/trampoline-armv8-win.S [arm]
+[ 40% 12382/30695] //external/boringssl:libcrypto clang src/gen/test_support/trampoline-x86-linux.S [arm]
+[ 40% 12383/30695] //external/boringssl:libcrypto clang src/gen/test_support/trampoline-x86-apple.S [arm]
+[ 40% 12384/30695] //external/boringssl:libcrypto clang src/gen/test_support/trampoline-x86_64-apple.S [arm]
+[ 40% 12385/30695] //external/boringssl:libcrypto clang src/gen/test_support/trampoline-x86_64-linux.S [arm]
+[ 40% 12386/30695] //external/boringssl:libcrypto clang src/third_party/fiat/asm/fiat_curve25519_adx_mul.S [arm]
+[ 40% 12387/30695] //external/boringssl:libcrypto clang src/third_party/fiat/asm/fiat_curve25519_adx_square.S [arm]
+[ 40% 12388/30695] //external/boringssl:libcrypto clang src/third_party/fiat/asm/fiat_p256_adx_mul.S [arm]
+[ 40% 12389/30695] //external/boringssl:libcrypto clang src/third_party/fiat/asm/fiat_p256_adx_sqr.S [arm]
+[ 40% 12390/30695] //system/core/libcutils:libcutils header-abi-diff libcutils.so.opt0.abidiff
+[ 40% 12391/30695] //system/core/libcutils:libcutils strip libcutils.so [arm]
+[ 40% 12392/30695] //system/core/libcutils:libcutils link libcutils.so [linux_glibc]
+[ 40% 12393/30695] //art/libdexfile:libdexfile_support clang++ external/dex_file_supp.cc
+[ 40% 12394/30695] //art/libdexfile:libdexfile_support clang++ external/dex_file_supp.cc [arm]
+[ 40% 12395/30695] //system/core/fs_mgr/libdm:libdm static link libdm.a [arm]
+[ 40% 12396/30695] //bionic/libdl:libdl_android strip libdl_android.so
+[ 40% 12397/30695] //system/core/fs_mgr/libdm:libdm static link libdm.a
+[ 40% 12398/30695] //external/libevent:libevent generate toc libevent.so [arm]
+[ 40% 12399/30695] //external/e2fsprogs/lib/blkid:libext2_blkid strip libext2_blkid.so [arm]
+[ 40% 12400/30695] //external/e2fsprogs/lib/e2p:libext2_e2p clang encoding.c
+[ 40% 12401/30695] //external/e2fsprogs/lib/e2p:libext2_e2p clang errcode.c
+[ 40% 12402/30695] //external/e2fsprogs/lib/e2p:libext2_e2p clang feature.c
+[ 40% 12403/30695] //external/e2fsprogs/lib/e2p:libext2_e2p clang fgetflags.c
+[ 40% 12404/30695] //external/e2fsprogs/lib/e2p:libext2_e2p clang fsetflags.c
+[ 40% 12405/30695] //external/e2fsprogs/lib/e2p:libext2_e2p clang fgetproject.c
+[ 40% 12406/30695] //external/e2fsprogs/lib/e2p:libext2_e2p clang fsetproject.c
+[ 40% 12407/30695] //external/e2fsprogs/lib/e2p:libext2_e2p clang fgetversion.c
+[ 40% 12408/30695] //external/e2fsprogs/lib/e2p:libext2_e2p clang fsetversion.c
+[ 40% 12409/30695] //external/e2fsprogs/lib/e2p:libext2_e2p clang getflags.c
+[ 40% 12410/30695] //external/e2fsprogs/lib/e2p:libext2_e2p clang getversion.c
+[ 40% 12411/30695] //external/e2fsprogs/lib/e2p:libext2_e2p clang hashstr.c
+[ 40% 12412/30695] //external/e2fsprogs/lib/e2p:libext2_e2p clang iod.c
+[ 40% 12413/30695] //external/e2fsprogs/lib/e2p:libext2_e2p clang ljs.c
+[ 40% 12414/30695] //external/e2fsprogs/lib/e2p:libext2_e2p clang ls.c
+[ 40% 12415/30695] //external/e2fsprogs/lib/e2p:libext2_e2p clang mntopts.c
+[ 40% 12416/30695] //external/e2fsprogs/lib/e2p:libext2_e2p clang parse_num.c
+[ 40% 12417/30695] //external/e2fsprogs/lib/e2p:libext2_e2p clang pe.c
+[ 40% 12418/30695] //external/e2fsprogs/lib/e2p:libext2_e2p clang pf.c
+[ 40% 12419/30695] //external/e2fsprogs/lib/e2p:libext2_e2p clang ps.c
+[ 40% 12420/30695] //external/e2fsprogs/lib/e2p:libext2_e2p clang setflags.c
+[ 40% 12421/30695] //external/e2fsprogs/lib/e2p:libext2_e2p clang setversion.c
+[ 40% 12422/30695] //external/e2fsprogs/lib/e2p:libext2_e2p clang uuid.c
+[ 40% 12423/30695] //external/e2fsprogs/lib/e2p:libext2_e2p clang ostype.c
+[ 40% 12424/30695] //external/e2fsprogs/lib/e2p:libext2_e2p clang percent.c
+[ 40% 12425/30695] //external/e2fsprogs/lib/e2p:libext2_e2p strip libext2_e2p.so
+[ 40% 12426/30695] //external/e2fsprogs/misc:libext2_misc strip libext2_misc.so
+[ 40% 12427/30695] //external/e2fsprogs/lib/uuid:libext2_uuid static link libext2_uuid.a [arm]
+[ 40% 12428/30695] //external/e2fsprogs/lib/uuid:libext2_uuid static link libext2_uuid.a
+[ 40% 12429/30695] //external/e2fsprogs/lib/ext2fs:libext2fs strip libext2fs.so [arm]
+[ 40% 12430/30695] //external/e2fsprogs/misc:libext2_misc link libext2_misc.so
+[ 40% 12431/30695] //system/extras/f2fs_utils:libf2fs_sparseblock clang f2fs_sparseblock.c [arm]
+[ 40% 12432/30695] //system/extras/f2fs_utils:libf2fs_sparseblock strip libf2fs_sparseblock.so
+[ 40% 12433/30695] //system/extras/libfec:libfec generate toc libfec.so [arm]
+[ 40% 12434/30695] //system/core/fs_mgr/libfs_avb:libfs_avb static link libfs_avb.a [arm]
+[ 40% 12435/30695] //system/extras/libfec:libfec generate toc libfec.so
+[ 40% 12436/30695] //system/core/fs_mgr/libfs_avb:libfs_avb static link libfs_avb.a
+[ 40% 12437/30695] //system/core/fs_mgr:libfs_mgr clang++ blockdev.cpp [arm]
+[ 40% 12438/30695] //system/core/fs_mgr:libfs_mgr clang++ file_wait.cpp [arm]
+[ 40% 12439/30695] //system/core/fs_mgr:libfs_mgr clang++ fs_mgr.cpp [arm]
+[ 40% 12440/30695] //system/core/fs_mgr:libfs_mgr strip libfs_mgr.so
+[ 40% 12441/30695] //system/core/fs_mgr:libfs_mgr clang++ fs_mgr_format.cpp [arm]
+[ 40% 12442/30695] //system/core/fs_mgr:libfs_mgr clang++ fs_mgr_dm_linear.cpp [arm]
+[ 40% 12443/30695] //system/core/fs_mgr:libfs_mgr clang++ fs_mgr_roots.cpp [arm]
+[ 40% 12444/30695] //system/core/fs_mgr:libfs_mgr clang++ fs_mgr_overlayfs_control.cpp [arm]
+[ 40% 12445/30695] //system/core/fs_mgr:libfs_mgr clang++ fs_mgr_vendor_overlay.cpp [arm]
+[ 40% 12446/30695] //system/core/fs_mgr:libfs_mgr clang++ fs_mgr_overlayfs_mount.cpp [arm]
+[ 40% 12447/30695] //system/core/fs_mgr:libfs_mgr clang++ fiemap_status.cpp [arm]
+[ 40% 12448/30695] //system/core/fs_mgr:libfs_mgr clang++ fiemap_writer.cpp [arm]
+[ 40% 12449/30695] //system/core/fs_mgr:libfs_mgr clang++ image_manager.cpp [arm]
+[ 40% 12450/30695] //system/core/fs_mgr:libfs_mgr clang++ metadata.cpp [arm]
+[ 40% 12451/30695] //system/core/fs_mgr:libfs_mgr clang++ split_fiemap_writer.cpp [arm]
+[ 40% 12452/30695] //system/core/fs_mgr:libfs_mgr clang++ utility.cpp [arm]
+[ 40% 12453/30695] //system/core/fs_mgr:libfs_mgr clang++ passthrough.cpp [arm]
+[ 40% 12454/30695] //system/core/fs_mgr:libfs_mgr clang++ blockdev.cpp
+[ 40% 12455/30695] //system/core/fs_mgr:libfs_mgr clang++ file_wait.cpp
+[ 40% 12456/30695] //system/core/fs_mgr:libfs_mgr clang++ fs_mgr.cpp
+[ 40% 12457/30695] //system/core/fs_mgr:libfs_mgr clang++ fs_mgr_format.cpp
+[ 40% 12458/30695] //system/core/fs_mgr:libfs_mgr clang++ fs_mgr_dm_linear.cpp
+[ 40% 12459/30695] //system/core/fs_mgr:libfs_mgr clang++ fs_mgr_roots.cpp
+[ 40% 12460/30695] //system/core/fs_mgr:libfs_mgr clang++ fs_mgr_overlayfs_control.cpp
+[ 40% 12461/30695] //system/core/fs_mgr:libfs_mgr clang++ fs_mgr_overlayfs_mount.cpp
+[ 40% 12462/30695] //system/core/fs_mgr:libfs_mgr clang++ fs_mgr_vendor_overlay.cpp
+[ 40% 12463/30695] //system/core/fs_mgr:libfs_mgr clang++ fiemap_writer.cpp
+[ 40% 12464/30695] //system/core/fs_mgr:libfs_mgr clang++ fiemap_status.cpp
+[ 40% 12465/30695] //system/core/fs_mgr:libfs_mgr clang++ metadata.cpp
+[ 40% 12466/30695] //system/core/fs_mgr:libfs_mgr clang++ image_manager.cpp
+[ 40% 12467/30695] //system/core/fs_mgr:libfs_mgr clang++ split_fiemap_writer.cpp
+[ 40% 12468/30695] //system/core/fs_mgr:libfs_mgr clang++ utility.cpp
+[ 40% 12469/30695] //system/core/fs_mgr:libfs_mgr clang++ passthrough.cpp
+[ 40% 12470/30695] //system/extras/libfscrypt:libfscrypt strip libfscrypt.so
+[ 40% 12471/30695] //system/extras/libfscrypt:libfscrypt static link libfscrypt.a [arm]
+[ 40% 12472/30695] //system/extras/libfscrypt:libfscrypt static link libfscrypt.a
+[ 40% 12473/30695] //system/core/fs_mgr/libfstab:libfstab static link libfstab.a [arm]
+[ 40% 12474/30695] //system/core/fs_mgr/libfstab:libfstab static link libfstab.a
+[ 40% 12475/30695] //system/core/fs_mgr/libfstab:libfstab clang++ fstab.cpp [linux_glibc]
+[ 40% 12476/30695] //system/core/fs_mgr/libfstab:libfstab clang++ boot_config.cpp [linux_glibc]
+[ 40% 12477/30695] //system/core/fs_mgr/libfstab:libfstab clang++ slotselect.cpp [linux_glibc]
+[ 40% 12478/30695] //bootable/recovery/fuse_sideload:libfusesideload link libfusesideload.so
+[ 40% 12479/30695] //system/core/gatekeeperd:libgatekeeper_aidl strip libgatekeeper_aidl.so
+[ 40% 12480/30695] //system/core/gatekeeperd:libgatekeeper_aidl clang++ android/service/gatekeeper/IGateKeeperService.cpp [arm]
+[ 40% 12481/30695] //system/core/gatekeeperd:libgatekeeper_aidl clang++ GateKeeperResponse.cpp [arm]
+[ 40% 12482/30695] //system/gsid:libgsi static link libgsi.a [arm]
+[ 40% 12483/30695] //system/gsid:libgsi static link libgsi.a
+[ 40% 12484/30695] //system/tools/hidl/utils:libhidl-gen-utils link libhidl-gen-utils.so
+[ 40% 12485/30695] //system/tools/hidl/utils:libhidl-gen-utils link libhidl-gen-utils.so [linux_glibc]
+[ 40% 12486/30695] //system/tools/hidl/metadata:libhidlmetadata link libhidlmetadata.so [linux_glibc]
+[ 40% 12487/30695] //system/libhwbinder:libhwbinder strip libhwbinder.so
+[ 40% 12488/30695] //external/rust/android-crates-io/crates/icu_casemap_data:libicu_casemap_data rustc src/lib.rs
 == out/error.log
