@@ -1,258 +1,258 @@
-== Mon Dec 28 16:37:13 UTC 2026 run=52313573577 sha=d70c4fd0028035a0a86ce3a85a293dfbe110d827
+== Mon Dec 28 16:38:59 UTC 2026 run=52313573577 sha=d70c4fd0028035a0a86ce3a85a293dfbe110d827
                total        used        free      shared  buff/cache   available
-Mem:           15988        6870         622          23        8495        8748
-Swap:          28671         205       28466
-/dev/root       146G  120G   26G  83% /
+Mem:           15988         546        6715          23        8727       15071
+Swap:          28671         195       28476
+/dev/root       146G  121G   25G  83% /
 == oom/kill messages
 == last 250 lines of build.log
-[ 94% 28873/30695] //external/boringssl:libcrypto clang++ src/crypto/evp/p_x25519_asn1.cc [linux_glibc x86]
-[ 94% 28874/30695] //external/boringssl:libcrypto clang++ src/crypto/evp/pbkdf.cc [linux_glibc x86]
-[ 94% 28875/30695] //external/boringssl:libcrypto clang++ src/crypto/evp/print.cc [linux_glibc x86]
-[ 94% 28876/30695] //external/boringssl:libcrypto clang++ src/crypto/evp/scrypt.cc [linux_glibc x86]
-[ 94% 28877/30695] //external/boringssl:libcrypto clang++ src/crypto/evp/sign.cc [linux_glibc x86]
-[ 94% 28878/30695] //external/boringssl:libcrypto clang++ src/crypto/ex_data.cc [linux_glibc x86]
-[ 94% 28879/30695] //external/boringssl:libcrypto clang++ src/crypto/fipsmodule/fips_shared_support.cc [linux_glibc x86]
-[ 94% 28880/30695] //external/boringssl:libcrypto clang++ src/crypto/hpke/hpke.cc [linux_glibc x86]
-[ 94% 28881/30695] //external/boringssl:libcrypto clang++ src/crypto/hrss/hrss.cc [linux_glibc x86]
-[ 94% 28882/30695] //external/boringssl:libcrypto clang++ src/crypto/kyber/kyber.cc [linux_glibc x86]
-[ 94% 28883/30695] //external/boringssl:libcrypto clang++ src/crypto/lhash/lhash.cc [linux_glibc x86]
-[ 94% 28884/30695] //external/boringssl:libcrypto clang++ src/crypto/md4/md4.cc [linux_glibc x86]
-[ 94% 28885/30695] //external/boringssl:libcrypto clang++ src/crypto/md5/md5.cc [linux_glibc x86]
-[ 94% 28886/30695] //external/boringssl:libcrypto clang++ src/crypto/mem.cc [linux_glibc x86]
-[ 94% 28887/30695] //external/boringssl:libcrypto clang++ src/crypto/mldsa/mldsa.cc [linux_glibc x86]
-[ 94% 28888/30695] //external/boringssl:libcrypto clang++ src/crypto/mlkem/mlkem.cc [linux_glibc x86]
-[ 94% 28889/30695] //external/boringssl:libcrypto clang++ src/crypto/obj/obj.cc [linux_glibc x86]
-[ 94% 28890/30695] //external/boringssl:libcrypto clang++ src/crypto/obj/obj_xref.cc [linux_glibc x86]
-[ 94% 28891/30695] //external/boringssl:libcrypto clang++ src/crypto/pem/pem_all.cc [linux_glibc x86]
-[ 94% 28892/30695] //external/boringssl:libcrypto clang++ src/crypto/pem/pem_info.cc [linux_glibc x86]
-[ 94% 28893/30695] //external/boringssl:libcrypto clang++ src/crypto/pem/pem_lib.cc [linux_glibc x86]
-[ 94% 28894/30695] //external/boringssl:libcrypto clang++ src/crypto/pem/pem_oth.cc [linux_glibc x86]
-[ 94% 28895/30695] //external/boringssl:libcrypto clang++ src/crypto/pem/pem_pk8.cc [linux_glibc x86]
-[ 94% 28896/30695] //external/boringssl:libcrypto clang++ src/crypto/pem/pem_pkey.cc [linux_glibc x86]
-[ 94% 28897/30695] //external/boringssl:libcrypto clang++ src/crypto/pem/pem_x509.cc [linux_glibc x86]
-[ 94% 28898/30695] //external/boringssl:libcrypto clang++ src/crypto/pem/pem_xaux.cc [linux_glibc x86]
-[ 94% 28899/30695] //external/boringssl:libcrypto clang++ src/crypto/pkcs7/pkcs7.cc [linux_glibc x86]
-[ 94% 28900/30695] //external/boringssl:libcrypto clang++ src/crypto/pkcs7/pkcs7_x509.cc [linux_glibc x86]
-[ 94% 28901/30695] //external/boringssl:libcrypto clang++ src/crypto/pkcs8/p5_pbev2.cc [linux_glibc x86]
-[ 94% 28902/30695] //external/boringssl:libcrypto clang++ src/crypto/pkcs8/pkcs8.cc [linux_glibc x86]
-[ 94% 28903/30695] //external/boringssl:libcrypto clang++ src/crypto/pkcs8/pkcs8_x509.cc [linux_glibc x86]
-[ 94% 28904/30695] //external/boringssl:libcrypto clang++ src/crypto/poly1305/poly1305.cc [linux_glibc x86]
-[ 94% 28905/30695] //external/boringssl:libcrypto clang++ src/crypto/poly1305/poly1305_arm.cc [linux_glibc x86]
-[ 94% 28906/30695] //external/boringssl:libcrypto clang++ src/crypto/poly1305/poly1305_vec.cc [linux_glibc x86]
-[ 94% 28907/30695] //external/boringssl:libcrypto clang++ src/crypto/pool/pool.cc [linux_glibc x86]
-[ 94% 28908/30695] //external/boringssl:libcrypto clang++ src/crypto/rand_extra/deterministic.cc [linux_glibc x86]
-[ 94% 28909/30695] //external/boringssl:libcrypto clang++ src/crypto/rand_extra/fork_detect.cc [linux_glibc x86]
-[ 94% 28910/30695] //external/boringssl:libcrypto clang++ src/crypto/rand_extra/forkunsafe.cc [linux_glibc x86]
-[ 94% 28911/30695] //external/boringssl:libcrypto clang++ src/crypto/rand_extra/getentropy.cc [linux_glibc x86]
-[ 94% 28912/30695] //external/boringssl:libcrypto clang++ src/crypto/rand_extra/ios.cc [linux_glibc x86]
-[ 94% 28913/30695] //external/boringssl:libcrypto clang++ src/crypto/rand_extra/passive.cc [linux_glibc x86]
-[ 94% 28914/30695] //external/boringssl:libcrypto clang++ src/crypto/rand_extra/rand_extra.cc [linux_glibc x86]
-[ 94% 28915/30695] //external/boringssl:libcrypto clang++ src/crypto/rand_extra/trusty.cc [linux_glibc x86]
-[ 94% 28916/30695] //external/boringssl:libcrypto clang++ src/crypto/rand_extra/urandom.cc [linux_glibc x86]
-[ 94% 28917/30695] //external/boringssl:libcrypto clang++ src/crypto/rand_extra/windows.cc [linux_glibc x86]
-[ 94% 28918/30695] //external/boringssl:libcrypto clang++ src/crypto/rc4/rc4.cc [linux_glibc x86]
-[ 94% 28919/30695] //external/boringssl:libcrypto clang++ src/crypto/refcount.cc [linux_glibc x86]
-[ 94% 28920/30695] //external/boringssl:libcrypto clang++ src/crypto/rsa_extra/rsa_asn1.cc [linux_glibc x86]
-[ 94% 28921/30695] //external/boringssl:libcrypto clang++ src/crypto/rsa_extra/rsa_crypt.cc [linux_glibc x86]
-[ 94% 28922/30695] //external/boringssl:libcrypto clang++ src/crypto/rsa_extra/rsa_extra.cc [linux_glibc x86]
-[ 94% 28923/30695] //external/boringssl:libcrypto clang++ src/crypto/rsa_extra/rsa_print.cc [linux_glibc x86]
-[ 94% 28924/30695] //external/boringssl:libcrypto clang++ src/crypto/sha/sha1.cc [linux_glibc x86]
-[ 94% 28925/30695] //external/boringssl:libcrypto clang++ src/crypto/sha/sha256.cc [linux_glibc x86]
-[ 94% 28926/30695] //external/boringssl:libcrypto clang++ src/crypto/sha/sha512.cc [linux_glibc x86]
-[ 94% 28927/30695] //external/boringssl:libcrypto clang++ src/crypto/siphash/siphash.cc [linux_glibc x86]
-[ 94% 28928/30695] //external/boringssl:libcrypto clang++ src/crypto/slhdsa/slhdsa.cc [linux_glibc x86]
-[ 94% 28929/30695] //external/boringssl:libcrypto clang++ src/crypto/spake2plus/spake2plus.cc [linux_glibc x86]
-[ 94% 28930/30695] //external/boringssl:libcrypto clang++ src/crypto/stack/stack.cc [linux_glibc x86]
-[ 94% 28931/30695] //external/boringssl:libcrypto clang++ src/crypto/thread.cc [linux_glibc x86]
-[ 94% 28932/30695] //external/boringssl:libcrypto clang++ src/crypto/thread_none.cc [linux_glibc x86]
-[ 94% 28933/30695] //external/boringssl:libcrypto clang++ src/crypto/thread_pthread.cc [linux_glibc x86]
-[ 94% 28934/30695] //external/boringssl:libcrypto clang++ src/crypto/thread_win.cc [linux_glibc x86]
-[ 94% 28935/30695] //external/boringssl:libcrypto clang++ src/crypto/trust_token/pmbtoken.cc [linux_glibc x86]
-[ 94% 28936/30695] //external/boringssl:libcrypto clang++ src/crypto/trust_token/trust_token.cc [linux_glibc x86]
-[ 94% 28937/30695] //external/boringssl:libcrypto clang++ src/crypto/trust_token/voprf.cc [linux_glibc x86]
-[ 94% 28938/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/a_digest.cc [linux_glibc x86]
-[ 94% 28939/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/a_sign.cc [linux_glibc x86]
-[ 94% 28940/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/a_verify.cc [linux_glibc x86]
-[ 94% 28941/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/algorithm.cc [linux_glibc x86]
-[ 94% 28942/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/asn1_gen.cc [linux_glibc x86]
-[ 94% 28943/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/by_dir.cc [linux_glibc x86]
-[ 94% 28944/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/by_file.cc [linux_glibc x86]
-[ 94% 28945/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/i2d_pr.cc [linux_glibc x86]
-[ 94% 28946/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/name_print.cc [linux_glibc x86]
-[ 94% 28947/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/policy.cc [linux_glibc x86]
-[ 94% 28948/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/rsa_pss.cc [linux_glibc x86]
-[ 94% 28949/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/t_crl.cc [linux_glibc x86]
-[ 94% 28950/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/t_req.cc [linux_glibc x86]
-[ 94% 28951/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/t_x509.cc [linux_glibc x86]
-[ 94% 28952/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/t_x509a.cc [linux_glibc x86]
-[ 94% 28953/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/v3_akey.cc [linux_glibc x86]
-[ 94% 28954/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/v3_akeya.cc [linux_glibc x86]
-[ 94% 28955/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/v3_alt.cc [linux_glibc x86]
-[ 94% 28956/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/v3_bcons.cc [linux_glibc x86]
-[ 94% 28957/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/v3_bitst.cc [linux_glibc x86]
-[ 94% 28958/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/v3_conf.cc [linux_glibc x86]
-[ 94% 28959/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/v3_cpols.cc [linux_glibc x86]
-[ 94% 28960/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/v3_crld.cc [linux_glibc x86]
-[ 94% 28961/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/v3_enum.cc [linux_glibc x86]
-[ 94% 28962/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/v3_extku.cc [linux_glibc x86]
-[ 94% 28963/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/v3_genn.cc [linux_glibc x86]
-[ 94% 28964/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/v3_ia5.cc [linux_glibc x86]
-[ 94% 28965/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/v3_info.cc [linux_glibc x86]
-[ 94% 28966/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/v3_int.cc [linux_glibc x86]
-[ 94% 28967/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/v3_lib.cc [linux_glibc x86]
-[ 94% 28968/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/v3_ncons.cc [linux_glibc x86]
-[ 94% 28969/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/v3_ocsp.cc [linux_glibc x86]
-[ 94% 28970/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/v3_pcons.cc [linux_glibc x86]
-[ 94% 28971/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/v3_pmaps.cc [linux_glibc x86]
-[ 94% 28972/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/v3_prn.cc [linux_glibc x86]
-[ 94% 28973/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/v3_purp.cc [linux_glibc x86]
-[ 94% 28974/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/v3_skey.cc [linux_glibc x86]
-[ 94% 28975/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/v3_utl.cc [linux_glibc x86]
-[ 94% 28976/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x509.cc [linux_glibc x86]
-[ 94% 28977/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x509_att.cc [linux_glibc x86]
-[ 94% 28978/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x509_cmp.cc [linux_glibc x86]
-[ 94% 28979/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x509_d2.cc [linux_glibc x86]
-[ 94% 28980/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x509_def.cc [linux_glibc x86]
-[ 94% 28981/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x509_ext.cc [linux_glibc x86]
-[ 94% 28982/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x509_lu.cc [linux_glibc x86]
-[ 94% 28983/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x509_obj.cc [linux_glibc x86]
-[ 94% 28984/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x509_req.cc [linux_glibc x86]
-[ 94% 28985/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x509_set.cc [linux_glibc x86]
-[ 94% 28986/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x509_trs.cc [linux_glibc x86]
-[ 94% 28987/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x509_txt.cc [linux_glibc x86]
-[ 94% 28988/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x509_v3.cc [linux_glibc x86]
-[ 94% 28989/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x509_vfy.cc [linux_glibc x86]
-[ 94% 28990/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x509_vpm.cc [linux_glibc x86]
-[ 94% 28991/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x509cset.cc [linux_glibc x86]
-[ 94% 28992/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x509name.cc [linux_glibc x86]
-[ 94% 28993/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x509rset.cc [linux_glibc x86]
-[ 94% 28994/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x509spki.cc [linux_glibc x86]
-[ 94% 28995/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x_algor.cc [linux_glibc x86]
-[ 94% 28996/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x_all.cc [linux_glibc x86]
-[ 94% 28997/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x_attrib.cc [linux_glibc x86]
-[ 94% 28998/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x_crl.cc [linux_glibc x86]
-[ 94% 28999/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x_exten.cc [linux_glibc x86]
-[ 94% 29000/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x_name.cc [linux_glibc x86]
-[ 94% 29001/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x_pubkey.cc [linux_glibc x86]
-[ 94% 29002/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x_req.cc [linux_glibc x86]
-[ 94% 29003/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x_sig.cc [linux_glibc x86]
-[ 94% 29004/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x_spki.cc [linux_glibc x86]
-[ 94% 29005/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x_val.cc [linux_glibc x86]
-[ 94% 29006/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x_x509.cc [linux_glibc x86]
-[ 94% 29007/30695] //external/boringssl:libcrypto clang++ src/crypto/x509/x_x509a.cc [linux_glibc x86]
-[ 94% 29008/30695] //external/boringssl:libcrypto clang++ src/gen/crypto/err_data.cc [linux_glibc x86]
-[ 94% 29009/30695] //external/boringssl:libcrypto clang src/crypto/curve25519/asm/x25519-asm-arm.S [linux_glibc x86]
-[ 94% 29010/30695] //external/boringssl:libcrypto clang src/crypto/hrss/asm/poly_rq_mul.S [linux_glibc x86]
-[ 94% 29011/30695] //external/boringssl:libcrypto clang src/crypto/poly1305/poly1305_arm_asm.S [linux_glibc x86]
-[ 94% 29012/30695] //external/boringssl:libcrypto clang src/gen/bcm/aes-gcm-avx10-x86_64-apple.S [linux_glibc x86]
-[ 94% 29013/30695] //external/boringssl:libcrypto clang src/gen/bcm/aes-gcm-avx10-x86_64-linux.S [linux_glibc x86]
-[ 94% 29014/30695] //external/boringssl:libcrypto clang src/gen/bcm/aes-gcm-avx2-x86_64-apple.S [linux_glibc x86]
-[ 94% 29015/30695] //external/boringssl:libcrypto clang src/gen/bcm/aes-gcm-avx2-x86_64-linux.S [linux_glibc x86]
-[ 94% 29016/30695] //external/boringssl:libcrypto clang src/gen/bcm/aesni-gcm-x86_64-apple.S [linux_glibc x86]
-[ 94% 29017/30695] //external/boringssl:libcrypto clang src/gen/bcm/aesni-gcm-x86_64-linux.S [linux_glibc x86]
-[ 94% 29018/30695] //external/boringssl:libcrypto clang src/gen/bcm/aesni-x86-apple.S [linux_glibc x86]
-[ 94% 29019/30695] //external/boringssl:libcrypto clang src/gen/bcm/aesni-x86-linux.S [linux_glibc x86]
-[ 94% 29020/30695] //external/boringssl:libcrypto clang src/gen/bcm/aesni-x86_64-apple.S [linux_glibc x86]
-[ 94% 29021/30695] //external/boringssl:libcrypto clang src/gen/bcm/aesni-x86_64-linux.S [linux_glibc x86]
-[ 94% 29022/30695] //external/boringssl:libcrypto clang src/gen/bcm/aesv8-armv7-linux.S [linux_glibc x86]
-[ 94% 29023/30695] //external/boringssl:libcrypto clang src/gen/bcm/aesv8-armv8-apple.S [linux_glibc x86]
-[ 94% 29024/30695] //external/boringssl:libcrypto clang src/gen/bcm/aesv8-armv8-linux.S [linux_glibc x86]
-[ 94% 29025/30695] //external/boringssl:libcrypto clang src/gen/bcm/aesv8-armv8-win.S [linux_glibc x86]
-[ 94% 29026/30695] //external/boringssl:libcrypto clang src/gen/bcm/aesv8-gcm-armv8-apple.S [linux_glibc x86]
-[ 94% 29027/30695] //external/boringssl:libcrypto clang src/gen/bcm/aesv8-gcm-armv8-linux.S [linux_glibc x86]
-[ 94% 29028/30695] //external/boringssl:libcrypto clang src/gen/bcm/aesv8-gcm-armv8-win.S [linux_glibc x86]
-[ 94% 29029/30695] //external/boringssl:libcrypto clang src/gen/bcm/armv4-mont-linux.S [linux_glibc x86]
-[ 94% 29030/30695] //external/boringssl:libcrypto clang src/gen/bcm/armv8-mont-apple.S [linux_glibc x86]
-[ 94% 29031/30695] //external/boringssl:libcrypto clang src/gen/bcm/armv8-mont-linux.S [linux_glibc x86]
-[ 94% 29032/30695] //external/boringssl:libcrypto clang src/gen/bcm/armv8-mont-win.S [linux_glibc x86]
-[ 94% 29033/30695] //external/boringssl:libcrypto clang src/gen/bcm/bn-586-apple.S [linux_glibc x86]
-[ 94% 29034/30695] //external/boringssl:libcrypto clang src/gen/bcm/bn-586-linux.S [linux_glibc x86]
-[ 94% 29035/30695] //external/boringssl:libcrypto clang src/gen/bcm/bn-armv8-apple.S [linux_glibc x86]
-[ 94% 29036/30695] //external/boringssl:libcrypto clang src/gen/bcm/bn-armv8-linux.S [linux_glibc x86]
-[ 94% 29037/30695] //external/boringssl:libcrypto clang src/gen/bcm/bn-armv8-win.S [linux_glibc x86]
-[ 94% 29038/30695] //external/boringssl:libcrypto clang src/gen/bcm/bsaes-armv7-linux.S [linux_glibc x86]
-[ 94% 29039/30695] //external/boringssl:libcrypto clang src/gen/bcm/co-586-apple.S [linux_glibc x86]
-[ 94% 29040/30695] //external/boringssl:libcrypto clang src/gen/bcm/co-586-linux.S [linux_glibc x86]
-[ 94% 29041/30695] //external/boringssl:libcrypto clang src/gen/bcm/ghash-armv4-linux.S [linux_glibc x86]
-[ 94% 29042/30695] //external/boringssl:libcrypto clang src/gen/bcm/ghash-neon-armv8-apple.S [linux_glibc x86]
-[ 94% 29043/30695] //external/boringssl:libcrypto clang src/gen/bcm/ghash-neon-armv8-linux.S [linux_glibc x86]
-[ 94% 29044/30695] //external/boringssl:libcrypto clang src/gen/bcm/ghash-neon-armv8-win.S [linux_glibc x86]
-[ 94% 29045/30695] //external/boringssl:libcrypto clang src/gen/bcm/ghash-ssse3-x86-apple.S [linux_glibc x86]
-[ 94% 29046/30695] //external/boringssl:libcrypto clang src/gen/bcm/ghash-ssse3-x86-linux.S [linux_glibc x86]
-[ 94% 29047/30695] //external/boringssl:libcrypto clang src/gen/bcm/ghash-ssse3-x86_64-apple.S [linux_glibc x86]
-[ 94% 29048/30695] //external/boringssl:libcrypto clang src/gen/bcm/ghash-ssse3-x86_64-linux.S [linux_glibc x86]
-[ 94% 29049/30695] //external/boringssl:libcrypto clang src/gen/bcm/ghash-x86-apple.S [linux_glibc x86]
-[ 94% 29050/30695] //external/boringssl:libcrypto clang src/gen/bcm/ghash-x86-linux.S [linux_glibc x86]
-[ 94% 29051/30695] //external/boringssl:libcrypto clang src/gen/bcm/ghash-x86_64-apple.S [linux_glibc x86]
-[ 94% 29052/30695] //external/boringssl:libcrypto clang src/gen/bcm/ghash-x86_64-linux.S [linux_glibc x86]
-[ 94% 29053/30695] //external/boringssl:libcrypto clang src/gen/bcm/ghashv8-armv7-linux.S [linux_glibc x86]
-[ 94% 29054/30695] //external/boringssl:libcrypto clang src/gen/bcm/ghashv8-armv8-apple.S [linux_glibc x86]
-[ 94% 29055/30695] //external/boringssl:libcrypto clang src/gen/bcm/ghashv8-armv8-linux.S [linux_glibc x86]
-[ 94% 29056/30695] //external/boringssl:libcrypto clang src/gen/bcm/ghashv8-armv8-win.S [linux_glibc x86]
-[ 94% 29057/30695] //external/boringssl:libcrypto clang src/gen/bcm/p256-armv8-asm-apple.S [linux_glibc x86]
-[ 94% 29058/30695] //external/boringssl:libcrypto clang src/gen/bcm/p256-armv8-asm-linux.S [linux_glibc x86]
-[ 94% 29059/30695] //external/boringssl:libcrypto clang src/gen/bcm/p256-armv8-asm-win.S [linux_glibc x86]
-[ 94% 29060/30695] //external/boringssl:libcrypto clang src/gen/bcm/p256-x86_64-asm-apple.S [linux_glibc x86]
-[ 94% 29061/30695] //external/boringssl:libcrypto clang src/gen/bcm/p256-x86_64-asm-linux.S [linux_glibc x86]
-[ 94% 29062/30695] //external/boringssl:libcrypto clang src/gen/bcm/p256_beeu-armv8-asm-apple.S [linux_glibc x86]
-[ 94% 29063/30695] //external/boringssl:libcrypto clang src/gen/bcm/p256_beeu-armv8-asm-linux.S [linux_glibc x86]
-[ 94% 29064/30695] //external/boringssl:libcrypto clang src/gen/bcm/p256_beeu-armv8-asm-win.S [linux_glibc x86]
-[ 94% 29065/30695] //external/boringssl:libcrypto clang src/gen/bcm/p256_beeu-x86_64-asm-apple.S [linux_glibc x86]
-[ 94% 29066/30695] //external/boringssl:libcrypto clang src/gen/bcm/p256_beeu-x86_64-asm-linux.S [linux_glibc x86]
-[ 94% 29067/30695] //external/boringssl:libcrypto clang src/gen/bcm/rdrand-x86_64-apple.S [linux_glibc x86]
-[ 94% 29068/30695] //external/boringssl:libcrypto clang src/gen/bcm/rdrand-x86_64-linux.S [linux_glibc x86]
-[ 94% 29069/30695] //external/boringssl:libcrypto clang src/gen/bcm/rsaz-avx2-apple.S [linux_glibc x86]
-[ 94% 29070/30695] //external/boringssl:libcrypto clang src/gen/bcm/rsaz-avx2-linux.S [linux_glibc x86]
-[ 94% 29071/30695] //external/boringssl:libcrypto clang src/gen/bcm/sha1-586-apple.S [linux_glibc x86]
-[ 94% 29072/30695] //external/boringssl:libcrypto clang src/gen/bcm/sha1-586-linux.S [linux_glibc x86]
-[ 94% 29073/30695] //external/boringssl:libcrypto clang src/gen/bcm/sha1-armv4-large-linux.S [linux_glibc x86]
-[ 94% 29074/30695] //external/boringssl:libcrypto clang src/gen/bcm/sha1-armv8-apple.S [linux_glibc x86]
-[ 94% 29075/30695] //external/boringssl:libcrypto clang src/gen/bcm/sha1-armv8-linux.S [linux_glibc x86]
-[ 94% 29076/30695] //external/boringssl:libcrypto clang src/gen/bcm/sha1-armv8-win.S [linux_glibc x86]
-[ 94% 29077/30695] //external/boringssl:libcrypto clang src/gen/bcm/sha1-x86_64-apple.S [linux_glibc x86]
-[ 94% 29078/30695] //external/boringssl:libcrypto clang src/gen/bcm/sha1-x86_64-linux.S [linux_glibc x86]
-[ 94% 29079/30695] //external/boringssl:libcrypto clang src/gen/bcm/sha256-586-apple.S [linux_glibc x86]
-[ 94% 29080/30695] //external/boringssl:libcrypto clang src/gen/bcm/sha256-586-linux.S [linux_glibc x86]
-[ 94% 29081/30695] //external/boringssl:libcrypto clang src/gen/bcm/sha256-armv4-linux.S [linux_glibc x86]
-[ 94% 29082/30695] //external/boringssl:libcrypto clang src/gen/bcm/sha256-armv8-apple.S [linux_glibc x86]
-[ 94% 29083/30695] //external/boringssl:libcrypto clang src/gen/bcm/sha256-armv8-linux.S [linux_glibc x86]
-[ 94% 29084/30695] //external/boringssl:libcrypto clang src/gen/bcm/sha256-armv8-win.S [linux_glibc x86]
-[ 94% 29085/30695] //external/boringssl:libcrypto clang src/gen/bcm/sha256-x86_64-apple.S [linux_glibc x86]
-[ 94% 29086/30695] //external/boringssl:libcrypto clang src/gen/bcm/sha256-x86_64-linux.S [linux_glibc x86]
-[ 94% 29087/30695] //external/boringssl:libcrypto clang src/gen/bcm/sha512-586-apple.S [linux_glibc x86]
-[ 94% 29088/30695] //external/boringssl:libcrypto clang src/gen/bcm/sha512-586-linux.S [linux_glibc x86]
-[ 94% 29089/30695] //external/boringssl:libcrypto clang src/gen/bcm/sha512-armv4-linux.S [linux_glibc x86]
-[ 94% 29090/30695] //external/boringssl:libcrypto clang src/gen/bcm/sha512-armv8-apple.S [linux_glibc x86]
-[ 94% 29091/30695] //external/boringssl:libcrypto clang src/gen/bcm/sha512-armv8-linux.S [linux_glibc x86]
-[ 94% 29092/30695] //external/boringssl:libcrypto clang src/gen/bcm/sha512-armv8-win.S [linux_glibc x86]
-[ 94% 29093/30695] //external/boringssl:libcrypto clang src/gen/bcm/sha512-x86_64-apple.S [linux_glibc x86]
-[ 94% 29094/30695] //external/boringssl:libcrypto clang src/gen/bcm/sha512-x86_64-linux.S [linux_glibc x86]
-[ 94% 29095/30695] //external/boringssl:libcrypto clang src/gen/bcm/vpaes-armv7-linux.S [linux_glibc x86]
-[ 94% 29096/30695] //external/boringssl:libcrypto clang src/gen/bcm/vpaes-armv8-apple.S [linux_glibc x86]
-[ 94% 29097/30695] //external/boringssl:libcrypto clang src/gen/bcm/vpaes-armv8-linux.S [linux_glibc x86]
-[ 94% 29098/30695] //external/boringssl:libcrypto clang src/gen/bcm/vpaes-armv8-win.S [linux_glibc x86]
-[ 94% 29099/30695] //external/boringssl:libcrypto clang src/gen/bcm/vpaes-x86-apple.S [linux_glibc x86]
-[ 94% 29100/30695] //external/boringssl:libcrypto clang src/gen/bcm/vpaes-x86-linux.S [linux_glibc x86]
-[ 94% 29101/30695] //external/boringssl:libcrypto clang src/gen/bcm/vpaes-x86_64-apple.S [linux_glibc x86]
-[ 94% 29102/30695] //external/boringssl:libcrypto clang src/gen/bcm/vpaes-x86_64-linux.S [linux_glibc x86]
-[ 94% 29103/30695] //external/boringssl:libcrypto clang src/gen/bcm/x86-mont-apple.S [linux_glibc x86]
-[ 94% 29104/30695] //external/boringssl:libcrypto clang src/gen/bcm/x86-mont-linux.S [linux_glibc x86]
-[ 94% 29105/30695] //external/boringssl:libcrypto clang src/gen/bcm/x86_64-mont-apple.S [linux_glibc x86]
-[ 94% 29106/30695] //external/boringssl:libcrypto clang src/gen/bcm/x86_64-mont-linux.S [linux_glibc x86]
-[ 94% 29107/30695] //external/boringssl:libcrypto clang src/gen/bcm/x86_64-mont5-apple.S [linux_glibc x86]
-[ 94% 29108/30695] //external/boringssl:libcrypto clang src/gen/bcm/x86_64-mont5-linux.S [linux_glibc x86]
-[ 94% 29109/30695] //external/boringssl:libcrypto clang src/gen/crypto/aes128gcmsiv-x86_64-apple.S [linux_glibc x86]
-[ 94% 29110/30695] //external/boringssl:libcrypto clang src/gen/crypto/aes128gcmsiv-x86_64-linux.S [linux_glibc x86]
-[ 94% 29111/30695] //external/boringssl:libcrypto clang src/gen/crypto/chacha-armv4-linux.S [linux_glibc x86]
-[ 94% 29112/30695] //external/boringssl:libcrypto clang src/gen/crypto/chacha-armv8-apple.S [linux_glibc x86]
-[ 94% 29113/30695] //external/boringssl:libcrypto clang src/gen/crypto/chacha-armv8-linux.S [linux_glibc x86]
-[ 94% 29114/30695] //external/boringssl:libcrypto clang src/gen/crypto/chacha-armv8-win.S [linux_glibc x86]
-[ 94% 29115/30695] //external/boringssl:libcrypto clang src/gen/crypto/chacha-x86-apple.S [linux_glibc x86]
-[ 94% 29116/30695] //external/boringssl:libcrypto clang src/gen/crypto/chacha-x86-linux.S [linux_glibc x86]
-[ 94% 29117/30695] //external/boringssl:libcrypto clang src/gen/crypto/chacha-x86_64-apple.S [linux_glibc x86]
-[ 94% 29118/30695] //external/boringssl:libcrypto clang src/gen/crypto/chacha-x86_64-linux.S [linux_glibc x86]
-[ 94% 29119/30695] //external/boringssl:libcrypto clang src/gen/crypto/chacha20_poly1305_armv8-apple.S [linux_glibc x86]
-[ 94% 29120/30695] //external/boringssl:libcrypto clang src/gen/crypto/chacha20_poly1305_armv8-linux.S [linux_glibc x86]
-[ 94% 29121/30695] //external/boringssl:libcrypto clang src/gen/crypto/chacha20_poly1305_armv8-win.S [linux_glibc x86]
-[ 94% 29122/30695] //external/boringssl:libcrypto clang src/gen/crypto/chacha20_poly1305_x86_64-apple.S [linux_glibc x86]
+[ 99% 30533/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/microcom
+[ 99% 30534/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/mkdir
+[ 99% 30535/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/mkfifo
+[ 99% 30536/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/mknod
+[ 99% 30537/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/mkswap
+[ 99% 30538/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/mktemp
+[ 99% 30539/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/modinfo
+[ 99% 30540/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/modprobe
+[ 99% 30541/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/more
+[ 99% 30542/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/mount
+[ 99% 30543/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/mountpoint
+[ 99% 30544/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/mv
+[ 99% 30545/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/nc
+[ 99% 30546/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/netcat
+[ 99% 30547/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/netstat
+[ 99% 30548/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/nice
+[ 99% 30549/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/nl
+[ 99% 30550/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/nohup
+[ 99% 30551/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/nproc
+[ 99% 30552/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/nsenter
+[ 99% 30553/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/od
+[ 99% 30554/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/paste
+[ 99% 30555/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/patch
+[ 99% 30556/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/pgrep
+[ 99% 30557/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/pidof
+[ 99% 30558/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/pkill
+[ 99% 30559/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/pmap
+[ 99% 30560/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/printenv
+[ 99% 30561/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/printf
+[ 99% 30562/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/ps
+[ 99% 30563/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/pwd
+[ 99% 30564/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/readelf
+[ 99% 30565/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/readlink
+[ 99% 30566/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/realpath
+[ 99% 30567/30695] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/recovery
+[ 99% 30568/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/renice
+[ 99% 30569/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/restorecon
+[ 99% 30570/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/rm
+[ 99% 30571/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/rmdir
+[ 99% 30572/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/rmmod
+[ 99% 30573/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/rtcwake
+[ 99% 30574/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/runcon
+[ 99% 30575/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/sed
+[ 99% 30576/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/sendevent
+[ 99% 30577/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/seq
+[ 99% 30578/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/setenforce
+[ 99% 30579/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/setfattr
+[ 99% 30580/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/setprop
+[ 99% 30581/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/setsid
+[ 99% 30582/30695] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/sh
+[ 99% 30583/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/sha1sum
+[ 99% 30584/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/sha224sum
+[ 99% 30585/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/sha256sum
+[ 99% 30586/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/sha384sum
+[ 99% 30587/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/sha512sum
+[ 99% 30588/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/sleep
+[ 99% 30589/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/sort
+[ 99% 30590/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/split
+[ 99% 30591/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/start
+[ 99% 30592/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/stat
+[ 99% 30593/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/stop
+[ 99% 30594/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/strings
+[ 99% 30595/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/stty
+[ 99% 30596/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/swapoff
+[ 99% 30597/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/swapon
+[ 99% 30598/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/sync
+[ 99% 30599/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/sysctl
+[ 99% 30600/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/tac
+[ 99% 30601/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/tail
+[ 99% 30602/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/tar
+[ 99% 30603/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/taskset
+[ 99% 30604/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/tee
+[ 99% 30605/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/test
+[ 99% 30606/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/time
+[ 99% 30607/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/timeout
+[ 99% 30608/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/top
+[ 99% 30609/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/touch
+[ 99% 30610/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/tr
+[ 99% 30611/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/true
+[ 99% 30612/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/truncate
+[ 99% 30613/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/tty
+[ 99% 30614/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/uclampset
+[ 99% 30615/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/ulimit
+[ 99% 30616/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/umount
+[ 99% 30617/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/uname
+[ 99% 30618/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/uniq
+[ 99% 30619/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/unix2dos
+[ 99% 30620/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/unlink
+[ 99% 30621/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/unshare
+[ 99% 30622/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/uptime
+[ 99% 30623/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/usleep
+[ 99% 30624/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/uudecode
+[ 99% 30625/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/uuencode
+[ 99% 30626/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/uuidgen
+[ 99% 30627/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/vi
+[ 99% 30628/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/vmstat
+[ 99% 30629/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/watch
+[ 99% 30630/30695] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/watchdogd
+[ 99% 30631/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/wc
+[ 99% 30632/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/which
+[ 99% 30633/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/whoami
+[ 99% 30634/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/xargs
+[ 99% 30635/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/xxd
+[ 99% 30636/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/yes
+[ 99% 30637/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/bin/zcat
+[ 99% 30638/30695] Packing AERA Remote client
+[ 99% 30639/30695] AERA offline root providers: disabled
+[ 99% 30640/30695] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/etc/cgroups.json
+[ 99% 30641/30695] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/etc/ld.config.txt
+[ 99% 30642/30695] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/etc/security/otacerts.zip
+[ 99% 30643/30695] Copy: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/etc/task_profiles.json
+[ 99% 30644/30695] build /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/vendor/etc/vintf/manifest/android.hardware.wifi.supplicant.xml
+[ 99% 30645/30695] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/root/init.environ.rc
+[ 99% 30646/30695] host Prebuilt: fec (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/obj/EXECUTABLES/fec_intermediates/fec)
+[ 99% 30647/30695] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/lib/libc++.so
+[ 99% 30648/30695] host Prebuilt: fec_32 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/obj32/EXECUTABLES/fec_intermediates/fec32)
+[ 99% 30649/30695] Target ramdisk: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/ramdisk.img
+[ 99% 30650/30695] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/sepolicy
+[ 99% 30651/30695] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/plat_file_contexts
+[ 99% 30652/30695] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/plat_service_contexts
+[ 99% 30653/30695] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/plat_property_contexts
+[ 99% 30654/30695] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system_ext_file_contexts
+[ 99% 30655/30695] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system_ext_service_contexts
+[ 99% 30656/30695] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system_ext_property_contexts
+[ 99% 30657/30695] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/vendor_file_contexts
+[ 99% 30658/30695] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/vendor_service_contexts
+[ 99% 30659/30695] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/vendor_property_contexts
+[ 99% 30660/30695] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/odm_file_contexts
+[ 99% 30661/30695] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/odm_property_contexts
+[ 99% 30662/30695] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/product_file_contexts
+[ 99% 30663/30695] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/product_service_contexts
+[ 99% 30664/30695] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/product_property_contexts
+[ 99% 30665/30695] Target recovery buildinfo: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/prop.default
+[ 99% 30666/30695] //packages/modules/adb:adbd link adbd [apex31]
+[ 99% 30667/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/apex/com.android.adbd/bin/adbd
+[ 99% 30668/30695] //packages/modules/adb:adbd strip adbd [apex31]
+[ 99% 30669/30695] //packages/modules/adb:adbd inject version symbol [linux_glibc]
+[ 99% 30670/30695] //external/avb:avbtool embedded python archive [linux_glibc]
+[ 99% 30671/30695] //system/tools/mkbootimg:mkbootimg Precompile the python sources of mkbootimg [linux_glibc]
+[ 99% 30672/30695] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/fec
+[ 99% 30673/30695] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/fec32
+[ 99% 30674/30695] host Prebuilt: avbtool (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/obj/EXECUTABLES/avbtool_intermediates/avbtool)
+[ 99% 30675/30695] host Prebuilt: libadbd_auth (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/obj/SHARED_LIBRARIES/libadbd_auth_intermediates/libadbd_auth.so)
+[ 99% 30676/30695] target Prebuilt: adbd.com.android.adbd (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/EXECUTABLES/adbd.com.android.adbd_intermediates/adbd)
+[ 99% 30677/30695] host Prebuilt: libadbd_fs (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/obj/SHARED_LIBRARIES/libadbd_fs_intermediates/libadbd_fs.so)
+[ 99% 30678/30695] //packages/modules/adb:adbd strip adbd [linux_glibc]
+[ 99% 30679/30695] //system/tools/mkbootimg:mkbootimg embedded python archive [linux_glibc]
+[ 99% 30680/30695] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/avbtool
+[ 99% 30681/30695] host Prebuilt: mkbootimg (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/obj/EXECUTABLES/mkbootimg_intermediates/mkbootimg)
+[ 99% 30682/30695] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/lib64/libadbd_auth.so
+[ 99% 30683/30695] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/apex/com.android.adbd/bin/adbd
+[ 99% 30684/30695] host Prebuilt: adbd (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/obj/EXECUTABLES/adbd_intermediates/adbd)
+[ 99% 30685/30695] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/lib64/libadbd_fs.so
+[ 99% 30686/30695] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/mkbootimg
+[ 99% 30687/30695] Prebuilt:  (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/kernel)
+[ 99% 30688/30695] build /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/dtb.img
+[ 99% 30689/30695] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/adbd
+[ 99% 30690/30695] build /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/ETC/recovery_text_res_intermediates/installing_text.png
+[ 99% 30691/30695] build /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/PACKAGING/recovery_intermediates/ramdisk_files-timestamp
+#########################################################################
+Variables exported from build/core/Makefile:
+AERA_ENABLE_MOBILE_DATA=0 AERA_SUPPORT_FINGERPRINT=0 AERA_FINGERPRINT_BACKEND=aidl AERA_ENABLE_ROOT_MANAGER=0 AERA_VENDOR_CMD=Fox_Before_Recovery_Image AERA_MANIFEST_VER=16.0 BOARD_BOOT_HEADER_VERSION=2 TARGET_ARCH=arm64 TARGET_RECOVERY_ROOT_OUT=/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root TARGET_VENDOR_RAMDISK_OUT=/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/vendor_ramdisk MKBOOTIMG=/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/mkbootimg MKBOOTFS=bootable/recovery/runtime_compression/pack_ramdisk.py INTERNAL_RECOVERYIMAGE_ARGS="--ramdisk /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/ramdisk-recovery.img  --cmdline "bootopt=64S3,32N2,64N2" --base 0x40078000 --pagesize 2048 --recovery_dtbo device/oppo/CPH1911/prebuilt/dtbo.img --dtb /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/dtb.img" INTERNAL_MKBOOTIMG_VERSION_ARGS=--os_version 16 --os_patch_level 2099-12-31 BOARD_MKBOOTIMG_ARGS="--ramdisk_offset 0x14f88000 --tags_offset 0x13f88000 --second_offset 0xbff88000 --dtb_offset 0x13f88000 --header_version 2" TARGET_OUT=/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/system COMPRESSION_COMMAND=prebuilts/build-tools/path/linux-x86/gzip INSTALLED_RECOVERYIMAGE_TARGET=/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery.img BOARD_BOOTIMAGE_PARTITION_SIZE=33554432 BOARD_RECOVERYIMAGE_PARTITION_SIZE=67108864 BOARD_USES_RECOVERY_AS_BOOT=false INTERNAL_KERNEL_CMDLINE=bootopt=64S3,32N2,64N2 BOARD_INCLUDE_RECOVERY_RAMDISK_IN_VENDOR_BOOT= BOARD_MOVE_RECOVERY_RESOURCES_TO_VENDOR_BOOT= ORANGEFOX_CALLING_CARD=2.0 recovery_ramdisk=/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/ramdisk-recovery.img
+#########################################################################
+Building AERA Recovery Project...
+-- Setting up environment variables
+-- ARM64 arch detected. Copying ARM64 binaries
+-- Symlinking "resetprop" ...
+-- This build will use magiskboot for patching boot images ...
+-- Backing up /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root//sbin/magiskboot to: /tmp/fox_build_tmp/ ...
+-- Cleaning up any bash stragglers...
+-- Cleaning up any ash stragglers...
+-- Removing the nano files from the build ...
+-- Do a clean build, or remove "/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root//system/etc/terminfo" ...
+-- Copying the AERA InfoZip "zip" binary ...
+-- This build will use /data/recovery for its internal settings ... 
+-- This build will use /sdcard for its stuff ... 
+-- Omitting the aapt binary (it is useless if the app manager is not enabled) ...
+fatal: not a git repository (or any of the parent directories): .git
+-- Generating the build ID 
+-- Saving some original file sizes 
+-- Building the recovery image, using the official AOSP recovery image builder ...
+[ 99% 30692/30695] ----- Making uncompressed recovery ramdisk ------
+AERA runtime: 3118 files, 57.95 MB -> 15.06 MB XZ; bootstrap closure preserved
+[ 99% 30693/30695] ----- Making compressed recovery ramdisk ------
+[ 99% 30694/30695] build /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery.img
+[100% 30695/30695] build recoveryimage
+#########################################################################
+Variables exported from build/core/Makefile:
+AERA_ENABLE_MOBILE_DATA=0 AERA_SUPPORT_FINGERPRINT=0 AERA_FINGERPRINT_BACKEND=aidl AERA_ENABLE_ROOT_MANAGER=0 AERA_VENDOR_CMD=Fox_After_Recovery_Image AERA_MANIFEST_VER=16.0 BOARD_BOOT_HEADER_VERSION=2 TARGET_ARCH=arm64 TARGET_RECOVERY_ROOT_OUT=/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root TARGET_VENDOR_RAMDISK_OUT=/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/vendor_ramdisk MKBOOTIMG=/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/mkbootimg MKBOOTFS=/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/mkbootfs INTERNAL_RECOVERYIMAGE_ARGS="--ramdisk /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/ramdisk-recovery.img  --cmdline "bootopt=64S3,32N2,64N2" --base 0x40078000 --pagesize 2048 --recovery_dtbo device/oppo/CPH1911/prebuilt/dtbo.img --dtb /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/dtb.img" INTERNAL_MKBOOTIMG_VERSION_ARGS=--os_version 16 --os_patch_level 2099-12-31 BOARD_MKBOOTIMG_ARGS="--ramdisk_offset 0x14f88000 --tags_offset 0x13f88000 --second_offset 0xbff88000 --dtb_offset 0x13f88000 --header_version 2" TARGET_OUT=/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/system COMPRESSION_COMMAND=prebuilts/build-tools/path/linux-x86/gzip INSTALLED_RECOVERYIMAGE_TARGET=/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery.img INSTALLED_BOOTIMAGE_TARGET=/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/boot.img BOARD_BOOTIMAGE_PARTITION_SIZE=33554432 BOARD_RECOVERYIMAGE_PARTITION_SIZE=67108864 BOARD_USES_RECOVERY_AS_BOOT=false INTERNAL_KERNEL_CMDLINE=bootopt=64S3,32N2,64N2 ORANGEFOX_CALLING_CARD=4.0 recovery_ramdisk=/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/ramdisk-recovery.img
+#########################################################################
+-- Setting up environment variables
+-- This is a system-as-root build ...
+-- Copying recovery: "/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery.img" --> "/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/AERA-R1.0-Alpha-Unofficial-CPH1911.img" 
+-- Creating the AERA zip installer ...
+- Creating /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/AERA-R1.0-Alpha-Unofficial-CPH1911.zip for deployment ...
+-- This build will skip all AERA patches ... 
+-- This build will use /sdcard for its stuff ... 
+-- This build will use /data/recovery for its settings ... 
+-- Deleting the initd addon ...
+-- Adding the alternative device codename(s): "CPH1911,OP4883,OP4863" 
+- Running ZIP command: zip --exclude=*.git* -r9 /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/AERA-R1.0-Alpha-Unofficial-CPH1911.zip .
+  adding: INSTALL.txt (deflated 41%)
+  adding: sdcard/ (stored 0%)
+  adding: sdcard/AERA/ (stored 0%)
+  adding: sdcard/AERA/Files/ (stored 0%)
+  adding: sdcard/AERA/aera.bashrc (deflated 47%)
+  adding: META-INF/ (stored 0%)
+  adding: META-INF/debug/ (stored 0%)
+  adding: META-INF/debug/default.prop (deflated 72%)
+  adding: META-INF/debug/fox_build_vars.txt (deflated 49%)
+  adding: META-INF/com/ (stored 0%)
+  adding: META-INF/com/google/ (stored 0%)
+  adding: META-INF/com/google/android/ (stored 0%)
+  adding: META-INF/com/google/android/update-binary (deflated 71%)
+  adding: META-INF/com/google/android/aera-installer (deflated 71%)
+  adding: META-INF/com/google/android/updater-script (stored 0%)
+  adding: recovery.img (deflated 32%)
+enter new zip file comment (end with .):
+- Running ZIP command: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/vendor/recovery/signature/sign_zip.sh -z /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/AERA-R1.0-Alpha-Unofficial-CPH1911.zip
+- Signing /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/AERA-R1.0-Alpha-Unofficial-CPH1911.zip ...
+-- Creating md5 for /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/AERA-R1.0-Alpha-Unofficial-CPH1911.zip
+- Finished:
+---------------------------------
+ -rw-r--r-- 1 nobody nogroup 45535319 Dec 28 16:38 /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/AERA-R1.0-Alpha-Unofficial-CPH1911.zip
+---------------------------------
+
+
+
+        █████╗ ███████╗██████╗  █████╗
+       ██╔══██╗██╔════╝██╔══██╗██╔══██╗
+       ███████║█████╗  ██████╔╝███████║
+       ██╔══██║██╔══╝  ██╔══██╗██╔══██║
+       ██║  ██║███████╗██║  ██║██║  ██║
+       ╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝
+
+                 RECOVERY PROJECT R1.0
+
+
+=================Finished building AERA R1.0=================
+
+Recovery image: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/AERA-R1.0-Alpha-Unofficial-CPH1911.img
+          MD5: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/AERA-R1.0-Alpha-Unofficial-CPH1911.img.md5
+
+Recovery zip: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/AERA-R1.0-Alpha-Unofficial-CPH1911.zip
+          MD5: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/AERA-R1.0-Alpha-Unofficial-CPH1911.zip.md5
+
+==================================================================
+
+#### build completed successfully (01:12:50 (hh:mm:ss)) ####
+
 == out/error.log
