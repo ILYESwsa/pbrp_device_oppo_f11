@@ -39,6 +39,15 @@ TARGET_NO_BOOTLOADER := true
 TARGET_BOARD_PLATFORM := mt6771
 TARGET_BOARD_PLATFORM_GPU := Mali-G72 MP3
 
+# GPU rendering: selene's boot-only approach. CI switches bootable/recovery to
+# apkreader's mali-testing branch and applies the four selene patches
+# (patches/bootable/recovery/0001-0004, all required); at runtime
+# /system/bin/cph1911-gpu-launch.sh (init.recovery.mt6771.rc, `on post-fs`)
+# mounts the stock vendor/system read-only at /gpu/stock-* and stages their
+# graphics libraries into /gpu/lib64. ro.aera.gpu.* in device.mk names the
+# stock EGL driver, the ROM's HWC2 composer and the ramdisk gralloc1 shim
+# (gralloc.mt6771.so, built as libaera_gralloc1 from gralloc1_compat/).
+
 # Kernel: prebuilt gzip kernel with appended dtb (4.14), boot header v2
 BOARD_KERNEL_CMDLINE := bootopt=64S3,32N2,64N2
 BOARD_BOOTIMG_HEADER_VERSION := 2

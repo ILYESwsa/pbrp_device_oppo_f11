@@ -16,6 +16,19 @@ if [ -f "$IMG" ]; then
     cpio -tv < /tmp/rd.cpio 2>/dev/null | grep -E "update_engine|boot@|bootctl|strace|debuggerd|busybox|gnutar|bash|wqy|NotoSans" | awk '{print $5, $NF}'
     echo "== 25 biggest files:"
     cpio -tv < /tmp/rd.cpio 2>/dev/null | sort -k5 -n -r | head -25 | awk '{print $5, $NF}'
+    echo "== GPU bring-up files in the ramdisk (want all three):"
+    cpio -tv < /tmp/rd.cpio 2>/dev/null | grep -E "cph1911-gpu-launch.sh|cph1911-gpu-libraries.sh|gralloc.mt6771.so" | awk '{print $5, $NF}'
+    mkdir -p /tmp/gpushim && cd /tmp/gpushim && cpio -idm --quiet sbin/gralloc.mt6771.so < /tmp/rd.cpio 2>/dev/null
+    if [ -f sbin/gralloc.mt6771.so ]; then
+      if readelf --dyn-syms -W sbin/gralloc.mt6771.so | grep -qE 'OBJECT +GLOBAL +DEFAULT +[0-9]+ HMI$'; then
+        echo "gralloc shim staged at /sbin/gralloc.mt6771.so and exports HMI"
+      else
+        echo "STAGED gralloc.mt6771.so DOES NOT EXPORT HMI"
+      fi
+    else
+      echo "MISSING sbin/gralloc.mt6771.so: the boot-only GPU path would have no gralloc1 shim"
+    fi
+    cd "$GITHUB_WORKSPACE"
   } > /tmp/hdr.txt 2>&1
 fi
 API="https://api.github.com/repos/$GITHUB_REPOSITORY/contents/ci-logs/hdr-$GITHUB_RUN_ID.txt"

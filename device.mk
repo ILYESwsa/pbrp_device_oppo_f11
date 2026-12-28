@@ -11,6 +11,27 @@ PRODUCT_CHECK_PREBUILT_MAX_PAGE_SIZE := false
 PRODUCT_COPY_FILES += \
     system/core/libprocessgroup/profiles/task_profiles.json:recovery/root/system/etc/task_profiles.json
 
+# Boot-only GPU rendering, the selene approach (bb521601) on this device's
+# real partitions: init.recovery.mt6771.rc runs cph1911-gpu-launch.sh at
+# `on post-fs`, which mounts the stock vendor/system read-only at
+# /gpu/stock-* and stages their graphics libraries into /gpu/lib64 via
+# cph1911-gpu-libraries.sh. The properties below name those paths for the
+# AERA Mali backend (bootable/recovery switched to apkreader's mali-testing
+# branch by CI); gralloc.mt6771.so is AERA's gralloc1 shim over the stock
+# mali_gralloc allocator, embedded in the ramdisk at /sbin by the build.
+PRODUCT_PACKAGES += libaera_gralloc1
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/recovery/root/system/bin/cph1911-gpu-launch.sh:recovery/root/system/bin/cph1911-gpu-launch.sh \
+    $(LOCAL_PATH)/recovery/root/system/bin/cph1911-gpu-libraries.sh:recovery/root/system/bin/cph1911-gpu-libraries.sh
+
+PRODUCT_DEFAULT_PROPERTY_OVERRIDES += \
+    ro.aera.gpu.mali_driver=/gpu/stock-vendor/lib64/egl/libGLES_mali.so \
+    ro.aera.gpu.mali_libraries=/gpu/lib64 \
+    ro.aera.gpu.gralloc=/gpu/lib64/hw/gralloc.mt6771.so \
+    ro.aera.gpu.hwcomposer=/gpu/stock-vendor/lib64/hw/hwcomposer.mt6771.so \
+    ro.aera.gpu.mali_permitted_paths=/gpu:/gpu/stock-vendor:/gpu/stock-system:/vendor:/system \
+    ro.aera.gpu.hwc_acquire_fence_ownership=composer
+
 $(call inherit-product, $(SRC_TARGET_DIR)/product/updatable_apex.mk)
 
 PRODUCT_SOONG_NAMESPACES += $(LOCAL_PATH)

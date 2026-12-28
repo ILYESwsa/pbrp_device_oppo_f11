@@ -44,6 +44,15 @@ on post-fs
     symlink /dev/block/by-name/preloader_a /dev/block/by-name/preloader_ufs_a
     symlink /dev/block/by-name/preloader_b /dev/block/by-name/preloader_ufs_b
 
+# --- Boot-only GPU staging (selene approach, see device.mk).
+# `exec` runs the program synchronously, so the stock vendor/system mounts and
+# the /gpu/lib64 library staging are complete before init starts the recovery
+# service - the GPU is initialised by that service, not by this script. The
+# script only mounts and stages; it must not exec recovery itself. If it
+# fails, AERA keeps the software renderer; the reason is in
+# /tmp/aera-gpu-boot.log.
+    exec u:r:recovery:s0 root root -- /system/bin/sh /system/bin/cph1911-gpu-launch.sh
+
 # Do NOT write 1 to /proc/touchpanel/tp_fw_update: the prebuilt kernel panics
 # in syna_tcm_fw_update (fw_free_buf translation fault, expdb KE dump of
 # 2026-12-04) ~46 s after being triggered and exception-reboots the phone,

@@ -1,0 +1,35 @@
+// Copyright (C) 2026 AERA Recovery Project contributors
+// SPDX-License-Identifier: Apache-2.0
+//
+// libaera_gralloc1: gralloc1 API on top of MediaTek's exported mali_gralloc
+// entry points for the OPPO F11 (MT6771, ColorOS 11 / Android 11 vendor).
+// See gralloc1_shim.cpp for the full story, including the descriptor offsets
+// recovered from the F11's own mapper@4.0-impl-mediatek.so.
+//
+// stl: "none" and no shared_libs on purpose. The module is dlopen()ed into
+// AERA's private linker namespace, which shares exactly libc/libm/libdl with
+// the recovery process; anything else would have to be staged alongside it.
+// The shim therefore writes its diagnostics to /tmp/gralloc1.log instead of
+// using liblog.
+//
+// CI copies the built library into the recovery root at
+// /sbin/gralloc.mt6771.so, so it ships inside the boot image ramdisk;
+// cph1911-gpu-libraries.sh copies it to /gpu/lib64/hw where the backend opens
+// it via ro.aera.gpu.gralloc.
+cc_library_shared {
+    name: "libaera_gralloc1",
+    srcs: ["gralloc1_shim.cpp"],
+
+    // Recovery is 64-bit: /system/bin/recovery is AArch64 and the shim is
+    // dlopen()ed into that process. Without this Soong builds both ABIs, and
+    // a 32-bit shim can never be loaded there.
+    compile_multilib: "64",
+
+    // HAL_MODULE_INFO_SYM and the gralloc1 entry points must be exported.
+    cflags: [
+        "-Wall",
+        "-fvisibility=default",
+    ],
+
+    stl: "none",
+}

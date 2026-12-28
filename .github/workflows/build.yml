@@ -133,18 +133,14 @@ jobs:
           cd "$GITHUB_WORKSPACE/aera"
 
           sync_tree() {
-            # The device tree pins bootable/recovery to the fork branch with
-            # the two upstream GPU PRs (local_manifests/aera-gpu.xml); the
-            # file must be inside .repo before `repo sync` reads the
-            # manifests, so it is copied right after init. The device-tree
-            # checkout step above ran before this one.
+            # No local_manifests overrides: bootable/recovery comes from the
+            # AERA manifest (upstream aera-16.0) and the "Switch recovery
+            # source to the Mali GPU backend" step below moves it to
+            # apkreader's mali-testing branch. A stale local_manifests from
+            # an older seeded .repo would silently re-pin the fork, so remove
+            # any leftovers.
             repo init -u https://github.com/AERA-Recovery/android_manifest.git -b aera-16.0 --depth=1 &&
-            mkdir -p .repo/local_manifests &&
-            cp "$GITHUB_WORKSPACE/aera/device/oppo/CPH1911/local_manifests/"*.xml .repo/local_manifests/ &&
-            ls -1 .repo/local_manifests/ &&
-            # The seeded .repo may carry the pinned project's checkout state
-            # from an earlier run; force the manifest-driven update so the
-            # fork branch is really fetched and checked out.
+            rm -rf .repo/local_manifests &&
             repo sync -c -j8 --force-sync --force-remove-dirty --no-clone-bundle --no-tags
           }
 
@@ -268,16 +264,41 @@ jobs:
           path: aera-src-cache.tar.zst
           key: aera-src-aera16-${{ github.run_id }}
 
+      - name: Switch recovery source to the Mali GPU backend
+        # The GPU backend is apkreader's mali-testing branch (gralloc1 + HWC2
+        # through the ROM's own libraries), not the upstream aera-16.0 tip and
+        # not the old aera-16.0-gpu fork (removed with the gralloc4 port).
+        # Same procedure as the selene-AERA build: fetch the branch, switch
+        # the checkout detached, then run the LVGL preparation the branch
+        # needs (LVGL base 6267941). Must run before the patches below,
+        # which are written against this tree.
+        shell: bash
+        run: |
+          AERA="$GITHUB_WORKSPACE/aera"
+          cd "$AERA"
+          git -C bootable/recovery fetch --depth=1 \
+            https://github.com/apkreader/android_bootable_recovery.git mali-testing
+          git -C bootable/recovery switch --detach FETCH_HEAD
+          test -f bootable/recovery/aeraui/core/mali_display.cpp \
+            || { echo "::error::mali_display.cpp is missing after the branch switch"; exit 1; }
+          grep -q 'core/mali_display.cpp' bootable/recovery/aeraui/Android.bp \
+            || { echo "::error::aeraui/Android.bp does not list mali_display.cpp"; exit 1; }
+          python3 bootable/recovery/aeraui/tools/prepare-mali-lvgl.py --check
+          python3 bootable/recovery/aeraui/tools/prepare-mali-lvgl.py
+          echo "mali backend: $(git -C bootable/recovery rev-parse --short HEAD)"
+          echo "lvgl:         $(git -C external/lvgl rev-parse --short HEAD)"
+
       - name: Apply device patches to AERA sources
         # Tree-local patches against the AERA source repos, applied after every
         # sync (the trees come out of .repo pristine, so this never double-
         # applies) and before the build. A patch that no longer applies must
-        # not brick the build: warn loudly and continue without it.
+        # not brick the build: warn loudly and continue without it - unless
+        # it is marked required, because the build exists for that patch.
         shell: bash
         run: |
           AERA="$GITHUB_WORKSPACE/aera"
           DEV="$AERA/device/oppo/CPH1911"
-          apply_one() {  # $1 = patch file, $2 = repo dir under $AERA
+          apply_one() {  # $1 = patch file, $2 = repo dir under $AERA, $3 = "required"
             echo "== applying $(basename "$1") to $2"
             if git -C "$AERA/$2" apply --check "$1" 2>/dev/null; then
               git -C "$AERA/$2" apply "$1" && echo "applied cleanly"
@@ -285,17 +306,28 @@ jobs:
               echo "applied with patch(1)"
             else
               echo "::warning::$(basename "$1") failed to apply to $2 - building WITHOUT it"
+              if [ "${3:-}" != required ]; then
+                return 0
+              fi
+              echo "::error::$(basename "$1") is required, failing the build. Reason:"
+              git -C "$AERA/$2" apply --check "$1" || true
+              exit 1
             fi
           }
           apply_one "$DEV/patches/system_vold-tolerant-user0-bindmount.patch" system/vold
-          # Fast software present for the fbdev (mtkfb) RGBX_8888 panel:
-          # copy the fully composited BGRA canvas to the framebuffer in one
-          # pass (nearest-neighbor resample + R/B lane swap), replacing the
-          # per-pixel pixelflinger blend. Landscape (auto-rotate) renders into
-          # the canvas in the logical orientation and the same present rotates
-          # it onto the panel; any overscan or format mismatch falls back to
-          # the legacy path.
-          apply_one "$DEV/patches/bootable_recovery-fast-frame-present.patch" bootable/recovery
+          # Mali GPU backend fixes from the selene-AERA tree, applied as-is
+          # (they were verified on an MTK device there): keep the composer
+          # loaded, register all HWC2 callbacks, import scanout buffers as
+          # dma-bufs (EGL_NATIVE_BUFFER_ANDROID would make Mali ask
+          # IMapper through hwservicemanager, which recovery does not run),
+          # capture the composer client target for screenshots. All four are
+          # required: without them this is not a GPU build.
+          for p in "$DEV"/patches/bootable/recovery/0001-*.patch \
+                   "$DEV"/patches/bootable/recovery/0002-*.patch \
+                   "$DEV"/patches/bootable/recovery/0003-*.patch \
+                   "$DEV"/patches/bootable/recovery/0004-*.patch; do
+            apply_one "$p" bootable/recovery required
+          done
           # Screenshots: fall back /sdcard -> /external_sd -> /tmp and report
           # the real path; power actions refused by CanReboot() get a toast
           # naming the busy operation instead of silently doing nothing.
@@ -425,6 +457,40 @@ jobs:
 
           source build/envsetup.sh
           lunch twrp_CPH1911-bp2a-eng
+
+          # Build the gralloc1 shim and embed it in the ramdisk BEFORE the
+          # main build packs recovery/root (selene's staging, mt6771 flavour):
+          # libaera_gralloc1 (gralloc1_compat/) becomes /sbin/gralloc.mt6771.so,
+          # where cph1911-gpu-libraries.sh copies it to /gpu/lib64/hw. One
+          # small `m` invocation; the soong analysis is reused by mka below.
+          m libaera_gralloc1 -j2 2>&1 | tee -a "$GITHUB_WORKSPACE/build.log"
+
+          GRALLOC_SHIM=""
+          while IFS= read -r candidate; do
+            if readelf -hW "${candidate}" 2>/dev/null | grep -q 'AArch64'; then
+              GRALLOC_SHIM="${candidate}"
+              break
+            fi
+          done < <(find out/target/product/CPH1911 out/soong/.intermediates \
+            -name libaera_gralloc1.so 2>/dev/null)
+          if [ -z "${GRALLOC_SHIM}" ]; then
+            echo "::error::libaera_gralloc1.so was not produced by 'm libaera_gralloc1'"
+            exit 1
+          fi
+          echo "gralloc shim built: ${GRALLOC_SHIM}"
+          if ! readelf --dyn-syms -W "${GRALLOC_SHIM}" | grep -qE 'OBJECT +GLOBAL +DEFAULT +[0-9]+ HMI$'; then
+            echo "::error::libaera_gralloc1.so does not export HMI"
+            readelf --dyn-syms -W "${GRALLOC_SHIM}" || true
+            exit 1
+          fi
+          if readelf -dW "${GRALLOC_SHIM}" | grep NEEDED | grep -Ev 'libc\.so|libm\.so|libdl\.so'; then
+            echo "::error::libaera_gralloc1.so depends on a library the Mali namespace does not share"
+            exit 1
+          fi
+          mkdir -p "device/oppo/CPH1911/recovery/root/sbin"
+          cp -f "${GRALLOC_SHIM}" \
+            "device/oppo/CPH1911/recovery/root/sbin/gralloc.mt6771.so"
+          ls -l "device/oppo/CPH1911/recovery/root/sbin/gralloc.mt6771.so"
 
           # Push build log every 2 minutes.
           (
