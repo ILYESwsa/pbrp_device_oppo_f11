@@ -1,21 +1,40 @@
-== Mon Dec 28 14:38:17 UTC 2026 run=52313573577 sha=d70c4fd0028035a0a86ce3a85a293dfbe110d827
+== Mon Dec 28 15:28:09 UTC 2026 run=52313573577 sha=d70c4fd0028035a0a86ce3a85a293dfbe110d827
                total        used        free      shared  buff/cache   available
-Mem:           15988         653         203          49       15131       14938
-Swap:              0           0           0
-/dev/root       146G  101G   46G  69% /
+Mem:           15988       15457         216           6         314         231
+Swap:          28671        1364       27307
+/dev/root       146G  113G   33G  78% /
 == oom/kill messages
 == last 250 lines of build.log
-Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G  101G   46G  69% /
-tmpfs           7.9G  172K  7.9G   1% /dev/shm
-tmpfs           3.2G 1012K  3.2G   1% /run
-tmpfs           5.0M     0  5.0M   0% /run/lock
-efivarfs        128M   34K  128M   1% /sys/firmware/efi/efivars
-/dev/sda15      105M  6.1M   99M   6% /boot/efi
-tmpfs           1.6G   12K  1.6G   1% /run/user/1001
-               total        used        free      shared  buff/cache   available
-Mem:           15988         626         246          49       15116       14965
-Swap:              0           0           0
-18G	/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/.repo
-60G	/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera
+fatal: not a git repository (or any of the parent directories): .git
+15:26:15 ************************************************************
+15:26:15 You are building on a machine with 15.6GB of RAM
+15:26:15 
+15:26:15 The minimum required amount of free memory is around 16GB,
+15:26:15 and even with that, some configurations may not work.
+15:26:15 
+15:26:15 If you run into segfaults or other errors, try reducing your
+15:26:15 -j value.
+15:26:15 ************************************************************
+Running product configuration...
+fatal: not a git repository (or any of the parent directories): .git
+============================================
+PLATFORM_VERSION_CODENAME=REL
+PLATFORM_VERSION=16
+TARGET_PRODUCT=twrp_CPH1911
+TARGET_BUILD_VARIANT=eng
+TARGET_ARCH=arm64
+TARGET_ARCH_VARIANT=armv8-a
+TARGET_CPU_VARIANT=generic
+TARGET_2ND_ARCH=arm
+TARGET_2ND_ARCH_VARIANT=armv8-a
+TARGET_2ND_CPU_VARIANT=generic
+HOST_OS=linux
+HOST_OS_EXTRA=Linux-6.8.0-1077-azure-x86_64-Ubuntu-22.04.5-LTS
+HOST_CROSS_OS=windows
+BUILD_ID=BP2A.250605.031.A2
+OUT_DIR=/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out
+SOONG_ONLY=false
+============================================
+[100% 1/1] bootstrap blueprint
+Running globs...
 == out/error.log
