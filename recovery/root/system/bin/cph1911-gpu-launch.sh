@@ -72,6 +72,65 @@ mount_ro() {
     return 0
 }
 
+# The kernel's ION driver registers as a misc device very early in boot, but
+# recovery's ueventd never creates the node: /dev/mali0 gets one, /dev/ion
+# does not (the /dev/ion line in vendor/etc/ueventd.rc only sets permissions
+# for a node that is never created). The stock mali_gralloc allocator that the
+# gralloc1 shim fronts opens /dev/ion for scanout buffers: open() returns
+# ENOENT, mt_ion_open/ion_open fail, AERA logs "Mali: scanout allocation
+# failed" and keeps the software renderer. The misc minor is dynamic, so
+# resolve major:minor at runtime. mknod is the actual fix; asking ueventd to
+# re-emit its uevent is just a cheaper first attempt.
+ensure_ion_node() {
+    [ -c /dev/ion ] && return 0
+
+    # First ask ueventd to recreate the misc node
+    for u in /sys/class/misc/ion/uevent /sys/devices/virtual/misc/ion/uevent; do
+        [ -w "$u" ] && echo add > "$u" 2>/dev/null
+    done
+    sleep 0.2
+    [ -c /dev/ion ] && return 0
+
+    # Otherwise read major:minor from sysfs, or fall back to /proc
+    dev=
+    for f in /sys/class/misc/ion/dev /sys/devices/virtual/misc/ion/dev; do
+        if [ -r "$f" ]; then
+            dev=$(cat "$f" 2>/dev/null)
+            [ -n "$dev" ] && break
+        fi
+    done
+    if [ -z "$dev" ]; then
+        # /proc/misc lists "<minor> <name>"; the misc major comes from
+        # /proc/devices (normally 10). Parsed in pure shell - awk is not
+        # guaranteed to exist in the recovery ramdisk.
+        ion_minor=
+        if [ -r /proc/misc ]; then
+            while read -r num name || [ -n "$num" ]; do
+                [ "$name" = "ion" ] && { ion_minor=$num; break; }
+            done < /proc/misc
+        fi
+        ion_major=
+        if [ -r /proc/devices ]; then
+            while read -r num name || [ -n "$num" ]; do
+                [ "$name" = "misc" ] && { ion_major=$num; break; }
+            done < /proc/devices
+        fi
+        [ -n "$ion_minor" ] && dev="${ion_major:-10}:$ion_minor"
+    fi
+
+    major=${dev%%:*}
+    minor=${dev##*:}
+    if [ -z "$major" ] || [ -z "$minor" ] || [ "$major" = "$dev" ]; then
+        log "could not determine ION major/minor (dev='$dev')"
+        return 1
+    fi
+
+    mknod /dev/ion c "$major" "$minor" 2>>"$LOG"
+    chmod 0666 /dev/ion 2>>"$LOG"
+    log "created /dev/ion $major:$minor"
+    [ -c /dev/ion ]
+}
+
 mkdir -p /gpu "$VENDOR_MOUNT" "$SYSTEM_MOUNT"
 
 vendor_ok=0
@@ -107,6 +166,17 @@ fi
 old_enforce=$(getenforce 2>/dev/null)
 setenforce 0 2>>"$LOG"
 log "SELinux: $old_enforce -> $(getenforce 2>/dev/null) (vendor HALs need Permissive)"
+
+# Needs to run after setenforce 0: the mknod/uevent writes are not allowed
+# for the recovery domain under the shipped (enforcing) policy. Runs before
+# the library staging so the allocator can open the node as soon as the
+# gralloc1 shim is loaded.
+if ensure_ion_node; then
+    log "/dev/ion: $(ls -l /dev/ion 2>/dev/null)"
+    log "ION sysfs dev: $(cat /sys/class/misc/ion/dev 2>/dev/null || cat /sys/devices/virtual/misc/ion/dev 2>/dev/null || echo '?')"
+else
+    log "WARN: /dev/ion missing - mali gralloc scanout will fail (software renderer)"
+fi
 
 if [ "$stack_ok" = 1 ]; then
     log "using ROM vendor ($VENDOR_MOUNT) and ROM system ($system_libs)"
