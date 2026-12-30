@@ -1,258 +1,258 @@
-== Wed Dec 30 09:43:49 UTC 2026 run=52700261364 sha=4c1d11459081ed38715ab4bd619288daa8455172
+== Wed Dec 30 09:45:52 UTC 2026 run=52700261364 sha=4c1d11459081ed38715ab4bd619288daa8455172
                total        used        free      shared  buff/cache   available
-Mem:           15988        6295        1316          24        8376        9321
+Mem:           15988        6790         246          24        8951        8827
 Swap:          28671         213       28458
-/dev/root       146G  116G   30G  80% /
+/dev/root       146G  117G   29G  81% /
 == oom/kill messages
 == last 250 lines of build.log
-[ 32% 10108/30695] //external/rust/android-crates-io/crates/flagset:libflagset rustc src/lib.rs
-[ 32% 10109/30695] //system/core/fs_mgr/libfs_avb:libfs_avb static link libfs_avb.a
-[ 32% 10110/30695] //system/core/fs_mgr:libfs_mgr clang++ blockdev.cpp
-[ 32% 10111/30695] //system/core/fs_mgr:libfs_mgr clang++ file_wait.cpp
-[ 32% 10112/30695] //system/core/fs_mgr:libfs_mgr clang++ fs_mgr.cpp
-[ 32% 10113/30695] //system/core/fs_mgr:libfs_mgr clang++ fs_mgr_format.cpp
-[ 32% 10114/30695] //external/rust/android-crates-io/crates/der_derive:libder_derive rustc src/lib.rs [linux_glibc]
-[ 32% 10115/30695] //system/core/fs_mgr:libfs_mgr clang++ fs_mgr_roots.cpp
-[ 32% 10116/30695] //system/core/fs_mgr:libfs_mgr clang++ fs_mgr_dm_linear.cpp
-[ 32% 10117/30695] //system/core/fs_mgr:libfs_mgr clang++ fs_mgr_overlayfs_control.cpp
-[ 32% 10118/30695] //system/core/fs_mgr:libfs_mgr clang++ fs_mgr_overlayfs_mount.cpp
-[ 32% 10119/30695] //system/core/fs_mgr:libfs_mgr clang++ fs_mgr_vendor_overlay.cpp
-[ 32% 10120/30695] //system/core/fs_mgr:libfs_mgr clang++ fiemap_writer.cpp
-[ 32% 10121/30695] //system/core/fs_mgr:libfs_mgr clang++ fiemap_status.cpp
-[ 32% 10122/30695] //system/core/fs_mgr:libfs_mgr clang++ image_manager.cpp
-[ 32% 10123/30695] //system/core/fs_mgr:libfs_mgr clang++ metadata.cpp
-[ 32% 10124/30695] //system/core/fs_mgr:libfs_mgr clang++ split_fiemap_writer.cpp
-[ 32% 10125/30695] //system/core/fs_mgr:libfs_mgr clang++ utility.cpp
-[ 32% 10126/30695] //system/extras/libfscrypt:libfscrypt static link libfscrypt.a
-[ 32% 10127/30695] //system/core/fs_mgr:libfs_mgr clang++ passthrough.cpp
-[ 32% 10128/30695] //system/core/fs_mgr/libfstab:libfstab static link libfstab.a
-[ 32% 10129/30695] //system/core/gatekeeperd:libgatekeeper_aidl clang++ GateKeeperResponse.cpp
-[ 33% 10130/30695] //system/core/gatekeeperd:libgatekeeper_aidl gen aidl [arm]
-[ 33% 10131/30695] //system/gsid:libgsi static link libgsi.a
-[ 33% 10132/30695] //system/core/gatekeeperd:libgatekeeper_aidl clang++ android/service/gatekeeper/IGateKeeperService.cpp
-[ 33% 10133/30695] //external/rust/android-crates-io/crates/hashlink:libhashlink rustc src/lib.rs
-[ 33% 10134/30695] //external/rust/android-crates-io/crates/half:libhalf rustc src/lib.rs
-[ 33% 10135/30695] //external/rust/android-crates-io/crates/icu_provider_baked:libicu_provider_baked rustc src/lib.rs
-[ 33% 10136/30695] //frameworks/base/core/java:libincremental_aidl-cpp gen aidl
-[ 33% 10137/30695] //external/icu/icu4c/source/common:libicuuc strip libicuuc.so
-[ 33% 10138/30695] //external/jsoncpp:libjsoncpp static link libjsoncpp.a
-[ 33% 10139/30695] //system/libvintf:libkernelconfigs clang++ KernelConfigs.cpp [linux_glibc]
-[ 33% 10140/30695] //system/libvintf:libkernelconfigs clang++ KernelConfigParser.cpp [linux_glibc]
-[ 33% 10141/30695] //hardware/interfaces/keymaster/4.1/support:libkeymaster4_1support clang++ attestation_record.cpp [arm]
-[ 33% 10142/30695] //hardware/interfaces/keymaster/4.1/support:libkeymaster4_1support clang++ Keymaster.cpp [arm]
-[ 33% 10143/30695] //hardware/interfaces/keymaster/4.1/support:libkeymaster4_1support clang++ Keymaster3.cpp [arm]
-[ 33% 10144/30695] //hardware/interfaces/keymaster/4.1/support:libkeymaster4_1support clang++ Keymaster4.cpp [arm]
-[ 33% 10145/30695] //hardware/interfaces/keymaster/4.0/support:libkeymaster4support generate toc libkeymaster4support.so [arm]
-[ 33% 10146/30695] //system/keymaster:libkeymint clang++ android_keymaster/keymaster_configuration.cpp [arm]
-[ 33% 10147/30695] //system/keymaster:libkeymint clang++ legacy_support/keymaster_passthrough_engine.cpp [arm]
-[ 33% 10148/30695] //system/keymaster:libkeymint clang++ legacy_support/keymaster_passthrough_key.cpp [arm]
-[ 33% 10149/30695] //system/keymaster:libkeymint clang++ legacy_support/keymaster_passthrough_operation.cpp [arm]
-[ 33% 10150/30695] //system/keymaster:libkeymint clang++ ng/AndroidKeyMintDevice.cpp [arm]
-[ 33% 10151/30695] //external/jsoncpp:libjsoncpp link libjsoncpp.so
-[ 33% 10152/30695] //system/keymaster:libkeymint clang++ ng/AndroidKeyMintOperation.cpp [arm]
-[ 33% 10153/30695] //system/keymaster:libkeymint clang++ ng/AndroidRemotelyProvisionedComponentDevice.cpp [arm]
-[ 33% 10154/30695] //system/keymaster:libkeymint clang++ ng/AndroidSecureClock.cpp [arm]
-[ 33% 10155/30695] //hardware/interfaces/security/keymint/support:libkeymint_support clang++ attestation_record.cpp [arm]
-[ 33% 10156/30695] //hardware/interfaces/security/keymint/support:libkeymint_support clang++ authorization_set.cpp [arm]
-[ 33% 10157/30695] //system/keymaster:libkeymint clang++ ng/AndroidSharedSecret.cpp [arm]
-[ 33% 10158/30695] //hardware/interfaces/security/keymint/support:libkeymint_support clang++ keymint_utils.cpp [arm]
-[ 33% 10159/30695] //hardware/interfaces/security/keymint/support:libkeymint_support clang++ key_param_output.cpp [arm]
-[ 33% 10160/30695] //system/security/keystore2/aaid:libkeystore2_aaid-rust clippy lib.rs
-[ 33% 10161/30695] //system/security/keystore2/apc_compat:libkeystore2_apc_compat-rust clippy apc_compat.rs
-[ 33% 10162/30695] //system/security/keystore2/src/crypto:libkeystore2_crypto clang++ certificate_utils.cpp [arm]
-[ 33% 10163/30695] //system/security/keystore2/src/crypto:libkeystore2_crypto_rust clippy lib.rs
-[ 33% 10164/30695] //system/security/keystore2/src/crypto:libkeystore2_crypto clang++ crypto.cpp [arm]
-[ 33% 10165/30695] //system/security/keystore2:libkeystore2_flags_rust rust_aconfig_library
-[ 33% 10166/30695] //system/security/keystore2/src/km_compat:libkeystore2_km_compat clippy lib.rs
-[ 33% 10167/30695] //system/security/keystore2/src/hal_instance_names:libkeystore2_hal_names_rust clippy lib.rs
-[ 33% 10168/30695] //system/security/keystore2/selinux:libkeystore2_selinux clippy src/lib.rs
-[ 33% 10169/30695] //system/core/libkeyutils:libkeyutils clang++ keyutils.cpp
-[ 33% 10170/30695] //packages/modules/Gki/libkver:libkver clang++ kernel_release.cpp [linux_glibc]
-[ 33% 10171/30695] //system/vold:libkeystoreinfo clang++ KeystoreInfo.cpp
-[ 33% 10172/30695] //packages/modules/Gki/libkver:libkver clang++ utils.cpp [linux_glibc]
-[ 33% 10173/30695] //external/rust/android-crates-io/crates/lazy_static:liblazy_static rustc src/lib.rs
-[ 33% 10174/30695] //packages/modules/Gki/libkver:libkver clang++ kmi_version.cpp [linux_glibc]
-[ 33% 10175/30695] //external/rust/android-crates-io/crates/libsqlite3-sys:liblibsqlite3_sys rustc src/lib.rs
-[ 33% 10176/30695] //system/logging/logwrapper:liblogwrap generate toc liblogwrap.so
-[ 33% 10177/30695] //system/logging/logwrapper:liblogwrap static link liblogwrap.a
-[ 33% 10178/30695] //system/logging/logwrapper:liblogwrap link liblogwrap.so [arm]
-[ 33% 10179/30695] //system/core/fs_mgr/liblp:liblp generate toc liblp.so
-[ 33% 10180/30695] //system/core/fs_mgr/liblp:liblp link liblp.so [arm]
-[ 33% 10181/30695] //system/logging/rust:liblogger rustc logger.rs
-[ 33% 10182/30695] //external/lzma:liblzma clang C/7zAlloc.c
-[ 33% 10183/30695] //external/lzma:liblzma clang C/7zArcIn.c
-[ 33% 10184/30695] //external/lzma:liblzma clang C/7zBuf2.c
-[ 33% 10185/30695] //external/lzma:liblzma clang C/7zBuf.c
-[ 33% 10186/30695] //external/lzma:liblzma clang C/7zCrc.c
-[ 33% 10187/30695] //external/lzma:liblzma clang C/7zCrcOpt.c
-[ 33% 10188/30695] //external/lzma:liblzma clang C/7zDec.c
-[ 33% 10189/30695] //external/lzma:liblzma clang C/7zFile.c
-[ 33% 10190/30695] //external/lzma:liblzma clang C/7zStream.c
-[ 33% 10191/30695] //external/lzma:liblzma clang C/Aes.c
-[ 33% 10192/30695] //external/lzma:liblzma clang C/AesOpt.c
-[ 33% 10193/30695] //external/lzma:liblzma clang C/Alloc.c
-[ 33% 10194/30695] //external/lzma:liblzma clang C/Bcj2.c
-[ 33% 10195/30695] //external/lzma:liblzma clang C/Bra86.c
-[ 33% 10196/30695] //external/lzma:liblzma clang C/Bra.c
-[ 33% 10197/30695] //external/lzma:liblzma clang C/BraIA64.c
-[ 33% 10198/30695] //external/lzma:liblzma clang C/CpuArch.c
-[ 33% 10199/30695] //external/lzma:liblzma clang C/Delta.c
-[ 33% 10200/30695] //external/lzma:liblzma clang C/LzFind.c
-[ 33% 10201/30695] //external/lzma:liblzma clang C/Lzma2Dec.c
-[ 33% 10202/30695] //external/lzma:liblzma clang C/Lzma2Enc.c
-[ 33% 10203/30695] //external/lzma:liblzma clang C/Lzma86Dec.c
-[ 33% 10204/30695] //external/lzma:liblzma clang C/Lzma86Enc.c
-[ 33% 10205/30695] //external/lzma:liblzma clang C/LzmaDec.c
-[ 33% 10206/30695] //external/lzma:liblzma clang C/LzmaEnc.c
-[ 33% 10207/30695] //external/lzma:liblzma clang C/LzmaLib.c
-[ 33% 10208/30695] //system/core/fs_mgr/liblp:liblp link liblp.so
-[ 33% 10209/30695] //external/lzma:liblzma clang C/Ppmd7.c
-[ 33% 10210/30695] //external/lzma:liblzma clang C/Ppmd7Dec.c
-[ 33% 10211/30695] //external/lzma:liblzma clang C/Ppmd7Enc.c
-[ 33% 10212/30695] //external/lzma:liblzma clang C/Sha256.c
-[ 33% 10213/30695] //external/lzma:liblzma clang C/Sort.c
-[ 33% 10214/30695] //external/lzma:liblzma clang C/Sha256Opt.c
-[ 33% 10215/30695] //external/lzma:liblzma clang C/Xz.c
-[ 33% 10216/30695] //external/lzma:liblzma clang C/XzCrc64.c
-[ 33% 10217/30695] //external/lzma:liblzma clang C/XzCrc64Opt.c
-[ 33% 10218/30695] //external/lzma:liblzma clang C/XzDec.c
-[ 33% 10219/30695] //external/lzma:liblzma clang C/XzEnc.c
-[ 33% 10220/30695] //external/lzma:liblzma clang C/XzIn.c
-[ 33% 10221/30695] //external/lzma:liblzma clang C/7zAlloc.c [arm]
-[ 33% 10222/30695] //external/lzma:liblzma clang C/7zArcIn.c [arm]
-[ 33% 10223/30695] //external/lzma:liblzma clang C/7zBuf2.c [arm]
-[ 33% 10224/30695] //external/lzma:liblzma clang C/7zBuf.c [arm]
-[ 33% 10225/30695] //external/lzma:liblzma clang C/7zCrc.c [arm]
-[ 33% 10226/30695] //external/lzma:liblzma clang C/7zCrcOpt.c [arm]
-[ 33% 10227/30695] //external/lzma:liblzma clang C/7zDec.c [arm]
-[ 33% 10228/30695] //external/lzma:liblzma clang C/7zFile.c [arm]
-[ 33% 10229/30695] //external/lzma:liblzma clang C/7zStream.c [arm]
-[ 33% 10230/30695] //external/lzma:liblzma clang C/Aes.c [arm]
-[ 33% 10231/30695] //external/lzma:liblzma clang C/Alloc.c [arm]
-[ 33% 10232/30695] //external/lzma:liblzma clang C/AesOpt.c [arm]
-[ 33% 10233/30695] //external/lzma:liblzma clang C/Bra86.c [arm]
-[ 33% 10234/30695] //external/lzma:liblzma clang C/Bra.c [arm]
-[ 33% 10235/30695] //external/lzma:liblzma clang C/BraIA64.c [arm]
-[ 33% 10236/30695] //external/lzma:liblzma clang C/CpuArch.c [arm]
-[ 33% 10237/30695] //external/lzma:liblzma clang C/Bcj2.c [arm]
-[ 33% 10238/30695] //external/lzma:liblzma clang C/Delta.c [arm]
-[ 33% 10239/30695] //external/lzma:liblzma clang C/Lzma2Dec.c [arm]
-[ 33% 10240/30695] //external/lzma:liblzma clang C/LzFind.c [arm]
-[ 33% 10241/30695] //external/lzma:liblzma clang C/Lzma2Enc.c [arm]
-[ 33% 10242/30695] //external/lzma:liblzma clang C/Lzma86Dec.c [arm]
-[ 33% 10243/30695] //external/lzma:liblzma clang C/Lzma86Enc.c [arm]
-[ 33% 10244/30695] //external/lzma:liblzma clang C/LzmaEnc.c [arm]
-[ 33% 10245/30695] //external/lzma:liblzma clang C/LzmaLib.c [arm]
-[ 33% 10246/30695] //external/lzma:liblzma clang C/Ppmd7.c [arm]
-[ 33% 10247/30695] //external/lzma:liblzma clang C/LzmaDec.c [arm]
-[ 33% 10248/30695] //external/lzma:liblzma clang C/Ppmd7Dec.c [arm]
-[ 33% 10249/30695] //external/lzma:liblzma clang C/Ppmd7Enc.c [arm]
-[ 33% 10250/30695] //external/lzma:liblzma clang C/Sha256Opt.c [arm]
-[ 33% 10251/30695] //external/lzma:liblzma clang C/Sort.c [arm]
-[ 33% 10252/30695] //external/lzma:liblzma clang C/Xz.c [arm]
-[ 33% 10253/30695] //external/lzma:liblzma clang C/XzCrc64.c [arm]
-[ 33% 10254/30695] //external/lzma:liblzma clang C/XzCrc64Opt.c [arm]
-[ 33% 10255/30695] //external/lzma:liblzma clang C/Sha256.c [arm]
-[ 33% 10256/30695] //external/lzma:liblzma clang C/XzDec.c [arm]
-[ 33% 10257/30695] //external/lzma:liblzma clang C/XzEnc.c [arm]
-[ 33% 10258/30695] //external/lzma:liblzma clang C/XzIn.c [arm]
-[ 33% 10259/30695] //external/rust/android-crates-io/crates/memmap2:libmemmap2 rustc src/lib.rs [arm]
-[ 33% 10260/30695] //external/modp_b64:libmodpb64 static link libmodpb64.a
-[ 33% 10261/30695] //bootable/recovery/otautil:libotautil clang++ asn1_decoder.cpp
-[ 33% 10262/30695] //bootable/recovery/otautil:libotautil clang++ dirutil.cpp
-[ 33% 10263/30695] //bootable/recovery/otautil:libotautil clang++ package.cpp
-[ 33% 10264/30695] //bootable/recovery/otautil:libotautil clang++ paths.cpp
-[ 33% 10265/30695] //bootable/recovery/otautil:libotautil clang++ rangeset.cpp
-[ 33% 10266/30695] //bootable/recovery/otautil:libotautil clang++ sysutil.cpp
-[ 33% 10267/30695] //bootable/recovery/otautil:libotautil clang++ verifier.cpp
-[ 33% 10268/30695] //external/libpng:libpng strip libpng.so
-[ 33% 10269/30695] //external/libpng:libpng clang png.c [arm]
-[ 33% 10270/30695] //external/libpng:libpng clang pngerror.c [arm]
-[ 33% 10271/30695] //external/libpng:libpng clang pngget.c [arm]
-[ 33% 10272/30695] //external/libpng:libpng clang pngmem.c [arm]
-[ 33% 10273/30695] //external/libpng:libpng clang pngpread.c [arm]
-[ 33% 10274/30695] //external/libpng:libpng clang pngread.c [arm]
-[ 33% 10275/30695] //external/libpng:libpng clang pngrio.c [arm]
-[ 33% 10276/30695] //external/libpng:libpng clang pngrtran.c [arm]
-[ 33% 10277/30695] //external/libpng:libpng clang pngrutil.c [arm]
-[ 33% 10278/30695] //external/libpng:libpng clang pngset.c [arm]
-[ 33% 10279/30695] //external/libpng:libpng clang pngtrans.c [arm]
-[ 33% 10280/30695] //external/libpng:libpng clang pngwio.c [arm]
-[ 33% 10281/30695] //external/libpng:libpng clang pngwrite.c [arm]
-[ 33% 10282/30695] //external/libpng:libpng clang pngwtran.c [arm]
-[ 33% 10283/30695] //external/libpng:libpng clang pngwutil.c [arm]
-[ 33% 10284/30695] //external/libpng:libpng clang arm/arm_init.c [arm]
-[ 33% 10285/30695] //external/libpng:libpng clang arm/filter_neon.S [arm]
-[ 33% 10286/30695] //external/libpng:libpng clang arm/filter_neon_intrinsics.c [arm]
-[ 33% 10287/30695] //external/libpng:libpng clang arm/palette_neon_intrinsics.c [arm]
-[ 33% 10288/30695] //system/security/keystore2/postprocessor_client:libpostprocessor_client clippy src/lib.rs
-[ 33% 10289/30695] //external/lzma:liblzma link liblzma.so
-[ 33% 10290/30695] //system/core/libprocessgroup:libprocessgroup clang++ cgroup_map.cpp
-[ 33% 10291/30695] //system/core/libprocessgroup:libprocessgroup clang++ processgroup.cpp
-[ 33% 10292/30695] //system/core/libprocessgroup:libprocessgroup clang++ sched_policy.cpp
-[ 33% 10293/30695] //system/core/libprocessgroup:libprocessgroup clang++ task_profiles.cpp
-[ 33% 10294/30695] //system/core/libprocessgroup/util:libprocessgroup_util static link libprocessgroup_util.a
-[ 33% 10295/30695] //external/rust/android-crates-io/crates/potential_utf:libpotential_utf rustc src/lib.rs
-[ 33% 10296/30695] //system/core/libprocessgroup/util:libprocessgroup_util clang++ cgroup_controller.cpp [linux_glibc]
-[ 33% 10297/30695] //system/core/libprocessgroup/util:libprocessgroup_util clang++ cgroup_descriptor.cpp [linux_glibc]
-[ 33% 10298/30695] //system/core/libprocessgroup/util:libprocessgroup_util clang++ util.cpp [linux_glibc]
-[ 33% 10299/30695] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/arena.cc
-[ 33% 10300/30695] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/any_lite.cc
-[ 33% 10301/30695] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/arenastring.cc
-[ 33% 10302/30695] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/arenaz_sampler.cc
-[ 33% 10303/30695] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/generated_enum_util.cc
-[ 33% 10304/30695] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/extension_set.cc
-[ 33% 10305/30695] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/generated_message_util.cc
-[ 33% 10306/30695] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/generated_message_tctable_lite.cc
-[ 33% 10307/30695] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/implicit_weak_message.cc
-[ 33% 10308/30695] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/inlined_string_field.cc
-[ 33% 10309/30695] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/io/io_win32.cc
-[ 33% 10310/30695] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/io/coded_stream.cc
-[ 33% 10311/30695] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/io/strtod.cc
-[ 33% 10312/30695] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/io/zero_copy_stream.cc
-[ 33% 10313/30695] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/io/zero_copy_stream_impl.cc
-[ 33% 10314/30695] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/io/zero_copy_stream_impl_lite.cc
-[ 33% 10315/30695] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/map.cc
-[ 33% 10316/30695] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/message_lite.cc
-[ 33% 10317/30695] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/repeated_field.cc
-[ 33% 10318/30695] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/repeated_ptr_field.cc
-[ 33% 10319/30695] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/parse_context.cc
-[ 33% 10320/30695] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/stubs/bytestream.cc
-[ 33% 10321/30695] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/stubs/common.cc
-[ 33% 10322/30695] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/stubs/status.cc
-[ 33% 10323/30695] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/stubs/int128.cc
-[ 33% 10324/30695] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/stubs/statusor.cc
-[ 33% 10325/30695] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/stubs/stringpiece.cc
-[ 33% 10326/30695] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/stubs/stringprintf.cc
-[ 33% 10327/30695] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/stubs/structurally_valid.cc
-[ 33% 10328/30695] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/stubs/time.cc
-[ 33% 10329/30695] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/stubs/strutil.cc
-[ 33% 10330/30695] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/wire_format_lite.cc
-[ 33% 10331/30695] //external/protobuf:libprotobuf-cpp-lite strip libprotobuf-cpp-lite.so
-[ 33% 10332/30695] //system/keymaster:libpuresoftkeymasterdevice generate toc libpuresoftkeymasterdevice.so [arm]
-[ 33% 10333/30695] //external/rust/android-crates-io/crates/rand_chacha:librand_chacha rustc src/lib.rs
-[ 33% 10334/30695] //system/security/keystore2/rkpd_client:librkpd_client clippy src/lib.rs
-[ 33% 10335/30695] //external/protobuf:libprotobuf-java-lite javac [linux_glibc common]
-[ 33% 10336/30695] //system/librustutils:librustutils clippy lib.rs
-[ 33% 10337/30695] //external/selinux/libselinux:libselinux header-abi-dumper src/android/android.c
-[ 33% 10338/30695] //external/selinux/libselinux:libselinux header-abi-dumper src/android/android_seapp.c
-[ 33% 10339/30695] //external/selinux/libselinux:libselinux header-abi-dumper src/avc.c
-[ 33% 10340/30695] //external/selinux/libselinux:libselinux header-abi-dumper src/avc_internal.c
-[ 33% 10341/30695] //external/selinux/libselinux:libselinux header-abi-dumper src/avc_sidtab.c
-[ 33% 10342/30695] //external/selinux/libselinux:libselinux header-abi-dumper src/booleans.c
-[ 33% 10343/30695] //external/selinux/libselinux:libselinux header-abi-dumper src/callbacks.c
-[ 33% 10344/30695] //external/selinux/libselinux:libselinux header-abi-dumper src/canonicalize_context.c
-[ 33% 10345/30695] //external/selinux/libselinux:libselinux header-abi-dumper src/checkAccess.c
-[ 33% 10346/30695] //external/selinux/libselinux:libselinux header-abi-dumper src/check_context.c
-[ 33% 10347/30695] //external/selinux/libselinux:libselinux header-abi-dumper src/compute_av.c
-[ 33% 10348/30695] //external/selinux/libselinux:libselinux header-abi-dumper src/compute_create.c
-[ 33% 10349/30695] //external/selinux/libselinux:libselinux header-abi-dumper src/compute_member.c
-[ 33% 10350/30695] //external/rust/android-crates-io/crates/rustc-demangle:librustc_demangle rustc src/lib.rs
-[ 33% 10351/30695] //external/selinux/libselinux:libselinux header-abi-dumper src/context.c
-[ 33% 10352/30695] //external/selinux/libselinux:libselinux header-abi-dumper src/disable.c
-[ 33% 10353/30695] //external/selinux/libselinux:libselinux header-abi-dumper src/deny_unknown.c
-[ 33% 10354/30695] //external/selinux/libselinux:libselinux header-abi-dumper src/enabled.c
-[ 33% 10355/30695] //external/selinux/libselinux:libselinux header-abi-dumper src/fgetfilecon.c
-[ 33% 10356/30695] //external/selinux/libselinux:libselinux header-abi-dumper src/freecon.c
-[ 33% 10357/30695] //external/selinux/libselinux:libselinux header-abi-dumper src/fsetfilecon.c
+[ 44% 13695/30695] //bootable/recovery/minui:libminui clang++ graphics.cpp
+[ 44% 13696/30695] //bootable/recovery/minui:libminui clang++ graphics_drm.cpp
+[ 44% 13697/30695] //bootable/recovery/minui:libminui clang++ graphics_fbdev.cpp
+[ 44% 13698/30695] //bootable/recovery/minui:libminui clang++ resources.cpp
+[ 44% 13699/30695] //external/magisk-prebuilt/external:libnanopb clang nanopb/pb_common.c
+[ 44% 13700/30695] //external/magisk-prebuilt/external:libnanopb clang nanopb/pb_decode.c
+[ 44% 13701/30695] //external/magisk-prebuilt/external:libnanopb clang nanopb/pb_encode.c
+[ 44% 13702/30695] //external/magisk-prebuilt/external:libnanopb clang nanopb/pb_common.c
+[ 44% 13703/30695] //external/magisk-prebuilt/external:libnanopb clang nanopb/pb_decode.c
+[ 44% 13704/30695] //external/magisk-prebuilt/external:libnanopb clang nanopb/pb_encode.c
+[ 44% 13705/30695] //external/libncurses:libncurses clang ncurses/base/define_key.c
+[ 44% 13706/30695] //external/libncurses:libncurses clang ncurses/base/key_defined.c
+[ 44% 13707/30695] //external/libncurses:libncurses clang ncurses/base/keybound.c
+[ 44% 13708/30695] //external/libncurses:libncurses clang ncurses/base/keyok.c
+[ 44% 13709/30695] //external/libncurses:libncurses clang ncurses/base/legacy_coding.c
+[ 44% 13710/30695] //external/libncurses:libncurses clang ncurses/base/lib_addch.c
+[ 44% 13711/30695] //external/libncurses:libncurses clang ncurses/base/lib_addstr.c
+[ 44% 13712/30695] //external/libncurses:libncurses clang ncurses/base/lib_beep.c
+[ 44% 13713/30695] //external/libncurses:libncurses clang ncurses/base/lib_bkgd.c
+[ 44% 13714/30695] //external/libncurses:libncurses clang ncurses/base/lib_box.c
+[ 44% 13715/30695] //external/libncurses:libncurses clang ncurses/base/lib_chgat.c
+[ 44% 13716/30695] //external/libncurses:libncurses clang ncurses/base/lib_clear.c
+[ 44% 13717/30695] //external/libncurses:libncurses clang ncurses/base/lib_clearok.c
+[ 44% 13718/30695] //external/libncurses:libncurses clang ncurses/base/lib_clrbot.c
+[ 44% 13719/30695] //external/libncurses:libncurses clang ncurses/base/lib_clreol.c
+[ 44% 13720/30695] //external/libncurses:libncurses clang ncurses/base/lib_color.c
+[ 44% 13721/30695] //external/libncurses:libncurses clang ncurses/base/lib_colorset.c
+[ 44% 13722/30695] //external/libncurses:libncurses clang ncurses/base/lib_delch.c
+[ 44% 13723/30695] //external/libncurses:libncurses clang ncurses/base/lib_delwin.c
+[ 44% 13724/30695] //external/libncurses:libncurses clang ncurses/base/lib_dft_fgbg.c
+[ 44% 13725/30695] //external/libncurses:libncurses clang ncurses/base/lib_echo.c
+[ 44% 13726/30695] //external/libncurses:libncurses clang ncurses/base/lib_endwin.c
+[ 44% 13727/30695] //external/libncurses:libncurses clang ncurses/base/lib_erase.c
+[ 44% 13728/30695] //external/libncurses:libncurses clang ncurses/base/lib_flash.c
+[ 44% 13729/30695] //external/libncurses:libncurses clang ncurses/base/lib_freeall.c
+[ 44% 13730/30695] //external/libncurses:libncurses clang ncurses/base/lib_getch.c
+[ 44% 13731/30695] //external/libncurses:libncurses clang ncurses/base/lib_getstr.c
+[ 44% 13732/30695] //external/libncurses:libncurses clang ncurses/base/lib_hline.c
+[ 44% 13733/30695] //external/libncurses:libncurses clang ncurses/base/lib_immedok.c
+[ 44% 13734/30695] //external/libncurses:libncurses clang ncurses/base/lib_inchstr.c
+[ 44% 13735/30695] //external/libncurses:libncurses clang ncurses/base/lib_initscr.c
+[ 44% 13736/30695] //external/libncurses:libncurses clang ncurses/base/lib_insch.c
+[ 44% 13737/30695] //external/libncurses:libncurses clang ncurses/base/lib_insdel.c
+[ 44% 13738/30695] //external/libncurses:libncurses clang ncurses/base/lib_insnstr.c
+[ 44% 13739/30695] //external/libncurses:libncurses clang ncurses/base/lib_instr.c
+[ 44% 13740/30695] //external/libncurses:libncurses clang ncurses/base/lib_isendwin.c
+[ 44% 13741/30695] //external/libncurses:libncurses clang ncurses/base/lib_leaveok.c
+[ 44% 13742/30695] //external/libncurses:libncurses clang ncurses/base/lib_mouse.c
+[ 44% 13743/30695] //external/libncurses:libncurses clang ncurses/base/lib_move.c
+[ 44% 13744/30695] //external/libncurses:libncurses clang ncurses/base/lib_mvwin.c
+[ 44% 13745/30695] //external/libncurses:libncurses clang ncurses/base/lib_newterm.c
+[ 44% 13746/30695] //external/libncurses:libncurses clang ncurses/base/lib_newwin.c
+[ 44% 13747/30695] //external/libncurses:libncurses clang ncurses/base/lib_nl.c
+[ 44% 13748/30695] //external/libncurses:libncurses clang ncurses/base/lib_overlay.c
+[ 44% 13749/30695] //external/libncurses:libncurses clang ncurses/base/lib_pad.c
+[ 44% 13750/30695] //external/libncurses:libncurses clang ncurses/base/lib_printw.c
+[ 44% 13751/30695] //external/libncurses:libncurses clang ncurses/base/lib_redrawln.c
+[ 44% 13752/30695] //external/libncurses:libncurses clang ncurses/base/lib_refresh.c
+[ 44% 13753/30695] //external/libncurses:libncurses clang ncurses/base/lib_restart.c
+[ 44% 13754/30695] //external/libncurses:libncurses clang ncurses/base/lib_scanw.c
+[ 44% 13755/30695] //external/libncurses:libncurses clang ncurses/base/lib_screen.c
+[ 44% 13756/30695] //external/libncurses:libncurses clang ncurses/base/lib_scroll.c
+[ 44% 13757/30695] //external/libncurses:libncurses clang ncurses/base/lib_scrollok.c
+[ 44% 13758/30695] //external/libncurses:libncurses clang ncurses/base/lib_scrreg.c
+[ 44% 13759/30695] //external/libncurses:libncurses clang ncurses/base/lib_set_term.c
+[ 44% 13760/30695] //external/libncurses:libncurses clang ncurses/base/lib_slk.c
+[ 44% 13761/30695] //external/libncurses:libncurses clang ncurses/base/lib_slkatr_set.c
+[ 44% 13762/30695] //external/libncurses:libncurses clang ncurses/base/lib_slkatrof.c
+[ 44% 13763/30695] //external/libncurses:libncurses clang ncurses/base/lib_slkatron.c
+[ 44% 13764/30695] //external/libncurses:libncurses clang ncurses/base/lib_slkatrset.c
+[ 44% 13765/30695] //external/libncurses:libncurses clang ncurses/base/lib_slkattr.c
+[ 44% 13766/30695] //external/libncurses:libncurses clang ncurses/base/lib_slkclear.c
+[ 44% 13767/30695] //external/libncurses:libncurses clang ncurses/base/lib_slkcolor.c
+[ 44% 13768/30695] //external/libncurses:libncurses clang ncurses/base/lib_slkinit.c
+[ 44% 13769/30695] //external/libncurses:libncurses clang ncurses/base/lib_slklab.c
+[ 44% 13770/30695] //external/libncurses:libncurses clang ncurses/base/lib_slkrefr.c
+[ 44% 13771/30695] //external/libncurses:libncurses clang ncurses/base/lib_slkset.c
+[ 44% 13772/30695] //external/libncurses:libncurses clang ncurses/base/lib_slktouch.c
+[ 44% 13773/30695] //external/libncurses:libncurses clang ncurses/base/lib_touch.c
+[ 44% 13774/30695] //external/libncurses:libncurses clang ncurses/base/lib_ungetch.c
+[ 44% 13775/30695] //external/libncurses:libncurses clang ncurses/base/lib_vline.c
+[ 44% 13776/30695] //external/libncurses:libncurses clang ncurses/base/lib_wattroff.c
+[ 44% 13777/30695] //external/libncurses:libncurses clang ncurses/base/lib_wattron.c
+[ 44% 13778/30695] //external/libncurses:libncurses clang ncurses/base/lib_winch.c
+[ 44% 13779/30695] //external/libncurses:libncurses clang ncurses/base/lib_window.c
+[ 44% 13780/30695] //external/libncurses:libncurses clang ncurses/base/nc_panel.c
+[ 44% 13781/30695] //external/libncurses:libncurses clang ncurses/base/new_pair.c
+[ 44% 13782/30695] //external/libncurses:libncurses clang ncurses/base/resizeterm.c
+[ 44% 13783/30695] //external/libncurses:libncurses clang ncurses/base/safe_sprintf.c
+[ 44% 13784/30695] //external/libncurses:libncurses clang ncurses/base/tries.c
+[ 44% 13785/30695] //external/libncurses:libncurses clang ncurses/base/use_window.c
+[ 44% 13786/30695] //external/libncurses:libncurses clang ncurses/base/version.c
+[ 44% 13787/30695] //external/libncurses:libncurses clang ncurses/base/vsscanf.c
+[ 44% 13788/30695] //external/libncurses:libncurses clang ncurses/base/wresize.c
+[ 44% 13789/30695] //external/libncurses:libncurses clang ncurses/tinfo/access.c
+[ 44% 13790/30695] //external/libncurses:libncurses clang ncurses/tinfo/add_tries.c
+[ 44% 13791/30695] //external/libncurses:libncurses clang ncurses/tinfo/alloc_entry.c
+[ 44% 13792/30695] //external/libncurses:libncurses clang ncurses/tinfo/alloc_ttype.c
+[ 44% 13793/30695] //external/libncurses:libncurses clang ncurses/tinfo/captoinfo.c
+[ 44% 13794/30695] //external/libncurses:libncurses clang ncurses/tinfo/comp_error.c
+[ 44% 13795/30695] //external/libncurses:libncurses clang ncurses/tinfo/comp_expand.c
+[ 44% 13796/30695] //external/libncurses:libncurses clang ncurses/tinfo/comp_hash.c
+[ 44% 13797/30695] //external/libncurses:libncurses clang ncurses/tinfo/comp_parse.c
+[ 44% 13798/30695] //external/libncurses:libncurses clang ncurses/tinfo/comp_scan.c
+[ 44% 13799/30695] //external/libncurses:libncurses clang ncurses/tinfo/db_iterator.c
+[ 44% 13800/30695] //external/libncurses:libncurses clang ncurses/tinfo/entries.c
+[ 44% 13801/30695] //external/libncurses:libncurses clang ncurses/tinfo/free_ttype.c
+[ 44% 13802/30695] //external/libncurses:libncurses clang ncurses/tinfo/getenv_num.c
+[ 44% 13803/30695] //external/libncurses:libncurses clang ncurses/tinfo/hashed_db.c
+[ 44% 13804/30695] //external/libncurses:libncurses clang ncurses/tinfo/home_terminfo.c
+[ 44% 13805/30695] //external/libncurses:libncurses clang ncurses/tinfo/init_keytry.c
+[ 44% 13806/30695] //external/libncurses:libncurses clang ncurses/tinfo/lib_acs.c
+[ 44% 13807/30695] //external/libncurses:libncurses clang ncurses/tinfo/lib_baudrate.c
+[ 44% 13808/30695] //external/libncurses:libncurses clang ncurses/tinfo/lib_cur_term.c
+[ 44% 13809/30695] //external/libncurses:libncurses clang ncurses/tinfo/lib_data.c
+[ 44% 13810/30695] //external/libncurses:libncurses clang ncurses/tinfo/lib_has_cap.c
+[ 44% 13811/30695] //external/libncurses:libncurses clang ncurses/tinfo/lib_kernel.c
+[ 44% 13812/30695] //external/libncurses:libncurses clang ncurses/tinfo/lib_longname.c
+[ 45% 13813/30695] //external/libncurses:libncurses clang ncurses/tinfo/lib_napms.c
+[ 45% 13814/30695] //external/libncurses:libncurses clang ncurses/tinfo/lib_options.c
+[ 45% 13815/30695] //external/libncurses:libncurses clang ncurses/tinfo/lib_print.c
+[ 45% 13816/30695] //external/libncurses:libncurses clang ncurses/tinfo/lib_raw.c
+[ 45% 13817/30695] //external/libncurses:libncurses clang ncurses/tinfo/lib_setup.c
+[ 45% 13818/30695] //external/libncurses:libncurses clang ncurses/tinfo/lib_termcap.c
+[ 45% 13819/30695] //external/libncurses:libncurses clang ncurses/tinfo/lib_termname.c
+[ 45% 13820/30695] //external/libncurses:libncurses clang ncurses/tinfo/lib_tgoto.c
+[ 45% 13821/30695] //external/libncurses:libncurses clang ncurses/tinfo/lib_ti.c
+[ 45% 13822/30695] //external/libncurses:libncurses clang ncurses/tinfo/lib_tparm.c
+[ 45% 13823/30695] //external/libncurses:libncurses clang ncurses/tinfo/lib_tputs.c
+[ 45% 13824/30695] //external/libncurses:libncurses clang ncurses/tinfo/lib_ttyflags.c
+[ 45% 13825/30695] //external/libncurses:libncurses clang ncurses/tinfo/make_hash.c
+[ 45% 13826/30695] //external/libncurses:libncurses clang ncurses/tinfo/name_match.c
+[ 45% 13827/30695] //external/libncurses:libncurses clang ncurses/tinfo/obsolete.c
+[ 45% 13828/30695] //external/libncurses:libncurses clang ncurses/tinfo/parse_entry.c
+[ 45% 13829/30695] //external/libncurses:libncurses clang ncurses/tinfo/read_entry.c
+[ 45% 13830/30695] //external/libncurses:libncurses clang ncurses/tinfo/read_termcap.c
+[ 45% 13831/30695] //external/libncurses:libncurses clang ncurses/tinfo/strings.c
+[ 45% 13832/30695] //external/libncurses:libncurses clang ncurses/tinfo/trim_sgr0.c
+[ 45% 13833/30695] //external/libncurses:libncurses clang ncurses/tinfo/use_screen.c
+[ 45% 13834/30695] //external/libncurses:libncurses clang ncurses/tinfo/write_entry.c
+[ 45% 13835/30695] //external/libncurses:libncurses clang ncurses/trace/lib_trace.c
+[ 45% 13836/30695] //external/libncurses:libncurses clang ncurses/trace/varargs.c
+[ 45% 13837/30695] //external/libncurses:libncurses clang ncurses/trace/visbuf.c
+[ 45% 13838/30695] //external/libncurses:libncurses clang ncurses/tty/hardscroll.c
+[ 45% 13839/30695] //external/libncurses:libncurses clang ncurses/tty/hashmap.c
+[ 45% 13840/30695] //external/libncurses:libncurses clang ncurses/tty/lib_mvcur.c
+[ 45% 13841/30695] //external/libncurses:libncurses clang ncurses/tty/lib_tstp.c
+[ 45% 13842/30695] //external/libncurses:libncurses clang ncurses/tty/lib_twait.c
+[ 45% 13843/30695] //external/libncurses:libncurses clang ncurses/tty/lib_vidattr.c
+[ 45% 13844/30695] //external/libncurses:libncurses clang ncurses/tty/tty_update.c
+[ 45% 13845/30695] //external/libncurses:libncurses clang ncurses/widechar/charable.c
+[ 45% 13846/30695] //external/libncurses:libncurses clang ncurses/widechar/lib_add_wch.c
+[ 45% 13847/30695] //external/libncurses:libncurses clang ncurses/widechar/lib_box_set.c
+[ 45% 13848/30695] //external/libncurses:libncurses clang ncurses/widechar/lib_cchar.c
+[ 45% 13849/30695] //external/libncurses:libncurses clang ncurses/widechar/lib_erasewchar.c
+[ 45% 13850/30695] //external/libncurses:libncurses clang ncurses/widechar/lib_get_wch.c
+[ 45% 13851/30695] //external/libncurses:libncurses clang ncurses/widechar/lib_get_wstr.c
+[ 45% 13852/30695] //external/libncurses:libncurses clang ncurses/widechar/lib_hline_set.c
+[ 45% 13853/30695] //external/libncurses:libncurses clang ncurses/widechar/lib_in_wch.c
+[ 45% 13854/30695] //external/libncurses:libncurses clang ncurses/widechar/lib_in_wchnstr.c
+[ 45% 13855/30695] //external/libncurses:libncurses clang ncurses/widechar/lib_ins_wch.c
+[ 45% 13856/30695] //external/libncurses:libncurses clang ncurses/widechar/lib_inwstr.c
+[ 45% 13857/30695] //external/libncurses:libncurses clang ncurses/widechar/lib_key_name.c
+[ 45% 13858/30695] //external/libncurses:libncurses clang ncurses/widechar/lib_pecho_wchar.c
+[ 45% 13859/30695] //external/libncurses:libncurses clang ncurses/widechar/lib_slk_wset.c
+[ 45% 13860/30695] //external/libncurses:libncurses clang ncurses/widechar/lib_unget_wch.c
+[ 45% 13861/30695] //external/libncurses:libncurses clang ncurses/widechar/lib_vid_attr.c
+[ 45% 13862/30695] //external/libncurses:libncurses clang ncurses/widechar/lib_vline_set.c
+[ 45% 13863/30695] //external/libncurses:libncurses clang ncurses/widechar/lib_wacs.c
+[ 45% 13864/30695] //external/libncurses:libncurses clang ncurses/widechar/lib_wunctrl.c
+[ 45% 13865/30695] //external/libncurses:libncurses clang ncurses/widechar/widechars.c
+[ 45% 13866/30695] //external/libncurses:libncurses clang ncurses/codes.c
+[ 45% 13867/30695] //external/libncurses:libncurses clang ncurses/comp_captab.c
+[ 45% 13868/30695] //external/libncurses:libncurses clang ncurses/comp_userdefs.c
+[ 45% 13869/30695] //external/libncurses:libncurses clang ncurses/expanded.c
+[ 45% 13870/30695] //external/libncurses:libncurses clang ncurses/fallback.c
+[ 45% 13871/30695] //external/libncurses:libncurses clang ncurses/lib_gen.c
+[ 45% 13872/30695] //external/libncurses:libncurses clang ncurses/lib_keyname.c
+[ 45% 13873/30695] //external/libncurses:libncurses clang ncurses/names.c
+[ 45% 13874/30695] //external/libncurses:libncurses clang ncurses/unctrl.c
+[ 45% 13875/30695] //external/libnl:libnl clang lib/addr.c
+[ 45% 13876/30695] //external/libnl:libnl clang lib/attr.c
+[ 45% 13877/30695] //external/libnl:libnl clang lib/cache.c
+[ 45% 13878/30695] //external/libnl:libnl clang lib/cache_mngr.c
+[ 45% 13879/30695] //external/libnl:libnl clang lib/cache_mngt.c
+[ 45% 13880/30695] //external/libnl:libnl clang lib/data.c
+[ 45% 13881/30695] //external/libnl:libnl clang lib/error.c
+[ 45% 13882/30695] //external/libnl:libnl clang lib/handlers.c
+[ 45% 13883/30695] //external/libnl:libnl clang lib/hash.c
+[ 45% 13884/30695] //external/libnl:libnl clang lib/hashtable.c
+[ 45% 13885/30695] //external/libnl:libnl clang lib/mpls.c
+[ 45% 13886/30695] //external/libnl:libnl clang lib/msg.c
+[ 45% 13887/30695] //external/libnl:libnl clang lib/nl.c
+[ 45% 13888/30695] //external/libnl:libnl clang lib/object.c
+[ 45% 13889/30695] //external/libnl:libnl clang lib/socket.c
+[ 45% 13890/30695] //external/libnl:libnl clang lib/utils.c
+[ 45% 13891/30695] //external/libnl:libnl clang lib/version.c
+[ 45% 13892/30695] //external/libnl:libnl clang lib/fib_lookup/lookup.c
+[ 45% 13893/30695] //external/libnl:libnl clang lib/fib_lookup/request.c
+[ 45% 13894/30695] //external/libnl:libnl clang lib/genl/ctrl.c
+[ 45% 13895/30695] //external/libnl:libnl clang lib/genl/family.c
+[ 45% 13896/30695] //external/libnl:libnl clang lib/genl/genl.c
+[ 45% 13897/30695] //external/libnl:libnl clang lib/genl/mngt.c
+[ 45% 13898/30695] //external/libnl:libnl clang lib/netfilter/nfnl.c
+[ 45% 13899/30695] //external/libnl:libnl clang lib/route/addr.c
+[ 45% 13900/30695] //external/libnl:libnl clang lib/route/link.c
+[ 45% 13901/30695] //external/libnl:libnl clang lib/route/link/api.c
+[ 45% 13902/30695] //external/libnl:libnl clang lib/route/link/macsec.c
+[ 45% 13903/30695] //external/libnl:libnl clang lib/route/link/sriov.c
+[ 45% 13904/30695] //external/libnl:libnl clang lib/route/link/vlan.c
+[ 45% 13905/30695] //external/libnl:libnl clang lib/route/nexthop.c
+[ 45% 13906/30695] //external/libnl:libnl clang lib/route/nexthop_encap.c
+[ 45% 13907/30695] //external/libnl:libnl clang lib/route/nh_encap_mpls.c
+[ 45% 13908/30695] //external/libnl:libnl clang lib/route/route.c
+[ 45% 13909/30695] //external/libnl:libnl clang lib/route/route_obj.c
+[ 45% 13910/30695] //external/libnl:libnl clang lib/route/route_utils.c
+[ 45% 13911/30695] //external/libnl:libnl clang lib/route/rtnl.c
+[ 45% 13912/30695] //bootable/recovery/otautil:libotautil static link libotautil.a [arm]
+[ 45% 13913/30695] //external/perfetto:libperfetto_c clang++ src/base/default_platform.cc
+[ 45% 13914/30695] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/android_energy_consumer_descriptor.gen.cc
+[ 45% 13915/30695] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/android_log_constants.gen.cc
+[ 45% 13916/30695] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/builtin_clock.gen.cc
+[ 45% 13917/30695] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/commit_data_request.gen.cc
+[ 45% 13918/30695] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/data_source_descriptor.gen.cc
+[ 45% 13919/30695] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/descriptor.gen.cc
+[ 45% 13920/30695] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/ftrace_descriptor.gen.cc
+[ 45% 13921/30695] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/gpu_counter_descriptor.gen.cc
+[ 45% 13922/30695] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/interceptor_descriptor.gen.cc
+[ 45% 13923/30695] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/observable_events.gen.cc
+[ 45% 13924/30695] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/perf_events.gen.cc
+[ 45% 13925/30695] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/protolog_common.gen.cc
+[ 45% 13926/30695] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/sys_stats_counters.gen.cc
+[ 45% 13927/30695] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/trace_stats.gen.cc
+[ 45% 13928/30695] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/tracing_service_capabilities.gen.cc
+[ 45% 13929/30695] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/tracing_service_state.gen.cc
+[ 45% 13930/30695] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/track_event_descriptor.gen.cc
+[ 45% 13931/30695] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/android_energy_consumer_descriptor.pbzero.cc
+[ 45% 13932/30695] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/android_log_constants.pbzero.cc
+[ 45% 13933/30695] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/builtin_clock.pbzero.cc
+[ 45% 13934/30695] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/commit_data_request.pbzero.cc
+[ 45% 13935/30695] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/data_source_descriptor.pbzero.cc
+[ 45% 13936/30695] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/descriptor.pbzero.cc
+[ 45% 13937/30695] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/ftrace_descriptor.pbzero.cc
+[ 45% 13938/30695] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/gpu_counter_descriptor.pbzero.cc
+[ 45% 13939/30695] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/interceptor_descriptor.pbzero.cc
+[ 45% 13940/30695] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/observable_events.pbzero.cc
+[ 45% 13941/30695] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/perf_events.pbzero.cc
+[ 45% 13942/30695] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/protolog_common.pbzero.cc
+[ 45% 13943/30695] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/sys_stats_counters.pbzero.cc
+[ 45% 13944/30695] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/trace_stats.pbzero.cc
 == out/error.log
