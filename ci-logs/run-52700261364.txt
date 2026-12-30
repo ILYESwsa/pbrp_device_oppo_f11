@@ -1,258 +1,258 @@
-== Wed Dec 30 09:37:44 UTC 2026 run=52700261364 sha=4c1d11459081ed38715ab4bd619288daa8455172
+== Wed Dec 30 09:39:46 UTC 2026 run=52700261364 sha=4c1d11459081ed38715ab4bd619288daa8455172
                total        used        free      shared  buff/cache   available
-Mem:           15988        6274        1600          16        8114        9350
-Swap:          28671         226       28445
-/dev/root       146G  115G   31G  79% /
+Mem:           15988        7877        1237          18        6874        7746
+Swap:          28671         220       28451
+/dev/root       146G  115G   31G  80% /
 == oom/kill messages
 == last 250 lines of build.log
-[ 12% 3984/30695] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/util/type_resolver_util.cc [linux_glibc]
-[ 12% 3985/30695] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/wire_format.cc [linux_glibc]
-[ 12% 3986/30695] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/wrappers.pb.cc [linux_glibc]
-[ 12% 3987/30695] //external/scudo:libscudo static link libscudo.a [arm]
-[ 12% 3988/30695] //system/core/libsparse:libsparse clang++ backed_block.cpp
-[ 12% 3989/30695] //system/core/libsparse:libsparse clang++ output_file.cpp
-[ 12% 3990/30695] //system/core/libsparse:libsparse clang++ sparse.cpp
-[ 13% 3991/30695] //system/core/libsparse:libsparse clang++ sparse_crc32.cpp
-[ 13% 3992/30695] //system/core/libsparse:libsparse clang++ sparse_err.cpp
-[ 13% 3993/30695] //system/core/libsparse:libsparse clang++ sparse_read.cpp
-[ 13% 3994/30695] //system/core/libsparse:libsparse link libsparse.so
-[ 13% 3995/30695] //prebuilts/rust:libstd_detect.rust_sysroot rustc linux-x86/1.83.0/lib/rustlib/src/rust/library/stdarch/crates/std_detect/src/lib.rs
-[ 13% 3996/30695] //system/core/libutils:libutils clang++ FileMap.cpp
-[ 13% 3997/30695] //system/core/libutils:libutils clang++ JenkinsHash.cpp
-[ 13% 3998/30695] //system/core/libutils:libutils clang++ LightRefBase.cpp
-[ 13% 3999/30695] //system/core/libutils:libutils clang++ NativeHandle.cpp
-[ 13% 4000/30695] //system/core/libutils:libutils clang++ Printer.cpp
-[ 13% 4001/30695] //system/core/libutils:libutils clang++ StopWatch.cpp
-[ 13% 4002/30695] //system/core/libutils:libutils clang++ SystemClock.cpp
-[ 13% 4003/30695] //system/core/libutils:libutils clang++ Threads.cpp
-[ 13% 4004/30695] //system/core/libutils:libutils clang++ Timers.cpp
-[ 13% 4005/30695] //system/core/libutils:libutils clang++ Tokenizer.cpp
-[ 13% 4006/30695] //system/core/libutils:libutils clang++ misc.cpp
-[ 13% 4007/30695] //system/core/libutils:libutils clang++ Looper.cpp
-[ 13% 4008/30695] //system/core/libutils:libutils clang++ Trace.cpp
-[ 13% 4009/30695] //system/core/libutils:libutils link libutils.so
-[ 13% 4010/30695] //system/core/libutils/binder:libutils_binder static link libutils_binder.a
-[ 13% 4011/30695] //system/core/libvndksupport:libvndksupport generate toc libvndksupport.so
-[ 13% 4012/30695] //external/zlib:libz generate toc libz.so
-[ 13% 4013/30695] //external/zlib:libz generate toc libz-host.so [linux_glibc]
-[ 13% 4014/30695] //system/tools/sysprop:sysprop_cpp protoc sysprop.proto [linux_glibc]
-[ 13% 4015/30695] target Prebuilt: libc++ (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libc++_intermediates/libc++.so)
-[ 13% 4016/30695] target Prebuilt: libc (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libc_intermediates/libc.so)
-[ 13% 4017/30695] target Prebuilt: libm (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libm_intermediates/libm.so)
-[ 13% 4018/30695] target Prebuilt: libdl (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libdl_intermediates/libdl.so)
-[ 13% 4019/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib/bootstrap/libdl.so
-[ 13% 4020/30695] target Prebuilt: ld-android_32 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj_arm/SHARED_LIBRARIES/ld-android_intermediates/ld-android.so)
-[ 13% 4021/30695] //prebuilts/rust:librustc_demangle.rust_sysroot rustc linux-x86/1.83.0/lib/rustlib/src/rust/vendor/rustc-demangle/src/lib.rs
-[ 13% 4022/30695] //hardware/interfaces/boot/1.0:android.hardware.boot@1.0 strip android.hardware.boot@1.0.so
-[ 13% 4023/30695] //hardware/interfaces/boot/1.0:android.hardware.boot@1.0 clang++ android/hardware/boot/1.0/types.cpp [arm]
-[ 13% 4024/30695] //hardware/interfaces/boot/1.0:android.hardware.boot@1.0 clang++ android/hardware/boot/1.0/BootControlAll.cpp [arm]
-[ 13% 4025/30695] sed  s/%s/android.hardware.boot/g  system/tools/aidl/build/message_check_equality_frozen.txt  >  /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/boot/aidl/android.hardware.boot_interface/message_check_equality.txt # hash of input list: 59fcdaae73664ad06c5a36cda0085df8a4c845c26f9725096ceee755ca874b26
-[ 13% 4026/30695] //hardware/interfaces/confirmationui/aidl:android.hardware.confirmationui-V1-ndk clang++ android/hardware/confirmationui/IConfirmationResultCallback.cpp
-[ 13% 4027/30695] //hardware/interfaces/confirmationui/aidl:android.hardware.confirmationui-V1-ndk clang++ android/hardware/confirmationui/IConfirmationUI.cpp
-[ 13% 4028/30695] //hardware/interfaces/confirmationui/aidl:android.hardware.confirmationui-V1-ndk clang++ android/hardware/confirmationui/TestModeCommands.cpp
-[ 13% 4029/30695] rm -rf "/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/boot/aidl/android.hardware.boot_interface/dump" && mkdir -p "/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/boot/aidl/android.hardware.boot_interface/dump" && /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/aidl --dumpapi -Ihardware/interfaces/boot/aidl --structured --stability vintf --out /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/boot/aidl/android.hardware.boot_interface/dump hardware/interfaces/boot/aidl/android/hardware/boot/IBootControl.aidl hardware/interfaces/boot/aidl/android/hardware/boot/MergeStatus.aidl && /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/aidl_hash_gen /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/boot/aidl/android.hardware.boot_interface/dump 1 /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/boot/aidl/android.hardware.boot_interface/dump/.hash
-[ 13% 4030/30695] //hardware/interfaces/confirmationui/aidl:android.hardware.confirmationui-V1-ndk clang++ android/hardware/confirmationui/UIOption.cpp
-[ 13% 4031/30695] //hardware/interfaces/confirmationui/1.0:android.hardware.confirmationui@1.0 clang++ android/hardware/confirmationui/1.0/ConfirmationResultCallbackAll.cpp
-[ 13% 4032/30695] //hardware/interfaces/confirmationui/1.0:android.hardware.confirmationui@1.0 clang++ android/hardware/confirmationui/1.0/ConfirmationUIAll.cpp
-[ 13% 4033/30695] //hardware/interfaces/confirmationui/1.0:android.hardware.confirmationui@1.0 clang++ android/hardware/confirmationui/1.0/types.cpp
-[ 13% 4034/30695] HIDL c++-sources: hardware/interfaces/health/1.0/types.hal hardware/interfaces/current.txt => '/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/health/1.0/android.hardware.health@1.0_genc++/gen/android/hardware/health/1.0/types.cpp'
-[ 13% 4035/30695] HIDL c++-headers: hardware/interfaces/health/1.0/types.hal hardware/interfaces/current.txt => '/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/health/1.0/android.hardware.health@1.0_genc++_headers/gen/android/hardware/health/1.0/types.h'
-[ 13% 4036/30695] //hardware/interfaces/security/secureclock/aidl:android.hardware.security.secureclock-V1-ndk strip android.hardware.security.secureclock-V1-ndk.so [arm]
-[ 13% 4037/30695] //frameworks/base/keystore/aaid/aidl:android.security.aaid_aidl-cpp generate toc android.security.aaid_aidl-cpp.so
-[ 13% 4038/30695] //hardware/interfaces/keymaster/3.0:android.hardware.keymaster@3.0 strip android.hardware.keymaster@3.0.so [arm]
-[ 13% 4039/30695] //system/security/keystore2/aidl:android.security.compat-ndk generate toc android.security.compat-ndk.so
-[ 13% 4040/30695] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V5-ndk generate toc android.system.keystore2-V5-ndk.so
-[ 13% 4041/30695] //external/error_prone:error_prone_annotations combine local prebuilt implementation jars [linux_glibc common]
-[ 13% 4042/30695] //build/make/tools/aconfig/convert_finalized_flags:finalized_flags_record.json generate finalized_flags_record.json
-[ 13% 4043/30695] /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/zip2zip -i /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/guava/guava-android-annotation-stubs/linux_glibc_common/javac/guava-android-annotation-stubs.jar -o /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/guava/guava-android-annotation-stubs/linux_glibc_common/local-javac-header/guava-android-annotation-stubs.jar -x 'META-INF/services/**/*'
-[ 13% 4044/30695] //external/gwp_asan:gwp_asan clang++ gwp_asan/common.cpp
-[ 13% 4045/30695] //external/gwp_asan:gwp_asan clang++ gwp_asan/crash_handler.cpp
-[ 13% 4046/30695] //external/selinux/checkpolicy:checkpolicy gen yacc [linux_glibc]
-[ 13% 4047/30695] //external/gwp_asan:gwp_asan clang++ gwp_asan/platform_specific/common_posix.cpp
-[ 13% 4048/30695] //external/gwp_asan:gwp_asan clang++ gwp_asan/platform_specific/guarded_pool_allocator_posix.cpp
-[ 13% 4049/30695] //external/gwp_asan:gwp_asan clang++ gwp_asan/platform_specific/mutex_posix.cpp
-[ 13% 4050/30695] //external/gwp_asan:gwp_asan clang++ gwp_asan/guarded_pool_allocator.cpp
-[ 13% 4051/30695] //external/gwp_asan:gwp_asan clang++ gwp_asan/stack_trace_compressor.cpp
-[ 13% 4052/30695] /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/zip2zip -i /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/jsr305/jsr305/linux_glibc_common/javac/jsr305.jar -o /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/jsr305/jsr305/linux_glibc_common/local-javac-header/jsr305.jar -x 'META-INF/services/**/*'
-[ 13% 4053/30695] //bionic/linker:ld-android generate toc ld-android.so
-[ 13% 4054/30695] //external/gwp_asan:gwp_asan clang++ gwp_asan/platform_specific/utilities_posix.cpp
-[ 13% 4055/30695] //build/make/tools/aconfig/aconfig_protos:libaconfig_protos clippy src/lib.rs [linux_glibc]
-[ 13% 4056/30695] //external/rust/android-crates-io/crates/android_log-sys:libandroid_log_sys rustc src/lib.rs
-[ 13% 4057/30695] //external/icu/libandroidicu:libandroidicu generate stubs libandroidicu.map.txt
-[ 13% 4058/30695] //external/rust/android-crates-io/crates/anstyle:libanstyle rustc src/lib.rs
-[ 13% 4059/30695] //external/arm-optimized-routines:libarm-optimized-routines-math static link libarm-optimized-routines-math.a [arm]
-[ 13% 4060/30695] //external/arm-optimized-routines:libarm-optimized-routines-string clang string/aarch64/memchr-mte.S
-[ 13% 4061/30695] //external/arm-optimized-routines:libarm-optimized-routines-string clang string/aarch64/memchr.S
-[ 13% 4062/30695] //external/arm-optimized-routines:libarm-optimized-routines-string clang string/aarch64/memcmp.S
-[ 13% 4063/30695] //external/arm-optimized-routines:libarm-optimized-routines-string clang string/aarch64/memcpy-advsimd.S
-[ 13% 4064/30695] //external/arm-optimized-routines:libarm-optimized-routines-string clang string/aarch64/memcpy.S
-[ 13% 4065/30695] //external/arm-optimized-routines:libarm-optimized-routines-string clang string/aarch64/memmove-mops.S
-[ 13% 4066/30695] //external/arm-optimized-routines:libarm-optimized-routines-string clang string/aarch64/memrchr.S
-[ 13% 4067/30695] //external/arm-optimized-routines:libarm-optimized-routines-string clang string/aarch64/memset.S
-[ 13% 4068/30695] //external/arm-optimized-routines:libarm-optimized-routines-string clang string/aarch64/memset-mops.S
-[ 13% 4069/30695] //external/arm-optimized-routines:libarm-optimized-routines-string clang string/aarch64/stpcpy.S
-[ 13% 4070/30695] //build/make/tools/aconfig/aconfig_storage_file:libaconfig_storage_file clippy src/lib.rs [linux_glibc]
-[ 13% 4071/30695] //external/arm-optimized-routines:libarm-optimized-routines-string clang string/aarch64/strchrnul-mte.S
-[ 13% 4072/30695] //external/arm-optimized-routines:libarm-optimized-routines-string clang string/aarch64/strchrnul.S
-[ 13% 4073/30695] //external/arm-optimized-routines:libarm-optimized-routines-string clang string/aarch64/strchr-mte.S
-[ 13% 4074/30695] //external/arm-optimized-routines:libarm-optimized-routines-string clang string/aarch64/strchr.S
-[ 13% 4075/30695] //external/arm-optimized-routines:libarm-optimized-routines-string clang string/aarch64/strcpy.S
-[ 13% 4076/30695] //external/arm-optimized-routines:libarm-optimized-routines-string clang string/aarch64/strcmp.S
-[ 13% 4077/30695] //external/arm-optimized-routines:libarm-optimized-routines-string clang string/aarch64/strlen-mte.S
-[ 13% 4078/30695] //external/arm-optimized-routines:libarm-optimized-routines-string clang string/aarch64/strlen.S
-[ 13% 4079/30695] //external/arm-optimized-routines:libarm-optimized-routines-string clang string/aarch64/strncmp.S
-[ 13% 4080/30695] //external/arm-optimized-routines:libarm-optimized-routines-string clang string/aarch64/strnlen.S
-[ 13% 4081/30695] //external/arm-optimized-routines:libarm-optimized-routines-string clang string/aarch64/strrchr-mte.S
-[ 13% 4082/30695] //external/arm-optimized-routines:libarm-optimized-routines-string clang string/aarch64/strrchr.S
-[ 13% 4083/30695] //frameworks/native/libs/binder/ndk:libbinder_ndk link libbinder_ndk.so
-[ 13% 4084/30695] //system/libbase:libbase link libbase.so [linux_glibc]
-[ 13% 4085/30695] //frameworks/native/libs/binder/rust:libbinder_ndk_sys cp out
-[ 13% 4086/30695] //external/rust/android-crates-io/crates/bindgen/android/bindgen_cmd:libbindgen_cmd rustc src/lib.rs [linux_glibc]
-[ 13% 4087/30695] //bionic/libc:libc link libc.so [arm]
-[ 13% 4088/30695] //bionic/libc:libc raw librustlibs.rs
-[ 13% 4089/30695] //bionic/libc:libc_bionic clang++ bionic/NetdClientDispatch.cpp
-[ 13% 4090/30695] //bionic/libc:libc_bionic clang++ bionic/__bionic_get_shell_path.cpp
-[ 13% 4091/30695] //bionic/libc:libc_bionic clang++ bionic/__cmsg_nxthdr.cpp
-[ 13% 4092/30695] //external/rust/android-crates-io/crates/bitflags:libbitflags rustc src/lib.rs
-[ 13% 4093/30695] //bionic/libc:libc_bionic clang++ bionic/__cxa_thread_atexit_impl.cpp
-[ 13% 4094/30695] //bionic/libc:libc_bionic clang++ bionic/__errno.cpp
-[ 13% 4095/30695] //bionic/libc:libc_bionic clang++ bionic/__libc_current_sigrtmax.cpp
-[ 13% 4096/30695] //bionic/libc:libc_bionic clang++ bionic/__libc_current_sigrtmin.cpp
-[ 13% 4097/30695] //bionic/libc:libc_bionic clang++ bionic/abort.cpp
-[ 13% 4098/30695] //bionic/libc:libc_bionic clang++ bionic/accept.cpp
-[ 13% 4099/30695] //bionic/libc:libc_bionic clang++ bionic/access.cpp
-[ 13% 4100/30695] //bionic/libc:libc_bionic clang++ bionic/android_crash_detail.cpp
-[ 13% 4101/30695] //bionic/libc:libc_bionic clang++ bionic/android_set_abort_message.cpp
-[ 13% 4102/30695] //bionic/libc:libc_bionic clang++ bionic/android_unsafe_frame_pointer_chase.cpp
-[ 13% 4103/30695] //bionic/libc:libc_bionic clang++ bionic/arpa_inet.cpp
-[ 13% 4104/30695] //bionic/libc:libc_bionic clang++ bionic/__gnu_basename.cpp
-[ 13% 4105/30695] //bionic/libc:libc_bionic clang++ bionic/assert.cpp
-[ 13% 4106/30695] //bionic/libc:libc_bionic clang++ bionic/atexit.cpp
-[ 13% 4107/30695] //bionic/libc:libc_bionic clang++ bionic/atof.cpp
-[ 13% 4108/30695] //bionic/libc:libc_bionic clang++ bionic/bionic_arc4random.cpp
-[ 13% 4109/30695] //bionic/libc:libc_bionic clang++ bionic/bionic_elf_tls.cpp
-[ 13% 4110/30695] //bionic/libc:libc_bionic clang++ bionic/bionic_futex.cpp
-[ 13% 4111/30695] //bionic/libc:libc_bionic clang++ bionic/bionic_netlink.cpp
-[ 13% 4112/30695] //bionic/libc:libc_bionic clang++ bionic/bionic_allocator.cpp
-[ 13% 4113/30695] //bionic/libc:libc_bionic clang++ bionic/bionic_systrace.cpp
-[ 13% 4114/30695] //bionic/libc:libc_bionic clang++ bionic/bionic_time_conversions.cpp
-[ 13% 4115/30695] //bionic/libc:libc_bionic clang++ bionic/brk.cpp
-[ 13% 4116/30695] //bionic/libc:libc_bionic clang++ bionic/c16rtomb.cpp
-[ 13% 4117/30695] //bionic/libc:libc_bionic clang++ bionic/c32rtomb.cpp
-[ 13% 4118/30695] //bionic/libc:libc_bionic clang++ bionic/chown.cpp
-[ 13% 4119/30695] //bionic/libc:libc_bionic clang++ bionic/chmod.cpp
-[ 13% 4120/30695] //bionic/libc:libc_bionic clang++ bionic/clearenv.cpp
-[ 13% 4121/30695] //bionic/libc:libc_bionic clang++ bionic/clock_getcpuclockid.cpp
-[ 13% 4122/30695] //bionic/libc:libc_bionic clang++ bionic/clock.cpp
-[ 13% 4123/30695] //bionic/libc:libc_bionic clang++ bionic/clock_nanosleep.cpp
-[ 13% 4124/30695] //bionic/libc:libc_bionic clang++ bionic/clone.cpp
-[ 13% 4125/30695] //bionic/libc:libc_bionic clang++ bionic/ctype.cpp
-[ 13% 4126/30695] //bionic/libc:libc_bionic clang++ bionic/dirent.cpp
-[ 13% 4127/30695] //bionic/libc:libc_bionic clang++ bionic/dup.cpp
-[ 13% 4128/30695] //bionic/libc:libc_bionic clang++ bionic/environ.cpp
-[ 13% 4129/30695] //bionic/libc:libc_bionic clang++ bionic/error.cpp
-[ 13% 4130/30695] //bionic/libc:libc_bionic clang++ bionic/eventfd.cpp
-[ 13% 4131/30695] //bionic/libc:libc_bionic clang++ bionic/exec.cpp
-[ 13% 4132/30695] //bionic/libc:libc_bionic clang++ bionic/exit.cpp
-[ 13% 4133/30695] //bionic/libc:libc_bionic clang++ bionic/execinfo.cpp
-[ 13% 4134/30695] //bionic/libc:libc_bionic clang++ bionic/faccessat.cpp
-[ 13% 4135/30695] //bionic/libc:libc_bionic clang++ bionic/fchmod.cpp
-[ 13% 4136/30695] //bionic/libc:libc_bionic clang++ bionic/fchmodat.cpp
-[ 13% 4137/30695] //bionic/libc:libc_bionic clang++ bionic/fcntl.cpp
-[ 13% 4138/30695] //bionic/libc:libc_bionic clang++ bionic/fdsan.cpp
-[ 13% 4139/30695] //bionic/libc:libc_bionic clang++ bionic/fdtrack.cpp
-[ 13% 4140/30695] //bionic/libc:libc_bionic clang++ bionic/ffs.cpp
-[ 13% 4141/30695] //bionic/libc:libc_bionic clang++ bionic/flistxattr.cpp
-[ 13% 4142/30695] //bionic/libc:libc_bionic clang++ bionic/fork.cpp
-[ 13% 4143/30695] //bionic/libc:libc_bionic clang++ bionic/fgetxattr.cpp
-[ 13% 4144/30695] //bionic/libc:libc_bionic clang++ bionic/fpclassify.cpp
-[ 13% 4145/30695] //bionic/libc:libc_bionic clang++ bionic/fsetxattr.cpp
-[ 13% 4146/30695] //bionic/libc:libc_bionic clang++ bionic/ftruncate.cpp
-[ 13% 4147/30695] //bionic/libc:libc_bionic clang++ bionic/futimens.cpp
-[ 13% 4148/30695] //bionic/libc:libc_bionic clang++ bionic/ftw.cpp
-[ 13% 4149/30695] //bionic/libc:libc_bionic clang++ bionic/getcwd.cpp
-[ 13% 4150/30695] //bionic/libc:libc_bionic clang++ bionic/getdomainname.cpp
-[ 13% 4151/30695] //bionic/libc:libc_bionic clang++ bionic/getentropy.cpp
-[ 13% 4152/30695] //bionic/libc:libc_bionic clang++ bionic/gethostname.cpp
-[ 13% 4153/30695] //bionic/libc:libc_bionic clang++ bionic/getloadavg.cpp
-[ 13% 4154/30695] //bionic/libc:libc_bionic clang++ bionic/getpagesize.cpp
-[ 13% 4155/30695] //bionic/libc:libc_bionic clang++ bionic/getpid.cpp
-[ 13% 4156/30695] //bionic/libc:libc_bionic clang++ bionic/getpgrp.cpp
-[ 13% 4157/30695] //bionic/libc:libc_bionic clang++ bionic/getpriority.cpp
-[ 13% 4158/30695] //bionic/libc:libc_bionic clang++ bionic/get_device_api_level.cpp
-[ 13% 4159/30695] //bionic/libc:libc_bionic clang++ bionic/gettid.cpp
-[ 13% 4160/30695] //bionic/libc:libc_bionic clang++ bionic/grp_pwd.cpp
-[ 13% 4161/30695] //bionic/libc:libc_bionic clang++ bionic/grp_pwd_file.cpp
-[ 13% 4162/30695] //bionic/libc:libc_bionic clang++ bionic/heap_zero_init.cpp
-[ 13% 4163/30695] //bionic/libc:libc_bionic clang++ bionic/ifaddrs.cpp
-[ 13% 4164/30695] //bionic/libc:libc_bionic clang++ bionic/inotify_init.cpp
-[ 13% 4165/30695] //bionic/libc:libc_bionic clang++ bionic/ioctl.cpp
-[ 13% 4166/30695] //bionic/libc:libc_bionic clang++ bionic/isatty.cpp
-[ 13% 4167/30695] //bionic/libc:libc_bionic clang++ bionic/killpg.cpp
-[ 13% 4168/30695] //bionic/libc:libc_bionic clang++ bionic/iconv.cpp
-[ 13% 4169/30695] //bionic/libc:libc_bionic clang++ bionic/lchmod.cpp
-[ 13% 4170/30695] //bionic/libc:libc_bionic clang++ bionic/langinfo.cpp
-[ 13% 4171/30695] //bionic/libc:libc_bionic clang++ bionic/lchown.cpp
-[ 13% 4172/30695] //bionic/libc:libc_bionic clang++ bionic/lfs64_support.cpp
-[ 13% 4173/30695] //bionic/libc:libc_bionic clang++ bionic/libc_init_common.cpp
-[ 13% 4174/30695] //bionic/libc:libc_bionic clang++ bionic/libgen.cpp
-[ 13% 4175/30695] //bionic/libc:libc_bionic clang++ bionic/link.cpp
-[ 13% 4176/30695] //bionic/libc:libc_bionic clang++ bionic/locale.cpp
-[ 13% 4177/30695] //bionic/libc:libc_bionic clang++ bionic/lockf.cpp
-[ 13% 4178/30695] //bionic/libc:libc_bionic clang++ bionic/lstat.cpp
-[ 13% 4179/30695] //bionic/libc:libc_bionic clang++ bionic/mblen.cpp
-[ 13% 4180/30695] //bionic/libc:libc_bionic clang++ bionic/mbrtoc16.cpp
-[ 13% 4181/30695] //bionic/libc:libc_bionic clang++ bionic/mbrtoc32.cpp
-[ 13% 4182/30695] //bionic/libc:libc_bionic clang++ bionic/mempcpy.cpp
-[ 13% 4183/30695] //bionic/libc:libc_bionic clang++ bionic/memset_explicit.cpp
-[ 13% 4184/30695] //bionic/libc:libc_bionic clang++ bionic/mkdir.cpp
-[ 13% 4185/30695] //bionic/libc:libc_bionic clang++ bionic/mkfifo.cpp
-[ 13% 4186/30695] //bionic/libc:libc_bionic clang++ bionic/mknod.cpp
-[ 13% 4187/30695] //bionic/libc:libc_bionic clang++ bionic/mntent.cpp
-[ 13% 4188/30695] //bionic/libc:libc_bionic clang++ bionic/netdb.cpp
-[ 13% 4189/30695] //bionic/libc:libc_bionic clang++ bionic/net_if.cpp
-[ 13% 4190/30695] //bionic/libc:libc_bionic clang++ bionic/netinet_ether.cpp
-[ 13% 4191/30695] //bionic/libc:libc_bionic clang++ bionic/netinet_in.cpp
-[ 13% 4192/30695] //bionic/libc:libc_bionic clang++ bionic/nl_types.cpp
-[ 13% 4193/30695] //bionic/libc:libc_bionic clang++ bionic/pathconf.cpp
-[ 13% 4194/30695] //bionic/libc:libc_bionic clang++ bionic/open.cpp
-[ 13% 4195/30695] //bionic/libc:libc_bionic clang++ bionic/pause.cpp
-[ 13% 4196/30695] //bionic/libc:libc_bionic clang++ bionic/pidfd.cpp
-[ 13% 4197/30695] //bionic/libc:libc_bionic clang++ bionic/pipe.cpp
-[ 13% 4198/30695] //bionic/libc:libc_bionic clang++ bionic/poll.cpp
-[ 13% 4199/30695] //bionic/libc:libc_bionic clang++ bionic/posix_fadvise.cpp
-[ 13% 4200/30695] //bionic/libc:libc_bionic clang++ bionic/posix_fallocate.cpp
-[ 13% 4201/30695] //bionic/libc:libc_bionic clang++ bionic/posix_madvise.cpp
-[ 13% 4202/30695] //bionic/libc:libc_bionic clang++ bionic/posix_timers.cpp
-[ 13% 4203/30695] //bionic/libc:libc_bionic clang++ bionic/preadv_pwritev.cpp
-[ 13% 4204/30695] //bionic/libc:libc_bionic clang++ bionic/pthread_atfork.cpp
-[ 13% 4205/30695] //bionic/libc:libc_bionic clang++ bionic/pthread_attr.cpp
-[ 13% 4206/30695] //bionic/libc:libc_bionic clang++ bionic/pthread_barrier.cpp
-[ 13% 4207/30695] //bionic/libc:libc_bionic clang++ bionic/pthread_cond.cpp
-[ 13% 4208/30695] //bionic/libc:libc_bionic clang++ bionic/pthread_create.cpp
-[ 13% 4209/30695] //bionic/libc:libc_bionic clang++ bionic/pthread_equal.cpp
-[ 13% 4210/30695] //bionic/libc:libc_bionic clang++ bionic/pthread_exit.cpp
-[ 13% 4211/30695] //bionic/libc:libc_bionic clang++ bionic/pthread_getaffinity.cpp
-[ 13% 4212/30695] //bionic/libc:libc_bionic clang++ bionic/pthread_detach.cpp
-[ 13% 4213/30695] //bionic/libc:libc_bionic clang++ bionic/pthread_getcpuclockid.cpp
-[ 13% 4214/30695] //bionic/libc:libc_bionic clang++ bionic/pthread_getschedparam.cpp
-[ 13% 4215/30695] //bionic/libc:libc_bionic clang++ bionic/pthread_gettid_np.cpp
-[ 13% 4216/30695] //bionic/libc:libc_bionic clang++ bionic/pthread_join.cpp
-[ 13% 4217/30695] //bionic/libc:libc_bionic clang++ bionic/pthread_internal.cpp
-[ 13% 4218/30695] //bionic/libc:libc_bionic clang++ bionic/pthread_key.cpp
-[ 13% 4219/30695] //bionic/libc:libc_bionic clang++ bionic/pthread_kill.cpp
-[ 13% 4220/30695] //bionic/libc:libc_bionic clang++ bionic/pthread_mutex.cpp
-[ 13% 4221/30695] //bionic/libc:libc_bionic clang++ bionic/pthread_once.cpp
-[ 13% 4222/30695] //bionic/libc:libc_bionic clang++ bionic/pthread_rwlock.cpp
-[ 13% 4223/30695] //bionic/libc:libc_bionic clang++ bionic/pthread_sigqueue.cpp
-[ 13% 4224/30695] //bionic/libc:libc_bionic clang++ bionic/pthread_self.cpp
-[ 13% 4225/30695] //bionic/libc:libc_bionic clang++ bionic/pthread_setaffinity.cpp
-[ 13% 4226/30695] //bionic/libc:libc_bionic clang++ bionic/pthread_setschedparam.cpp
-[ 13% 4227/30695] //bionic/libc:libc_bionic clang++ bionic/pthread_setname_np.cpp
-[ 13% 4228/30695] //bionic/libc:libc_bionic clang++ bionic/pthread_spinlock.cpp
-[ 13% 4229/30695] //bionic/libc:libc_bionic clang++ bionic/ptrace.cpp
-[ 13% 4230/30695] //bionic/libc:libc_bionic clang++ bionic/raise.cpp
-[ 13% 4231/30695] //bionic/libc:libc_bionic clang++ bionic/pty.cpp
-[ 13% 4232/30695] //bionic/libc:libc_bionic clang++ bionic/readlink.cpp
-[ 13% 4233/30695] //bionic/libc:libc_bionic clang++ bionic/realpath.cpp
+[ 18% 5547/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_lgamma.c
+[ 18% 5548/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_lgammaf.c
+[ 18% 5549/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_lgammaf_r.c
+[ 18% 5550/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_lgamma_r.c
+[ 18% 5551/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_log10.c
+[ 18% 5552/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_log10f.c
+[ 18% 5553/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_remainder.c
+[ 18% 5554/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_remainderf.c
+[ 18% 5555/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_rem_pio2.c
+[ 18% 5556/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_rem_pio2f.c
+[ 18% 5557/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_scalb.c
+[ 18% 5558/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_scalbf.c
+[ 18% 5559/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_sinh.c
+[ 18% 5560/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_sinhf.c
+[ 18% 5561/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/k_cos.c
+[ 18% 5562/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/k_cosf.c
+[ 18% 5563/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/k_exp.c
+[ 18% 5564/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/k_expf.c
+[ 18% 5565/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/k_rem_pio2.c
+[ 18% 5566/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/k_sin.c
+[ 18% 5567/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/k_sinf.c
+[ 18% 5568/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/k_tan.c
+[ 18% 5569/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/k_tanf.c
+[ 18% 5570/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_asinh.c
+[ 18% 5571/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_asinhf.c
+[ 18% 5572/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_atan.c
+[ 18% 5573/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_atanf.c
+[ 18% 5574/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_carg.c
+[ 18% 5575/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_cargf.c
+[ 18% 5576/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_cargl.c
+[ 18% 5577/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_cbrt.c
+[ 18% 5578/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_cbrtf.c
+[ 18% 5579/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_ccosh.c
+[ 18% 5580/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_ccoshf.c
+[ 18% 5581/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_cexp.c
+[ 18% 5582/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_cexpf.c
+[ 18% 5583/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_cimag.c
+[ 18% 5584/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_cimagf.c
+[ 18% 5585/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_cimagl.c
+[ 18% 5586/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_clog.c
+[ 18% 5587/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_clogf.c
+[ 18% 5588/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_conj.c
+[ 18% 5589/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_conjf.c
+[ 18% 5590/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_conjl.c
+[ 18% 5591/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_cos.c
+[ 18% 5592/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_cospi.c
+[ 18% 5593/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_cpow.c
+[ 18% 5594/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_cpowf.c
+[ 18% 5595/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_cpowl.c
+[ 18% 5596/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_cproj.c
+[ 18% 5597/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_cprojf.c
+[ 18% 5598/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_cprojl.c
+[ 18% 5599/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_creal.c
+[ 18% 5600/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_crealf.c
+[ 18% 5601/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_creall.c
+[ 18% 5602/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_csinh.c
+[ 18% 5603/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_csinhf.c
+[ 18% 5604/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_csqrt.c
+[ 18% 5605/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_csqrtf.c
+[ 18% 5606/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_ctanh.c
+[ 18% 5607/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_ctanhf.c
+[ 18% 5608/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_erf.c
+[ 18% 5609/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_erff.c
+[ 18% 5610/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_expm1.c
+[ 18% 5611/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_expm1f.c
+[ 18% 5612/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_fdim.c
+[ 18% 5613/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_finite.c
+[ 18% 5614/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_finitef.c
+[ 18% 5615/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_frexp.c
+[ 18% 5616/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_frexpf.c
+[ 18% 5617/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_ilogb.c
+[ 18% 5618/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_ilogbf.c
+[ 18% 5619/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_log1p.c
+[ 18% 5620/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_log1pf.c
+[ 18% 5621/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_logb.c
+[ 18% 5622/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_logbf.c
+[ 18% 5623/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_modf.c
+[ 18% 5624/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_modff.c
+[ 18% 5625/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_nan.c
+[ 18% 5626/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_nearbyint.c
+[ 18% 5627/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_nextafter.c
+[ 18% 5628/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_nextafterf.c
+[ 18% 5629/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_remquo.c
+[ 18% 5630/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_remquof.c
+[ 18% 5631/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_scalbln.c
+[ 18% 5632/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_scalbn.c
+[ 18% 5633/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_scalbnf.c
+[ 18% 5634/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_signgam.c
+[ 18% 5635/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_significand.c
+[ 18% 5636/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_significandf.c
+[ 18% 5637/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_sin.c
+[ 18% 5638/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_sinpi.c
+[ 18% 5639/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_sincos.c
+[ 18% 5640/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_tan.c
+[ 18% 5641/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_tanf.c
+[ 18% 5642/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_tanh.c
+[ 18% 5643/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_tanhf.c
+[ 18% 5644/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_tgammaf.c
+[ 18% 5645/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/w_cabs.c
+[ 18% 5646/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/w_cabsf.c
+[ 18% 5647/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/w_cabsl.c
+[ 18% 5648/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/w_drem.c
+[ 18% 5649/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/w_dremf.c
+[ 18% 5650/30695] //bionic/libm:libm clang upstream-netbsd/lib/libm/complex/ccoshl.c
+[ 18% 5651/30695] //bionic/libm:libm clang upstream-netbsd/lib/libm/complex/ccosl.c
+[ 18% 5652/30695] //bionic/libm:libm clang upstream-netbsd/lib/libm/complex/cephes_subrl.c
+[ 18% 5653/30695] //bionic/libm:libm clang upstream-netbsd/lib/libm/complex/cexpl.c
+[ 18% 5654/30695] //bionic/libm:libm clang upstream-netbsd/lib/libm/complex/csinhl.c
+[ 18% 5655/30695] //bionic/libm:libm clang upstream-netbsd/lib/libm/complex/csinl.c
+[ 18% 5656/30695] //bionic/libm:libm clang upstream-netbsd/lib/libm/complex/ctanhl.c
+[ 18% 5657/30695] //bionic/libm:libm clang upstream-netbsd/lib/libm/complex/ctanl.c
+[ 18% 5658/30695] //bionic/libm:libm clang significandl.c
+[ 18% 5659/30695] //bionic/libm:libm clang fake_long_double.c
+[ 18% 5660/30695] //bionic/libm:libm clang++ builtins.cpp
+[ 18% 5661/30695] //bionic/libm:libm clang++ signbit.cpp
+[ 18% 5662/30695] //bionic/libm:libm clang fenv-arm64.c
+[ 18% 5663/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/catrigl.c
+[ 18% 5664/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_acosl.c
+[ 18% 5665/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_acoshl.c
+[ 18% 5666/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_asinl.c
+[ 18% 5667/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_atan2l.c
+[ 18% 5668/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_atanhl.c
+[ 18% 5669/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_fmodl.c
+[ 18% 5670/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_hypotl.c
+[ 18% 5671/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_lgammal.c
+[ 18% 5672/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_remainderl.c
+[ 18% 5673/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_sqrtl.c
+[ 18% 5674/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_asinhl.c
+[ 18% 5675/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_atanl.c
+[ 18% 5676/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_cbrtl.c
+[ 18% 5677/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_ceill.c
+[ 18% 5678/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_clogl.c
+[ 18% 5679/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_coshl.c
+[ 18% 5680/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_cosl.c
+[ 18% 5681/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_csqrtl.c
+[ 18% 5682/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_floorl.c
+[ 18% 5683/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_fmal.c
+[ 18% 5684/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_fmaxl.c
+[ 18% 5685/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_fminl.c
+[ 18% 5686/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_modfl.c
+[ 18% 5687/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_frexpl.c
+[ 18% 5688/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_ilogbl.c
+[ 18% 5689/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_llrintl.c
+[ 18% 5690/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_llroundl.c
+[ 18% 5691/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_logbl.c
+[ 18% 5692/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_lrintl.c
+[ 18% 5693/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_lroundl.c
+[ 18% 5694/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_nextafterl.c
+[ 18% 5695/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_nexttoward.c
+[ 18% 5696/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_nexttowardf.c
+[ 18% 5697/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_remquol.c
+[ 18% 5698/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_rintl.c
+[ 18% 5699/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_roundl.c
+[ 18% 5700/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_scalbnl.c
+[ 18% 5701/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_sincosl.c
+[ 18% 5702/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_sinhl.c
+[ 18% 5703/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_sinl.c
+[ 18% 5704/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_tanhl.c
+[ 18% 5705/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_tanl.c
+[ 18% 5706/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_truncl.c
+[ 18% 5707/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/ld128/invtrig.c
+[ 18% 5708/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/ld128/e_lgammal_r.c
+[ 18% 5709/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/ld128/e_powl.c
+[ 18% 5710/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/ld128/k_cosl.c
+[ 18% 5711/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/ld128/k_sinl.c
+[ 18% 5712/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/ld128/k_tanl.c
+[ 18% 5713/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/ld128/s_erfl.c
+[ 18% 5714/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/ld128/s_exp2l.c
+[ 18% 5715/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/ld128/s_expl.c
+[ 18% 5716/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/ld128/s_logl.c
+[ 18% 5717/30695] //bionic/libm:libm clang upstream-freebsd/lib/msun/ld128/s_nanl.c
+[ 18% 5718/30695] //bionic/libm:libm clang stub.c [arm]
+[ 18% 5719/30695] //system/core/libpackagelistparser:libpackagelistparser strip libpackagelistparser.so
+[ 18% 5720/30695] //external/pcre:libpcre2 strip libpcre2.so
+[ 18% 5721/30695] //external/rust/cxx/gen/cmd:cxxbridge rustc src/main.rs [linux_glibc]
+[ 18% 5722/30695] //external/selinux/libsepol:libsepol static link libsepol.a [linux_glibc]
+[ 18% 5723/30695] //system/keymaster:libsoft_attestation_cert link libsoft_attestation_cert.so [arm]
+[ 18% 5724/30695] //system/core/libsparse:libsparse generate toc libsparse.so
+[ 18% 5725/30695] //external/sqlite/android:libsqlite3_android clang++ PhoneNumberUtils.cpp
+[ 18% 5726/30695] //external/sqlite/android:libsqlite3_android clang++ OldPhoneNumberUtils.cpp
+[ 18% 5727/30695] //external/sqlite/android:libsqlite3_android clang++ sqlite3_android.cpp
+[ 18% 5728/30695] //system/extras/squashfs_utils:libsquashfs_utils link libsquashfs_utils.so
+[ 18% 5729/30695] //bionic/libc:libstdc++ clang++ bionic/__cxa_guard.cpp
+[ 18% 5730/30695] //bionic/libc:libstdc++ clang++ bionic/__cxa_pure_virtual.cpp
+[ 18% 5731/30695] //bionic/libc:libstdc++ clang++ bionic/new.cpp
+[ 18% 5732/30695] //bionic/libc:libstdc++.arm64.map generate libstdc++.arm64.map.txt
+[ 18% 5733/30695] //external/rust/android-crates-io/crates/tempfile:libtempfile rustc src/lib.rs
+[ 18% 5734/30695] //system/core/libutils:libutils generate toc libutils.so
+[ 18% 5735/30695] //external/rust/android-crates-io/crates/yoke:libyoke rustc src/lib.rs
+[ 18% 5736/30695] //external/zlib:libz strip libz.so [arm]
+[ 18% 5737/30695] //external/selinux/secilc:secilc clang secilc.c [linux_glibc]
+[ 18% 5738/30695] //external/rust/android-crates-io/crates/regex-syntax:libregex_syntax rustc src/lib.rs
+[ 18% 5739/30695] //system/tools/sysprop:sysprop_cpp link sysprop_cpp [linux_glibc]
+[ 18% 5740/30695] rm -rf "/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/tools/aidl/build/test-piece-1_interface/dump" && mkdir -p "/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/tools/aidl/build/test-piece-1_interface/dump" && /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/aidl --dumpapi -Isystem/tools/aidl/build/tests_1 --structured --out /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/tools/aidl/build/test-piece-1_interface/dump system/tools/aidl/build/tests_1/some_package/IFoo.aidl system/tools/aidl/build/tests_1/some_package/Thing.aidl system/tools/aidl/build/tests_1/some_package/sub_package/IFoo.aidl system/tools/aidl/build/tests_1/some_package/sub_package/SubThing.aidl && /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/aidl_hash_gen /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/tools/aidl/build/test-piece-1_interface/dump 4 /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/tools/aidl/build/test-piece-1_interface/dump/.hash
+[ 18% 5741/30695] sed  s/%s/test-piece-1/g  system/tools/aidl/build/message_check_equality.txt  >  /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/tools/aidl/build/test-piece-1_interface/message_check_equality.txt # hash of input list: d79cae77dd095662969b5279ea7701f339806dd8098ab56177561c3cee248230
+[ 18% 5742/30695] //system/tools/aidl/build:test-piece-1_interface export types for test-piece-1/3
+[ 18% 5743/30695] //system/sepolicy/tools:version_policy clang version_policy.c [linux_glibc]
+[ 18% 5744/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/recovery/root/system/lib64/libc.so
+[ 18% 5745/30695] target Prebuilt: libdl.recovery (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libdl.recovery_intermediates/libdl.recovery.so)
+[ 18% 5746/30695] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/lib64/ld-android.so
+[ 18% 5747/30695] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/lib64/libbase.so
+[ 18% 5748/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib64/liblog.so
+[ 18% 5749/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib64/libcutils.so
+[ 18% 5750/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib64/libcrecovery.so
+[ 18% 5751/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib/libc++.so
+[ 18% 5752/30695] target Prebuilt: libm.bootstrap_32 (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj_arm/SHARED_LIBRARIES/libm.bootstrap_intermediates/libm.bootstrap.so)
+[ 18% 5753/30695] Symlink: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/system/lib/libc.so
+[ 18% 5754/30695] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/system/lib/bootstrap/libc.so
+[ 18% 5755/30695] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/lib64/libprotobuf-cpp-full.so
+[ 18% 5756/30695] host Prebuilt: sysprop_cpp (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/obj/EXECUTABLES/sysprop_cpp_intermediates/sysprop_cpp)
+[ 18% 5757/30695] Copy: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/common/obj/JAVA_LIBRARIES/xsdc_intermediates/javalib.jar
+[ 18% 5758/30695] //build/make/tools/aconfig/aconfig:aconfig rustc src/main.rs [linux_glibc]
+[ 18% 5759/30695] rm -rf "/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/frameworks/hardware/interfaces/automotive/power/aidl/android.frameworks.automotive.powerpolicy_interface/dump" && mkdir -p "/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/frameworks/hardware/interfaces/automotive/power/aidl/android.frameworks.automotive.powerpolicy_interface/dump" && /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/aidl --dumpapi -Iframeworks/hardware/interfaces/automotive/power/aidl --structured --stability vintf --out /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/frameworks/hardware/interfaces/automotive/power/aidl/android.frameworks.automotive.powerpolicy_interface/dump frameworks/hardware/interfaces/automotive/power/aidl/android/frameworks/automotive/powerpolicy/CarPowerPolicy.aidl frameworks/hardware/interfaces/automotive/power/aidl/android/frameworks/automotive/powerpolicy/CarPowerPolicyFilter.aidl frameworks/hardware/interfaces/automotive/power/aidl/android/frameworks/automotive/powerpolicy/ICarPowerPolicyChangeCallback.aidl frameworks/hardware/interfaces/automotive/power/aidl/android/frameworks/automotive/powerpolicy/ICarPowerPolicyServer.aidl frameworks/hardware/interfaces/automotive/power/aidl/android/frameworks/automotive/powerpolicy/PowerComponent.aidl && /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/aidl_hash_gen /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/frameworks/hardware/interfaces/automotive/power/aidl/android.frameworks.automotive.powerpolicy_interface/dump 3 /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/frameworks/hardware/interfaces/automotive/power/aidl/android.frameworks.automotive.powerpolicy_interface/dump/.hash
+[ 18% 5760/30695] sed  s/%s/android.frameworks.automotive.powerpolicy/g  system/tools/aidl/build/message_check_equality_frozen.txt  >  /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/frameworks/hardware/interfaces/automotive/power/aidl/android.frameworks.automotive.powerpolicy_interface/message_check_equality.txt # hash of input list: 59fcdaae73664ad06c5a36cda0085df8a4c845c26f9725096ceee755ca874b26
+[ 18% 5761/30695] //frameworks/hardware/interfaces/automotive/power/aidl:android.frameworks.automotive.powerpolicy_interface export types for android.frameworks.automotive.powerpolicy/3
+[ 18% 5762/30695] AIDL CHECK API: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/frameworks/hardware/interfaces/cameraservice/common/aidl/android.frameworks.cameraservice.common_interface/dump against frameworks/hardware/interfaces/cameraservice/common/aidl/aidl_api/android.frameworks.cameraservice.common/current
+[ 18% 5763/30695] Verify frameworks/hardware/interfaces/cameraservice/common/aidl/aidl_api/android.frameworks.cameraservice.common/1 files have not been modified
+[ 18% 5764/30695] AIDL CHECK API: frameworks/hardware/interfaces/cameraservice/common/aidl/aidl_api/android.frameworks.cameraservice.common/current against frameworks/hardware/interfaces/cameraservice/common/aidl/aidl_api/android.frameworks.cameraservice.common/1
+[ 18% 5765/30695] rm -f /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/frameworks/hardware/interfaces/cameraservice/common/aidl/android.frameworks.cameraservice.common_interface/has_development && /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/aidl --checkapi=equal --stability vintf frameworks/hardware/interfaces/cameraservice/common/aidl/aidl_api/android.frameworks.cameraservice.common/1 /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/frameworks/hardware/interfaces/cameraservice/common/aidl/android.frameworks.cameraservice.common_interface/dump 2> /dev/null || ( echo "Interface android.frameworks.cameraservice.common can not be marked \`frozen: true\` because there are changes between the current version and the last frozen version." && exit -1) && echo 0 > /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/frameworks/hardware/interfaces/cameraservice/common/aidl/android.frameworks.cameraservice.common_interface/has_development # hash of input list: b26f34449324583a981212ba55ebbccaffb75b9f74871347d2901b1c8f02caea
+[ 18% 5766/30695] rm -rf "/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/frameworks/hardware/interfaces/cameraservice/device/aidl/android.frameworks.cameraservice.device_interface/dump" && mkdir -p "/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/frameworks/hardware/interfaces/cameraservice/device/aidl/android.frameworks.cameraservice.device_interface/dump" && /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/aidl --dumpapi -Iframeworks/hardware/interfaces/cameraservice/device/aidl -Iframeworks/native/aidl/gui --structured --stability vintf -p/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/frameworks/hardware/interfaces/cameraservice/common/aidl/android.frameworks.cameraservice.common_interface/1/preprocessed.aidl -p/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/common/fmq/aidl/android.hardware.common.fmq_interface/1/preprocessed.aidl -p/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/common/aidl/android.hardware.common_interface/2/preprocessed.aidl --out /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/frameworks/hardware/interfaces/cameraservice/device/aidl/android.frameworks.cameraservice.device_interface/dump frameworks/hardware/interfaces/cameraservice/device/aidl/android/frameworks/cameraservice/device/CameraMetadata.aidl frameworks/hardware/interfaces/cameraservice/device/aidl/android/frameworks/cameraservice/device/CaptureMetadataInfo.aidl frameworks/hardware/interfaces/cameraservice/device/aidl/android/frameworks/cameraservice/device/CaptureRequest.aidl frameworks/hardware/interfaces/cameraservice/device/aidl/android/frameworks/cameraservice/device/CaptureResultExtras.aidl frameworks/hardware/interfaces/cameraservice/device/aidl/android/frameworks/cameraservice/device/ErrorCode.aidl frameworks/hardware/interfaces/cameraservice/device/aidl/android/frameworks/cameraservice/device/ICameraDeviceCallback.aidl frameworks/hardware/interfaces/cameraservice/device/aidl/android/frameworks/cameraservice/device/ICameraDeviceUser.aidl frameworks/hardware/interfaces/cameraservice/device/aidl/android/frameworks/cameraservice/device/OutputConfiguration.aidl frameworks/hardware/interfaces/cameraservice/device/aidl/android/frameworks/cameraservice/device/PhysicalCameraSettings.aidl frameworks/hardware/interfaces/cameraservice/device/aidl/android/frameworks/cameraservice/device/PhysicalCaptureResultInfo.aidl frameworks/hardware/interfaces/cameraservice/device/aidl/android/frameworks/cameraservice/device/SessionConfiguration.aidl frameworks/hardware/interfaces/cameraservice/device/aidl/android/frameworks/cameraservice/device/StreamAndWindowId.aidl frameworks/hardware/interfaces/cameraservice/device/aidl/android/frameworks/cameraservice/device/StreamConfigurationMode.aidl frameworks/hardware/interfaces/cameraservice/device/aidl/android/frameworks/cameraservice/device/SubmitInfo.aidl frameworks/hardware/interfaces/cameraservice/device/aidl/android/frameworks/cameraservice/device/TemplateId.aidl && /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/aidl_hash_gen /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/frameworks/hardware/interfaces/cameraservice/device/aidl/android.frameworks.cameraservice.device_interface/dump 3 /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/frameworks/hardware/interfaces/cameraservice/device/aidl/android.frameworks.cameraservice.device_interface/dump/.hash
+[ 18% 5767/30695] sed  s/%s/android.frameworks.cameraservice.device/g  system/tools/aidl/build/message_check_equality_frozen.txt  >  /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/frameworks/hardware/interfaces/cameraservice/device/aidl/android.frameworks.cameraservice.device_interface/message_check_equality.txt # hash of input list: 59fcdaae73664ad06c5a36cda0085df8a4c845c26f9725096ceee755ca874b26
+[ 18% 5768/30695] //frameworks/hardware/interfaces/cameraservice/device/aidl:android.frameworks.cameraservice.device_interface export types for android.frameworks.cameraservice.device/3
+[ 18% 5769/30695] AIDL CHECK API: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/audio/aidl/android.hardware.audio.common_interface/dump against hardware/interfaces/audio/aidl/aidl_api/android.hardware.audio.common/current
+[ 18% 5770/30695] Verify hardware/interfaces/audio/aidl/aidl_api/android.hardware.audio.common/1 files have not been modified
+[ 18% 5771/30695] Verify hardware/interfaces/audio/aidl/aidl_api/android.hardware.audio.common/2 files have not been modified
+[ 18% 5772/30695] AIDL CHECK API: hardware/interfaces/audio/aidl/aidl_api/android.hardware.audio.common/2 against hardware/interfaces/audio/aidl/aidl_api/android.hardware.audio.common/1
+[ 18% 5773/30695] Verify hardware/interfaces/audio/aidl/aidl_api/android.hardware.audio.common/3 files have not been modified
+[ 18% 5774/30695] AIDL CHECK API: hardware/interfaces/audio/aidl/aidl_api/android.hardware.audio.common/3 against hardware/interfaces/audio/aidl/aidl_api/android.hardware.audio.common/2
+[ 18% 5775/30695] Verify hardware/interfaces/audio/aidl/aidl_api/android.hardware.audio.common/4 files have not been modified
+[ 18% 5776/30695] AIDL CHECK API: hardware/interfaces/audio/aidl/aidl_api/android.hardware.audio.common/4 against hardware/interfaces/audio/aidl/aidl_api/android.hardware.audio.common/3
+[ 18% 5777/30695] AIDL CHECK API: hardware/interfaces/audio/aidl/aidl_api/android.hardware.audio.common/current against hardware/interfaces/audio/aidl/aidl_api/android.hardware.audio.common/4
+[ 18% 5778/30695] rm -f /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/audio/aidl/android.hardware.audio.common_interface/has_development && /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/aidl --checkapi=equal --stability vintf -p/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/hardware/interfaces/media/android.media.audio.common.types_interface/4/preprocessed.aidl hardware/interfaces/audio/aidl/aidl_api/android.hardware.audio.common/4 /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/audio/aidl/android.hardware.audio.common_interface/dump 2> /dev/null || ( echo "Interface android.hardware.audio.common can not be marked \`frozen: true\` because there are changes between the current version and the last frozen version." && exit -1) && echo 0 > /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/audio/aidl/android.hardware.audio.common_interface/has_development # hash of input list: f1239e259aa083afd6ce40f2b9cc292a4cab338b30d9308217806fd296a431b7
+[ 18% 5779/30695] //hardware/interfaces/audio/aidl:android.hardware.audio.common_interface export types for android.hardware.audio.common/3
+[ 18% 5780/30695] rm -rf "/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/audio/aidl/android.hardware.audio.core.sounddose_interface/dump" && mkdir -p "/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/audio/aidl/android.hardware.audio.core.sounddose_interface/dump" && /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/aidl --dumpapi -Ihardware/interfaces/audio/aidl --structured --stability vintf -p/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/hardware/interfaces/media/android.media.audio.common.types_interface/4/preprocessed.aidl --out /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/audio/aidl/android.hardware.audio.core.sounddose_interface/dump hardware/interfaces/audio/aidl/android/hardware/audio/core/sounddose/ISoundDose.aidl && /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/aidl_hash_gen /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/audio/aidl/android.hardware.audio.core.sounddose_interface/dump 3 /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/audio/aidl/android.hardware.audio.core.sounddose_interface/dump/.hash
+[ 18% 5781/30695] sed  s/%s/android.hardware.audio.core.sounddose/g  system/tools/aidl/build/message_check_equality_frozen.txt  >  /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/audio/aidl/android.hardware.audio.core.sounddose_interface/message_check_equality.txt # hash of input list: 59fcdaae73664ad06c5a36cda0085df8a4c845c26f9725096ceee755ca874b26
+[ 18% 5782/30695] //hardware/interfaces/audio/aidl:android.hardware.audio.core.sounddose_interface export types for android.hardware.audio.core.sounddose/3
+[ 18% 5783/30695] rm -rf "/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/audio/aidl/android.hardware.audio.effect_interface/dump" && mkdir -p "/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/audio/aidl/android.hardware.audio.effect_interface/dump" && /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/aidl --dumpapi -Ihardware/interfaces/audio/aidl --structured --stability vintf -p/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/hardware/interfaces/media/android.media.audio.eraser.types_interface/1/preprocessed.aidl -p/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/hardware/interfaces/media/android.media.audio.common.types_interface/4/preprocessed.aidl -p/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/audio/aidl/android.hardware.audio.common_interface/4/preprocessed.aidl -p/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/common/aidl/android.hardware.common_interface/2/preprocessed.aidl -p/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/common/fmq/aidl/android.hardware.common.fmq_interface/1/preprocessed.aidl --out /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/audio/aidl/android.hardware.audio.effect_interface/dump hardware/interfaces/audio/aidl/android/hardware/audio/effect/AcousticEchoCanceler.aidl hardware/interfaces/audio/aidl/android/hardware/audio/effect/AutomaticGainControlV1.aidl hardware/interfaces/audio/aidl/android/hardware/audio/effect/AutomaticGainControlV2.aidl hardware/interfaces/audio/aidl/android/hardware/audio/effect/BassBoost.aidl hardware/interfaces/audio/aidl/android/hardware/audio/effect/Capability.aidl hardware/interfaces/audio/aidl/android/hardware/audio/effect/CommandId.aidl hardware/interfaces/audio/aidl/android/hardware/audio/effect/DefaultExtension.aidl hardware/interfaces/audio/aidl/android/hardware/audio/effect/Descriptor.aidl hardware/interfaces/audio/aidl/android/hardware/audio/effect/Downmix.aidl hardware/interfaces/audio/aidl/android/hardware/audio/effect/DynamicsProcessing.aidl hardware/interfaces/audio/aidl/android/hardware/audio/effect/EnvironmentalReverb.aidl hardware/interfaces/audio/aidl/android/hardware/audio/effect/Equalizer.aidl hardware/interfaces/audio/aidl/android/hardware/audio/effect/Eraser.aidl hardware/interfaces/audio/aidl/android/hardware/audio/effect/Flags.aidl hardware/interfaces/audio/aidl/android/hardware/audio/effect/HapticGenerator.aidl hardware/interfaces/audio/aidl/android/hardware/audio/effect/IEffect.aidl hardware/interfaces/audio/aidl/android/hardware/audio/effect/IFactory.aidl hardware/interfaces/audio/aidl/android/hardware/audio/effect/LoudnessEnhancer.aidl hardware/interfaces/audio/aidl/android/hardware/audio/effect/NoiseSuppression.aidl hardware/interfaces/audio/aidl/android/hardware/audio/effect/Parameter.aidl hardware/interfaces/audio/aidl/android/hardware/audio/effect/PresetReverb.aidl hardware/interfaces/audio/aidl/android/hardware/audio/effect/Processing.aidl hardware/interfaces/audio/aidl/android/hardware/audio/effect/Range.aidl hardware/interfaces/audio/aidl/android/hardware/audio/effect/Spatializer.aidl hardware/interfaces/audio/aidl/android/hardware/audio/effect/State.aidl hardware/interfaces/audio/aidl/android/hardware/audio/effect/VendorExtension.aidl hardware/interfaces/audio/aidl/android/hardware/audio/effect/Virtualizer.aidl hardware/interfaces/audio/aidl/android/hardware/audio/effect/Visualizer.aidl hardware/interfaces/audio/aidl/android/hardware/audio/effect/Volume.aidl && /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/aidl_hash_gen /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/audio/aidl/android.hardware.audio.effect_interface/dump 3 /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/audio/aidl/android.hardware.audio.effect_interface/dump/.hash
+[ 18% 5784/30695] sed  s/%s/android.hardware.audio.effect/g  system/tools/aidl/build/message_check_equality_frozen.txt  >  /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/audio/aidl/android.hardware.audio.effect_interface/message_check_equality.txt # hash of input list: 59fcdaae73664ad06c5a36cda0085df8a4c845c26f9725096ceee755ca874b26
+[ 18% 5785/30695] //hardware/interfaces/audio/aidl:android.hardware.audio.effect_interface export types for android.hardware.audio.effect/3
+[ 18% 5786/30695] rm -rf "/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/biometrics/common/aidl/android.hardware.biometrics.common_interface/dump" && mkdir -p "/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/biometrics/common/aidl/android.hardware.biometrics.common_interface/dump" && /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/aidl --dumpapi -Ihardware/interfaces/biometrics/common/aidl --structured --stability vintf --out /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/biometrics/common/aidl/android.hardware.biometrics.common_interface/dump hardware/interfaces/biometrics/common/aidl/android/hardware/biometrics/common/AuthenticateReason.aidl hardware/interfaces/biometrics/common/aidl/android/hardware/biometrics/common/CommonProps.aidl hardware/interfaces/biometrics/common/aidl/android/hardware/biometrics/common/ComponentInfo.aidl hardware/interfaces/biometrics/common/aidl/android/hardware/biometrics/common/DisplayState.aidl hardware/interfaces/biometrics/common/aidl/android/hardware/biometrics/common/FoldState.aidl hardware/interfaces/biometrics/common/aidl/android/hardware/biometrics/common/ICancellationSignal.aidl hardware/interfaces/biometrics/common/aidl/android/hardware/biometrics/common/OperationContext.aidl hardware/interfaces/biometrics/common/aidl/android/hardware/biometrics/common/OperationReason.aidl hardware/interfaces/biometrics/common/aidl/android/hardware/biometrics/common/OperationState.aidl hardware/interfaces/biometrics/common/aidl/android/hardware/biometrics/common/SensorStrength.aidl hardware/interfaces/biometrics/common/aidl/android/hardware/biometrics/common/WakeReason.aidl && /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/aidl_hash_gen /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/biometrics/common/aidl/android.hardware.biometrics.common_interface/dump 4 /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/biometrics/common/aidl/android.hardware.biometrics.common_interface/dump/.hash
+[ 18% 5787/30695] sed  s/%s/android.hardware.biometrics.common/g  system/tools/aidl/build/message_check_equality_frozen.txt  >  /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/biometrics/common/aidl/android.hardware.biometrics.common_interface/message_check_equality.txt # hash of input list: 59fcdaae73664ad06c5a36cda0085df8a4c845c26f9725096ceee755ca874b26
+[ 18% 5788/30695] //hardware/interfaces/biometrics/common/aidl:android.hardware.biometrics.common_interface export types for android.hardware.biometrics.common/4
+[ 18% 5789/30695] //hardware/interfaces/boot/1.0:android.hardware.boot@1.0 generate toc android.hardware.boot@1.0.so [arm]
+[ 18% 5790/30695] //hardware/interfaces/boot/1.1:android.hardware.boot@1.1 strip android.hardware.boot@1.1.so
+[ 18% 5791/30695] //hardware/interfaces/boot/1.1:android.hardware.boot@1.1 clang++ android/hardware/boot/1.1/BootControlAll.cpp [arm]
+[ 18% 5792/30695] //hardware/interfaces/boot/1.1:android.hardware.boot@1.1 clang++ android/hardware/boot/1.1/types.cpp [arm]
+[ 18% 5793/30695] AIDL CHECK API: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/camera/common/aidl/android.hardware.camera.common_interface/dump against hardware/interfaces/camera/common/aidl/aidl_api/android.hardware.camera.common/current
+[ 18% 5794/30695] Verify hardware/interfaces/camera/common/aidl/aidl_api/android.hardware.camera.common/1 files have not been modified
+[ 18% 5795/30695] AIDL CHECK API: hardware/interfaces/camera/common/aidl/aidl_api/android.hardware.camera.common/current against hardware/interfaces/camera/common/aidl/aidl_api/android.hardware.camera.common/1
+[ 18% 5796/30695] rm -f /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/camera/common/aidl/android.hardware.camera.common_interface/has_development && /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/aidl --checkapi=equal --stability vintf hardware/interfaces/camera/common/aidl/aidl_api/android.hardware.camera.common/1 /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/camera/common/aidl/android.hardware.camera.common_interface/dump 2> /dev/null || ( echo "Interface android.hardware.camera.common can not be marked \`frozen: true\` because there are changes between the current version and the last frozen version." && exit -1) && echo 0 > /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/camera/common/aidl/android.hardware.camera.common_interface/has_development # hash of input list: 84f0bf3aa1cb522dd403f07a645b40302d828f2a150f87acec9bb286966d5f93
 == out/error.log
