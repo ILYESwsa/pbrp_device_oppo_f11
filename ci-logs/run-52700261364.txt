@@ -1,200 +1,258 @@
-== Wed Dec 30 09:31:39 UTC 2026 run=52700261364 sha=4c1d11459081ed38715ab4bd619288daa8455172
+== Wed Dec 30 09:33:40 UTC 2026 run=52700261364 sha=4c1d11459081ed38715ab4bd619288daa8455172
                total        used        free      shared  buff/cache   available
-Mem:           15988        9910        4027          16        2051        5711
-Swap:          28671         235       28436
-/dev/root       146G  113G   33G  78% /
+Mem:           15988        7767         377          16        7844        7857
+Swap:          28671         228       28443
+/dev/root       146G  114G   33G  78% /
 == oom/kill messages
 == last 250 lines of build.log
-fatal: not a git repository (or any of the parent directories): .git
-08:32:55 ************************************************************
-08:32:55 You are building on a machine with 15.6GB of RAM
-08:32:55 
-08:32:55 The minimum required amount of free memory is around 16GB,
-08:32:55 and even with that, some configurations may not work.
-08:32:55 
-08:32:55 If you run into segfaults or other errors, try reducing your
-08:32:55 -j value.
-08:32:55 ************************************************************
-Running product configuration...
-fatal: not a git repository (or any of the parent directories): .git
-============================================
-PLATFORM_VERSION_CODENAME=REL
-PLATFORM_VERSION=16
-TARGET_PRODUCT=twrp_CPH1911
-TARGET_BUILD_VARIANT=eng
-TARGET_ARCH=arm64
-TARGET_ARCH_VARIANT=armv8-a
-TARGET_CPU_VARIANT=generic
-TARGET_2ND_ARCH=arm
-TARGET_2ND_ARCH_VARIANT=armv8-a
-TARGET_2ND_CPU_VARIANT=generic
-HOST_OS=linux
-HOST_OS_EXTRA=Linux-6.8.0-1077-azure-x86_64-Ubuntu-22.04.5-LTS
-HOST_CROSS_OS=windows
-BUILD_ID=BP2A.250605.031.A2
-OUT_DIR=/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out
-SOONG_ONLY=false
-============================================
-[100% 1/1] bootstrap blueprint
-Running globs...
-[100% 2/2] analyzing Android.bp files and generating ninja file at /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/build.twrp_CPH1911.ninja
-Warning: Module 'CameraExtensionsProxy' depends on non-existing optional_uses_libs 'androidx.camera.extensions.impl'
-Warning: Module 'androidx.test.uiautomator_uiautomator' depends on non-existing optional_uses_libs 'com.android.extensions.xr'
-Warning: Module 'androidx.wear_wear' depends on non-existing optional_uses_libs 'wear-sdk'
-Warning: Module 'androidx.wear.compose_compose-foundation' depends on non-existing optional_uses_libs 'wear-sdk'
-Warning: Module 'androidx.wear.watchface_watchface-complications-data' depends on non-existing optional_uses_libs 'wear-sdk'
-Warning: Module 'androidx.wear.watchface_watchface' depends on non-existing optional_uses_libs 'wear-sdk'
-Warning: Module 'androidx.wear.watchface_watchface-complications-data-source' depends on non-existing optional_uses_libs 'wear-sdk'
-wildcard(/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/clean_steps.mk) was changed, regenerating...
-fatal: not a git repository (or any of the parent directories): .git
-$(shell find device/oppo/CPH1911/recovery/root -type f) was changed, regenerating...
-[100% 3/3] initializing legacy Make module parser ...
-fatal: not a git repository (or any of the parent directories): .git
-[ 25% 4/16] including /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/installs-twrp_CPH1911.mk ...
-[ 31% 5/16] including /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/Android-twrp_CPH1911.mk ...
-[ 37% 6/16] including build/make/target/board/android-info.mk ...
-[ 43% 7/16] including art/Android.mk ...
-[ 50% 8/16] including bootable/recovery/Android.mk ...
-bootable/recovery/aera_build.mk:687: warning: "OF_MISCELLANEOUS_ROOT_DIRECTORY" is used. This is EXPERIMENTAL. Ensure that "/sdcard" will ALWAYS be accessible on the device
-bootable/recovery/aera_build.mk:919: warning: The wlan features will be enabled. You need to provide (and load and manage) your WiFi drivers in your device tree
-warning: Not a git repository. Use --no-index to compare two paths outside a working tree
-usage: git diff --no-index [<options>] <path> <path> [<pathspec>...]
-
-Diff output format options
-    -p, --patch           generate patch
-    -s, --no-patch        suppress diff output
-    -u                    generate patch
-    -U, --unified[=<n>]   generate diffs with <n> lines context
-    -W, --[no-]function-context
-                          generate diffs with <n> lines context
-    --raw                 generate the diff in raw format
-    --patch-with-raw      synonym for '-p --raw'
-    --patch-with-stat     synonym for '-p --stat'
-    --numstat             machine friendly --stat
-    --shortstat           output only the last line of --stat
-    -X, --dirstat[=<param1>,<param2>...]
-                          output the distribution of relative amount of changes for each sub-directory
-    --cumulative          synonym for --dirstat=cumulative
-    --dirstat-by-file[=<param1>,<param2>...]
-                          synonym for --dirstat=files,<param1>,<param2>...
-    --check               warn if changes introduce conflict markers or whitespace errors
-    --summary             condensed summary such as creations, renames and mode changes
-    --name-only           show only names of changed files
-    --name-status         show only names and status of changed files
-    --stat[=<width>[,<name-width>[,<count>]]]
-                          generate diffstat
-    --stat-width <width>  generate diffstat with a given width
-    --stat-name-width <width>
-                          generate diffstat with a given name width
-    --stat-graph-width <width>
-                          generate diffstat with a given graph width
-    --stat-count <count>  generate diffstat with limited lines
-    --[no-]compact-summary
-                          generate compact summary in diffstat
-    --binary              output a binary diff that can be applied
-    --[no-]full-index     show full pre- and post-image object names on the "index" lines
-    --[no-]color[=<when>] show colored diff
-    --ws-error-highlight <kind>
-                          highlight whitespace errors in the 'context', 'old' or 'new' lines in the diff
-    -z                    do not munge pathnames and use NULs as output field terminators in --raw or --numstat
-    --[no-]abbrev[=<n>]   use <n> digits to display object names
-    --src-prefix <prefix> show the given source prefix instead of "a/"
-    --dst-prefix <prefix> show the given destination prefix instead of "b/"
-    --line-prefix <prefix>
-                          prepend an additional prefix to every line of output
-    --no-prefix           do not show any source or destination prefix
-    --default-prefix      use default prefixes a/ and b/
-    --inter-hunk-context <n>
-                          show context between diff hunks up to the specified number of lines
-    --output-indicator-new <char>
-                          specify the character to indicate a new line instead of '+'
-    --output-indicator-old <char>
-                          specify the character to indicate an old line instead of '-'
-    --output-indicator-context <char>
-                          specify the character to indicate a context instead of ' '
-
-Diff rename options
-    -B, --break-rewrites[=<n>[/<m>]]
-                          break complete rewrite changes into pairs of delete and create
-    -M, --find-renames[=<n>]
-                          detect renames
-    -D, --irreversible-delete
-                          omit the preimage for deletes
-    -C, --find-copies[=<n>]
-                          detect copies
-    --[no-]find-copies-harder
-                          use unmodified files as source to find copies
-    --no-renames          disable rename detection
-    --[no-]rename-empty   use empty blobs as rename source
-    --[no-]follow         continue listing the history of a file beyond renames
-    -l <n>                limit to cheap rename/copy detection if the number of rename/copy targets exceeds this value
-
-Diff algorithm options
-    --minimal             produce the smallest possible diff
-    -w, --ignore-all-space
-                          ignore whitespace when comparing lines
-    -b, --ignore-space-change
-                          ignore changes in amount of whitespace
-    --ignore-space-at-eol ignore changes in whitespace at EOL
-    --ignore-cr-at-eol    ignore carrier-return at the end of line
-    --ignore-blank-lines  ignore changes whose lines are all blank
-    -I, --[no-]ignore-matching-lines <regex>
-                          ignore changes whose all lines match <regex>
-    --[no-]indent-heuristic
-                          heuristic to shift diff hunk boundaries for easy reading
-    --patience            generate diff using the "patience diff" algorithm
-    --histogram           generate diff using the "histogram diff" algorithm
-    --diff-algorithm <algorithm>
-                          choose a diff algorithm
-    --anchored <text>     generate diff using the "anchored diff" algorithm
-    --word-diff[=<mode>]  show word diff, using <mode> to delimit changed words
-    --word-diff-regex <regex>
-                          use <regex> to decide what a word is
-    --color-words[=<regex>]
-                          equivalent to --word-diff=color --word-diff-regex=<regex>
-    --[no-]color-moved[=<mode>]
-                          moved lines of code are colored differently
-    --[no-]color-moved-ws <mode>
-                          how white spaces are ignored in --color-moved
-
-Other diff options
-    --[no-]relative[=<prefix>]
-                          when run from subdir, exclude changes outside and show relative paths
-    -a, --[no-]text       treat all files as text
-    -R                    swap two inputs, reverse the diff
-    --[no-]exit-code      exit with 1 if there were differences, 0 otherwise
-    --[no-]quiet          disable all output of the program
-    --[no-]ext-diff       allow an external diff helper to be executed
-    --[no-]textconv       run external text conversion filters when comparing binary files
-    --ignore-submodules[=<when>]
-                          ignore changes to submodules in the diff generation
-    --submodule[=<format>]
-                          specify how differences in submodules are shown
-    --ita-invisible-in-index
-                          hide 'git add -N' entries from the index
-    --ita-visible-in-index
-                          treat 'git add -N' entries as real in the index
-    -S <string>           look for differences that change the number of occurrences of the specified string
-    -G <regex>            look for differences that change the number of occurrences of the specified regex
-    --pickaxe-all         show all changes in the changeset with -S or -G
-    --pickaxe-regex       treat <string> in -S as extended POSIX regular expression
-    -O <file>             control the order in which files appear in the output
-    --rotate-to <path>    show the change in the specified path first
-    --skip-to <path>      skip the output to the specified path
-    --find-object <object-id>
-                          look for differences that change the number of occurrences of the specified object
-    --diff-filter [(A|C|D|M|R|T|U|X|B)...[*]]
-                          select files by diff type
-    --max-depth <depth>   maximum tree depth to recurse
-    --output <file>       output to a specific file
-
-bootable/recovery/prebuilt/Android.mk:486: warning: vendor_hw:  bootable/recovery/prebuilt/relink.sh /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/vendor/bin/hw 
-bootable/recovery/orscmd/../aera_build.mk:687: warning: "OF_MISCELLANEOUS_ROOT_DIRECTORY" is used. This is EXPERIMENTAL. Ensure that "/sdcard" will ALWAYS be accessible on the device
-bootable/recovery/orscmd/../aera_build.mk:919: warning: The wlan features will be enabled. You need to provide (and load and manage) your WiFi drivers in your device tree
-[ 56% 9/16] including device/oppo/CPH1911/Android.mk ...
-[ 62% 10/16] including device/qcom/twrp-common/Android.mk ...
-[ 68% 11/16] including external/magisk-prebuilt/Android.mk ...
-[ 75% 12/16] including hardware/qcom/wlan/Android.mk ...
-[ 81% 13/16] including vendor/twrp/Android.mk ...
-[ 87% 14/16] including /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/late-twrp_CPH1911.mk ...
+[  0% 114/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/map_field.cc [linux_glibc]
+[  0% 115/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/message.cc [linux_glibc]
+[  0% 116/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/reflection_ops.cc [linux_glibc]
+[  0% 117/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/service.cc [linux_glibc]
+[  0% 118/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/source_context.pb.cc [linux_glibc]
+[  0% 119/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/struct.pb.cc [linux_glibc]
+[  0% 120/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/stubs/substitute.cc [linux_glibc]
+[  0% 121/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/text_format.cc [linux_glibc]
+[  0% 122/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/timestamp.pb.cc [linux_glibc]
+[  0% 123/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/type.pb.cc [linux_glibc]
+[  0% 124/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/unknown_field_set.cc [linux_glibc]
+[  0% 125/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/util/delimited_message_util.cc [linux_glibc]
+[  0% 126/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/util/field_comparator.cc [linux_glibc]
+[  0% 127/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/util/field_mask_util.cc [linux_glibc]
+[  0% 128/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/util/internal/datapiece.cc [linux_glibc]
+[  0% 129/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/util/internal/default_value_objectwriter.cc [linux_glibc]
+[  0% 130/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/util/internal/error_listener.cc [linux_glibc]
+[  0% 131/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/util/internal/field_mask_utility.cc [linux_glibc]
+[  0% 132/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/util/internal/json_escaping.cc [linux_glibc]
+[  0% 133/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/util/internal/json_objectwriter.cc [linux_glibc]
+[  0% 134/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/util/internal/json_stream_parser.cc [linux_glibc]
+[  0% 135/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/util/internal/object_writer.cc [linux_glibc]
+[  0% 136/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/util/internal/proto_writer.cc [linux_glibc]
+[  0% 137/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/util/internal/protostream_objectsource.cc [linux_glibc]
+[  0% 138/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/util/internal/protostream_objectwriter.cc [linux_glibc]
+[  0% 139/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/util/internal/type_info.cc [linux_glibc]
+[  0% 140/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/util/internal/utility.cc [linux_glibc]
+[  0% 141/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/util/json_util.cc [linux_glibc]
+[  0% 142/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/util/message_differencer.cc [linux_glibc]
+[  0% 143/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/util/time_util.cc [linux_glibc]
+[  0% 144/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/util/type_resolver_util.cc [linux_glibc]
+[  0% 145/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/wire_format.cc [linux_glibc]
+[  0% 146/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/wrappers.pb.cc [linux_glibc]
+[  0% 147/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/code_generator.cc [linux_glibc]
+[  0% 148/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/command_line_interface.cc [linux_glibc]
+[  0% 149/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/cpp/enum.cc [linux_glibc]
+[  0% 150/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/cpp/enum_field.cc [linux_glibc]
+[  0% 151/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/cpp/extension.cc [linux_glibc]
+[  0% 152/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/cpp/field.cc [linux_glibc]
+[  0% 153/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/cpp/file.cc [linux_glibc]
+[  0% 154/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/cpp/generator.cc [linux_glibc]
+[  0% 155/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/cpp/helpers.cc [linux_glibc]
+[  0% 156/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/cpp/map_field.cc [linux_glibc]
+[  0% 157/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/cpp/message.cc [linux_glibc]
+[  0% 158/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/cpp/message_field.cc [linux_glibc]
+[  0% 159/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/cpp/padding_optimizer.cc [linux_glibc]
+[  0% 160/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/cpp/parse_function_generator.cc [linux_glibc]
+[  0% 161/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/cpp/primitive_field.cc [linux_glibc]
+[  0% 162/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/cpp/service.cc [linux_glibc]
+[  0% 163/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/cpp/string_field.cc [linux_glibc]
+[  0% 164/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/csharp/csharp_doc_comment.cc [linux_glibc]
+[  0% 165/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/csharp/csharp_enum.cc [linux_glibc]
+[  0% 166/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/csharp/csharp_enum_field.cc [linux_glibc]
+[  0% 167/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/csharp/csharp_field_base.cc [linux_glibc]
+[  0% 168/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/csharp/csharp_generator.cc [linux_glibc]
+[  0% 169/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/csharp/csharp_helpers.cc [linux_glibc]
+[  0% 170/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/csharp/csharp_map_field.cc [linux_glibc]
+[  0% 171/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/csharp/csharp_message.cc [linux_glibc]
+[  0% 172/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/csharp/csharp_message_field.cc [linux_glibc]
+[  0% 173/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/csharp/csharp_primitive_field.cc [linux_glibc]
+[  0% 174/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/csharp/csharp_reflection_class.cc [linux_glibc]
+[  0% 175/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/csharp/csharp_repeated_enum_field.cc [linux_glibc]
+[  0% 176/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/csharp/csharp_repeated_message_field.cc [linux_glibc]
+[  0% 177/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/csharp/csharp_repeated_primitive_field.cc [linux_glibc]
+[  0% 178/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/csharp/csharp_source_generator_base.cc [linux_glibc]
+[  0% 179/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/csharp/csharp_wrapper_field.cc [linux_glibc]
+[  0% 180/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/context.cc [linux_glibc]
+[  0% 181/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/doc_comment.cc [linux_glibc]
+[  0% 182/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/enum.cc [linux_glibc]
+[  0% 183/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/enum_field.cc [linux_glibc]
+[  0% 184/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/enum_field_lite.cc [linux_glibc]
+[  0% 185/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/enum_lite.cc [linux_glibc]
+[  0% 186/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/extension.cc [linux_glibc]
+[  0% 187/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/extension_lite.cc [linux_glibc]
+[  0% 188/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/field.cc [linux_glibc]
+[  0% 189/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/file.cc [linux_glibc]
+[  0% 190/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/generator.cc [linux_glibc]
+[  0% 191/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/generator_factory.cc [linux_glibc]
+[  0% 192/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/helpers.cc [linux_glibc]
+[  0% 193/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/kotlin_generator.cc [linux_glibc]
+[  0% 194/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/map_field.cc [linux_glibc]
+[  0% 195/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/map_field_lite.cc [linux_glibc]
+[  0% 196/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/message.cc [linux_glibc]
+[  0% 197/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/message_builder.cc [linux_glibc]
+[  0% 198/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/message_builder_lite.cc [linux_glibc]
+[  0% 199/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/message_field.cc [linux_glibc]
+[  0% 200/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/message_field_lite.cc [linux_glibc]
+[  0% 201/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/message_lite.cc [linux_glibc]
+[  0% 202/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/name_resolver.cc [linux_glibc]
+[  0% 203/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/primitive_field.cc [linux_glibc]
+[  0% 204/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/primitive_field_lite.cc [linux_glibc]
+[  0% 205/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/service.cc [linux_glibc]
+[  0% 206/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/shared_code_generator.cc [linux_glibc]
+[  0% 207/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/string_field.cc [linux_glibc]
+[  0% 208/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/string_field_lite.cc [linux_glibc]
+[  0% 209/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/objectivec/objectivec_enum.cc [linux_glibc]
+[  0% 210/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/objectivec/objectivec_enum_field.cc [linux_glibc]
+[  0% 211/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/objectivec/objectivec_extension.cc [linux_glibc]
+[  0% 212/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/objectivec/objectivec_field.cc [linux_glibc]
+[  0% 213/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/objectivec/objectivec_file.cc [linux_glibc]
+[  0% 214/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/objectivec/objectivec_generator.cc [linux_glibc]
+[  0% 215/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/objectivec/objectivec_helpers.cc [linux_glibc]
+[  0% 216/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/objectivec/objectivec_map_field.cc [linux_glibc]
+[  0% 217/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/objectivec/objectivec_message.cc [linux_glibc]
+[  0% 218/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/objectivec/objectivec_message_field.cc [linux_glibc]
+[  0% 219/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/objectivec/objectivec_oneof.cc [linux_glibc]
+[  0% 220/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/objectivec/objectivec_primitive_field.cc [linux_glibc]
+[  0% 221/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/php/php_generator.cc [linux_glibc]
+[  0% 222/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/plugin.cc [linux_glibc]
+[  0% 223/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/plugin.pb.cc [linux_glibc]
+[  0% 224/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/python/generator.cc [linux_glibc]
+[  0% 225/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/python/helpers.cc [linux_glibc]
+[  0% 226/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/python/pyi_generator.cc [linux_glibc]
+[  0% 227/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/ruby/ruby_generator.cc [linux_glibc]
+[  0% 228/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/subprocess.cc [linux_glibc]
+[  0% 229/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/zip_writer.cc [linux_glibc]
+[  0% 230/30695] //external/rust/android-crates-io/crates/regex:libregex rustc src/lib.rs [linux_glibc]
+[  0% 231/30695] //external/zlib:libz clang adler32.c [linux_glibc]
+[  0% 232/30695] //external/zlib:libz clang adler32_simd.c [linux_glibc]
+[  0% 233/30695] //external/zlib:libz clang compress.c [linux_glibc]
+[  0% 234/30695] //external/zlib:libz clang cpu_features.c [linux_glibc]
+[  0% 235/30695] //external/zlib:libz clang crc32.c [linux_glibc]
+[  0% 236/30695] //external/zlib:libz clang crc32_simd.c [linux_glibc]
+[  0% 237/30695] //external/zlib:libz clang crc_folding.c [linux_glibc]
+[  0% 238/30695] //external/zlib:libz clang deflate.c [linux_glibc]
+[  0% 239/30695] //external/zlib:libz clang gzclose.c [linux_glibc]
+[  0% 240/30695] //external/zlib:libz clang gzlib.c [linux_glibc]
+[  0% 241/30695] //external/zlib:libz clang gzread.c [linux_glibc]
+[  0% 242/30695] //external/zlib:libz clang gzwrite.c [linux_glibc]
+[  0% 243/30695] //external/zlib:libz clang infback.c [linux_glibc]
+[  0% 244/30695] //external/zlib:libz clang inffast.c [linux_glibc]
+[  0% 245/30695] //external/zlib:libz clang inflate.c [linux_glibc]
+[  0% 246/30695] //external/zlib:libz clang inftrees.c [linux_glibc]
+[  0% 247/30695] //external/zlib:libz clang trees.c [linux_glibc]
+[  0% 248/30695] //external/zlib:libz clang uncompr.c [linux_glibc]
+[  0% 249/30695] //external/zlib:libz clang zutil.c [linux_glibc]
+[  0% 250/30695] //external/protobuf:aprotoc clang++ src/google/protobuf/compiler/main.cc [linux_glibc]
+[  0% 251/30695] compile /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/go/dep_fixer/linux_glibc_x86_64/obj/dep_fixer.a
+[  0% 252/30695] //system/logging/liblog:liblog link liblog.so
+[  0% 253/30695] //external/protobuf:libprotoc static link libprotoc.a [linux_glibc]
+[  0% 254/30695] //external/zlib:libz static link libz.a [linux_glibc]
+[  0% 255/30695] //external/protobuf:aprotoc link aprotoc [linux_glibc]
+[  0% 256/30695] //external/rust/android-crates-io/crates/protobuf:libprotobuf rustc src/lib.rs [linux_glibc]
+[  0% 257/30695] link /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/go/dep_fixer/linux_glibc_x86_64/obj/dep_fixer
+[  0% 258/30695] //external/fmtlib:fmtlib clang++ src/format.cc
+[  0% 259/30695] //system/tools/aidl:libaidl-common raw yacc.sbox.textproto [linux_glibc]
+[  0% 260/30695] //system/logging/liblog:liblog strip liblog.so
+[  0% 261/30695] host Prebuilt: dep_fixer (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/obj/EXECUTABLES/dep_fixer_intermediates/dep_fixer)
+[  0% 262/30695] host Prebuilt: aprotoc (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/obj/EXECUTABLES/aprotoc_intermediates/aprotoc)
+[  0% 263/30695] //external/fmtlib:fmtlib static link fmtlib.a
+[  0% 264/30695] //system/tools/aidl:libaidl-common gen yacc [linux_glibc]
+[  0% 265/30695] //system/libbase:libbase clang++ abi_compatibility.cpp
+[  0% 266/30695] //system/libbase:libbase clang++ chrono_utils.cpp
+[  0% 267/30695] //system/libbase:libbase clang++ cmsg.cpp
+[  0% 268/30695] //system/libbase:libbase clang++ file.cpp
+[  0% 269/30695] //system/libbase:libbase clang++ hex.cpp
+[  0% 270/30695] //system/libbase:libbase clang++ logging.cpp
+[  0% 271/30695] //system/libbase:libbase clang++ mapped_file.cpp
+[  0% 272/30695] //system/libbase:libbase clang++ parsebool.cpp
+[  0% 273/30695] //system/libbase:libbase clang++ parsenetaddress.cpp
+[  0% 274/30695] //system/libbase:libbase clang++ posix_strerror_r.cpp
+[  0% 275/30695] //system/libbase:libbase clang++ process.cpp
+[  0% 276/30695] //system/libbase:libbase clang++ properties.cpp
+[  0% 277/30695] //system/libbase:libbase clang++ result.cpp
+[  0% 278/30695] //system/libbase:libbase clang++ stringprintf.cpp
+[  0% 279/30695] //system/libbase:libbase clang++ strings.cpp
+[  0% 280/30695] //system/libbase:libbase clang++ threads.cpp
+[  0% 281/30695] //system/libbase:libbase clang++ test_utils.cpp
+[  0% 282/30695] //system/libbase:libbase clang++ errors_unix.cpp
+[  0% 283/30695] //bionic/libdl:libdl_android generate stubs libdl_android.map.txt
+[  0% 284/30695] //system/logging/liblog:liblog generate toc liblog.so
+[  0% 285/30695] //external/rust/android-crates-io/crates/thiserror:libthiserror rustc src/lib.rs
+[  0% 286/30695] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/dep_fixer
+[  0% 287/30695] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/aprotoc
+[  0% 288/30695] //system/tools/aidl:libaidl-common lex aidl_language_l.ll [linux_glibc]
+[  0% 289/30695] //system/libbase:libbase link libbase.so
+[  0% 290/30695] //external/rust/android-crates-io/crates/bytes:libbytes rustc src/lib.rs
+[  0% 291/30695] //bionic/libdl:libdl_android clang stub.c
+[  0% 292/30695] //external/rust/android-crates-io/crates/once_cell:libonce_cell rustc src/lib.rs
+[  0% 293/30695] //external/rust/android-crates-io/crates/protobuf:libprotobuf cp out
+[  0% 294/30695] //external/rust/android-crates-io/crates/protobuf-support:libprotobuf_support rustc src/lib.rs
+[  0% 295/30695] compile /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/go/bssl_ar/linux_glibc_x86_64/pkg/boringssl.googlesource.com/boringssl/util/ar.a
+[  0% 296/30695] compile /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/go/bssl_fipscommon/linux_glibc_x86_64/pkg/boringssl.googlesource.com/boringssl/util/fipstools/fipscommon.a
+[  0% 297/30695] //external/fmtlib:fmtlib clang++ src/format.cc [linux_glibc]
+[  0% 298/30695] //system/tools/aidl:libaidl-common clang++ aidl_checkapi.cpp [linux_glibc]
+[  0% 299/30695] //system/tools/aidl:libaidl-common clang++ aidl_const_expressions.cpp [linux_glibc]
+[  0% 300/30695] //system/tools/aidl:libaidl-common clang++ aidl_dumpapi.cpp [linux_glibc]
+[  0% 301/30695] //system/tools/aidl:libaidl-common clang++ lex/system/tools/aidl/aidl_language_l.cpp [linux_glibc]
+[  0% 302/30695] //system/tools/aidl:libaidl-common clang++ yacc/system/tools/aidl/aidl_language_y.cpp [linux_glibc]
+[  0% 303/30695] //system/tools/aidl:libaidl-common clang++ aidl_language.cpp [linux_glibc]
+[  0% 304/30695] //system/tools/aidl:libaidl-common clang++ aidl_to_common.cpp [linux_glibc]
+[  0% 305/30695] //system/tools/aidl:libaidl-common clang++ aidl_to_cpp_common.cpp [linux_glibc]
+[  0% 306/30695] //system/tools/aidl:libaidl-common clang++ aidl_to_cpp.cpp [linux_glibc]
+[  1% 307/30695] //system/tools/aidl:libaidl-common clang++ aidl_to_java.cpp [linux_glibc]
+[  1% 308/30695] //system/tools/aidl:libaidl-common clang++ aidl_to_ndk.cpp [linux_glibc]
+[  1% 309/30695] //system/tools/aidl:libaidl-common clang++ aidl_to_rust.cpp [linux_glibc]
+[  1% 310/30695] //system/tools/aidl:libaidl-common clang++ aidl_typenames.cpp [linux_glibc]
+[  1% 311/30695] //system/tools/aidl:libaidl-common clang++ aidl.cpp [linux_glibc]
+[  1% 312/30695] //system/tools/aidl:libaidl-common clang++ ast_java.cpp [linux_glibc]
+[  1% 313/30695] //system/tools/aidl:libaidl-common clang++ check_valid.cpp [linux_glibc]
+[  1% 314/30695] //system/tools/aidl:libaidl-common clang++ code_writer.cpp [linux_glibc]
+[  1% 315/30695] //system/tools/aidl:libaidl-common clang++ comments.cpp [linux_glibc]
+[  1% 316/30695] //system/tools/aidl:libaidl-common clang++ diagnostics.cpp [linux_glibc]
+[  1% 317/30695] //system/tools/aidl:libaidl-common clang++ generate_aidl_mappings.cpp [linux_glibc]
+[  1% 318/30695] //system/tools/aidl:libaidl-common clang++ generate_cpp.cpp [linux_glibc]
+[  1% 319/30695] //system/tools/aidl:libaidl-common clang++ generate_cpp_analyzer.cpp [linux_glibc]
+[  1% 320/30695] //system/tools/aidl:libaidl-common clang++ generate_java_binder.cpp [linux_glibc]
+[  1% 321/30695] //system/tools/aidl:libaidl-common clang++ generate_java.cpp [linux_glibc]
+[  1% 322/30695] //system/tools/aidl:libaidl-common clang++ generate_ndk.cpp [linux_glibc]
+[  1% 323/30695] //system/tools/aidl:libaidl-common clang++ generate_rust.cpp [linux_glibc]
+[  1% 324/30695] //system/tools/aidl:libaidl-common clang++ import_resolver.cpp [linux_glibc]
+[  1% 325/30695] //system/tools/aidl:libaidl-common clang++ io_delegate.cpp [linux_glibc]
+[  1% 326/30695] //system/tools/aidl:libaidl-common clang++ location.cpp [linux_glibc]
+[  1% 327/30695] //system/tools/aidl:libaidl-common clang++ logging.cpp [linux_glibc]
+[  1% 328/30695] //system/tools/aidl:libaidl-common clang++ options.cpp [linux_glibc]
+[  1% 329/30695] //system/tools/aidl:libaidl-common clang++ parser.cpp [linux_glibc]
+[  1% 330/30695] //system/tools/aidl:libaidl-common clang++ permission.cpp [linux_glibc]
+[  1% 331/30695] //system/tools/aidl:libaidl-common clang++ preprocess.cpp [linux_glibc]
+[  1% 332/30695] //system/apex/proto:libapex_manifest_rs raw mod_apex_manifest.rs
+[  1% 333/30695] //system/libbase:libbase strip libbase.so
+[  1% 334/30695] //system/libbase:libbase clang++ abi_compatibility.cpp [linux_glibc]
+[  1% 335/30695] //system/libbase:libbase clang++ chrono_utils.cpp [linux_glibc]
+[  1% 336/30695] //system/libbase:libbase clang++ cmsg.cpp [linux_glibc]
+[  1% 337/30695] //system/libbase:libbase clang++ file.cpp [linux_glibc]
+[  1% 338/30695] //system/libbase:libbase clang++ hex.cpp [linux_glibc]
+[  1% 339/30695] //system/libbase:libbase clang++ logging.cpp [linux_glibc]
+[  1% 340/30695] //system/libbase:libbase clang++ mapped_file.cpp [linux_glibc]
+[  1% 341/30695] //system/libbase:libbase clang++ parsebool.cpp [linux_glibc]
+[  1% 342/30695] //system/libbase:libbase clang++ parsenetaddress.cpp [linux_glibc]
+[  1% 343/30695] //system/libbase:libbase clang++ posix_strerror_r.cpp [linux_glibc]
+[  1% 344/30695] //system/libbase:libbase clang++ process.cpp [linux_glibc]
+[  1% 345/30695] //system/libbase:libbase clang++ properties.cpp [linux_glibc]
+[  1% 346/30695] //system/libbase:libbase clang++ result.cpp [linux_glibc]
+[  1% 347/30695] //system/libbase:libbase clang++ stringprintf.cpp [linux_glibc]
+[  1% 348/30695] //system/libbase:libbase clang++ strings.cpp [linux_glibc]
+[  1% 349/30695] //system/libbase:libbase clang++ threads.cpp [linux_glibc]
+[  1% 350/30695] //system/libbase:libbase clang++ test_utils.cpp [linux_glibc]
+[  1% 351/30695] //system/libbase:libbase clang++ errors_unix.cpp [linux_glibc]
+[  1% 352/30695] //system/core/libcutils:libcutils_sockets clang++ sockets.cpp
+[  1% 353/30695] //system/core/libcutils:libcutils_sockets clang++ android_get_control_file.cpp
+[  1% 354/30695] //system/core/libcutils:libcutils_sockets clang++ socket_inaddr_any_server_unix.cpp
+[  1% 355/30695] //system/core/libcutils:libcutils_sockets clang++ socket_local_client_unix.cpp
+[  1% 356/30695] //system/core/libcutils:libcutils_sockets clang++ socket_local_server_unix.cpp
+[  1% 357/30695] //system/core/libcutils:libcutils_sockets clang++ socket_network_client_unix.cpp
+[  1% 358/30695] //system/core/libcutils:libcutils_sockets clang++ sockets_unix.cpp
+[  1% 359/30695] //bionic/libdl:libdl_android link libdl_android.so
+[  1% 360/30695] //external/googletest/googletest:libgtest clang++ src/gtest-all.cc [linux_glibc]
+[  1% 361/30695] //system/tools/hidl:libhidl-gen-ast raw yacc.sbox.textproto [linux_glibc]
+[  1% 362/30695] //external/rust/android-crates-io/crates/protobuf-parse:libprotobuf_parse rustc src/lib.rs [linux_glibc]
+[  1% 363/30695] //external/rust/android-crates-io/crates/protobuf-codegen:libprotobuf_codegen rustc src/lib.rs [linux_glibc]
 == out/error.log
