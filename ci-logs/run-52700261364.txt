@@ -1,258 +1,258 @@
-== Wed Dec 30 09:45:52 UTC 2026 run=52700261364 sha=4c1d11459081ed38715ab4bd619288daa8455172
+== Wed Dec 30 09:47:54 UTC 2026 run=52700261364 sha=4c1d11459081ed38715ab4bd619288daa8455172
                total        used        free      shared  buff/cache   available
-Mem:           15988        6790         246          24        8951        8827
-Swap:          28671         213       28458
-/dev/root       146G  117G   29G  81% /
+Mem:           15988        6347         312          24        9328        9269
+Swap:          28671         214       28457
+/dev/root       146G  118G   28G  81% /
 == oom/kill messages
 == last 250 lines of build.log
-[ 44% 13695/30695] //bootable/recovery/minui:libminui clang++ graphics.cpp
-[ 44% 13696/30695] //bootable/recovery/minui:libminui clang++ graphics_drm.cpp
-[ 44% 13697/30695] //bootable/recovery/minui:libminui clang++ graphics_fbdev.cpp
-[ 44% 13698/30695] //bootable/recovery/minui:libminui clang++ resources.cpp
-[ 44% 13699/30695] //external/magisk-prebuilt/external:libnanopb clang nanopb/pb_common.c
-[ 44% 13700/30695] //external/magisk-prebuilt/external:libnanopb clang nanopb/pb_decode.c
-[ 44% 13701/30695] //external/magisk-prebuilt/external:libnanopb clang nanopb/pb_encode.c
-[ 44% 13702/30695] //external/magisk-prebuilt/external:libnanopb clang nanopb/pb_common.c
-[ 44% 13703/30695] //external/magisk-prebuilt/external:libnanopb clang nanopb/pb_decode.c
-[ 44% 13704/30695] //external/magisk-prebuilt/external:libnanopb clang nanopb/pb_encode.c
-[ 44% 13705/30695] //external/libncurses:libncurses clang ncurses/base/define_key.c
-[ 44% 13706/30695] //external/libncurses:libncurses clang ncurses/base/key_defined.c
-[ 44% 13707/30695] //external/libncurses:libncurses clang ncurses/base/keybound.c
-[ 44% 13708/30695] //external/libncurses:libncurses clang ncurses/base/keyok.c
-[ 44% 13709/30695] //external/libncurses:libncurses clang ncurses/base/legacy_coding.c
-[ 44% 13710/30695] //external/libncurses:libncurses clang ncurses/base/lib_addch.c
-[ 44% 13711/30695] //external/libncurses:libncurses clang ncurses/base/lib_addstr.c
-[ 44% 13712/30695] //external/libncurses:libncurses clang ncurses/base/lib_beep.c
-[ 44% 13713/30695] //external/libncurses:libncurses clang ncurses/base/lib_bkgd.c
-[ 44% 13714/30695] //external/libncurses:libncurses clang ncurses/base/lib_box.c
-[ 44% 13715/30695] //external/libncurses:libncurses clang ncurses/base/lib_chgat.c
-[ 44% 13716/30695] //external/libncurses:libncurses clang ncurses/base/lib_clear.c
-[ 44% 13717/30695] //external/libncurses:libncurses clang ncurses/base/lib_clearok.c
-[ 44% 13718/30695] //external/libncurses:libncurses clang ncurses/base/lib_clrbot.c
-[ 44% 13719/30695] //external/libncurses:libncurses clang ncurses/base/lib_clreol.c
-[ 44% 13720/30695] //external/libncurses:libncurses clang ncurses/base/lib_color.c
-[ 44% 13721/30695] //external/libncurses:libncurses clang ncurses/base/lib_colorset.c
-[ 44% 13722/30695] //external/libncurses:libncurses clang ncurses/base/lib_delch.c
-[ 44% 13723/30695] //external/libncurses:libncurses clang ncurses/base/lib_delwin.c
-[ 44% 13724/30695] //external/libncurses:libncurses clang ncurses/base/lib_dft_fgbg.c
-[ 44% 13725/30695] //external/libncurses:libncurses clang ncurses/base/lib_echo.c
-[ 44% 13726/30695] //external/libncurses:libncurses clang ncurses/base/lib_endwin.c
-[ 44% 13727/30695] //external/libncurses:libncurses clang ncurses/base/lib_erase.c
-[ 44% 13728/30695] //external/libncurses:libncurses clang ncurses/base/lib_flash.c
-[ 44% 13729/30695] //external/libncurses:libncurses clang ncurses/base/lib_freeall.c
-[ 44% 13730/30695] //external/libncurses:libncurses clang ncurses/base/lib_getch.c
-[ 44% 13731/30695] //external/libncurses:libncurses clang ncurses/base/lib_getstr.c
-[ 44% 13732/30695] //external/libncurses:libncurses clang ncurses/base/lib_hline.c
-[ 44% 13733/30695] //external/libncurses:libncurses clang ncurses/base/lib_immedok.c
-[ 44% 13734/30695] //external/libncurses:libncurses clang ncurses/base/lib_inchstr.c
-[ 44% 13735/30695] //external/libncurses:libncurses clang ncurses/base/lib_initscr.c
-[ 44% 13736/30695] //external/libncurses:libncurses clang ncurses/base/lib_insch.c
-[ 44% 13737/30695] //external/libncurses:libncurses clang ncurses/base/lib_insdel.c
-[ 44% 13738/30695] //external/libncurses:libncurses clang ncurses/base/lib_insnstr.c
-[ 44% 13739/30695] //external/libncurses:libncurses clang ncurses/base/lib_instr.c
-[ 44% 13740/30695] //external/libncurses:libncurses clang ncurses/base/lib_isendwin.c
-[ 44% 13741/30695] //external/libncurses:libncurses clang ncurses/base/lib_leaveok.c
-[ 44% 13742/30695] //external/libncurses:libncurses clang ncurses/base/lib_mouse.c
-[ 44% 13743/30695] //external/libncurses:libncurses clang ncurses/base/lib_move.c
-[ 44% 13744/30695] //external/libncurses:libncurses clang ncurses/base/lib_mvwin.c
-[ 44% 13745/30695] //external/libncurses:libncurses clang ncurses/base/lib_newterm.c
-[ 44% 13746/30695] //external/libncurses:libncurses clang ncurses/base/lib_newwin.c
-[ 44% 13747/30695] //external/libncurses:libncurses clang ncurses/base/lib_nl.c
-[ 44% 13748/30695] //external/libncurses:libncurses clang ncurses/base/lib_overlay.c
-[ 44% 13749/30695] //external/libncurses:libncurses clang ncurses/base/lib_pad.c
-[ 44% 13750/30695] //external/libncurses:libncurses clang ncurses/base/lib_printw.c
-[ 44% 13751/30695] //external/libncurses:libncurses clang ncurses/base/lib_redrawln.c
-[ 44% 13752/30695] //external/libncurses:libncurses clang ncurses/base/lib_refresh.c
-[ 44% 13753/30695] //external/libncurses:libncurses clang ncurses/base/lib_restart.c
-[ 44% 13754/30695] //external/libncurses:libncurses clang ncurses/base/lib_scanw.c
-[ 44% 13755/30695] //external/libncurses:libncurses clang ncurses/base/lib_screen.c
-[ 44% 13756/30695] //external/libncurses:libncurses clang ncurses/base/lib_scroll.c
-[ 44% 13757/30695] //external/libncurses:libncurses clang ncurses/base/lib_scrollok.c
-[ 44% 13758/30695] //external/libncurses:libncurses clang ncurses/base/lib_scrreg.c
-[ 44% 13759/30695] //external/libncurses:libncurses clang ncurses/base/lib_set_term.c
-[ 44% 13760/30695] //external/libncurses:libncurses clang ncurses/base/lib_slk.c
-[ 44% 13761/30695] //external/libncurses:libncurses clang ncurses/base/lib_slkatr_set.c
-[ 44% 13762/30695] //external/libncurses:libncurses clang ncurses/base/lib_slkatrof.c
-[ 44% 13763/30695] //external/libncurses:libncurses clang ncurses/base/lib_slkatron.c
-[ 44% 13764/30695] //external/libncurses:libncurses clang ncurses/base/lib_slkatrset.c
-[ 44% 13765/30695] //external/libncurses:libncurses clang ncurses/base/lib_slkattr.c
-[ 44% 13766/30695] //external/libncurses:libncurses clang ncurses/base/lib_slkclear.c
-[ 44% 13767/30695] //external/libncurses:libncurses clang ncurses/base/lib_slkcolor.c
-[ 44% 13768/30695] //external/libncurses:libncurses clang ncurses/base/lib_slkinit.c
-[ 44% 13769/30695] //external/libncurses:libncurses clang ncurses/base/lib_slklab.c
-[ 44% 13770/30695] //external/libncurses:libncurses clang ncurses/base/lib_slkrefr.c
-[ 44% 13771/30695] //external/libncurses:libncurses clang ncurses/base/lib_slkset.c
-[ 44% 13772/30695] //external/libncurses:libncurses clang ncurses/base/lib_slktouch.c
-[ 44% 13773/30695] //external/libncurses:libncurses clang ncurses/base/lib_touch.c
-[ 44% 13774/30695] //external/libncurses:libncurses clang ncurses/base/lib_ungetch.c
-[ 44% 13775/30695] //external/libncurses:libncurses clang ncurses/base/lib_vline.c
-[ 44% 13776/30695] //external/libncurses:libncurses clang ncurses/base/lib_wattroff.c
-[ 44% 13777/30695] //external/libncurses:libncurses clang ncurses/base/lib_wattron.c
-[ 44% 13778/30695] //external/libncurses:libncurses clang ncurses/base/lib_winch.c
-[ 44% 13779/30695] //external/libncurses:libncurses clang ncurses/base/lib_window.c
-[ 44% 13780/30695] //external/libncurses:libncurses clang ncurses/base/nc_panel.c
-[ 44% 13781/30695] //external/libncurses:libncurses clang ncurses/base/new_pair.c
-[ 44% 13782/30695] //external/libncurses:libncurses clang ncurses/base/resizeterm.c
-[ 44% 13783/30695] //external/libncurses:libncurses clang ncurses/base/safe_sprintf.c
-[ 44% 13784/30695] //external/libncurses:libncurses clang ncurses/base/tries.c
-[ 44% 13785/30695] //external/libncurses:libncurses clang ncurses/base/use_window.c
-[ 44% 13786/30695] //external/libncurses:libncurses clang ncurses/base/version.c
-[ 44% 13787/30695] //external/libncurses:libncurses clang ncurses/base/vsscanf.c
-[ 44% 13788/30695] //external/libncurses:libncurses clang ncurses/base/wresize.c
-[ 44% 13789/30695] //external/libncurses:libncurses clang ncurses/tinfo/access.c
-[ 44% 13790/30695] //external/libncurses:libncurses clang ncurses/tinfo/add_tries.c
-[ 44% 13791/30695] //external/libncurses:libncurses clang ncurses/tinfo/alloc_entry.c
-[ 44% 13792/30695] //external/libncurses:libncurses clang ncurses/tinfo/alloc_ttype.c
-[ 44% 13793/30695] //external/libncurses:libncurses clang ncurses/tinfo/captoinfo.c
-[ 44% 13794/30695] //external/libncurses:libncurses clang ncurses/tinfo/comp_error.c
-[ 44% 13795/30695] //external/libncurses:libncurses clang ncurses/tinfo/comp_expand.c
-[ 44% 13796/30695] //external/libncurses:libncurses clang ncurses/tinfo/comp_hash.c
-[ 44% 13797/30695] //external/libncurses:libncurses clang ncurses/tinfo/comp_parse.c
-[ 44% 13798/30695] //external/libncurses:libncurses clang ncurses/tinfo/comp_scan.c
-[ 44% 13799/30695] //external/libncurses:libncurses clang ncurses/tinfo/db_iterator.c
-[ 44% 13800/30695] //external/libncurses:libncurses clang ncurses/tinfo/entries.c
-[ 44% 13801/30695] //external/libncurses:libncurses clang ncurses/tinfo/free_ttype.c
-[ 44% 13802/30695] //external/libncurses:libncurses clang ncurses/tinfo/getenv_num.c
-[ 44% 13803/30695] //external/libncurses:libncurses clang ncurses/tinfo/hashed_db.c
-[ 44% 13804/30695] //external/libncurses:libncurses clang ncurses/tinfo/home_terminfo.c
-[ 44% 13805/30695] //external/libncurses:libncurses clang ncurses/tinfo/init_keytry.c
-[ 44% 13806/30695] //external/libncurses:libncurses clang ncurses/tinfo/lib_acs.c
-[ 44% 13807/30695] //external/libncurses:libncurses clang ncurses/tinfo/lib_baudrate.c
-[ 44% 13808/30695] //external/libncurses:libncurses clang ncurses/tinfo/lib_cur_term.c
-[ 44% 13809/30695] //external/libncurses:libncurses clang ncurses/tinfo/lib_data.c
-[ 44% 13810/30695] //external/libncurses:libncurses clang ncurses/tinfo/lib_has_cap.c
-[ 44% 13811/30695] //external/libncurses:libncurses clang ncurses/tinfo/lib_kernel.c
-[ 44% 13812/30695] //external/libncurses:libncurses clang ncurses/tinfo/lib_longname.c
-[ 45% 13813/30695] //external/libncurses:libncurses clang ncurses/tinfo/lib_napms.c
-[ 45% 13814/30695] //external/libncurses:libncurses clang ncurses/tinfo/lib_options.c
-[ 45% 13815/30695] //external/libncurses:libncurses clang ncurses/tinfo/lib_print.c
-[ 45% 13816/30695] //external/libncurses:libncurses clang ncurses/tinfo/lib_raw.c
-[ 45% 13817/30695] //external/libncurses:libncurses clang ncurses/tinfo/lib_setup.c
-[ 45% 13818/30695] //external/libncurses:libncurses clang ncurses/tinfo/lib_termcap.c
-[ 45% 13819/30695] //external/libncurses:libncurses clang ncurses/tinfo/lib_termname.c
-[ 45% 13820/30695] //external/libncurses:libncurses clang ncurses/tinfo/lib_tgoto.c
-[ 45% 13821/30695] //external/libncurses:libncurses clang ncurses/tinfo/lib_ti.c
-[ 45% 13822/30695] //external/libncurses:libncurses clang ncurses/tinfo/lib_tparm.c
-[ 45% 13823/30695] //external/libncurses:libncurses clang ncurses/tinfo/lib_tputs.c
-[ 45% 13824/30695] //external/libncurses:libncurses clang ncurses/tinfo/lib_ttyflags.c
-[ 45% 13825/30695] //external/libncurses:libncurses clang ncurses/tinfo/make_hash.c
-[ 45% 13826/30695] //external/libncurses:libncurses clang ncurses/tinfo/name_match.c
-[ 45% 13827/30695] //external/libncurses:libncurses clang ncurses/tinfo/obsolete.c
-[ 45% 13828/30695] //external/libncurses:libncurses clang ncurses/tinfo/parse_entry.c
-[ 45% 13829/30695] //external/libncurses:libncurses clang ncurses/tinfo/read_entry.c
-[ 45% 13830/30695] //external/libncurses:libncurses clang ncurses/tinfo/read_termcap.c
-[ 45% 13831/30695] //external/libncurses:libncurses clang ncurses/tinfo/strings.c
-[ 45% 13832/30695] //external/libncurses:libncurses clang ncurses/tinfo/trim_sgr0.c
-[ 45% 13833/30695] //external/libncurses:libncurses clang ncurses/tinfo/use_screen.c
-[ 45% 13834/30695] //external/libncurses:libncurses clang ncurses/tinfo/write_entry.c
-[ 45% 13835/30695] //external/libncurses:libncurses clang ncurses/trace/lib_trace.c
-[ 45% 13836/30695] //external/libncurses:libncurses clang ncurses/trace/varargs.c
-[ 45% 13837/30695] //external/libncurses:libncurses clang ncurses/trace/visbuf.c
-[ 45% 13838/30695] //external/libncurses:libncurses clang ncurses/tty/hardscroll.c
-[ 45% 13839/30695] //external/libncurses:libncurses clang ncurses/tty/hashmap.c
-[ 45% 13840/30695] //external/libncurses:libncurses clang ncurses/tty/lib_mvcur.c
-[ 45% 13841/30695] //external/libncurses:libncurses clang ncurses/tty/lib_tstp.c
-[ 45% 13842/30695] //external/libncurses:libncurses clang ncurses/tty/lib_twait.c
-[ 45% 13843/30695] //external/libncurses:libncurses clang ncurses/tty/lib_vidattr.c
-[ 45% 13844/30695] //external/libncurses:libncurses clang ncurses/tty/tty_update.c
-[ 45% 13845/30695] //external/libncurses:libncurses clang ncurses/widechar/charable.c
-[ 45% 13846/30695] //external/libncurses:libncurses clang ncurses/widechar/lib_add_wch.c
-[ 45% 13847/30695] //external/libncurses:libncurses clang ncurses/widechar/lib_box_set.c
-[ 45% 13848/30695] //external/libncurses:libncurses clang ncurses/widechar/lib_cchar.c
-[ 45% 13849/30695] //external/libncurses:libncurses clang ncurses/widechar/lib_erasewchar.c
-[ 45% 13850/30695] //external/libncurses:libncurses clang ncurses/widechar/lib_get_wch.c
-[ 45% 13851/30695] //external/libncurses:libncurses clang ncurses/widechar/lib_get_wstr.c
-[ 45% 13852/30695] //external/libncurses:libncurses clang ncurses/widechar/lib_hline_set.c
-[ 45% 13853/30695] //external/libncurses:libncurses clang ncurses/widechar/lib_in_wch.c
-[ 45% 13854/30695] //external/libncurses:libncurses clang ncurses/widechar/lib_in_wchnstr.c
-[ 45% 13855/30695] //external/libncurses:libncurses clang ncurses/widechar/lib_ins_wch.c
-[ 45% 13856/30695] //external/libncurses:libncurses clang ncurses/widechar/lib_inwstr.c
-[ 45% 13857/30695] //external/libncurses:libncurses clang ncurses/widechar/lib_key_name.c
-[ 45% 13858/30695] //external/libncurses:libncurses clang ncurses/widechar/lib_pecho_wchar.c
-[ 45% 13859/30695] //external/libncurses:libncurses clang ncurses/widechar/lib_slk_wset.c
-[ 45% 13860/30695] //external/libncurses:libncurses clang ncurses/widechar/lib_unget_wch.c
-[ 45% 13861/30695] //external/libncurses:libncurses clang ncurses/widechar/lib_vid_attr.c
-[ 45% 13862/30695] //external/libncurses:libncurses clang ncurses/widechar/lib_vline_set.c
-[ 45% 13863/30695] //external/libncurses:libncurses clang ncurses/widechar/lib_wacs.c
-[ 45% 13864/30695] //external/libncurses:libncurses clang ncurses/widechar/lib_wunctrl.c
-[ 45% 13865/30695] //external/libncurses:libncurses clang ncurses/widechar/widechars.c
-[ 45% 13866/30695] //external/libncurses:libncurses clang ncurses/codes.c
-[ 45% 13867/30695] //external/libncurses:libncurses clang ncurses/comp_captab.c
-[ 45% 13868/30695] //external/libncurses:libncurses clang ncurses/comp_userdefs.c
-[ 45% 13869/30695] //external/libncurses:libncurses clang ncurses/expanded.c
-[ 45% 13870/30695] //external/libncurses:libncurses clang ncurses/fallback.c
-[ 45% 13871/30695] //external/libncurses:libncurses clang ncurses/lib_gen.c
-[ 45% 13872/30695] //external/libncurses:libncurses clang ncurses/lib_keyname.c
-[ 45% 13873/30695] //external/libncurses:libncurses clang ncurses/names.c
-[ 45% 13874/30695] //external/libncurses:libncurses clang ncurses/unctrl.c
-[ 45% 13875/30695] //external/libnl:libnl clang lib/addr.c
-[ 45% 13876/30695] //external/libnl:libnl clang lib/attr.c
-[ 45% 13877/30695] //external/libnl:libnl clang lib/cache.c
-[ 45% 13878/30695] //external/libnl:libnl clang lib/cache_mngr.c
-[ 45% 13879/30695] //external/libnl:libnl clang lib/cache_mngt.c
-[ 45% 13880/30695] //external/libnl:libnl clang lib/data.c
-[ 45% 13881/30695] //external/libnl:libnl clang lib/error.c
-[ 45% 13882/30695] //external/libnl:libnl clang lib/handlers.c
-[ 45% 13883/30695] //external/libnl:libnl clang lib/hash.c
-[ 45% 13884/30695] //external/libnl:libnl clang lib/hashtable.c
-[ 45% 13885/30695] //external/libnl:libnl clang lib/mpls.c
-[ 45% 13886/30695] //external/libnl:libnl clang lib/msg.c
-[ 45% 13887/30695] //external/libnl:libnl clang lib/nl.c
-[ 45% 13888/30695] //external/libnl:libnl clang lib/object.c
-[ 45% 13889/30695] //external/libnl:libnl clang lib/socket.c
-[ 45% 13890/30695] //external/libnl:libnl clang lib/utils.c
-[ 45% 13891/30695] //external/libnl:libnl clang lib/version.c
-[ 45% 13892/30695] //external/libnl:libnl clang lib/fib_lookup/lookup.c
-[ 45% 13893/30695] //external/libnl:libnl clang lib/fib_lookup/request.c
-[ 45% 13894/30695] //external/libnl:libnl clang lib/genl/ctrl.c
-[ 45% 13895/30695] //external/libnl:libnl clang lib/genl/family.c
-[ 45% 13896/30695] //external/libnl:libnl clang lib/genl/genl.c
-[ 45% 13897/30695] //external/libnl:libnl clang lib/genl/mngt.c
-[ 45% 13898/30695] //external/libnl:libnl clang lib/netfilter/nfnl.c
-[ 45% 13899/30695] //external/libnl:libnl clang lib/route/addr.c
-[ 45% 13900/30695] //external/libnl:libnl clang lib/route/link.c
-[ 45% 13901/30695] //external/libnl:libnl clang lib/route/link/api.c
-[ 45% 13902/30695] //external/libnl:libnl clang lib/route/link/macsec.c
-[ 45% 13903/30695] //external/libnl:libnl clang lib/route/link/sriov.c
-[ 45% 13904/30695] //external/libnl:libnl clang lib/route/link/vlan.c
-[ 45% 13905/30695] //external/libnl:libnl clang lib/route/nexthop.c
-[ 45% 13906/30695] //external/libnl:libnl clang lib/route/nexthop_encap.c
-[ 45% 13907/30695] //external/libnl:libnl clang lib/route/nh_encap_mpls.c
-[ 45% 13908/30695] //external/libnl:libnl clang lib/route/route.c
-[ 45% 13909/30695] //external/libnl:libnl clang lib/route/route_obj.c
-[ 45% 13910/30695] //external/libnl:libnl clang lib/route/route_utils.c
-[ 45% 13911/30695] //external/libnl:libnl clang lib/route/rtnl.c
-[ 45% 13912/30695] //bootable/recovery/otautil:libotautil static link libotautil.a [arm]
-[ 45% 13913/30695] //external/perfetto:libperfetto_c clang++ src/base/default_platform.cc
-[ 45% 13914/30695] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/android_energy_consumer_descriptor.gen.cc
-[ 45% 13915/30695] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/android_log_constants.gen.cc
-[ 45% 13916/30695] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/builtin_clock.gen.cc
-[ 45% 13917/30695] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/commit_data_request.gen.cc
-[ 45% 13918/30695] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/data_source_descriptor.gen.cc
-[ 45% 13919/30695] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/descriptor.gen.cc
-[ 45% 13920/30695] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/ftrace_descriptor.gen.cc
-[ 45% 13921/30695] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/gpu_counter_descriptor.gen.cc
-[ 45% 13922/30695] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/interceptor_descriptor.gen.cc
-[ 45% 13923/30695] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/observable_events.gen.cc
-[ 45% 13924/30695] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/perf_events.gen.cc
-[ 45% 13925/30695] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/protolog_common.gen.cc
-[ 45% 13926/30695] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/sys_stats_counters.gen.cc
-[ 45% 13927/30695] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/trace_stats.gen.cc
-[ 45% 13928/30695] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/tracing_service_capabilities.gen.cc
-[ 45% 13929/30695] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/tracing_service_state.gen.cc
-[ 45% 13930/30695] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/track_event_descriptor.gen.cc
-[ 45% 13931/30695] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/android_energy_consumer_descriptor.pbzero.cc
-[ 45% 13932/30695] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/android_log_constants.pbzero.cc
-[ 45% 13933/30695] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/builtin_clock.pbzero.cc
-[ 45% 13934/30695] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/commit_data_request.pbzero.cc
-[ 45% 13935/30695] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/data_source_descriptor.pbzero.cc
-[ 45% 13936/30695] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/descriptor.pbzero.cc
-[ 45% 13937/30695] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/ftrace_descriptor.pbzero.cc
-[ 45% 13938/30695] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/gpu_counter_descriptor.pbzero.cc
-[ 45% 13939/30695] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/interceptor_descriptor.pbzero.cc
-[ 45% 13940/30695] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/observable_events.pbzero.cc
-[ 45% 13941/30695] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/perf_events.pbzero.cc
-[ 45% 13942/30695] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/protolog_common.pbzero.cc
-[ 45% 13943/30695] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/sys_stats_counters.pbzero.cc
-[ 45% 13944/30695] //external/perfetto:libperfetto_c clang++ external/perfetto/protos/perfetto/common/trace_stats.pbzero.cc
+[ 60% 18569/30695] target Prebuilt: libjsoncpp.recovery (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libjsoncpp.recovery_intermediates/libjsoncpp.recovery.so)
+[ 60% 18570/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/recovery/root/system/lib64/libunwindstack.so
+[ 60% 18571/30695] target Prebuilt: liblzma.recovery (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/liblzma.recovery_intermediates/liblzma.recovery.so)
+[ 60% 18572/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/recovery/root/system/lib64/libvendorsupport.so
+[ 60% 18573/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/recovery/root/system/bin/make_f2fs
+[ 60% 18574/30695] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/lib64/libext2_e2p.so
+[ 60% 18575/30695] target Prebuilt: mke2fs.recovery (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/EXECUTABLES/mke2fs.recovery_intermediates/mke2fs)
+[ 60% 18576/30695] target Prebuilt: liblz4.recovery (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/liblz4.recovery_intermediates/liblz4.recovery.so)
+[ 60% 18577/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/recovery/root/system/bin/sload_f2fs
+[ 60% 18578/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib64/liblz4.so
+[ 60% 18579/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/recovery/root/system/lib64/libandroidicu.so
+[ 60% 18580/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/recovery/root/system/lib64/libkeystoreinfo.so
+[ 60% 18581/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/recovery/root/system/lib64/libsqlite.so
+[ 60% 18582/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib64/libresetprop.so
+[ 60% 18583/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/recovery/root/system/lib64/libprotobuf-cpp-lite.so
+[ 60% 18584/30695] target Prebuilt: libicuuc.recovery (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libicuuc.recovery_intermediates/libicuuc.recovery.so)
+[ 60% 18585/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/recovery/root/system/lib64/libicui18n.so
+[ 60% 18586/30695] //frameworks/base:aconfig_trade_in_mode_flags aconfig_declarations
+[ 60% 18587/30695] //bootable/recovery/aeraui:aera-audio-null-bridge clang features/audio/null_bridge.c
+[ 60% 18588/30695] host Prebuilt: merge_json (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/obj/EXECUTABLES/merge_json_intermediates/merge_json)
+[ 60% 18589/30695] //bootable/recovery/aeraui:aera-browser-jail raw librustlibs.rs
+[ 60% 18590/30695] //frameworks/hardware/interfaces/stats/aidl:android.frameworks.stats-V1-ndk clang++ android/frameworks/stats/IStats.cpp
+[ 60% 18591/30695] //frameworks/hardware/interfaces/stats/aidl:android.frameworks.stats-V1-ndk clang++ android/frameworks/stats/VendorAtom.cpp
+[ 60% 18592/30695] //frameworks/hardware/interfaces/stats/aidl:android.frameworks.stats-V1-ndk clang++ android/frameworks/stats/VendorAtomValue.cpp
+[ 60% 18593/30695] //frameworks/hardware/interfaces/stats/aidl:android.frameworks.stats-V1-ndk clang++ android/frameworks/stats/IStats.cpp [arm]
+[ 60% 18594/30695] //frameworks/hardware/interfaces/stats/aidl:android.frameworks.stats-V1-ndk clang++ android/frameworks/stats/VendorAtom.cpp [arm]
+[ 60% 18595/30695] //frameworks/hardware/interfaces/stats/aidl:android.frameworks.stats-V1-ndk clang++ android/frameworks/stats/VendorAtomValue.cpp [arm]
+[ 60% 18596/30695] //frameworks/hardware/interfaces/stats/1.0:android.frameworks.stats@1.0 strip android.frameworks.stats@1.0.so
+[ 60% 18597/30695] //frameworks/hardware/interfaces/stats/1.0:android.frameworks.stats@1.0 clang++ android/frameworks/stats/1.0/StatsAll.cpp [arm]
+[ 60% 18598/30695] //frameworks/hardware/interfaces/stats/1.0:android.frameworks.stats@1.0 clang++ android/frameworks/stats/1.0/types.cpp [arm]
+[ 60% 18599/30695] //hardware/interfaces/authsecret/1.0:android.hardware.authsecret@1.0 strip android.hardware.authsecret@1.0.so
+[ 60% 18600/30695] //hardware/interfaces/authsecret/1.0:android.hardware.authsecret@1.0 clang++ android/hardware/authsecret/1.0/AuthSecretAll.cpp [arm]
+[ 60% 18601/30695] //hardware/interfaces/confirmationui/aidl:android.hardware.confirmationui-V1-ndk generate toc android.hardware.confirmationui-V1-ndk.so [arm]
+[ 60% 18602/30695] //hardware/interfaces/health/aidl:android.hardware.health-V3-ndk strip android.hardware.health-V3-ndk.so
+[ 60% 18603/30695] //hardware/interfaces/health/aidl:android.hardware.health-V3-ndk clang++ android/hardware/health/BatteryCapacityLevel.cpp [arm]
+[ 60% 18604/30695] //hardware/interfaces/health/aidl:android.hardware.health-V3-ndk clang++ android/hardware/health/BatteryChargingPolicy.cpp [arm]
+[ 60% 18605/30695] //hardware/interfaces/health/aidl:android.hardware.health-V3-ndk clang++ android/hardware/health/BatteryChargingState.cpp [arm]
+[ 60% 18606/30695] //hardware/interfaces/health/aidl:android.hardware.health-V3-ndk clang++ android/hardware/health/BatteryHealth.cpp [arm]
+[ 60% 18607/30695] //hardware/interfaces/health/aidl:android.hardware.health-V3-ndk clang++ android/hardware/health/BatteryHealthData.cpp [arm]
+[ 60% 18608/30695] //hardware/interfaces/health/aidl:android.hardware.health-V3-ndk clang++ android/hardware/health/BatteryPartStatus.cpp [arm]
+[ 60% 18609/30695] //hardware/interfaces/health/aidl:android.hardware.health-V3-ndk clang++ android/hardware/health/BatteryStatus.cpp [arm]
+[ 60% 18610/30695] //hardware/interfaces/health/aidl:android.hardware.health-V3-ndk clang++ android/hardware/health/DiskStats.cpp [arm]
+[ 60% 18611/30695] //hardware/interfaces/health/aidl:android.hardware.health-V3-ndk clang++ android/hardware/health/HealthInfo.cpp [arm]
+[ 60% 18612/30695] //hardware/interfaces/health/aidl:android.hardware.health-V3-ndk clang++ android/hardware/health/IHealth.cpp [arm]
+[ 60% 18613/30695] //hardware/interfaces/health/aidl:android.hardware.health-V3-ndk clang++ android/hardware/health/IHealthInfoCallback.cpp [arm]
+[ 60% 18614/30695] //hardware/interfaces/health/aidl:android.hardware.health-V3-ndk clang++ android/hardware/health/StorageInfo.cpp [arm]
+[ 60% 18615/30695] //hardware/interfaces/health/aidl:android.hardware.health-V4-ndk static link android.hardware.health-V4-ndk.a
+[ 60% 18616/30695] //hardware/interfaces/health/aidl:android.hardware.health-V4-ndk generate toc android.hardware.health-V4-ndk.so [arm]
+[ 60% 18617/30695] //hardware/interfaces/health/aidl:android.hardware.health-V4-ndk generate toc android.hardware.health-V4-ndk.so
+[ 60% 18618/30695] //hardware/interfaces/health/aidl:android.hardware.health-translate-ndk strip android.hardware.health-translate-ndk.so
+[ 60% 18619/30695] //hardware/interfaces/health/aidl:android.hardware.health-translate-ndk clang++ android/hardware/health/translate-ndk.cpp [arm]
+[ 60% 18620/30695] //hardware/interfaces/health/aidl:android.hardware.health-translate-ndk static link android.hardware.health-translate-ndk.a
+[ 60% 18621/30695] //hardware/interfaces/health/storage/aidl:android.hardware.health.storage-V1-ndk generate toc android.hardware.health.storage-V1-ndk.so
+[ 60% 18622/30695] //hardware/interfaces/health/storage/aidl:android.hardware.health.storage-V1-ndk static link android.hardware.health.storage-V1-ndk.a
+[ 60% 18623/30695] //hardware/interfaces/health/storage/aidl:android.hardware.health.storage-V1-ndk clang++ android/hardware/health/storage/IGarbageCollectCallback.cpp [arm]
+[ 60% 18624/30695] //hardware/interfaces/health/storage/aidl:android.hardware.health.storage-V1-ndk clang++ android/hardware/health/storage/IStorage.cpp [arm]
+[ 60% 18625/30695] //hardware/interfaces/health/storage/aidl:android.hardware.health.storage-V1-ndk clang++ android/hardware/health/storage/Result.cpp [arm]
+[ 60% 18626/30695] //hardware/interfaces/health/storage/1.0:android.hardware.health.storage@1.0 generate toc android.hardware.health.storage@1.0.so
+[ 60% 18627/30695] //hardware/interfaces/health/storage/1.0:android.hardware.health.storage@1.0 static link android.hardware.health.storage@1.0.a
+[ 60% 18628/30695] //hardware/interfaces/health/storage/1.0:android.hardware.health.storage@1.0 clang++ android/hardware/health/storage/1.0/GarbageCollectCallbackAll.cpp [arm]
+[ 60% 18629/30695] //bootable/recovery/aeraui:aera-audio-null-bridge rustc generated_rust_staticlib/librustlibs.rs
+[ 60% 18630/30695] //hardware/interfaces/health/storage/1.0:android.hardware.health.storage@1.0 clang++ android/hardware/health/storage/1.0/StorageAll.cpp [arm]
+[ 60% 18631/30695] //hardware/interfaces/health/1.0/default:android.hardware.health@1.0-convert static link android.hardware.health@1.0-convert.a
+[ 60% 18632/30695] //hardware/interfaces/health/1.0/default:android.hardware.health@1.0-convert clang++ convert.cpp
+[ 60% 18633/30695] //hardware/interfaces/health/1.0/default:android.hardware.health@1.0-convert static link android.hardware.health@1.0-convert.a
+[ 60% 18634/30695] //hardware/interfaces/health/2.1:android.hardware.health@2.1 generate toc android.hardware.health@2.1.so [arm]
+[ 60% 18635/30695] //hardware/interfaces/health/2.1:android.hardware.health@2.1 strip android.hardware.health@2.1.so
+[ 60% 18636/30695] //hardware/interfaces/health/storage/1.0:android.hardware.health.storage@1.0 clang++ android/hardware/health/storage/1.0/types.cpp [arm]
+[ 60% 18637/30695] //hardware/interfaces/health/2.1:android.hardware.health@2.1 generate toc android.hardware.health@2.1.so
+[ 60% 18638/30695] //hardware/interfaces/health/2.1/default:android.hardware.health@2.1-service clang++ service.cpp
+[ 60% 18639/30695] //hardware/interfaces/oemlock/1.0:android.hardware.oemlock@1.0 clang++ android/hardware/oemlock/1.0/OemLockAll.cpp [arm]
+[ 60% 18640/30695] //hardware/interfaces/oemlock/1.0:android.hardware.oemlock@1.0 strip android.hardware.oemlock@1.0.so
+[ 60% 18641/30695] //hardware/interfaces/oemlock/1.0:android.hardware.oemlock@1.0 clang++ android/hardware/oemlock/1.0/types.cpp [arm]
+[ 60% 18642/30695] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk generate toc android.hardware.security.keymint-V1-ndk.so
+[ 60% 18643/30695] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk generate toc android.hardware.security.keymint-V1-ndk.so [arm]
+[ 60% 18644/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-cpp clang++ android/hardware/vibrator/CompositePrimitive.cpp
+[ 60% 18645/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-cpp clang++ android/hardware/vibrator/CompositeEffect.cpp
+[ 60% 18646/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-cpp clang++ android/hardware/vibrator/EffectStrength.cpp
+[ 60% 18647/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-cpp clang++ android/hardware/vibrator/IVibrator.cpp
+[ 60% 18648/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-cpp clang++ android/hardware/vibrator/IVibratorCallback.cpp
+[ 60% 18649/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-cpp clang++ android/hardware/vibrator/Effect.cpp
+[ 60% 18650/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-cpp clang++ android/hardware/vibrator/CompositeEffect.cpp [arm]
+[ 60% 18651/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-cpp clang++ android/hardware/vibrator/CompositePrimitive.cpp [arm]
+[ 60% 18652/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-cpp clang++ android/hardware/vibrator/Effect.cpp [arm]
+[ 60% 18653/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-cpp clang++ android/hardware/vibrator/EffectStrength.cpp [arm]
+[ 60% 18654/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-cpp clang++ android/hardware/vibrator/IVibrator.cpp [arm]
+[ 60% 18655/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-cpp clang++ android/hardware/vibrator/IVibratorCallback.cpp [arm]
+[ 60% 18656/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-ndk clang++ android/hardware/vibrator/CompositePrimitive.cpp
+[ 60% 18657/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-ndk clang++ android/hardware/vibrator/Effect.cpp
+[ 60% 18658/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-ndk clang++ android/hardware/vibrator/CompositeEffect.cpp
+[ 60% 18659/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-ndk clang++ android/hardware/vibrator/EffectStrength.cpp
+[ 60% 18660/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-ndk clang++ android/hardware/vibrator/IVibratorCallback.cpp
+[ 60% 18661/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-ndk clang++ android/hardware/vibrator/IVibrator.cpp
+[ 60% 18662/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-ndk clang++ android/hardware/vibrator/CompositePrimitive.cpp [arm]
+[ 60% 18663/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-ndk clang++ android/hardware/vibrator/Effect.cpp [arm]
+[ 60% 18664/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-ndk clang++ android/hardware/vibrator/EffectStrength.cpp [arm]
+[ 60% 18665/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-ndk clang++ android/hardware/vibrator/CompositeEffect.cpp [arm]
+[ 60% 18666/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-ndk clang++ android/hardware/vibrator/IVibrator.cpp [arm]
+[ 60% 18667/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-ndk clang++ android/hardware/vibrator/IVibratorCallback.cpp [arm]
+[ 60% 18668/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/Braking.cpp
+[ 60% 18669/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/BrakingPwle.cpp
+[ 60% 18670/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/CompositeEffect.cpp
+[ 60% 18671/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/ActivePwle.cpp
+[ 60% 18672/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/CompositePrimitive.cpp
+[ 60% 18673/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/EffectStrength.cpp
+[ 60% 18674/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/Effect.cpp
+[ 60% 18675/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/IVibratorCallback.cpp
+[ 60% 18676/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/IVibrator.cpp
+[ 60% 18677/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/IVibratorManager.cpp
+[ 60% 18678/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/PrimitivePwle.cpp
+[ 60% 18679/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/Braking.cpp [arm]
+[ 60% 18680/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/ActivePwle.cpp [arm]
+[ 60% 18681/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/BrakingPwle.cpp [arm]
+[ 60% 18682/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/CompositePrimitive.cpp [arm]
+[ 60% 18683/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/Effect.cpp [arm]
+[ 60% 18684/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/CompositeEffect.cpp [arm]
+[ 60% 18685/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/EffectStrength.cpp [arm]
+[ 60% 18686/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/IVibrator.cpp [arm]
+[ 60% 18687/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/IVibratorCallback.cpp [arm]
+[ 60% 18688/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/PrimitivePwle.cpp [arm]
+[ 60% 18689/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/IVibratorManager.cpp [arm]
+[ 60% 18690/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/Braking.cpp
+[ 60% 18691/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/ActivePwle.cpp
+[ 60% 18692/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/CompositeEffect.cpp
+[ 60% 18693/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/CompositePrimitive.cpp
+[ 60% 18694/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/Effect.cpp
+[ 60% 18695/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/EffectStrength.cpp
+[ 60% 18696/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/BrakingPwle.cpp
+[ 60% 18697/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/IVibrator.cpp
+[ 60% 18698/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/IVibratorCallback.cpp
+[ 60% 18699/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/IVibratorManager.cpp
+[ 60% 18700/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/PrimitivePwle.cpp
+[ 60% 18701/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/Braking.cpp [arm]
+[ 60% 18702/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/ActivePwle.cpp [arm]
+[ 60% 18703/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/BrakingPwle.cpp [arm]
+[ 60% 18704/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/CompositeEffect.cpp [arm]
+[ 60% 18705/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/CompositePrimitive.cpp [arm]
+[ 60% 18706/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/Effect.cpp [arm]
+[ 60% 18707/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/EffectStrength.cpp [arm]
+[ 60% 18708/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/IVibrator.cpp [arm]
+[ 60% 18709/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/IVibratorCallback.cpp [arm]
+[ 60% 18710/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/IVibratorManager.cpp [arm]
+[ 60% 18711/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/PrimitivePwle.cpp [arm]
+[ 60% 18712/30695] //hardware/interfaces/vibrator/1.1:android.hardware.vibrator@1.1 generate toc android.hardware.vibrator@1.1.so
+[ 60% 18713/30695] //hardware/interfaces/vibrator/1.1:android.hardware.vibrator@1.1 generate toc android.hardware.vibrator@1.1.so [arm]
+[ 60% 18714/30695] //hardware/interfaces/vibrator/1.2:android.hardware.vibrator@1.2 clang++ android/hardware/vibrator/1.2/VibratorAll.cpp
+[ 60% 18715/30695] //hardware/interfaces/vibrator/1.2:android.hardware.vibrator@1.2 clang++ android/hardware/vibrator/1.2/types.cpp
+[ 60% 18716/30695] //hardware/interfaces/vibrator/1.2:android.hardware.vibrator@1.2 clang++ android/hardware/vibrator/1.2/types.cpp [arm]
+[ 60% 18717/30695] //hardware/interfaces/vibrator/1.2:android.hardware.vibrator@1.2 clang++ android/hardware/vibrator/1.2/VibratorAll.cpp [arm]
+[ 60% 18718/30695] //hardware/interfaces/wifi/common/aidl:android.hardware.wifi.common-V2-ndk generate toc android.hardware.wifi.common-V2-ndk.so
+[ 60% 18719/30695] //hardware/interfaces/wifi/common/aidl:android.hardware.wifi.common-V2-ndk generate toc android.hardware.wifi.common-V2-ndk.so [arm]
+[ 60% 18720/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/AnqpInfoId.cpp
+[ 60% 18721/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/AnqpData.cpp
+[ 60% 18722/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/AssociationRejectionData.cpp
+[ 60% 18723/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/AuthAlgMask.cpp
+[ 61% 18724/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/AuxiliarySupplicantEventCode.cpp
+[ 61% 18725/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/BandMask.cpp
+[ 61% 18726/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/BssTmData.cpp
+[ 61% 18727/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/BssTmDataFlagsMask.cpp
+[ 61% 18728/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/BssTmStatusCode.cpp
+[ 61% 18729/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/BssidChangeReason.cpp
+[ 61% 18730/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/BtCoexistenceMode.cpp
+[ 61% 18731/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/DebugLevel.cpp
+[ 61% 18732/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/DppAkm.cpp
+[ 61% 18733/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/ConnectionCapabilities.cpp
+[ 61% 18734/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/DppConfigurationData.cpp
+[ 61% 18735/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/DppCurve.cpp
+[ 61% 18736/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/DppConnectionKeys.cpp
+[ 61% 18737/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/DppEventType.cpp
+[ 61% 18738/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/DppFailureCode.cpp
+[ 61% 18739/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/DppNetRole.cpp
+[ 61% 18740/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/DppProgressCode.cpp
+[ 61% 18741/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/DppStatusErrorCode.cpp
+[ 61% 18742/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/EapErrorCode.cpp
+[ 61% 18743/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/DppResponderBootstrapInfo.cpp
+[ 61% 18744/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/EapMethod.cpp
+[ 61% 18745/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/EapPhase2Method.cpp
+[ 61% 18746/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/ExtRadioWorkDefaults.cpp
+[ 61% 18747/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/GroupCipherMask.cpp
+[ 61% 18748/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/GroupMgmtCipherMask.cpp
+[ 61% 18749/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/FreqRange.cpp
+[ 61% 18750/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/GsmRand.cpp
+[ 61% 18751/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/Hs20AnqpSubtypes.cpp
+[ 61% 18752/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/Hs20AnqpData.cpp
+[ 61% 18753/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/INonStandardCertCallback.cpp
+[ 61% 18754/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/ISupplicant.cpp
+In file included from out/soong/.intermediates/hardware/interfaces/wifi/supplicant/aidl/android.hardware.wifi.supplicant-V4-ndk-source/gen/android/hardware/wifi/supplicant/ISupplicant.cpp:9:
+In file included from out/soong/.intermediates/hardware/interfaces/wifi/supplicant/aidl/android.hardware.wifi.supplicant-V4-ndk-source/gen/include/aidl/android/hardware/wifi/supplicant/ISupplicant.h:15:
+In file included from prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/vector:3022:
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/locale:3288:1: warning: 'wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>' is deprecated [-Wdeprecated-declarations]
+ 3288 | wstring_convert<_Codecvt, _Elem, _WideAlloc, _ByteAlloc>::to_bytes(const _Elem* __frm, const _Elem* __frm_end) {
+      | ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/locale:3187:70: note: in instantiation of member function 'std::wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>::to_bytes' requested here
+ 3187 |   _LIBCPP_HIDE_FROM_ABI byte_string to_bytes(_Elem __wchar) { return to_bytes(&__wchar, &__wchar + 1); }
+      |                                                                      ^
+frameworks/native/libs/binder/ndk/include_cpp/android/binder_to_string.h:157:84: note: in instantiation of member function 'std::wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>::to_bytes' requested here
+  157 |         return std::wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>().to_bytes(t);
+      |                                                                                    ^
+out/soong/.intermediates/hardware/interfaces/wifi/supplicant/aidl/android.hardware.wifi.supplicant-V4-ndk-source/gen/include/aidl/android/hardware/wifi/supplicant/QosCharacteristics.h:93:65: note: in instantiation of function template specialization 'android::internal::ToString<char16_t>' requested here
+   93 |     _aidl_os << ", maxMsduSizeOctets: " << ::android::internal::ToString(maxMsduSizeOctets);
+      |                                                                 ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/locale:3145:28: note: 'wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>' has been explicitly marked deprecated here
+ 3145 | class _LIBCPP_TEMPLATE_VIS _LIBCPP_DEPRECATED_IN_CXX17 wstring_convert {
+      |                            ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:715:41: note: expanded from macro '_LIBCPP_DEPRECATED_IN_CXX17'
+  715 | #    define _LIBCPP_DEPRECATED_IN_CXX17 _LIBCPP_DEPRECATED
+      |                                         ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:688:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  688 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+1 warning generated.
+[ 61% 18755/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/ISupplicantCallback.cpp
+[ 61% 18756/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/ISupplicantP2pIface.cpp
+[ 61% 18757/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/ISupplicantP2pIfaceCallback.cpp
+[ 61% 18758/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/ISupplicantP2pNetwork.cpp
+[ 61% 18759/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/ISupplicantStaIface.cpp
+In file included from out/soong/.intermediates/hardware/interfaces/wifi/supplicant/aidl/android.hardware.wifi.supplicant-V4-ndk-source/gen/android/hardware/wifi/supplicant/ISupplicantStaIface.cpp:9:
+In file included from out/soong/.intermediates/hardware/interfaces/wifi/supplicant/aidl/android.hardware.wifi.supplicant-V4-ndk-source/gen/include/aidl/android/hardware/wifi/supplicant/ISupplicantStaIface.h:15:
+In file included from prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/vector:3022:
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/locale:3288:1: warning: 'wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>' is deprecated [-Wdeprecated-declarations]
+ 3288 | wstring_convert<_Codecvt, _Elem, _WideAlloc, _ByteAlloc>::to_bytes(const _Elem* __frm, const _Elem* __frm_end) {
+      | ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/locale:3187:70: note: in instantiation of member function 'std::wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>::to_bytes' requested here
+ 3187 |   _LIBCPP_HIDE_FROM_ABI byte_string to_bytes(_Elem __wchar) { return to_bytes(&__wchar, &__wchar + 1); }
+      |                                                                      ^
+frameworks/native/libs/binder/ndk/include_cpp/android/binder_to_string.h:157:84: note: in instantiation of member function 'std::wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>::to_bytes' requested here
+  157 |         return std::wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>().to_bytes(t);
+      |                                                                                    ^
+out/soong/.intermediates/hardware/interfaces/wifi/supplicant/aidl/android.hardware.wifi.supplicant-V4-ndk-source/gen/include/aidl/android/hardware/wifi/supplicant/QosCharacteristics.h:93:65: note: in instantiation of function template specialization 'android::internal::ToString<char16_t>' requested here
+   93 |     _aidl_os << ", maxMsduSizeOctets: " << ::android::internal::ToString(maxMsduSizeOctets);
+      |                                                                 ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/locale:3145:28: note: 'wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>' has been explicitly marked deprecated here
+ 3145 | class _LIBCPP_TEMPLATE_VIS _LIBCPP_DEPRECATED_IN_CXX17 wstring_convert {
+      |                            ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:715:41: note: expanded from macro '_LIBCPP_DEPRECATED_IN_CXX17'
+  715 | #    define _LIBCPP_DEPRECATED_IN_CXX17 _LIBCPP_DEPRECATED
+      |                                         ^
+prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:688:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  688 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+1 warning generated.
+[ 61% 18760/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/ISupplicantStaIfaceCallback.cpp
+[ 61% 18761/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/ISupplicantStaNetwork.cpp
+[ 61% 18762/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/ISupplicantStaNetworkCallback.cpp
+[ 61% 18763/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/IfaceInfo.cpp
+[ 61% 18764/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/IfaceType.cpp
+[ 61% 18765/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/IpVersion.cpp
+[ 61% 18766/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/KeyMgmtMask.cpp
+[ 61% 18767/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/LegacyMode.cpp
+[ 61% 18768/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/MboAssocDisallowedReasonCode.cpp
 == out/error.log
