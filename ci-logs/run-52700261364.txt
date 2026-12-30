@@ -1,258 +1,258 @@
-== Wed Dec 30 09:47:54 UTC 2026 run=52700261364 sha=4c1d11459081ed38715ab4bd619288daa8455172
+== Wed Dec 30 09:49:56 UTC 2026 run=52700261364 sha=4c1d11459081ed38715ab4bd619288daa8455172
                total        used        free      shared  buff/cache   available
-Mem:           15988        6347         312          24        9328        9269
-Swap:          28671         214       28457
-/dev/root       146G  118G   28G  81% /
+Mem:           15988        3828        1401          24       10758       11789
+Swap:          28671        3065       25606
+/dev/root       146G  119G   27G  82% /
 == oom/kill messages
 == last 250 lines of build.log
-[ 60% 18569/30695] target Prebuilt: libjsoncpp.recovery (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libjsoncpp.recovery_intermediates/libjsoncpp.recovery.so)
-[ 60% 18570/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/recovery/root/system/lib64/libunwindstack.so
-[ 60% 18571/30695] target Prebuilt: liblzma.recovery (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/liblzma.recovery_intermediates/liblzma.recovery.so)
-[ 60% 18572/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/recovery/root/system/lib64/libvendorsupport.so
-[ 60% 18573/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/recovery/root/system/bin/make_f2fs
-[ 60% 18574/30695] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/recovery/root/system/lib64/libext2_e2p.so
-[ 60% 18575/30695] target Prebuilt: mke2fs.recovery (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/EXECUTABLES/mke2fs.recovery_intermediates/mke2fs)
-[ 60% 18576/30695] target Prebuilt: liblz4.recovery (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/liblz4.recovery_intermediates/liblz4.recovery.so)
-[ 60% 18577/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/recovery/root/system/bin/sload_f2fs
-[ 60% 18578/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib64/liblz4.so
-[ 60% 18579/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/recovery/root/system/lib64/libandroidicu.so
-[ 60% 18580/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/recovery/root/system/lib64/libkeystoreinfo.so
-[ 60% 18581/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/recovery/root/system/lib64/libsqlite.so
-[ 60% 18582/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/system/lib64/libresetprop.so
-[ 60% 18583/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/recovery/root/system/lib64/libprotobuf-cpp-lite.so
-[ 60% 18584/30695] target Prebuilt: libicuuc.recovery (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/obj/SHARED_LIBRARIES/libicuuc.recovery_intermediates/libicuuc.recovery.so)
-[ 60% 18585/30695] Copy symbols with mapping: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/target/product/CPH1911/symbols/recovery/root/system/lib64/libicui18n.so
-[ 60% 18586/30695] //frameworks/base:aconfig_trade_in_mode_flags aconfig_declarations
-[ 60% 18587/30695] //bootable/recovery/aeraui:aera-audio-null-bridge clang features/audio/null_bridge.c
-[ 60% 18588/30695] host Prebuilt: merge_json (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/obj/EXECUTABLES/merge_json_intermediates/merge_json)
-[ 60% 18589/30695] //bootable/recovery/aeraui:aera-browser-jail raw librustlibs.rs
-[ 60% 18590/30695] //frameworks/hardware/interfaces/stats/aidl:android.frameworks.stats-V1-ndk clang++ android/frameworks/stats/IStats.cpp
-[ 60% 18591/30695] //frameworks/hardware/interfaces/stats/aidl:android.frameworks.stats-V1-ndk clang++ android/frameworks/stats/VendorAtom.cpp
-[ 60% 18592/30695] //frameworks/hardware/interfaces/stats/aidl:android.frameworks.stats-V1-ndk clang++ android/frameworks/stats/VendorAtomValue.cpp
-[ 60% 18593/30695] //frameworks/hardware/interfaces/stats/aidl:android.frameworks.stats-V1-ndk clang++ android/frameworks/stats/IStats.cpp [arm]
-[ 60% 18594/30695] //frameworks/hardware/interfaces/stats/aidl:android.frameworks.stats-V1-ndk clang++ android/frameworks/stats/VendorAtom.cpp [arm]
-[ 60% 18595/30695] //frameworks/hardware/interfaces/stats/aidl:android.frameworks.stats-V1-ndk clang++ android/frameworks/stats/VendorAtomValue.cpp [arm]
-[ 60% 18596/30695] //frameworks/hardware/interfaces/stats/1.0:android.frameworks.stats@1.0 strip android.frameworks.stats@1.0.so
-[ 60% 18597/30695] //frameworks/hardware/interfaces/stats/1.0:android.frameworks.stats@1.0 clang++ android/frameworks/stats/1.0/StatsAll.cpp [arm]
-[ 60% 18598/30695] //frameworks/hardware/interfaces/stats/1.0:android.frameworks.stats@1.0 clang++ android/frameworks/stats/1.0/types.cpp [arm]
-[ 60% 18599/30695] //hardware/interfaces/authsecret/1.0:android.hardware.authsecret@1.0 strip android.hardware.authsecret@1.0.so
-[ 60% 18600/30695] //hardware/interfaces/authsecret/1.0:android.hardware.authsecret@1.0 clang++ android/hardware/authsecret/1.0/AuthSecretAll.cpp [arm]
-[ 60% 18601/30695] //hardware/interfaces/confirmationui/aidl:android.hardware.confirmationui-V1-ndk generate toc android.hardware.confirmationui-V1-ndk.so [arm]
-[ 60% 18602/30695] //hardware/interfaces/health/aidl:android.hardware.health-V3-ndk strip android.hardware.health-V3-ndk.so
-[ 60% 18603/30695] //hardware/interfaces/health/aidl:android.hardware.health-V3-ndk clang++ android/hardware/health/BatteryCapacityLevel.cpp [arm]
-[ 60% 18604/30695] //hardware/interfaces/health/aidl:android.hardware.health-V3-ndk clang++ android/hardware/health/BatteryChargingPolicy.cpp [arm]
-[ 60% 18605/30695] //hardware/interfaces/health/aidl:android.hardware.health-V3-ndk clang++ android/hardware/health/BatteryChargingState.cpp [arm]
-[ 60% 18606/30695] //hardware/interfaces/health/aidl:android.hardware.health-V3-ndk clang++ android/hardware/health/BatteryHealth.cpp [arm]
-[ 60% 18607/30695] //hardware/interfaces/health/aidl:android.hardware.health-V3-ndk clang++ android/hardware/health/BatteryHealthData.cpp [arm]
-[ 60% 18608/30695] //hardware/interfaces/health/aidl:android.hardware.health-V3-ndk clang++ android/hardware/health/BatteryPartStatus.cpp [arm]
-[ 60% 18609/30695] //hardware/interfaces/health/aidl:android.hardware.health-V3-ndk clang++ android/hardware/health/BatteryStatus.cpp [arm]
-[ 60% 18610/30695] //hardware/interfaces/health/aidl:android.hardware.health-V3-ndk clang++ android/hardware/health/DiskStats.cpp [arm]
-[ 60% 18611/30695] //hardware/interfaces/health/aidl:android.hardware.health-V3-ndk clang++ android/hardware/health/HealthInfo.cpp [arm]
-[ 60% 18612/30695] //hardware/interfaces/health/aidl:android.hardware.health-V3-ndk clang++ android/hardware/health/IHealth.cpp [arm]
-[ 60% 18613/30695] //hardware/interfaces/health/aidl:android.hardware.health-V3-ndk clang++ android/hardware/health/IHealthInfoCallback.cpp [arm]
-[ 60% 18614/30695] //hardware/interfaces/health/aidl:android.hardware.health-V3-ndk clang++ android/hardware/health/StorageInfo.cpp [arm]
-[ 60% 18615/30695] //hardware/interfaces/health/aidl:android.hardware.health-V4-ndk static link android.hardware.health-V4-ndk.a
-[ 60% 18616/30695] //hardware/interfaces/health/aidl:android.hardware.health-V4-ndk generate toc android.hardware.health-V4-ndk.so [arm]
-[ 60% 18617/30695] //hardware/interfaces/health/aidl:android.hardware.health-V4-ndk generate toc android.hardware.health-V4-ndk.so
-[ 60% 18618/30695] //hardware/interfaces/health/aidl:android.hardware.health-translate-ndk strip android.hardware.health-translate-ndk.so
-[ 60% 18619/30695] //hardware/interfaces/health/aidl:android.hardware.health-translate-ndk clang++ android/hardware/health/translate-ndk.cpp [arm]
-[ 60% 18620/30695] //hardware/interfaces/health/aidl:android.hardware.health-translate-ndk static link android.hardware.health-translate-ndk.a
-[ 60% 18621/30695] //hardware/interfaces/health/storage/aidl:android.hardware.health.storage-V1-ndk generate toc android.hardware.health.storage-V1-ndk.so
-[ 60% 18622/30695] //hardware/interfaces/health/storage/aidl:android.hardware.health.storage-V1-ndk static link android.hardware.health.storage-V1-ndk.a
-[ 60% 18623/30695] //hardware/interfaces/health/storage/aidl:android.hardware.health.storage-V1-ndk clang++ android/hardware/health/storage/IGarbageCollectCallback.cpp [arm]
-[ 60% 18624/30695] //hardware/interfaces/health/storage/aidl:android.hardware.health.storage-V1-ndk clang++ android/hardware/health/storage/IStorage.cpp [arm]
-[ 60% 18625/30695] //hardware/interfaces/health/storage/aidl:android.hardware.health.storage-V1-ndk clang++ android/hardware/health/storage/Result.cpp [arm]
-[ 60% 18626/30695] //hardware/interfaces/health/storage/1.0:android.hardware.health.storage@1.0 generate toc android.hardware.health.storage@1.0.so
-[ 60% 18627/30695] //hardware/interfaces/health/storage/1.0:android.hardware.health.storage@1.0 static link android.hardware.health.storage@1.0.a
-[ 60% 18628/30695] //hardware/interfaces/health/storage/1.0:android.hardware.health.storage@1.0 clang++ android/hardware/health/storage/1.0/GarbageCollectCallbackAll.cpp [arm]
-[ 60% 18629/30695] //bootable/recovery/aeraui:aera-audio-null-bridge rustc generated_rust_staticlib/librustlibs.rs
-[ 60% 18630/30695] //hardware/interfaces/health/storage/1.0:android.hardware.health.storage@1.0 clang++ android/hardware/health/storage/1.0/StorageAll.cpp [arm]
-[ 60% 18631/30695] //hardware/interfaces/health/1.0/default:android.hardware.health@1.0-convert static link android.hardware.health@1.0-convert.a
-[ 60% 18632/30695] //hardware/interfaces/health/1.0/default:android.hardware.health@1.0-convert clang++ convert.cpp
-[ 60% 18633/30695] //hardware/interfaces/health/1.0/default:android.hardware.health@1.0-convert static link android.hardware.health@1.0-convert.a
-[ 60% 18634/30695] //hardware/interfaces/health/2.1:android.hardware.health@2.1 generate toc android.hardware.health@2.1.so [arm]
-[ 60% 18635/30695] //hardware/interfaces/health/2.1:android.hardware.health@2.1 strip android.hardware.health@2.1.so
-[ 60% 18636/30695] //hardware/interfaces/health/storage/1.0:android.hardware.health.storage@1.0 clang++ android/hardware/health/storage/1.0/types.cpp [arm]
-[ 60% 18637/30695] //hardware/interfaces/health/2.1:android.hardware.health@2.1 generate toc android.hardware.health@2.1.so
-[ 60% 18638/30695] //hardware/interfaces/health/2.1/default:android.hardware.health@2.1-service clang++ service.cpp
-[ 60% 18639/30695] //hardware/interfaces/oemlock/1.0:android.hardware.oemlock@1.0 clang++ android/hardware/oemlock/1.0/OemLockAll.cpp [arm]
-[ 60% 18640/30695] //hardware/interfaces/oemlock/1.0:android.hardware.oemlock@1.0 strip android.hardware.oemlock@1.0.so
-[ 60% 18641/30695] //hardware/interfaces/oemlock/1.0:android.hardware.oemlock@1.0 clang++ android/hardware/oemlock/1.0/types.cpp [arm]
-[ 60% 18642/30695] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk generate toc android.hardware.security.keymint-V1-ndk.so
-[ 60% 18643/30695] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V1-ndk generate toc android.hardware.security.keymint-V1-ndk.so [arm]
-[ 60% 18644/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-cpp clang++ android/hardware/vibrator/CompositePrimitive.cpp
-[ 60% 18645/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-cpp clang++ android/hardware/vibrator/CompositeEffect.cpp
-[ 60% 18646/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-cpp clang++ android/hardware/vibrator/EffectStrength.cpp
-[ 60% 18647/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-cpp clang++ android/hardware/vibrator/IVibrator.cpp
-[ 60% 18648/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-cpp clang++ android/hardware/vibrator/IVibratorCallback.cpp
-[ 60% 18649/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-cpp clang++ android/hardware/vibrator/Effect.cpp
-[ 60% 18650/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-cpp clang++ android/hardware/vibrator/CompositeEffect.cpp [arm]
-[ 60% 18651/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-cpp clang++ android/hardware/vibrator/CompositePrimitive.cpp [arm]
-[ 60% 18652/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-cpp clang++ android/hardware/vibrator/Effect.cpp [arm]
-[ 60% 18653/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-cpp clang++ android/hardware/vibrator/EffectStrength.cpp [arm]
-[ 60% 18654/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-cpp clang++ android/hardware/vibrator/IVibrator.cpp [arm]
-[ 60% 18655/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-cpp clang++ android/hardware/vibrator/IVibratorCallback.cpp [arm]
-[ 60% 18656/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-ndk clang++ android/hardware/vibrator/CompositePrimitive.cpp
-[ 60% 18657/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-ndk clang++ android/hardware/vibrator/Effect.cpp
-[ 60% 18658/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-ndk clang++ android/hardware/vibrator/CompositeEffect.cpp
-[ 60% 18659/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-ndk clang++ android/hardware/vibrator/EffectStrength.cpp
-[ 60% 18660/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-ndk clang++ android/hardware/vibrator/IVibratorCallback.cpp
-[ 60% 18661/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-ndk clang++ android/hardware/vibrator/IVibrator.cpp
-[ 60% 18662/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-ndk clang++ android/hardware/vibrator/CompositePrimitive.cpp [arm]
-[ 60% 18663/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-ndk clang++ android/hardware/vibrator/Effect.cpp [arm]
-[ 60% 18664/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-ndk clang++ android/hardware/vibrator/EffectStrength.cpp [arm]
-[ 60% 18665/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-ndk clang++ android/hardware/vibrator/CompositeEffect.cpp [arm]
-[ 60% 18666/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-ndk clang++ android/hardware/vibrator/IVibrator.cpp [arm]
-[ 60% 18667/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V1-ndk clang++ android/hardware/vibrator/IVibratorCallback.cpp [arm]
-[ 60% 18668/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/Braking.cpp
-[ 60% 18669/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/BrakingPwle.cpp
-[ 60% 18670/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/CompositeEffect.cpp
-[ 60% 18671/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/ActivePwle.cpp
-[ 60% 18672/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/CompositePrimitive.cpp
-[ 60% 18673/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/EffectStrength.cpp
-[ 60% 18674/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/Effect.cpp
-[ 60% 18675/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/IVibratorCallback.cpp
-[ 60% 18676/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/IVibrator.cpp
-[ 60% 18677/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/IVibratorManager.cpp
-[ 60% 18678/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/PrimitivePwle.cpp
-[ 60% 18679/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/Braking.cpp [arm]
-[ 60% 18680/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/ActivePwle.cpp [arm]
-[ 60% 18681/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/BrakingPwle.cpp [arm]
-[ 60% 18682/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/CompositePrimitive.cpp [arm]
-[ 60% 18683/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/Effect.cpp [arm]
-[ 60% 18684/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/CompositeEffect.cpp [arm]
-[ 60% 18685/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/EffectStrength.cpp [arm]
-[ 60% 18686/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/IVibrator.cpp [arm]
-[ 60% 18687/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/IVibratorCallback.cpp [arm]
-[ 60% 18688/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/PrimitivePwle.cpp [arm]
-[ 60% 18689/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/IVibratorManager.cpp [arm]
-[ 60% 18690/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/Braking.cpp
-[ 60% 18691/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/ActivePwle.cpp
-[ 60% 18692/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/CompositeEffect.cpp
-[ 60% 18693/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/CompositePrimitive.cpp
-[ 60% 18694/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/Effect.cpp
-[ 60% 18695/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/EffectStrength.cpp
-[ 60% 18696/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/BrakingPwle.cpp
-[ 60% 18697/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/IVibrator.cpp
-[ 60% 18698/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/IVibratorCallback.cpp
-[ 60% 18699/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/IVibratorManager.cpp
-[ 60% 18700/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/PrimitivePwle.cpp
-[ 60% 18701/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/Braking.cpp [arm]
-[ 60% 18702/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/ActivePwle.cpp [arm]
-[ 60% 18703/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/BrakingPwle.cpp [arm]
-[ 60% 18704/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/CompositeEffect.cpp [arm]
-[ 60% 18705/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/CompositePrimitive.cpp [arm]
-[ 60% 18706/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/Effect.cpp [arm]
-[ 60% 18707/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/EffectStrength.cpp [arm]
-[ 60% 18708/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/IVibrator.cpp [arm]
-[ 60% 18709/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/IVibratorCallback.cpp [arm]
-[ 60% 18710/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/IVibratorManager.cpp [arm]
-[ 60% 18711/30695] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/PrimitivePwle.cpp [arm]
-[ 60% 18712/30695] //hardware/interfaces/vibrator/1.1:android.hardware.vibrator@1.1 generate toc android.hardware.vibrator@1.1.so
-[ 60% 18713/30695] //hardware/interfaces/vibrator/1.1:android.hardware.vibrator@1.1 generate toc android.hardware.vibrator@1.1.so [arm]
-[ 60% 18714/30695] //hardware/interfaces/vibrator/1.2:android.hardware.vibrator@1.2 clang++ android/hardware/vibrator/1.2/VibratorAll.cpp
-[ 60% 18715/30695] //hardware/interfaces/vibrator/1.2:android.hardware.vibrator@1.2 clang++ android/hardware/vibrator/1.2/types.cpp
-[ 60% 18716/30695] //hardware/interfaces/vibrator/1.2:android.hardware.vibrator@1.2 clang++ android/hardware/vibrator/1.2/types.cpp [arm]
-[ 60% 18717/30695] //hardware/interfaces/vibrator/1.2:android.hardware.vibrator@1.2 clang++ android/hardware/vibrator/1.2/VibratorAll.cpp [arm]
-[ 60% 18718/30695] //hardware/interfaces/wifi/common/aidl:android.hardware.wifi.common-V2-ndk generate toc android.hardware.wifi.common-V2-ndk.so
-[ 60% 18719/30695] //hardware/interfaces/wifi/common/aidl:android.hardware.wifi.common-V2-ndk generate toc android.hardware.wifi.common-V2-ndk.so [arm]
-[ 60% 18720/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/AnqpInfoId.cpp
-[ 60% 18721/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/AnqpData.cpp
-[ 60% 18722/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/AssociationRejectionData.cpp
-[ 60% 18723/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/AuthAlgMask.cpp
-[ 61% 18724/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/AuxiliarySupplicantEventCode.cpp
-[ 61% 18725/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/BandMask.cpp
-[ 61% 18726/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/BssTmData.cpp
-[ 61% 18727/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/BssTmDataFlagsMask.cpp
-[ 61% 18728/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/BssTmStatusCode.cpp
-[ 61% 18729/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/BssidChangeReason.cpp
-[ 61% 18730/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/BtCoexistenceMode.cpp
-[ 61% 18731/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/DebugLevel.cpp
-[ 61% 18732/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/DppAkm.cpp
-[ 61% 18733/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/ConnectionCapabilities.cpp
-[ 61% 18734/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/DppConfigurationData.cpp
-[ 61% 18735/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/DppCurve.cpp
-[ 61% 18736/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/DppConnectionKeys.cpp
-[ 61% 18737/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/DppEventType.cpp
-[ 61% 18738/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/DppFailureCode.cpp
-[ 61% 18739/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/DppNetRole.cpp
-[ 61% 18740/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/DppProgressCode.cpp
-[ 61% 18741/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/DppStatusErrorCode.cpp
-[ 61% 18742/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/EapErrorCode.cpp
-[ 61% 18743/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/DppResponderBootstrapInfo.cpp
-[ 61% 18744/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/EapMethod.cpp
-[ 61% 18745/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/EapPhase2Method.cpp
-[ 61% 18746/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/ExtRadioWorkDefaults.cpp
-[ 61% 18747/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/GroupCipherMask.cpp
-[ 61% 18748/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/GroupMgmtCipherMask.cpp
-[ 61% 18749/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/FreqRange.cpp
-[ 61% 18750/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/GsmRand.cpp
-[ 61% 18751/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/Hs20AnqpSubtypes.cpp
-[ 61% 18752/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/Hs20AnqpData.cpp
-[ 61% 18753/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/INonStandardCertCallback.cpp
-[ 61% 18754/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/ISupplicant.cpp
-In file included from out/soong/.intermediates/hardware/interfaces/wifi/supplicant/aidl/android.hardware.wifi.supplicant-V4-ndk-source/gen/android/hardware/wifi/supplicant/ISupplicant.cpp:9:
-In file included from out/soong/.intermediates/hardware/interfaces/wifi/supplicant/aidl/android.hardware.wifi.supplicant-V4-ndk-source/gen/include/aidl/android/hardware/wifi/supplicant/ISupplicant.h:15:
-In file included from prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/vector:3022:
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/locale:3288:1: warning: 'wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>' is deprecated [-Wdeprecated-declarations]
- 3288 | wstring_convert<_Codecvt, _Elem, _WideAlloc, _ByteAlloc>::to_bytes(const _Elem* __frm, const _Elem* __frm_end) {
-      | ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/locale:3187:70: note: in instantiation of member function 'std::wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>::to_bytes' requested here
- 3187 |   _LIBCPP_HIDE_FROM_ABI byte_string to_bytes(_Elem __wchar) { return to_bytes(&__wchar, &__wchar + 1); }
-      |                                                                      ^
-frameworks/native/libs/binder/ndk/include_cpp/android/binder_to_string.h:157:84: note: in instantiation of member function 'std::wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>::to_bytes' requested here
-  157 |         return std::wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>().to_bytes(t);
-      |                                                                                    ^
-out/soong/.intermediates/hardware/interfaces/wifi/supplicant/aidl/android.hardware.wifi.supplicant-V4-ndk-source/gen/include/aidl/android/hardware/wifi/supplicant/QosCharacteristics.h:93:65: note: in instantiation of function template specialization 'android::internal::ToString<char16_t>' requested here
-   93 |     _aidl_os << ", maxMsduSizeOctets: " << ::android::internal::ToString(maxMsduSizeOctets);
-      |                                                                 ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/locale:3145:28: note: 'wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>' has been explicitly marked deprecated here
- 3145 | class _LIBCPP_TEMPLATE_VIS _LIBCPP_DEPRECATED_IN_CXX17 wstring_convert {
-      |                            ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:715:41: note: expanded from macro '_LIBCPP_DEPRECATED_IN_CXX17'
-  715 | #    define _LIBCPP_DEPRECATED_IN_CXX17 _LIBCPP_DEPRECATED
-      |                                         ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:688:49: note: expanded from macro '_LIBCPP_DEPRECATED'
-  688 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
-      |                                                 ^
-1 warning generated.
-[ 61% 18755/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/ISupplicantCallback.cpp
-[ 61% 18756/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/ISupplicantP2pIface.cpp
-[ 61% 18757/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/ISupplicantP2pIfaceCallback.cpp
-[ 61% 18758/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/ISupplicantP2pNetwork.cpp
-[ 61% 18759/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/ISupplicantStaIface.cpp
-In file included from out/soong/.intermediates/hardware/interfaces/wifi/supplicant/aidl/android.hardware.wifi.supplicant-V4-ndk-source/gen/android/hardware/wifi/supplicant/ISupplicantStaIface.cpp:9:
-In file included from out/soong/.intermediates/hardware/interfaces/wifi/supplicant/aidl/android.hardware.wifi.supplicant-V4-ndk-source/gen/include/aidl/android/hardware/wifi/supplicant/ISupplicantStaIface.h:15:
-In file included from prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/vector:3022:
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/locale:3288:1: warning: 'wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>' is deprecated [-Wdeprecated-declarations]
- 3288 | wstring_convert<_Codecvt, _Elem, _WideAlloc, _ByteAlloc>::to_bytes(const _Elem* __frm, const _Elem* __frm_end) {
-      | ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/locale:3187:70: note: in instantiation of member function 'std::wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>::to_bytes' requested here
- 3187 |   _LIBCPP_HIDE_FROM_ABI byte_string to_bytes(_Elem __wchar) { return to_bytes(&__wchar, &__wchar + 1); }
-      |                                                                      ^
-frameworks/native/libs/binder/ndk/include_cpp/android/binder_to_string.h:157:84: note: in instantiation of member function 'std::wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>::to_bytes' requested here
-  157 |         return std::wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>().to_bytes(t);
-      |                                                                                    ^
-out/soong/.intermediates/hardware/interfaces/wifi/supplicant/aidl/android.hardware.wifi.supplicant-V4-ndk-source/gen/include/aidl/android/hardware/wifi/supplicant/QosCharacteristics.h:93:65: note: in instantiation of function template specialization 'android::internal::ToString<char16_t>' requested here
-   93 |     _aidl_os << ", maxMsduSizeOctets: " << ::android::internal::ToString(maxMsduSizeOctets);
-      |                                                                 ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/locale:3145:28: note: 'wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>' has been explicitly marked deprecated here
- 3145 | class _LIBCPP_TEMPLATE_VIS _LIBCPP_DEPRECATED_IN_CXX17 wstring_convert {
-      |                            ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:715:41: note: expanded from macro '_LIBCPP_DEPRECATED_IN_CXX17'
-  715 | #    define _LIBCPP_DEPRECATED_IN_CXX17 _LIBCPP_DEPRECATED
-      |                                         ^
-prebuilts/clang/host/linux-x86/clang-r547379/include/c++/v1/__config:688:49: note: expanded from macro '_LIBCPP_DEPRECATED'
-  688 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
-      |                                                 ^
-1 warning generated.
-[ 61% 18760/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/ISupplicantStaIfaceCallback.cpp
-[ 61% 18761/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/ISupplicantStaNetwork.cpp
-[ 61% 18762/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/ISupplicantStaNetworkCallback.cpp
-[ 61% 18763/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/IfaceInfo.cpp
-[ 61% 18764/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/IfaceType.cpp
-[ 61% 18765/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/IpVersion.cpp
-[ 61% 18766/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/KeyMgmtMask.cpp
-[ 61% 18767/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/LegacyMode.cpp
-[ 61% 18768/30695] //hardware/interfaces/wifi/supplicant/aidl:android.hardware.wifi.supplicant-V4-ndk clang++ android/hardware/wifi/supplicant/MboAssocDisallowedReasonCode.cpp
+[ 80% 24789/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-w/android_arm64_armv8-a/wyse75
+[ 80% 24790/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-w/android_arm64_armv8-a/wyse75-mc
+[ 80% 24791/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-w/android_arm64_armv8-a/wyse75-vb
+[ 80% 24792/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-w/android_arm64_armv8-a/wyse75-w
+[ 80% 24793/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-w/android_arm64_armv8-a/wyse75-wvb
+[ 80% 24794/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-w/android_arm64_armv8-a/wyse75ap
+[ 80% 24795/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-w/android_arm64_armv8-a/wyse85
+[ 80% 24796/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-w/android_arm64_armv8-a/wyse85-8bit
+[ 80% 24797/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-w/android_arm64_armv8-a/wyse85-vb
+[ 80% 24798/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-w/android_arm64_armv8-a/wyse85-w
+[ 80% 24799/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-w/android_arm64_armv8-a/wyse85-wvb
+[ 80% 24800/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-w/android_arm64_armv8-a/wyse99gt
+[ 80% 24801/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-w/android_arm64_armv8-a/wyse99gt-25
+[ 80% 24802/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-w/android_arm64_armv8-a/wyse99gt-25-w
+[ 80% 24803/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-w/android_arm64_armv8-a/wyse99gt-vb
+[ 80% 24804/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-w/android_arm64_armv8-a/wyse99gt-w
+[ 80% 24805/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-w/android_arm64_armv8-a/wyse99gt-wvb
+[ 80% 24806/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/x10term+sl
+[ 80% 24807/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/x1700
+[ 80% 24808/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/x1700-lm
+[ 80% 24809/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/x1720
+[ 80% 24810/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/x1750
+[ 80% 24811/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/x68k
+[ 80% 24812/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/x68k-ite
+[ 80% 24813/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/x820
+[ 80% 24814/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xdku
+[ 80% 24815/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xenix
+[ 80% 24816/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xerox
+[ 80% 24817/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xerox-lm
+[ 80% 24818/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xerox1720
+[ 80% 24819/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xerox820
+[ 80% 24820/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xfce
+[ 80% 24821/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xgterm
+[ 80% 24822/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xiterm
+[ 80% 24823/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xl83
+[ 80% 24824/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xnuppc
+[ 80% 24825/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xnuppc+100x37
+[ 80% 24826/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xnuppc+112x37
+[ 80% 24827/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xnuppc+128x40
+[ 80% 24828/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xnuppc+128x48
+[ 80% 24829/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xnuppc+144x48
+[ 80% 24830/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xnuppc+160x64
+[ 80% 24831/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xnuppc+200x64
+[ 80% 24832/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xnuppc+200x75
+[ 80% 24833/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xnuppc+256x96
+[ 80% 24834/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xnuppc+80x25
+[ 80% 24835/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xnuppc+80x30
+[ 80% 24836/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xnuppc+90x30
+[ 80% 24837/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xnuppc+b
+[ 80% 24838/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xnuppc+basic
+[ 80% 24839/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xnuppc+c
+[ 80% 24840/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xnuppc+f
+[ 80% 24841/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xnuppc+f2
+[ 80% 24842/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xnuppc-100x37
+[ 80% 24843/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xnuppc-100x37-m
+[ 80% 24844/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xnuppc-112x37
+[ 80% 24845/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xnuppc-112x37-m
+[ 80% 24846/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xnuppc-128x40
+[ 80% 24847/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xnuppc-128x40-m
+[ 80% 24848/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xnuppc-128x48
+[ 80% 24849/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xnuppc-128x48-m
+[ 80% 24850/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xnuppc-144x48
+[ 80% 24851/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xnuppc-144x48-m
+[ 80% 24852/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xnuppc-160x64
+[ 80% 24853/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xnuppc-160x64-m
+[ 80% 24854/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xnuppc-200x64
+[ 80% 24855/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xnuppc-200x64-m
+[ 80% 24856/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xnuppc-200x75
+[ 80% 24857/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xnuppc-200x75-m
+[ 80% 24858/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xnuppc-256x96
+[ 80% 24859/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xnuppc-256x96-m
+[ 80% 24860/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xnuppc-80x25
+[ 80% 24861/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xnuppc-80x25-m
+[ 80% 24862/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xnuppc-80x30
+[ 81% 24863/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xnuppc-80x30-m
+[ 81% 24864/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xnuppc-90x30
+[ 81% 24865/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xnuppc-90x30-m
+[ 81% 24866/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xnuppc-b
+[ 81% 24867/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xnuppc-f
+[ 81% 24868/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xnuppc-f2
+[ 81% 24869/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xnuppc-m
+[ 81% 24870/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xnuppc-m-b
+[ 81% 24871/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xnuppc-m-f
+[ 81% 24872/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xnuppc-m-f2
+[ 81% 24873/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xtalk
+[ 81% 24874/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm
+[ 81% 24875/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm+256color
+[ 81% 24876/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm+256color2
+[ 81% 24877/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm+256setaf
+[ 81% 24878/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm+88color
+[ 81% 24879/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm+88color2
+[ 81% 24880/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm+acs
+[ 81% 24881/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm+alt+title
+[ 81% 24882/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm+alt1049
+[ 81% 24883/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm+alt47
+[ 81% 24884/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm+app
+[ 81% 24885/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm+app+pc
+[ 81% 24886/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm+decedit
+[ 81% 24887/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm+direct
+[ 81% 24888/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm+direct16
+[ 81% 24889/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm+direct2
+[ 81% 24890/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm+direct256
+[ 81% 24891/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm+edit
+[ 81% 24892/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm+focus
+[ 81% 24893/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm+indirect
+[ 81% 24894/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm+kbs
+[ 81% 24895/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm+keypad
+[ 81% 24896/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm+meta
+[ 81% 24897/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm+noalt
+[ 81% 24898/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm+noapp
+[ 81% 24899/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm+nofkeys
+[ 81% 24900/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm+nopcfkeys
+[ 81% 24901/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm+osc104
+[ 81% 24902/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm+pc+edit
+[ 81% 24903/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm+pcc0
+[ 81% 24904/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm+pcc1
+[ 81% 24905/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm+pcc2
+[ 81% 24906/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm+pcc3
+[ 81% 24907/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm+pce2
+[ 81% 24908/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm+pcf2
+[ 81% 24909/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm+pcf0
+[ 81% 24910/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm+pcfkeys
+[ 81% 24911/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm+r6f2
+[ 81% 24912/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm+sl
+[ 81% 24913/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm+sl-alt
+[ 81% 24914/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm+sl-twm
+[ 81% 24915/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm+sm+1002
+[ 81% 24916/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm+sm+1003
+[ 81% 24917/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm+sm+1005
+[ 81% 24918/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm+sm+1006
+[ 81% 24919/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm+titlestack
+[ 81% 24920/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm+tmux
+[ 81% 24921/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm+tmux2
+[ 81% 24922/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm+vt+edit
+[ 81% 24923/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm+x10mouse
+[ 81% 24924/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm+x11hilite
+[ 81% 24925/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm+x11mouse
+[ 81% 24926/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm-1002
+[ 81% 24927/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm-1003
+[ 81% 24928/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm-1005
+[ 81% 24929/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm-1006
+[ 81% 24930/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm-16color
+[ 81% 24931/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm-24
+[ 81% 24932/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm-256color
+[ 81% 24933/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm-88color
+[ 81% 24934/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm-8bit
+[ 81% 24935/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm-basic
+[ 81% 24936/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm-bold
+[ 81% 24937/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm-color
+[ 81% 24938/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm-direct
+[ 81% 24939/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm-direct16
+[ 81% 24940/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm-direct2
+[ 81% 24941/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm-direct256
+[ 81% 24942/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm-hp
+[ 81% 24943/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm-mono
+[ 81% 24944/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm-new
+[ 81% 24945/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm-nic
+[ 81% 24946/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm-noapp
+[ 81% 24947/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm-old
+[ 81% 24948/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm-p370
+[ 81% 24949/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm-p371
+[ 81% 24950/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm-pcolor
+[ 81% 24951/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm-r5
+[ 81% 24952/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm-r6
+[ 81% 24953/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm-sco
+[ 81% 24954/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm-sun
+[ 81% 24955/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm-utf8
+[ 81% 24956/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm-vt220
+[ 81% 24957/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm-vt52
+[ 81% 24958/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm-x10mouse
+[ 81% 24959/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm-x11hilite
+[ 81% 24960/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm-x11mouse
+[ 81% 24961/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm-xf86-v32
+[ 81% 24962/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm-xf86-v33
+[ 81% 24963/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm-xf86-v333
+[ 81% 24964/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm-xf86-v40
+[ 81% 24965/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm-xf86-v43
+[ 81% 24966/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm-xf86-v44
+[ 81% 24967/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm-xfree86
+[ 81% 24968/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm-xi
+[ 81% 24969/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm.js
+[ 81% 24970/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterm1
+[ 81% 24971/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xtermc
+[ 81% 24972/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xtermm
+[ 81% 24973/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterms
+[ 81% 24974/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xterms-sun
+[ 81% 24975/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x/android_arm64_armv8-a/xwsh
+[ 81% 24976/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/external/libncurses/libncurses-terminfo-x-xterm_recovery/android_recovery_arm64_armv8-a/xterm
+[ 81% 24977/30695] //external/libncurses:libncurses_recovery generate toc libncurses_recovery.so
+[ 81% 24978/30695] //system/netd/client:libnetd_client link libnetd_client.so
+[ 81% 24979/30695] //system/core/libnetutils:libnetutils generate toc libnetutils.so
+[ 81% 24980/30695] //system/netd/client:libnetd_client link libnetd_client.so [arm]
+[ 81% 24981/30695] //external/libnl:libnl link libnl.so [arm]
+[ 81% 24982/30695] //external/nos/host/generic/libnos_datagram:libnos_datagram link libnos_datagram.so
+[ 81% 24983/30695] //external/nos/host/generic/libnos_datagram:libnos_datagram link libnos_datagram.so [arm]
+[ 81% 24984/30695] //external/nos/host/generic/libnos_transport:libnos_transport link libnos_transport.so
+[ 81% 24985/30695] //external/nos/host/generic/libnos_transport:libnos_transport link libnos_transport.so [arm]
+[ 81% 24986/30695] //external/libnl:libnl link libnl.so
+[ 81% 24987/30695] //system/core/libprocessgroup:libprocessgroup clang++ cgroup_map.cpp [apex31]
+[ 81% 24988/30695] //system/core/libprocessgroup:libprocessgroup clang++ processgroup.cpp [apex31]
+[ 81% 24989/30695] //system/core/libprocessgroup:libprocessgroup clang++ sched_policy.cpp [apex31]
+[ 81% 24990/30695] //system/core/libprocessgroup:libprocessgroup clang++ task_profiles.cpp [apex31]
+[ 81% 24991/30695] //system/core/libprocessgroup:libprocessgroup link libprocessgroup.so [arm]
+[ 81% 24992/30695] //system/core/libprocessgroup/setup:libprocessgroup_setup link libprocessgroup_setup.so
+[ 81% 24993/30695] //system/core/libprocessgroup/setup:libprocessgroup_setup link libprocessgroup_setup.so [arm]
+[ 81% 24994/30695] //system/core/libprocessgroup/util:libprocessgroup_util static link libprocessgroup_util.a [apex31]
+[ 81% 24995/30695] //external/protobuf:libprotobuf-cpp-lite static link libprotobuf-cpp-lite.a [linux_glibc]
+[ 81% 24996/30695] //external/magisk-prebuilt/resetprop:libresetprop generate toc libresetprop.so
+[ 81% 24997/30695] //external/magisk-prebuilt/resetprop:libresetprop generate toc libresetprop.so
+[ 81% 24998/30695] //external/selinux/libselinux:libselinux generate stubs exported.map.txt
+[ 81% 24999/30695] //frameworks/base/libs/services:libservices link libservices.so
+[ 81% 25000/30695] //frameworks/base/libs/services:libservices link libservices.so [arm]
+[ 81% 25001/30695] //external/libsmb2:libsmb2 static link libsmb2.a
+[ 81% 25002/30695] //system/core/fs_mgr/libsnapshot:libsnapshot static link libsnapshot.a
+[ 81% 25003/30695] //system/core/fs_mgr/libsnapshot:libsnapshot_cow static link libsnapshot_cow.a
+[ 81% 25004/30695] //system/core/fs_mgr/libsnapshot:libsnapshot_nobinder static link libsnapshot_nobinder.a
+[ 81% 25005/30695] //system/keymaster:libsoftkeymasterdevice link libsoftkeymasterdevice.so
+[ 81% 25006/30695] //system/keymaster:libsoftkeymasterdevice link libsoftkeymasterdevice.so [arm]
+[ 81% 25007/30695] //external/libssh2:libssh2 static link libssh2.a
+[ 81% 25008/30695] //system/core/libsync:libsync header-abi-diff libsync.so.llndk202404.abidiff
+[ 81% 25009/30695] //system/core/libsync:libsync header-abi-diff libsync.so.llndk.abidiff
+[ 81% 25010/30695] //system/core/libsync:libsync header-abi-diff libsync.so.apex35.abidiff
+[ 81% 25011/30695] //system/core/libsync:libsync header-abi-diff libsync.so.apex.abidiff
+[ 81% 25012/30695] //system/core/libsync:libsync header-abi-diff libsync.so.llndk202404.abidiff [arm]
+[ 81% 25013/30695] //system/core/libsync:libsync header-abi-diff libsync.so.llndk.abidiff [arm]
+[ 81% 25014/30695] //system/core/libsync:libsync header-abi-diff libsync.so.apex35.abidiff [arm]
+[ 81% 25015/30695] //system/core/libsync:libsync header-abi-diff libsync.so.apex.abidiff [arm]
+[ 81% 25016/30695] //system/core/libsync:libsync clang sync.c
+[ 81% 25017/30695] //external/tinyxml2:libtinyxml2 static link libtinyxml2.a [linux_glibc]
+[ 81% 25018/30695] //system/core/libutils:libutils header-abi-diff libutils.so.opt0.abidiff [arm]
+[ 81% 25019/30695] //system/core/libutils:libutilscallstack link libutilscallstack.so
+[ 81% 25020/30695] //system/core/libutils:libutilscallstack link libutilscallstack.so [arm]
+[ 81% 25021/30695] //external/libuv:libuv static link libuv.a
+[ 81% 25022/30695] //system/libvintf:libvintf link libvintf.so [arm]
+[ 81% 25023/30695] //external/libwebsockets:libwebsockets static link libwebsockets.a
+[ 81% 25024/30695] //external/perfetto:libperfetto_c link libperfetto_c.so [arm]
+[ 81% 25025/30695] //external/libxml2:libxml2 link libxml2.so [arm]
+[ 81% 25026/30695] //external/xz-embedded:libxz static link libxz.a
+[ 81% 25027/30695] //external/zopfli:libzopfli clang src/zopfli/blocksplitter.c [linux_glibc]
+[ 81% 25028/30695] //external/zopfli:libzopfli clang src/zopfli/cache.c [linux_glibc]
+[ 81% 25029/30695] //external/zopfli:libzopfli clang src/zopfli/deflate.c [linux_glibc]
+[ 81% 25030/30695] //external/zopfli:libzopfli clang src/zopfli/gzip_container.c [linux_glibc]
+[ 81% 25031/30695] //external/zopfli:libzopfli clang src/zopfli/hash.c [linux_glibc]
+[ 81% 25032/30695] //external/zopfli:libzopfli clang src/zopfli/katajainen.c [linux_glibc]
+[ 81% 25033/30695] //external/zopfli:libzopfli clang src/zopfli/lz77.c [linux_glibc]
+[ 81% 25034/30695] //external/zopfli:libzopfli clang src/zopfli/squeeze.c [linux_glibc]
+[ 81% 25035/30695] //external/zopfli:libzopfli clang src/zopfli/tree.c [linux_glibc]
+[ 81% 25036/30695] //external/zopfli:libzopfli clang src/zopfli/util.c [linux_glibc]
+[ 81% 25037/30695] //external/zopfli:libzopfli clang src/zopfli/zlib_container.c [linux_glibc]
+[ 81% 25038/30695] //external/zopfli:libzopfli clang src/zopfli/zopfli_lib.c [linux_glibc]
 == out/error.log
