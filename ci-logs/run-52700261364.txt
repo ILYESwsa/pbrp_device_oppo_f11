@@ -1,258 +1,258 @@
-== Wed Dec 30 09:33:40 UTC 2026 run=52700261364 sha=4c1d11459081ed38715ab4bd619288daa8455172
+== Wed Dec 30 09:35:42 UTC 2026 run=52700261364 sha=4c1d11459081ed38715ab4bd619288daa8455172
                total        used        free      shared  buff/cache   available
-Mem:           15988        7767         377          16        7844        7857
-Swap:          28671         228       28443
-/dev/root       146G  114G   33G  78% /
+Mem:           15988        6337        1492          16        8158        9287
+Swap:          28671         226       28445
+/dev/root       146G  114G   32G  79% /
 == oom/kill messages
 == last 250 lines of build.log
-[  0% 114/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/map_field.cc [linux_glibc]
-[  0% 115/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/message.cc [linux_glibc]
-[  0% 116/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/reflection_ops.cc [linux_glibc]
-[  0% 117/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/service.cc [linux_glibc]
-[  0% 118/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/source_context.pb.cc [linux_glibc]
-[  0% 119/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/struct.pb.cc [linux_glibc]
-[  0% 120/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/stubs/substitute.cc [linux_glibc]
-[  0% 121/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/text_format.cc [linux_glibc]
-[  0% 122/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/timestamp.pb.cc [linux_glibc]
-[  0% 123/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/type.pb.cc [linux_glibc]
-[  0% 124/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/unknown_field_set.cc [linux_glibc]
-[  0% 125/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/util/delimited_message_util.cc [linux_glibc]
-[  0% 126/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/util/field_comparator.cc [linux_glibc]
-[  0% 127/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/util/field_mask_util.cc [linux_glibc]
-[  0% 128/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/util/internal/datapiece.cc [linux_glibc]
-[  0% 129/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/util/internal/default_value_objectwriter.cc [linux_glibc]
-[  0% 130/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/util/internal/error_listener.cc [linux_glibc]
-[  0% 131/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/util/internal/field_mask_utility.cc [linux_glibc]
-[  0% 132/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/util/internal/json_escaping.cc [linux_glibc]
-[  0% 133/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/util/internal/json_objectwriter.cc [linux_glibc]
-[  0% 134/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/util/internal/json_stream_parser.cc [linux_glibc]
-[  0% 135/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/util/internal/object_writer.cc [linux_glibc]
-[  0% 136/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/util/internal/proto_writer.cc [linux_glibc]
-[  0% 137/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/util/internal/protostream_objectsource.cc [linux_glibc]
-[  0% 138/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/util/internal/protostream_objectwriter.cc [linux_glibc]
-[  0% 139/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/util/internal/type_info.cc [linux_glibc]
-[  0% 140/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/util/internal/utility.cc [linux_glibc]
-[  0% 141/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/util/json_util.cc [linux_glibc]
-[  0% 142/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/util/message_differencer.cc [linux_glibc]
-[  0% 143/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/util/time_util.cc [linux_glibc]
-[  0% 144/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/util/type_resolver_util.cc [linux_glibc]
-[  0% 145/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/wire_format.cc [linux_glibc]
-[  0% 146/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/wrappers.pb.cc [linux_glibc]
-[  0% 147/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/code_generator.cc [linux_glibc]
-[  0% 148/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/command_line_interface.cc [linux_glibc]
-[  0% 149/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/cpp/enum.cc [linux_glibc]
-[  0% 150/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/cpp/enum_field.cc [linux_glibc]
-[  0% 151/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/cpp/extension.cc [linux_glibc]
-[  0% 152/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/cpp/field.cc [linux_glibc]
-[  0% 153/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/cpp/file.cc [linux_glibc]
-[  0% 154/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/cpp/generator.cc [linux_glibc]
-[  0% 155/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/cpp/helpers.cc [linux_glibc]
-[  0% 156/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/cpp/map_field.cc [linux_glibc]
-[  0% 157/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/cpp/message.cc [linux_glibc]
-[  0% 158/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/cpp/message_field.cc [linux_glibc]
-[  0% 159/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/cpp/padding_optimizer.cc [linux_glibc]
-[  0% 160/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/cpp/parse_function_generator.cc [linux_glibc]
-[  0% 161/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/cpp/primitive_field.cc [linux_glibc]
-[  0% 162/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/cpp/service.cc [linux_glibc]
-[  0% 163/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/cpp/string_field.cc [linux_glibc]
-[  0% 164/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/csharp/csharp_doc_comment.cc [linux_glibc]
-[  0% 165/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/csharp/csharp_enum.cc [linux_glibc]
-[  0% 166/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/csharp/csharp_enum_field.cc [linux_glibc]
-[  0% 167/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/csharp/csharp_field_base.cc [linux_glibc]
-[  0% 168/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/csharp/csharp_generator.cc [linux_glibc]
-[  0% 169/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/csharp/csharp_helpers.cc [linux_glibc]
-[  0% 170/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/csharp/csharp_map_field.cc [linux_glibc]
-[  0% 171/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/csharp/csharp_message.cc [linux_glibc]
-[  0% 172/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/csharp/csharp_message_field.cc [linux_glibc]
-[  0% 173/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/csharp/csharp_primitive_field.cc [linux_glibc]
-[  0% 174/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/csharp/csharp_reflection_class.cc [linux_glibc]
-[  0% 175/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/csharp/csharp_repeated_enum_field.cc [linux_glibc]
-[  0% 176/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/csharp/csharp_repeated_message_field.cc [linux_glibc]
-[  0% 177/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/csharp/csharp_repeated_primitive_field.cc [linux_glibc]
-[  0% 178/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/csharp/csharp_source_generator_base.cc [linux_glibc]
-[  0% 179/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/csharp/csharp_wrapper_field.cc [linux_glibc]
-[  0% 180/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/context.cc [linux_glibc]
-[  0% 181/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/doc_comment.cc [linux_glibc]
-[  0% 182/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/enum.cc [linux_glibc]
-[  0% 183/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/enum_field.cc [linux_glibc]
-[  0% 184/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/enum_field_lite.cc [linux_glibc]
-[  0% 185/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/enum_lite.cc [linux_glibc]
-[  0% 186/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/extension.cc [linux_glibc]
-[  0% 187/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/extension_lite.cc [linux_glibc]
-[  0% 188/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/field.cc [linux_glibc]
-[  0% 189/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/file.cc [linux_glibc]
-[  0% 190/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/generator.cc [linux_glibc]
-[  0% 191/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/generator_factory.cc [linux_glibc]
-[  0% 192/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/helpers.cc [linux_glibc]
-[  0% 193/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/kotlin_generator.cc [linux_glibc]
-[  0% 194/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/map_field.cc [linux_glibc]
-[  0% 195/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/map_field_lite.cc [linux_glibc]
-[  0% 196/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/message.cc [linux_glibc]
-[  0% 197/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/message_builder.cc [linux_glibc]
-[  0% 198/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/message_builder_lite.cc [linux_glibc]
-[  0% 199/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/message_field.cc [linux_glibc]
-[  0% 200/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/message_field_lite.cc [linux_glibc]
-[  0% 201/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/message_lite.cc [linux_glibc]
-[  0% 202/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/name_resolver.cc [linux_glibc]
-[  0% 203/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/primitive_field.cc [linux_glibc]
-[  0% 204/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/primitive_field_lite.cc [linux_glibc]
-[  0% 205/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/service.cc [linux_glibc]
-[  0% 206/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/shared_code_generator.cc [linux_glibc]
-[  0% 207/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/string_field.cc [linux_glibc]
-[  0% 208/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/java/string_field_lite.cc [linux_glibc]
-[  0% 209/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/objectivec/objectivec_enum.cc [linux_glibc]
-[  0% 210/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/objectivec/objectivec_enum_field.cc [linux_glibc]
-[  0% 211/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/objectivec/objectivec_extension.cc [linux_glibc]
-[  0% 212/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/objectivec/objectivec_field.cc [linux_glibc]
-[  0% 213/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/objectivec/objectivec_file.cc [linux_glibc]
-[  0% 214/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/objectivec/objectivec_generator.cc [linux_glibc]
-[  0% 215/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/objectivec/objectivec_helpers.cc [linux_glibc]
-[  0% 216/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/objectivec/objectivec_map_field.cc [linux_glibc]
-[  0% 217/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/objectivec/objectivec_message.cc [linux_glibc]
-[  0% 218/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/objectivec/objectivec_message_field.cc [linux_glibc]
-[  0% 219/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/objectivec/objectivec_oneof.cc [linux_glibc]
-[  0% 220/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/objectivec/objectivec_primitive_field.cc [linux_glibc]
-[  0% 221/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/php/php_generator.cc [linux_glibc]
-[  0% 222/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/plugin.cc [linux_glibc]
-[  0% 223/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/plugin.pb.cc [linux_glibc]
-[  0% 224/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/python/generator.cc [linux_glibc]
-[  0% 225/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/python/helpers.cc [linux_glibc]
-[  0% 226/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/python/pyi_generator.cc [linux_glibc]
-[  0% 227/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/ruby/ruby_generator.cc [linux_glibc]
-[  0% 228/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/subprocess.cc [linux_glibc]
-[  0% 229/30695] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/zip_writer.cc [linux_glibc]
-[  0% 230/30695] //external/rust/android-crates-io/crates/regex:libregex rustc src/lib.rs [linux_glibc]
-[  0% 231/30695] //external/zlib:libz clang adler32.c [linux_glibc]
-[  0% 232/30695] //external/zlib:libz clang adler32_simd.c [linux_glibc]
-[  0% 233/30695] //external/zlib:libz clang compress.c [linux_glibc]
-[  0% 234/30695] //external/zlib:libz clang cpu_features.c [linux_glibc]
-[  0% 235/30695] //external/zlib:libz clang crc32.c [linux_glibc]
-[  0% 236/30695] //external/zlib:libz clang crc32_simd.c [linux_glibc]
-[  0% 237/30695] //external/zlib:libz clang crc_folding.c [linux_glibc]
-[  0% 238/30695] //external/zlib:libz clang deflate.c [linux_glibc]
-[  0% 239/30695] //external/zlib:libz clang gzclose.c [linux_glibc]
-[  0% 240/30695] //external/zlib:libz clang gzlib.c [linux_glibc]
-[  0% 241/30695] //external/zlib:libz clang gzread.c [linux_glibc]
-[  0% 242/30695] //external/zlib:libz clang gzwrite.c [linux_glibc]
-[  0% 243/30695] //external/zlib:libz clang infback.c [linux_glibc]
-[  0% 244/30695] //external/zlib:libz clang inffast.c [linux_glibc]
-[  0% 245/30695] //external/zlib:libz clang inflate.c [linux_glibc]
-[  0% 246/30695] //external/zlib:libz clang inftrees.c [linux_glibc]
-[  0% 247/30695] //external/zlib:libz clang trees.c [linux_glibc]
-[  0% 248/30695] //external/zlib:libz clang uncompr.c [linux_glibc]
-[  0% 249/30695] //external/zlib:libz clang zutil.c [linux_glibc]
-[  0% 250/30695] //external/protobuf:aprotoc clang++ src/google/protobuf/compiler/main.cc [linux_glibc]
-[  0% 251/30695] compile /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/go/dep_fixer/linux_glibc_x86_64/obj/dep_fixer.a
-[  0% 252/30695] //system/logging/liblog:liblog link liblog.so
-[  0% 253/30695] //external/protobuf:libprotoc static link libprotoc.a [linux_glibc]
-[  0% 254/30695] //external/zlib:libz static link libz.a [linux_glibc]
-[  0% 255/30695] //external/protobuf:aprotoc link aprotoc [linux_glibc]
-[  0% 256/30695] //external/rust/android-crates-io/crates/protobuf:libprotobuf rustc src/lib.rs [linux_glibc]
-[  0% 257/30695] link /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/go/dep_fixer/linux_glibc_x86_64/obj/dep_fixer
-[  0% 258/30695] //external/fmtlib:fmtlib clang++ src/format.cc
-[  0% 259/30695] //system/tools/aidl:libaidl-common raw yacc.sbox.textproto [linux_glibc]
-[  0% 260/30695] //system/logging/liblog:liblog strip liblog.so
-[  0% 261/30695] host Prebuilt: dep_fixer (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/obj/EXECUTABLES/dep_fixer_intermediates/dep_fixer)
-[  0% 262/30695] host Prebuilt: aprotoc (/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/obj/EXECUTABLES/aprotoc_intermediates/aprotoc)
-[  0% 263/30695] //external/fmtlib:fmtlib static link fmtlib.a
-[  0% 264/30695] //system/tools/aidl:libaidl-common gen yacc [linux_glibc]
-[  0% 265/30695] //system/libbase:libbase clang++ abi_compatibility.cpp
-[  0% 266/30695] //system/libbase:libbase clang++ chrono_utils.cpp
-[  0% 267/30695] //system/libbase:libbase clang++ cmsg.cpp
-[  0% 268/30695] //system/libbase:libbase clang++ file.cpp
-[  0% 269/30695] //system/libbase:libbase clang++ hex.cpp
-[  0% 270/30695] //system/libbase:libbase clang++ logging.cpp
-[  0% 271/30695] //system/libbase:libbase clang++ mapped_file.cpp
-[  0% 272/30695] //system/libbase:libbase clang++ parsebool.cpp
-[  0% 273/30695] //system/libbase:libbase clang++ parsenetaddress.cpp
-[  0% 274/30695] //system/libbase:libbase clang++ posix_strerror_r.cpp
-[  0% 275/30695] //system/libbase:libbase clang++ process.cpp
-[  0% 276/30695] //system/libbase:libbase clang++ properties.cpp
-[  0% 277/30695] //system/libbase:libbase clang++ result.cpp
-[  0% 278/30695] //system/libbase:libbase clang++ stringprintf.cpp
-[  0% 279/30695] //system/libbase:libbase clang++ strings.cpp
-[  0% 280/30695] //system/libbase:libbase clang++ threads.cpp
-[  0% 281/30695] //system/libbase:libbase clang++ test_utils.cpp
-[  0% 282/30695] //system/libbase:libbase clang++ errors_unix.cpp
-[  0% 283/30695] //bionic/libdl:libdl_android generate stubs libdl_android.map.txt
-[  0% 284/30695] //system/logging/liblog:liblog generate toc liblog.so
-[  0% 285/30695] //external/rust/android-crates-io/crates/thiserror:libthiserror rustc src/lib.rs
-[  0% 286/30695] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/dep_fixer
-[  0% 287/30695] Install: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/aprotoc
-[  0% 288/30695] //system/tools/aidl:libaidl-common lex aidl_language_l.ll [linux_glibc]
-[  0% 289/30695] //system/libbase:libbase link libbase.so
-[  0% 290/30695] //external/rust/android-crates-io/crates/bytes:libbytes rustc src/lib.rs
-[  0% 291/30695] //bionic/libdl:libdl_android clang stub.c
-[  0% 292/30695] //external/rust/android-crates-io/crates/once_cell:libonce_cell rustc src/lib.rs
-[  0% 293/30695] //external/rust/android-crates-io/crates/protobuf:libprotobuf cp out
-[  0% 294/30695] //external/rust/android-crates-io/crates/protobuf-support:libprotobuf_support rustc src/lib.rs
-[  0% 295/30695] compile /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/go/bssl_ar/linux_glibc_x86_64/pkg/boringssl.googlesource.com/boringssl/util/ar.a
-[  0% 296/30695] compile /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/go/bssl_fipscommon/linux_glibc_x86_64/pkg/boringssl.googlesource.com/boringssl/util/fipstools/fipscommon.a
-[  0% 297/30695] //external/fmtlib:fmtlib clang++ src/format.cc [linux_glibc]
-[  0% 298/30695] //system/tools/aidl:libaidl-common clang++ aidl_checkapi.cpp [linux_glibc]
-[  0% 299/30695] //system/tools/aidl:libaidl-common clang++ aidl_const_expressions.cpp [linux_glibc]
-[  0% 300/30695] //system/tools/aidl:libaidl-common clang++ aidl_dumpapi.cpp [linux_glibc]
-[  0% 301/30695] //system/tools/aidl:libaidl-common clang++ lex/system/tools/aidl/aidl_language_l.cpp [linux_glibc]
-[  0% 302/30695] //system/tools/aidl:libaidl-common clang++ yacc/system/tools/aidl/aidl_language_y.cpp [linux_glibc]
-[  0% 303/30695] //system/tools/aidl:libaidl-common clang++ aidl_language.cpp [linux_glibc]
-[  0% 304/30695] //system/tools/aidl:libaidl-common clang++ aidl_to_common.cpp [linux_glibc]
-[  0% 305/30695] //system/tools/aidl:libaidl-common clang++ aidl_to_cpp_common.cpp [linux_glibc]
-[  0% 306/30695] //system/tools/aidl:libaidl-common clang++ aidl_to_cpp.cpp [linux_glibc]
-[  1% 307/30695] //system/tools/aidl:libaidl-common clang++ aidl_to_java.cpp [linux_glibc]
-[  1% 308/30695] //system/tools/aidl:libaidl-common clang++ aidl_to_ndk.cpp [linux_glibc]
-[  1% 309/30695] //system/tools/aidl:libaidl-common clang++ aidl_to_rust.cpp [linux_glibc]
-[  1% 310/30695] //system/tools/aidl:libaidl-common clang++ aidl_typenames.cpp [linux_glibc]
-[  1% 311/30695] //system/tools/aidl:libaidl-common clang++ aidl.cpp [linux_glibc]
-[  1% 312/30695] //system/tools/aidl:libaidl-common clang++ ast_java.cpp [linux_glibc]
-[  1% 313/30695] //system/tools/aidl:libaidl-common clang++ check_valid.cpp [linux_glibc]
-[  1% 314/30695] //system/tools/aidl:libaidl-common clang++ code_writer.cpp [linux_glibc]
-[  1% 315/30695] //system/tools/aidl:libaidl-common clang++ comments.cpp [linux_glibc]
-[  1% 316/30695] //system/tools/aidl:libaidl-common clang++ diagnostics.cpp [linux_glibc]
-[  1% 317/30695] //system/tools/aidl:libaidl-common clang++ generate_aidl_mappings.cpp [linux_glibc]
-[  1% 318/30695] //system/tools/aidl:libaidl-common clang++ generate_cpp.cpp [linux_glibc]
-[  1% 319/30695] //system/tools/aidl:libaidl-common clang++ generate_cpp_analyzer.cpp [linux_glibc]
-[  1% 320/30695] //system/tools/aidl:libaidl-common clang++ generate_java_binder.cpp [linux_glibc]
-[  1% 321/30695] //system/tools/aidl:libaidl-common clang++ generate_java.cpp [linux_glibc]
-[  1% 322/30695] //system/tools/aidl:libaidl-common clang++ generate_ndk.cpp [linux_glibc]
-[  1% 323/30695] //system/tools/aidl:libaidl-common clang++ generate_rust.cpp [linux_glibc]
-[  1% 324/30695] //system/tools/aidl:libaidl-common clang++ import_resolver.cpp [linux_glibc]
-[  1% 325/30695] //system/tools/aidl:libaidl-common clang++ io_delegate.cpp [linux_glibc]
-[  1% 326/30695] //system/tools/aidl:libaidl-common clang++ location.cpp [linux_glibc]
-[  1% 327/30695] //system/tools/aidl:libaidl-common clang++ logging.cpp [linux_glibc]
-[  1% 328/30695] //system/tools/aidl:libaidl-common clang++ options.cpp [linux_glibc]
-[  1% 329/30695] //system/tools/aidl:libaidl-common clang++ parser.cpp [linux_glibc]
-[  1% 330/30695] //system/tools/aidl:libaidl-common clang++ permission.cpp [linux_glibc]
-[  1% 331/30695] //system/tools/aidl:libaidl-common clang++ preprocess.cpp [linux_glibc]
-[  1% 332/30695] //system/apex/proto:libapex_manifest_rs raw mod_apex_manifest.rs
-[  1% 333/30695] //system/libbase:libbase strip libbase.so
-[  1% 334/30695] //system/libbase:libbase clang++ abi_compatibility.cpp [linux_glibc]
-[  1% 335/30695] //system/libbase:libbase clang++ chrono_utils.cpp [linux_glibc]
-[  1% 336/30695] //system/libbase:libbase clang++ cmsg.cpp [linux_glibc]
-[  1% 337/30695] //system/libbase:libbase clang++ file.cpp [linux_glibc]
-[  1% 338/30695] //system/libbase:libbase clang++ hex.cpp [linux_glibc]
-[  1% 339/30695] //system/libbase:libbase clang++ logging.cpp [linux_glibc]
-[  1% 340/30695] //system/libbase:libbase clang++ mapped_file.cpp [linux_glibc]
-[  1% 341/30695] //system/libbase:libbase clang++ parsebool.cpp [linux_glibc]
-[  1% 342/30695] //system/libbase:libbase clang++ parsenetaddress.cpp [linux_glibc]
-[  1% 343/30695] //system/libbase:libbase clang++ posix_strerror_r.cpp [linux_glibc]
-[  1% 344/30695] //system/libbase:libbase clang++ process.cpp [linux_glibc]
-[  1% 345/30695] //system/libbase:libbase clang++ properties.cpp [linux_glibc]
-[  1% 346/30695] //system/libbase:libbase clang++ result.cpp [linux_glibc]
-[  1% 347/30695] //system/libbase:libbase clang++ stringprintf.cpp [linux_glibc]
-[  1% 348/30695] //system/libbase:libbase clang++ strings.cpp [linux_glibc]
-[  1% 349/30695] //system/libbase:libbase clang++ threads.cpp [linux_glibc]
-[  1% 350/30695] //system/libbase:libbase clang++ test_utils.cpp [linux_glibc]
-[  1% 351/30695] //system/libbase:libbase clang++ errors_unix.cpp [linux_glibc]
-[  1% 352/30695] //system/core/libcutils:libcutils_sockets clang++ sockets.cpp
-[  1% 353/30695] //system/core/libcutils:libcutils_sockets clang++ android_get_control_file.cpp
-[  1% 354/30695] //system/core/libcutils:libcutils_sockets clang++ socket_inaddr_any_server_unix.cpp
-[  1% 355/30695] //system/core/libcutils:libcutils_sockets clang++ socket_local_client_unix.cpp
-[  1% 356/30695] //system/core/libcutils:libcutils_sockets clang++ socket_local_server_unix.cpp
-[  1% 357/30695] //system/core/libcutils:libcutils_sockets clang++ socket_network_client_unix.cpp
-[  1% 358/30695] //system/core/libcutils:libcutils_sockets clang++ sockets_unix.cpp
-[  1% 359/30695] //bionic/libdl:libdl_android link libdl_android.so
-[  1% 360/30695] //external/googletest/googletest:libgtest clang++ src/gtest-all.cc [linux_glibc]
-[  1% 361/30695] //system/tools/hidl:libhidl-gen-ast raw yacc.sbox.textproto [linux_glibc]
-[  1% 362/30695] //external/rust/android-crates-io/crates/protobuf-parse:libprotobuf_parse rustc src/lib.rs [linux_glibc]
-[  1% 363/30695] //external/rust/android-crates-io/crates/protobuf-codegen:libprotobuf_codegen rustc src/lib.rs [linux_glibc]
+[  6% 2110/30695] //hardware/interfaces/keymaster/3.0:android.hardware.keymaster@3.0 generate toc android.hardware.keymaster@3.0.so
+[  6% 2111/30695] //hardware/interfaces/keymaster/4.0:android.hardware.keymaster@4.0 clang++ android/hardware/keymaster/4.0/KeymasterDeviceAll.cpp
+[  6% 2112/30695] //hardware/interfaces/keymaster/4.0:android.hardware.keymaster@4.0 clang++ android/hardware/keymaster/4.0/types.cpp
+[  6% 2113/30695] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V4-ndk clang++ android/hardware/security/keymint/Algorithm.cpp
+[  6% 2114/30695] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V4-ndk clang++ android/hardware/security/keymint/AttestationKey.cpp
+[  6% 2115/30695] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V4-ndk clang++ android/hardware/security/keymint/BeginResult.cpp
+[  6% 2116/30695] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V4-ndk clang++ android/hardware/security/keymint/BlockMode.cpp
+[  6% 2117/30695] //external/rust/android-crates-io/crates/yoke:libyoke rustc src/lib.rs
+[  6% 2118/30695] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V4-ndk clang++ android/hardware/security/keymint/Certificate.cpp
+[  6% 2119/30695] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V4-ndk clang++ android/hardware/security/keymint/Digest.cpp
+[  6% 2120/30695] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V4-ndk clang++ android/hardware/security/keymint/EcCurve.cpp
+[  6% 2121/30695] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V4-ndk clang++ android/hardware/security/keymint/ErrorCode.cpp
+[  6% 2122/30695] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V4-ndk clang++ android/hardware/security/keymint/HardwareAuthenticatorType.cpp
+[  6% 2123/30695] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V4-ndk clang++ android/hardware/security/keymint/IKeyMintDevice.cpp
+[  6% 2124/30695] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V4-ndk clang++ android/hardware/security/keymint/HardwareAuthToken.cpp
+[  6% 2125/30695] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V4-ndk clang++ android/hardware/security/keymint/IKeyMintOperation.cpp
+[  6% 2126/30695] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V4-ndk clang++ android/hardware/security/keymint/KeyCharacteristics.cpp
+[  6% 2127/30695] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V4-ndk clang++ android/hardware/security/keymint/KeyFormat.cpp
+[  6% 2128/30695] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V4-ndk clang++ android/hardware/security/keymint/KeyCreationResult.cpp
+[  6% 2129/30695] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V4-ndk clang++ android/hardware/security/keymint/KeyOrigin.cpp
+[  6% 2130/30695] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V4-ndk clang++ android/hardware/security/keymint/KeyMintHardwareInfo.cpp
+[  6% 2131/30695] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V4-ndk clang++ android/hardware/security/keymint/KeyParameter.cpp
+[  6% 2132/30695] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V4-ndk clang++ android/hardware/security/keymint/KeyPurpose.cpp
+[  6% 2133/30695] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V4-ndk clang++ android/hardware/security/keymint/KeyParameterValue.cpp
+[  6% 2134/30695] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V4-ndk clang++ android/hardware/security/keymint/PaddingMode.cpp
+[  6% 2135/30695] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V4-ndk clang++ android/hardware/security/keymint/SecurityLevel.cpp
+[  6% 2136/30695] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V4-ndk clang++ android/hardware/security/keymint/Tag.cpp
+[  6% 2137/30695] create /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/security/rkp/aidl/android.hardware.security.rkp-V3-ndk-source/gen/timestamp
+[  6% 2138/30695] AIDL CHECK API: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/security/rkp/aidl/android.hardware.security.rkp_interface/dump against hardware/interfaces/security/rkp/aidl/aidl_api/android.hardware.security.rkp/current
+[  6% 2139/30695] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V4-ndk clang++ android/hardware/security/keymint/TagType.cpp
+[  6% 2140/30695] Verify hardware/interfaces/security/rkp/aidl/aidl_api/android.hardware.security.rkp/1 files have not been modified
+[  6% 2141/30695] Verify hardware/interfaces/security/rkp/aidl/aidl_api/android.hardware.security.rkp/2 files have not been modified
+[  6% 2142/30695] AIDL CHECK API: hardware/interfaces/security/rkp/aidl/aidl_api/android.hardware.security.rkp/2 against hardware/interfaces/security/rkp/aidl/aidl_api/android.hardware.security.rkp/1
+[  6% 2143/30695] Verify hardware/interfaces/security/rkp/aidl/aidl_api/android.hardware.security.rkp/3 files have not been modified
+[  6% 2144/30695] AIDL CHECK API: hardware/interfaces/security/rkp/aidl/aidl_api/android.hardware.security.rkp/3 against hardware/interfaces/security/rkp/aidl/aidl_api/android.hardware.security.rkp/2
+[  6% 2145/30695] AIDL CHECK API: hardware/interfaces/security/rkp/aidl/aidl_api/android.hardware.security.rkp/current against hardware/interfaces/security/rkp/aidl/aidl_api/android.hardware.security.rkp/3
+[  6% 2146/30695] rm -f /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/security/rkp/aidl/android.hardware.security.rkp_interface/has_development && /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/aidl --checkapi=equal --stability vintf hardware/interfaces/security/rkp/aidl/aidl_api/android.hardware.security.rkp/3 /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/security/rkp/aidl/android.hardware.security.rkp_interface/dump 2> /dev/null || ( echo "Interface android.hardware.security.rkp can not be marked \`frozen: true\` because there are changes between the current version and the last frozen version." && exit -1) && echo 0 > /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/security/rkp/aidl/android.hardware.security.rkp_interface/has_development # hash of input list: 9d06dc8a80b36bea952bc85d15705f09cdece77ca345df252951898d4d3d3ddd
+[  6% 2147/30695] create /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/security/sharedsecret/aidl/android.hardware.security.sharedsecret-V1-ndk-source/gen/timestamp
+[  6% 2148/30695] //hardware/interfaces/security/secureclock/aidl:android.hardware.security.secureclock-V1-ndk generate toc android.hardware.security.secureclock-V1-ndk.so
+[  7% 2149/30695] AIDL CHECK API: /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/security/sharedsecret/aidl/android.hardware.security.sharedsecret_interface/dump against hardware/interfaces/security/sharedsecret/aidl/aidl_api/android.hardware.security.sharedsecret/current
+[  7% 2150/30695] Verify hardware/interfaces/security/sharedsecret/aidl/aidl_api/android.hardware.security.sharedsecret/1 files have not been modified
+[  7% 2151/30695] AIDL CHECK API: hardware/interfaces/security/sharedsecret/aidl/aidl_api/android.hardware.security.sharedsecret/current against hardware/interfaces/security/sharedsecret/aidl/aidl_api/android.hardware.security.sharedsecret/1
+[  7% 2152/30695] //external/rust/android-crates-io/crates/clang-sys:copy_clang-sys_build_out raw genrule.sbox.textproto
+[  7% 2153/30695] rm -f /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/security/sharedsecret/aidl/android.hardware.security.sharedsecret_interface/has_development && /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/aidl --checkapi=equal --stability vintf hardware/interfaces/security/sharedsecret/aidl/aidl_api/android.hardware.security.sharedsecret/1 /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/security/sharedsecret/aidl/android.hardware.security.sharedsecret_interface/dump 2> /dev/null || ( echo "Interface android.hardware.security.sharedsecret can not be marked \`frozen: true\` because there are changes between the current version and the last frozen version." && exit -1) && echo 0 > /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/security/sharedsecret/aidl/android.hardware.security.sharedsecret_interface/has_development # hash of input list: 413531c23b3f2ad3c82c3c972181996dbef6868d0ac7508eac0acc6f713708a7
+[  7% 2154/30695] //bionic/libc:crt_pad_segment clang arch-common/bionic/crt_pad_segment.S
+[  7% 2155/30695] //bionic/libc:crtend_so clang arch-common/bionic/crtend_so.S
+[  7% 2156/30695] //bionic/libc:crtbegin_so link crtbegin_so.o
+[  7% 2157/30695] //external/fmtlib:fmtlib clang++ src/format.cc [arm]
+[  7% 2158/30695] //external/fmtlib:fmtlib clang++ src/format.cc
+[  7% 2159/30695] //system/libbase:libbase clang++ abi_compatibility.cpp [arm]
+[  7% 2160/30695] //system/apex/libs/libapexsupport:libapexsupport strip libapexsupport.so [arm]
+[  7% 2161/30695] //system/libbase:libbase clang++ chrono_utils.cpp [arm]
+[  7% 2162/30695] //system/libbase:libbase clang++ file.cpp [arm]
+[  7% 2163/30695] //system/libbase:libbase clang++ cmsg.cpp [arm]
+[  7% 2164/30695] //system/libbase:libbase clang++ hex.cpp [arm]
+[  7% 2165/30695] //system/libbase:libbase clang++ logging.cpp [arm]
+[  7% 2166/30695] //system/libbase:libbase clang++ mapped_file.cpp [arm]
+[  7% 2167/30695] //system/libbase:libbase clang++ parsebool.cpp [arm]
+[  7% 2168/30695] //system/libbase:libbase clang++ posix_strerror_r.cpp [arm]
+[  7% 2169/30695] //system/libbase:libbase clang++ parsenetaddress.cpp [arm]
+[  7% 2170/30695] //system/libbase:libbase clang++ properties.cpp [arm]
+[  7% 2171/30695] //system/libbase:libbase clang++ result.cpp [arm]
+[  7% 2172/30695] //system/libbase:libbase clang++ process.cpp [arm]
+[  7% 2173/30695] //system/libbase:libbase clang++ stringprintf.cpp [arm]
+[  7% 2174/30695] //system/libbase:libbase clang++ threads.cpp [arm]
+[  7% 2175/30695] //system/libbase:libbase clang++ strings.cpp [arm]
+[  7% 2176/30695] //system/libbase:libbase clang++ test_utils.cpp [arm]
+[  7% 2177/30695] //system/libbase:libbase clang++ errors_unix.cpp [arm]
+[  7% 2178/30695] //prebuilts/clang/host/linux-x86:libc++ prebuilt shared library
+[  7% 2179/30695] //bionic/libc:libc link libc.so
+[  7% 2180/30695] //bionic/libdl:libdl link libdl.so
+[  7% 2181/30695] //hardware/libhardware:libhardware clang hardware.c
+[  7% 2182/30695] //external/boringssl:libcrypto strip libcrypto.so [arm]
+[  7% 2183/30695] //system/keymaster:libkeymaster_messages clang++ android_keymaster/android_keymaster_messages.cpp
+[  7% 2184/30695] //system/keymaster:libkeymaster_messages clang++ android_keymaster/android_keymaster_utils.cpp
+[  7% 2185/30695] //system/keymaster:libkeymaster_messages clang++ android_keymaster/authorization_set.cpp
+[  7% 2186/30695] //system/keymaster:libkeymaster_messages clang++ android_keymaster/keymaster_tags.cpp
+[  7% 2187/30695] //system/keymaster:libkeymaster_messages clang++ android_keymaster/logger.cpp
+[  7% 2188/30695] //system/keymaster:libkeymaster_messages clang++ android_keymaster/serializable.cpp
+[  7% 2189/30695] //system/keymaster:libkeymaster_portable generate toc libkeymaster_portable.so
+[  7% 2190/30695] //system/logging/liblog:liblog link liblog.so
+[  7% 2191/30695] //system/logging/liblog:liblog link liblog.so
+[  7% 2192/30695] //bionic/libm:libm link libm.so
+[  7% 2193/30695] //system/keymaster:libsoft_attestation_cert clang++ contexts/soft_attestation_cert.cpp
+[  7% 2194/30695] //system/core/libutils:libutils strip libutils.so [arm]
+[  7% 2195/30695] //external/rust/android-crates-io/crates/zerovec:libzerovec rustc src/lib.rs
+[  7% 2196/30695] //hardware/interfaces/keymaster/4.0:android.hardware.keymaster@4.0 link android.hardware.keymaster@4.0.so
+[  7% 2197/30695] HIDL c++-sources: hardware/interfaces/keymaster/4.1/types.hal hardware/interfaces/keymaster/4.1/IKeymasterDevice.hal hardware/interfaces/current.txt => '/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/keymaster/4.1/android.hardware.keymaster@4.1_genc++/gen/android/hardware/keymaster/4.1/KeymasterDeviceAll.cpp'
+[  7% 2198/30695] HIDL c++-headers: hardware/interfaces/keymaster/4.1/types.hal hardware/interfaces/keymaster/4.1/IKeymasterDevice.hal hardware/interfaces/current.txt => '/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/keymaster/4.1/android.hardware.keymaster@4.1_genc++_headers/gen/android/hardware/keymaster/4.1/IKeymasterDevice.h'
+[  7% 2199/30695] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V4-ndk link android.hardware.security.keymint-V4-ndk.so
+[  7% 2200/30695] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint_interface export types for android.hardware.security.keymint/4
+[  7% 2201/30695] AIDL ndk hardware/interfaces/security/rkp/aidl/aidl_api/android.hardware.security.rkp/3/android/hardware/security/keymint/DeviceInfo.aidl
+[  7% 2202/30695] AIDL ndk hardware/interfaces/security/rkp/aidl/aidl_api/android.hardware.security.rkp/3/android/hardware/security/keymint/IRemotelyProvisionedComponent.aidl
+[  7% 2203/30695] AIDL ndk hardware/interfaces/security/rkp/aidl/aidl_api/android.hardware.security.rkp/3/android/hardware/security/keymint/MacedPublicKey.aidl
+[  7% 2204/30695] AIDL ndk hardware/interfaces/security/rkp/aidl/aidl_api/android.hardware.security.rkp/3/android/hardware/security/keymint/ProtectedData.aidl
+[  7% 2205/30695] AIDL ndk hardware/interfaces/security/rkp/aidl/aidl_api/android.hardware.security.rkp/3/android/hardware/security/keymint/RpcHardwareInfo.aidl
+[  7% 2206/30695] //external/rust/android-crates-io/crates/icu_locale_core:libicu_locale_core rustc src/lib.rs [arm]
+[  7% 2207/30695] AIDL ndk hardware/interfaces/security/sharedsecret/aidl/aidl_api/android.hardware.security.sharedsecret/1/android/hardware/security/sharedsecret/ISharedSecret.aidl
+[  7% 2208/30695] //external/rust/android-crates-io/crates/bindgen:copy_bindgen_build_out raw genrule.sbox.textproto
+[  7% 2209/30695] //external/rust/android-crates-io/crates/clang-sys:copy_clang-sys_build_out generate
+[  7% 2210/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/bionic/libc/crt_pad_segment/android_vendor_arm64_armv8-a/crt_pad_segment.o
+[  7% 2211/30695] //bionic/libc:crtbegin_so remove addrsig crtbegin_so.o
+[  7% 2212/30695] cp /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/bionic/libc/crtend_so/android_vendor_arm64_armv8-a/crtend_so.o
+[  7% 2213/30695] //external/fmtlib:fmtlib clang++ src/format.cc
+[  7% 2214/30695] //external/fmtlib:fmtlib static link fmtlib.a
+[  7% 2215/30695] AIDL ndk hardware/interfaces/security/sharedsecret/aidl/aidl_api/android.hardware.security.sharedsecret/1/android/hardware/security/sharedsecret/SharedSecretParameters.aidl
+[  7% 2216/30695] //system/apex/libs/libapexsupport:libapexsupport generate toc libapexsupport.so [arm]
+[  7% 2217/30695] //system/libbase:libbase static link libbase.a [arm]
+[  7% 2218/30695] //system/libbase:libbase clang++ abi_compatibility.cpp
+[  7% 2219/30695] //system/libbase:libbase clang++ chrono_utils.cpp
+[  7% 2220/30695] //system/libbase:libbase clang++ cmsg.cpp
+[  7% 2221/30695] //system/libbase:libbase clang++ file.cpp
+[  7% 2222/30695] //system/libbase:libbase clang++ hex.cpp
+[  7% 2223/30695] //system/libbase:libbase clang++ logging.cpp
+[  7% 2224/30695] //system/libbase:libbase clang++ mapped_file.cpp
+[  7% 2225/30695] //system/libbase:libbase clang++ parsebool.cpp
+[  7% 2226/30695] //system/libbase:libbase clang++ parsenetaddress.cpp
+[  7% 2227/30695] //system/libbase:libbase clang++ posix_strerror_r.cpp
+[  7% 2228/30695] //external/rust/android-crates-io/crates/anstyle:libanstyle rustc src/lib.rs [linux_glibc]
+[  7% 2229/30695] //system/libbase:libbase clang++ process.cpp
+[  7% 2230/30695] //system/libbase:libbase clang++ properties.cpp
+[  7% 2231/30695] //system/libbase:libbase clang++ result.cpp
+[  7% 2232/30695] //system/libbase:libbase clang++ stringprintf.cpp
+[  7% 2233/30695] //system/libbase:libbase clang++ threads.cpp
+[  7% 2234/30695] //system/libbase:libbase clang++ strings.cpp
+[  7% 2235/30695] //system/libbase:libbase clang++ test_utils.cpp
+[  7% 2236/30695] //system/libbase:libbase clang++ errors_unix.cpp
+[  7% 2237/30695] //frameworks/native/libs/binder:libbinder clang++ BufferedTextOutput.cpp [arm]
+[  7% 2238/30695] //frameworks/native/libs/binder:libbinder clang++ BackendUnifiedServiceManager.cpp [arm]
+[  7% 2239/30695] //frameworks/native/libs/binder:libbinder clang++ IPCThreadState.cpp [arm]
+[  7% 2240/30695] //frameworks/native/libs/binder:libbinder clang++ IServiceManager.cpp [arm]
+[  7% 2241/30695] //frameworks/native/libs/binder:libbinder clang++ IServiceManagerFFI.cpp [arm]
+[  7% 2242/30695] //frameworks/native/libs/binder:libbinder clang++ ProcessState.cpp [arm]
+[  7% 2243/30695] //frameworks/native/libs/binder:libbinder clang++ Static.cpp [arm]
+[  7% 2244/30695] //frameworks/native/libs/binder:libbinder clang++ android/os/ConnectionInfo.cpp [arm]
+[  7% 2245/30695] //frameworks/native/libs/binder:libbinder clang++ android/os/IClientCallback.cpp [arm]
+[  7% 2246/30695] //frameworks/native/libs/binder:libbinder clang++ android/os/IServiceCallback.cpp [arm]
+[  7% 2247/30695] //frameworks/native/libs/binder:libbinder clang++ android/os/IServiceManager.cpp [arm]
+[  7% 2248/30695] //frameworks/native/libs/binder:libbinder clang++ android/os/Service.cpp [arm]
+[  7% 2249/30695] //frameworks/native/libs/binder:libbinder clang++ android/os/ServiceWithMetadata.cpp [arm]
+[  7% 2250/30695] //frameworks/native/libs/binder:libbinder clang++ android/os/ServiceDebugInfo.cpp [arm]
+[  7% 2251/30695] //frameworks/native/libs/binder:libbinder clang++ IPermissionController.cpp [arm]
+[  7% 2252/30695] //frameworks/native/libs/binder:libbinder clang++ android/os/IAccessor.cpp [arm]
+[  7% 2253/30695] //frameworks/native/libs/binder:libbinder clang++ PermissionCache.cpp [arm]
+[  7% 2254/30695] //frameworks/native/libs/binder:libbinder clang++ PermissionController.cpp [arm]
+[  7% 2255/30695] //frameworks/native/libs/binder:libbinder clang++ OS_android.cpp [arm]
+[  7% 2256/30695] //frameworks/native/libs/binder:libbinder clang++ OS_unix_base.cpp [arm]
+[  7% 2257/30695] //frameworks/native/libs/binder:libbinder clang++ Binder.cpp [arm]
+[  7% 2258/30695] //frameworks/native/libs/binder:libbinder clang++ Debug.cpp [arm]
+[  7% 2259/30695] //frameworks/native/libs/binder:libbinder clang++ FdTrigger.cpp [arm]
+[  7% 2260/30695] //frameworks/native/libs/binder:libbinder clang++ IInterface.cpp [arm]
+[  7% 2261/30695] //frameworks/native/libs/binder:libbinder clang++ IResultReceiver.cpp [arm]
+[  7% 2262/30695] //frameworks/native/libs/binder:libbinder clang++ Parcel.cpp [arm]
+[  7% 2263/30695] //frameworks/native/libs/binder:libbinder clang++ ParcelFileDescriptor.cpp [arm]
+[  7% 2264/30695] //frameworks/native/libs/binder:libbinder clang++ BpBinder.cpp [arm]
+[  7% 2265/30695] //frameworks/native/libs/binder:libbinder clang++ RecordedTransaction.cpp [arm]
+[  7% 2266/30695] //frameworks/native/libs/binder:libbinder clang++ RpcSession.cpp [arm]
+[  7% 2267/30695] //frameworks/native/libs/binder:libbinder clang++ RpcState.cpp [arm]
+[  7% 2268/30695] //frameworks/native/libs/binder:libbinder clang++ RpcTransportRaw.cpp [arm]
+[  7% 2269/30695] //frameworks/native/libs/binder:libbinder clang++ RpcServer.cpp [arm]
+[  7% 2270/30695] //frameworks/native/libs/binder:libbinder clang++ Stability.cpp [arm]
+[  7% 2271/30695] //frameworks/native/libs/binder:libbinder clang++ Status.cpp [arm]
+[  7% 2272/30695] //frameworks/native/libs/binder:libbinder clang++ TextOutput.cpp [arm]
+[  7% 2273/30695] //frameworks/native/libs/binder:libbinder clang++ Utils.cpp [arm]
+[  7% 2274/30695] //frameworks/native/libs/binder:libbinder clang++ IMemory.cpp [arm]
+[  7% 2275/30695] //frameworks/native/libs/binder:libbinder clang++ file.cpp [arm]
+[  7% 2276/30695] //frameworks/native/libs/binder:libbinder clang++ IShellCallback.cpp [arm]
+[  7% 2277/30695] //frameworks/native/libs/binder:libbinder clang++ LazyServiceRegistrar.cpp [arm]
+[  7% 2278/30695] //frameworks/native/libs/binder:libbinder clang++ MemoryBase.cpp [arm]
+[  7% 2279/30695] //frameworks/native/libs/binder:libbinder clang++ MemoryDealer.cpp [arm]
+[  7% 2280/30695] //frameworks/native/libs/binder:libbinder clang++ MemoryHeapBase.cpp [arm]
+[  7% 2281/30695] //frameworks/native/libs/binder:libbinder clang++ ParcelableHolder.cpp [arm]
+[  7% 2282/30695] //frameworks/native/libs/binder:libbinder clang++ PersistableBundle.cpp [arm]
+[  7% 2283/30695] //bionic/libc:libc generate toc libc.so
+[  7% 2284/30695] //prebuilts/clang/host/linux-x86:libc++ generate toc libc++.so
+[  7% 2285/30695] //system/libcppbor:libcppbor clang++ src/cppbor.cpp [arm]
+[  7% 2286/30695] //system/libcppbor:libcppbor clang++ src/cppbor_parse.cpp [arm]
+[  7% 2287/30695] //external/boringssl:libcrypto generate toc libcrypto.so [arm]
+[  7% 2288/30695] //bionic/libdl:libdl generate toc libdl.so
+[  7% 2289/30695] //hardware/libhardware:libhardware link libhardware.so
+[  7% 2290/30695] //external/rust/android-crates-io/crates/clap_lex:libclap_lex rustc src/lib.rs [linux_glibc]
+[  7% 2291/30695] //external/rust/android-crates-io/crates/heck:libheck rustc src/lib.rs [linux_glibc]
+[  7% 2292/30695] //system/keymaster:libkeymaster_messages link libkeymaster_messages.so
+[  7% 2293/30695] //external/rust/android-crates-io/crates/icu_provider:libicu_provider rustc src/lib.rs [arm]
+[  7% 2294/30695] //system/logging/liblog:liblog strip liblog.so
+[  7% 2295/30695] //external/rust/android-crates-io/crates/litemap:liblitemap rustc src/lib.rs
+[  7% 2296/30695] //system/logging/liblog:liblog generate toc liblog.so
+[  7% 2297/30695] //bionic/libm:libm generate toc libm.so
+[  7% 2298/30695] //system/keymaster:libsoft_attestation_cert link libsoft_attestation_cert.so
+[  7% 2299/30695] //external/rust/android-crates-io/crates/minimal-lexical:libminimal_lexical rustc src/lib.rs [linux_glibc]
+[  7% 2300/30695] //external/rust/android-crates-io/crates/tinystr:libtinystr rustc src/lib.rs
+[  7% 2301/30695] //system/core/libutils:libutils generate toc libutils.so [arm]
+[  7% 2302/30695] //external/rust/android-crates-io/crates/writeable:libwriteable rustc src/lib.rs
+[  7% 2303/30695] //external/rust/android-crates-io/crates/strsim:libstrsim rustc src/lib.rs [linux_glibc]
+[  7% 2304/30695] //hardware/interfaces/keymaster/4.0:android.hardware.keymaster@4.0 strip android.hardware.keymaster@4.0.so
+[  7% 2305/30695] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V4-ndk strip android.hardware.security.keymint-V4-ndk.so
+[  7% 2306/30695] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint_interface export types for android.hardware.security.keymint/3
+[  7% 2307/30695] rm -rf "/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/hardware/interfaces/keystore2/aidl/android.system.keystore2_interface/dump" && mkdir -p "/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/hardware/interfaces/keystore2/aidl/android.system.keystore2_interface/dump" && /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/aidl --dumpapi -Isystem/hardware/interfaces/keystore2/aidl --structured --stability vintf -p/home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/hardware/interfaces/security/keymint/aidl/android.hardware.security.keymint_interface/4/preprocessed.aidl --out /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/hardware/interfaces/keystore2/aidl/android.system.keystore2_interface/dump system/hardware/interfaces/keystore2/aidl/android/system/keystore2/AuthenticatorSpec.aidl system/hardware/interfaces/keystore2/aidl/android/system/keystore2/Authorization.aidl system/hardware/interfaces/keystore2/aidl/android/system/keystore2/CreateOperationResponse.aidl system/hardware/interfaces/keystore2/aidl/android/system/keystore2/Domain.aidl system/hardware/interfaces/keystore2/aidl/android/system/keystore2/EphemeralStorageKeyResponse.aidl system/hardware/interfaces/keystore2/aidl/android/system/keystore2/IKeystoreOperation.aidl system/hardware/interfaces/keystore2/aidl/android/system/keystore2/IKeystoreSecurityLevel.aidl system/hardware/interfaces/keystore2/aidl/android/system/keystore2/IKeystoreService.aidl system/hardware/interfaces/keystore2/aidl/android/system/keystore2/KeyDescriptor.aidl system/hardware/interfaces/keystore2/aidl/android/system/keystore2/KeyEntryResponse.aidl system/hardware/interfaces/keystore2/aidl/android/system/keystore2/KeyMetadata.aidl system/hardware/interfaces/keystore2/aidl/android/system/keystore2/KeyParameters.aidl system/hardware/interfaces/keystore2/aidl/android/system/keystore2/KeyPermission.aidl system/hardware/interfaces/keystore2/aidl/android/system/keystore2/OperationChallenge.aidl system/hardware/interfaces/keystore2/aidl/android/system/keystore2/ResponseCode.aidl && /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/aidl_hash_gen /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/hardware/interfaces/keystore2/aidl/android.system.keystore2_interface/dump 5 /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/hardware/interfaces/keystore2/aidl/android.system.keystore2_interface/dump/.hash
+[  7% 2308/30695] sed  s/%s/android.system.keystore2/g  system/tools/aidl/build/message_check_equality_frozen.txt  >  /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/soong/.intermediates/system/hardware/interfaces/keystore2/aidl/android.system.keystore2_interface/message_check_equality.txt # hash of input list: 59fcdaae73664ad06c5a36cda0085df8a4c845c26f9725096ceee755ca874b26
+[  7% 2309/30695] //external/rust/android-crates-io/crates/bindgen:copy_bindgen_build_out generate host-target.txt
+[  7% 2310/30695] //external/fmtlib:fmtlib static link fmtlib.a
+[  7% 2311/30695] //system/libbase:libbase clang++ abi_compatibility.cpp
+[  7% 2312/30695] //system/libbase:libbase clang++ chrono_utils.cpp
+[  7% 2313/30695] //system/libbase:libbase clang++ cmsg.cpp
+[  7% 2314/30695] //system/libbase:libbase clang++ file.cpp
+[  7% 2315/30695] //system/libbase:libbase clang++ hex.cpp
+[  7% 2316/30695] //system/libbase:libbase clang++ logging.cpp
+[  7% 2317/30695] //system/libbase:libbase clang++ mapped_file.cpp
+[  7% 2318/30695] //system/libbase:libbase clang++ parsebool.cpp
+[  7% 2319/30695] //system/libbase:libbase clang++ parsenetaddress.cpp
+[  7% 2320/30695] //system/libbase:libbase clang++ posix_strerror_r.cpp
+[  7% 2321/30695] //system/libbase:libbase clang++ process.cpp
+[  7% 2322/30695] //system/libbase:libbase clang++ properties.cpp
+[  7% 2323/30695] //system/libbase:libbase clang++ result.cpp
+[  7% 2324/30695] //system/libbase:libbase clang++ stringprintf.cpp
+[  7% 2325/30695] //system/libbase:libbase clang++ strings.cpp
+[  7% 2326/30695] //system/libbase:libbase clang++ threads.cpp
+[  7% 2327/30695] //system/libbase:libbase clang++ test_utils.cpp
+[  7% 2328/30695] //system/libbase:libbase clang++ errors_unix.cpp
+[  7% 2329/30695] //system/libbase:libbase link libbase.so
+[  7% 2330/30695] //external/rust/android-crates-io/crates/zerotrie:libzerotrie rustc src/lib.rs [arm]
+[  7% 2331/30695] //external/rust/android-crates-io/crates/clang-sys:libclang_sys cp out [linux_glibc]
+[  7% 2332/30695] //frameworks/native/libs/binder:libbinder link libbinder.so [arm]
+[  7% 2333/30695] //external/rust/android-crates-io/crates/clap_derive:libclap_derive rustc src/lib.rs [linux_glibc]
+[  7% 2334/30695] //system/libcppbor:libcppbor link libcppbor.so [arm]
+[  7% 2335/30695] //bionic/libdl:libdl_android generate stubs libdl_android.map.txt
+[  7% 2336/30695] //external/rust/android-crates-io/crates/glob:libglob rustc src/lib.rs [linux_glibc]
+[  7% 2337/30695] //hardware/libhardware:libhardware strip libhardware.so
+[  7% 2338/30695] //external/rust/android-crates-io/crates/clap_builder:libclap_builder rustc src/lib.rs [linux_glibc]
+[  7% 2339/30695] //external/rust/android-crates-io/crates/icu_provider_baked:libicu_provider_baked rustc src/lib.rs [arm]
+[  7% 2340/30695] //external/rust/android-crates-io/crates/itoa:libitoa rustc src/lib.rs [linux_glibc]
+[  7% 2341/30695] //system/keymaster:libkeymaster_messages strip libkeymaster_messages.so
+[  7% 2342/30695] //external/rust/android-crates-io/crates/libloading:liblibloading rustc src/lib.rs [linux_glibc]
+[  7% 2343/30695] //system/logging/liblog:liblog generate toc liblog.so
+[  7% 2344/30695] //external/rust/android-crates-io/crates/icu_locale_core:libicu_locale_core rustc src/lib.rs
+[  7% 2345/30695] //external/rust/android-crates-io/crates/potential_utf:libpotential_utf rustc src/lib.rs [arm]
+[  7% 2346/30695] //external/rust/android-crates-io/crates/ryu:libryu rustc src/lib.rs [linux_glibc]
+[  7% 2347/30695] //system/keymaster:libsoft_attestation_cert strip libsoft_attestation_cert.so
+[  7% 2348/30695] //external/rust/android-crates-io/crates/unicode-width:libunicode_width rustc src/lib.rs [linux_glibc]
+[  7% 2349/30695] compile /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/go/soong-cmd-find_input_delta-proto/linux_glibc_x86_64/pkg/android/soong/cmd/find_input_delta/find_input_delta_proto.a
+[  7% 2350/30695] compile /home/runner/work/pbrp_device_oppo_f11/pbrp_device_oppo_f11/aera/out/host/linux-x86/bin/go/soong-cmd-find_input_delta-proto_internal/linux_glibc_x86_64/pkg/android/soong/cmd/find_input_delta/find_input_delta_proto_internal.a
+[  7% 2351/30695] //hardware/interfaces/keymaster/4.0:android.hardware.keymaster@4.0 generate toc android.hardware.keymaster@4.0.so
+[  7% 2352/30695] //external/rust/android-crates-io/crates/nom:libnom rustc src/lib.rs [linux_glibc]
+[  7% 2353/30695] //hardware/interfaces/keymaster/4.1:android.hardware.keymaster@4.1 clang++ android/hardware/keymaster/4.1/types.cpp
+[  7% 2354/30695] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V4-ndk generate toc android.hardware.security.keymint-V4-ndk.so
+[  7% 2355/30695] //hardware/interfaces/keymaster/4.1:android.hardware.keymaster@4.1 clang++ android/hardware/keymaster/4.1/KeymasterDeviceAll.cpp
+[  7% 2356/30695] //hardware/interfaces/security/rkp/aidl:android.hardware.security.rkp-V3-ndk clang++ android/hardware/security/keymint/DeviceInfo.cpp
+[  7% 2357/30695] //hardware/interfaces/security/rkp/aidl:android.hardware.security.rkp-V3-ndk clang++ android/hardware/security/keymint/IRemotelyProvisionedComponent.cpp
+[  7% 2358/30695] //hardware/interfaces/security/rkp/aidl:android.hardware.security.rkp-V3-ndk clang++ android/hardware/security/keymint/MacedPublicKey.cpp
+[  7% 2359/30695] //hardware/interfaces/security/rkp/aidl:android.hardware.security.rkp-V3-ndk clang++ android/hardware/security/keymint/ProtectedData.cpp
 == out/error.log
